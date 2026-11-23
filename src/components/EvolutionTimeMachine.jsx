@@ -10,7 +10,14 @@ import {
   IoMapOutline,
   IoTicketOutline,
   IoRestaurantOutline,
-  IoSparkles
+  IoSparkles,
+  IoLocationOutline,
+  IoMoonOutline,
+  IoCardOutline,
+  IoSunnyOutline,
+  IoBusinessOutline,
+  IoCloseOutline,
+  IoPlay
 } from 'react-icons/io5';
 
 
@@ -33,9 +40,9 @@ const ERAS = [
     mockup: {
       type: 'v1',
       items: [
-        { name: '🏰 Jurisics Vár', desc: 'Történelmi műemlék (Statikus felirat)' },
-        { name: '🌲 Óház Kilátó', desc: 'Túrahelyszín a hegyekben' },
-        { name: '🅿️ Parkolás', desc: 'Sztatikus JPG kép a zónákról' },
+        { name: 'Jurisics Vár', desc: 'Történelmi műemlék (Statikus felirat)' },
+        { name: 'Óház Kilátó', desc: 'Túrahelyszín a hegyekben' },
+        { name: 'Parkolás', desc: 'Sztatikus JPG kép a zónákról' },
       ],
     }
   },
@@ -57,9 +64,9 @@ const ERAS = [
     mockup: {
       type: 'v2',
       items: [
-        { name: '🗺️ Leaflet Okostérkép', desc: 'Interaktív gombostűk Kőszeg térképén' },
-        { name: '📜 Kőszeg Game AR Kincskereső', desc: 'Történelmi pergamen feladványok' },
-        { name: '📅 Városi Eseménynaptár', desc: 'Frissített szűrhető programlista' },
+        { name: 'Leaflet Okostérkép', desc: 'Interaktív gombostűk Kőszeg térképén' },
+        { name: 'Kőszeg Game AR Kincskereső', desc: 'Történelmi pergamen feladványok' },
+        { name: 'Városi Eseménynaptár', desc: 'Frissített szűrhető programlista' },
       ],
     }
   },
@@ -75,15 +82,15 @@ const ERAS = [
     appBg: 'bg-[#0f172a] text-purple-100',
     title: 'Dark Mode, QR-Pincér & Google Wallet',
     desc: 'Megjelent az Apple-stílusú sötét mód (Dark Mode), a Kőszeg Eats éttermi QR-pincér rendelő (#e593237) és a Google/Apple Wallet (.pkpass) kártyaintegráció (#4234194).',
-    features: ['Automatikus Sötét / Világos mód', '🍔 Kőszeg Eats QR-pincér rendelés', '💳 Google/Apple Wallet (.pkpass)', 'Fesztivál visszaszámláló modulok'],
+    features: ['Automatikus Sötét / Világos mód', 'Kőszeg Eats QR-pincér rendelés', 'Google/Apple Wallet (.pkpass)', 'Fesztivál visszaszámláló modulok'],
     missing: ['Nincs Ráduly L. mérés (júniusban jött!)', 'Nincs recepciós Kioszk', 'Nincs TheTicket szkenner'],
     stats: { pages: '20 oldal', tech: 'Framer Motion + Wallet Service', modules: '3 modul' },
     mockup: {
       type: 'v3',
       items: [
-        { name: '🌙 Dark Mode Váltó', desc: 'Subpixel éles Apple típusú felületek' },
-        { name: '🍔 Kőszeg Eats QR Pincér', desc: 'Asztali megrendelés & kiszállítás' },
-        { name: '💳 CityPass Wallet (.pkpass)', desc: 'Digitális kártya mentése Apple/Google tárcába' },
+        { name: 'Dark Mode Váltó', desc: 'Subpixel éles Apple típusú felületek' },
+        { name: 'Kőszeg Eats QR Pincér', desc: 'Asztali megrendelés & kiszállítás' },
+        { name: 'CityPass Wallet (.pkpass)', desc: 'Digitális kártya mentése Apple/Google tárcába' },
       ],
     }
   },
@@ -99,15 +106,15 @@ const ERAS = [
     appBg: 'bg-[#061814] text-emerald-100',
     title: 'Ráduly László / kiemet.hu & B2B Kioszk',
     desc: 'Git commit #8dc5f90 (2026.06.18.): Beépítésre került a Ráduly László és kiemet.hu kőszegi állomás alapú időjárás dashboardja, valamint a recepciós Kioszk (/buy-pass).',
-    features: ['🌤️ Ráduly László & kiemet.hu mérések', '/buy-pass Recepciós Kioszk tabletek', '/adatbekero B2B partneri űrlap', 'KőszegPass digitális kártyaigénylés'],
+    features: ['Ráduly László & kiemet.hu mérések', '/buy-pass Recepciós Kioszk tabletek', '/adatbekero B2B partneri űrlap', 'KőszegPass digitális kártyaigénylés'],
     missing: ['Nincs QR pincér rendelő', 'Nincs AR kincskereső', 'Nincs AI chatbot élesben'],
     stats: { pages: '28 oldal', tech: 'SmartMixin API + Netlify Edge', modules: '4 modul' },
     mockup: {
       type: 'v4',
       items: [
-        { name: '🌤️ Ráduly László & kiemet.hu', desc: 'Pontos kőszegi helyi időjárás (Jun 18)' },
-        { name: '🏨 /buy-pass Kioszk', desc: '10 mp-es digitális váriskártya recepciós tableten' },
-        { name: '📝 /adatbekero Form', desc: 'Vállalkozói önkiszolgáló adatfrissítő' },
+        { name: 'Ráduly László & kiemet.hu', desc: 'Pontos kőszegi helyi időjárás (Jun 18)' },
+        { name: '/buy-pass Kioszk', desc: '10 mp-es digitális váriskártya recepciós tableten' },
+        { name: '/adatbekero Form', desc: 'Vállalkozói önkiszolgáló adatfrissítő' },
       ],
     }
   },
@@ -129,10 +136,10 @@ const ERAS = [
     mockup: {
       type: 'v5',
       items: [
-        { name: '🎫 Wallet (.pkpass) Jegyek', desc: '0.2 mp vásárlás & kapus szkenner' },
-        { name: '🍷 Kőszeg Eats QR Pincér', desc: 'Asztali megrendelő & konyhai nyomtatás' },
-        { name: '🌤️ Ráduly László & kiemet.hu', desc: 'Élő helyi időjárás dashboard' },
-        { name: '💎 AR Kincskereső Játék', desc: 'Tartózkodási időt növelő gamifikáció' },
+        { name: 'Wallet (.pkpass) Jegyek', desc: '0.2 mp vásárlás & kapus szkenner' },
+        { name: 'Kőszeg Eats QR Pincér', desc: 'Asztali megrendelő & konyhai nyomtatás' },
+        { name: 'Ráduly László & kiemet.hu', desc: 'Élő helyi időjárás dashboard' },
+        { name: 'AR Kincskereső Játék', desc: 'Tartózkodási időt növelő gamifikáció' },
       ],
     }
   }
@@ -143,19 +150,20 @@ function EraLiveContent({ era }) {
     return (
       <div className="space-y-3 font-sans text-slate-300">
         <div className="p-3 bg-slate-800 rounded-lg border border-slate-700 text-xs">
-          <div className="font-extrabold text-amber-400 mb-1">🏰 Jurisics Vár (Statikus Adatlap)</div>
+          <div className="font-extrabold text-amber-400 mb-1">Jurisics Vár (Statikus Adatlap)</div>
           <div className="text-[11px] text-slate-400">Történelmi váregyüttes Kőszeg belvárosában. Nyitvatartás: 9:00 - 17:00. Statikus bejegyzés.</div>
         </div>
         <div className="p-3 bg-slate-800 rounded-lg border border-slate-700 text-xs">
-          <div className="font-extrabold text-amber-400 mb-1">🌲 Óház Kilátó</div>
+          <div className="font-extrabold text-amber-400 mb-1">Óház Kilátó</div>
           <div className="text-[11px] text-slate-400">Túrapont a Kőszegi-hegységben. Magasság: 607 m.</div>
         </div>
         <div className="p-3 bg-slate-800 rounded-lg border border-slate-700 text-xs">
-          <div className="font-extrabold text-amber-400 mb-1">🅿️ Parkoló Zónák (Statikus Kép)</div>
+          <div className="font-extrabold text-amber-400 mb-1">Parkoló Zónák (Statikus Kép)</div>
           <div className="text-[10px] text-slate-400 italic">Beágyazott JPG képmegjelenítés a parkolási díjakról.</div>
         </div>
-        <div className="p-2.5 rounded bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-300 text-center">
-          ⚠️ v1.0 (2025.07.17): Minimális szürkés elrendezés. Nincs térkép, nincs időjárás, nincs animáció.
+        <div className="p-2.5 rounded bg-amber-500/10 border border-amber-500/20 text-[10px] text-amber-300 text-center flex items-center justify-center gap-1.5">
+          <IoAlertCircleOutline className="text-sm shrink-0" />
+          <span>v1.0 (2025.07.17): Minimális szürkés elrendezés. Nincs térkép, nincs időjárás, nincs animáció.</span>
         </div>
       </div>
     );
@@ -166,16 +174,16 @@ function EraLiveContent({ era }) {
       <div className="space-y-3 text-slate-200">
         <div className="p-3 rounded-xl bg-cyan-950/60 border border-cyan-500/30 text-xs">
           <div className="flex items-center justify-between font-bold text-cyan-300 mb-1">
-            <span>🗺️ Leaflet Okostérkép v2.0</span>
+            <span className="flex items-center gap-1.5"><IoMapOutline /> Leaflet Okostérkép v2.0</span>
             <span className="text-[9px] bg-cyan-500/20 px-1.5 py-0.5 rounded">Gombostűk</span>
           </div>
           <div className="h-20 bg-slate-950 rounded-lg border border-cyan-800/40 relative overflow-hidden flex items-center justify-center">
             <div className="absolute inset-0 opacity-20 bg-[radial-gradient(#06b6d4_1px,transparent_1px)] [background-size:8px_8px]" />
-            <div className="text-[10px] text-cyan-400 flex items-center gap-1">📍 Jurisics Vár (47.389°N, 16.541°E)</div>
+            <div className="text-[10px] text-cyan-400 flex items-center gap-1"><IoLocationOutline /> Jurisics Vár (47.389°N, 16.541°E)</div>
           </div>
         </div>
         <div className="p-3 rounded-xl bg-amber-950/40 border border-amber-500/30 text-xs">
-          <div className="font-extrabold text-amber-400 mb-1">📜 Kőszeg Game (AR Kincskereső v1.0)</div>
+          <div className="font-extrabold text-amber-400 mb-1">Kőszeg Game (AR Kincskereső v1.0)</div>
           <div className="text-[10px] text-amber-200/80">Fejtsd meg a vár rejtélyét! Pergamen stílusú városi játék.</div>
         </div>
       </div>
@@ -186,15 +194,15 @@ function EraLiveContent({ era }) {
     return (
       <div className="space-y-3 text-purple-100">
         <div className="p-3 rounded-xl bg-purple-950/60 border border-purple-500/30 text-xs flex items-center justify-between">
-          <span className="font-bold">🌙 Dark Mode Élesítve</span>
+          <span className="font-bold flex items-center gap-1.5"><IoMoonOutline /> Dark Mode Élesítve</span>
           <span className="text-[10px] font-mono text-purple-300">Apple Glass UI</span>
         </div>
         <div className="p-3 rounded-xl bg-purple-900/40 border border-purple-400/30 text-xs">
-          <div className="font-bold text-purple-200 mb-1">🍔 Kőszeg Eats QR Pincér Modul</div>
+          <div className="font-bold text-purple-200 mb-1 flex items-center gap-1.5"><IoRestaurantOutline /> Kőszeg Eats QR Pincér Modul</div>
           <div className="text-[10px] opacity-80">Asztali megrendelés, éttermi étlap és kiszállítás nyomonkövetés.</div>
         </div>
         <div className="p-3 rounded-xl bg-indigo-950/60 border border-indigo-500/30 text-xs">
-          <div className="font-bold text-indigo-300 mb-1">💳 CityPass Wallet (.pkpass)</div>
+          <div className="font-bold text-indigo-300 mb-1 flex items-center gap-1.5"><IoCardOutline /> CityPass Wallet (.pkpass)</div>
           <div className="text-[10px] text-indigo-200/80">Digitális váriskártya mentése Apple & Google Tárcába.</div>
         </div>
       </div>
@@ -206,7 +214,7 @@ function EraLiveContent({ era }) {
       <div className="space-y-3 text-emerald-100">
         <div className="p-3 rounded-xl bg-emerald-950/80 border border-emerald-500/40 text-xs">
           <div className="font-extrabold text-emerald-300 mb-1 flex items-center justify-between">
-            <span>🌤️ Ráduly László & kiemet.hu</span>
+            <span className="flex items-center gap-1.5"><IoSunnyOutline /> Ráduly László & kiemet.hu</span>
             <span className="text-[9px] bg-emerald-500/20 px-1.5 py-0.5 rounded font-mono">2026.06.18</span>
           </div>
           <div className="grid grid-cols-3 gap-1.5 text-center mt-2">
@@ -225,7 +233,7 @@ function EraLiveContent({ era }) {
           </div>
         </div>
         <div className="p-3 rounded-xl bg-teal-950/60 border border-teal-500/30 text-xs">
-          <div className="font-bold text-teal-300">🏨 Recepciós B2B Kioszk (/buy-pass)</div>
+          <div className="font-bold text-teal-300 flex items-center gap-1.5"><IoBusinessOutline /> Recepciós B2B Kioszk (/buy-pass)</div>
           <div className="text-[10px] opacity-80 mt-0.5">Hotel tabletekre szánt 10 mp-es váriskártya vásárlás.</div>
         </div>
       </div>
@@ -236,7 +244,7 @@ function EraLiveContent({ era }) {
     <div className="space-y-3 text-white">
       <div className="p-3 rounded-2xl bg-indigo-950/60 border border-indigo-500/40 text-xs">
         <div className="flex items-center justify-between font-black text-indigo-300 mb-1">
-          <span>🚀 Smart City SuperApp (v5.0)</span>
+          <span className="flex items-center gap-1.5"><IoRocketOutline /> Smart City SuperApp (v5.0)</span>
           <span className="text-[9px] bg-indigo-500/30 px-2 py-0.5 rounded-full font-bold">35+ Modul</span>
         </div>
         <div className="text-[10px] text-slate-300">
@@ -244,11 +252,11 @@ function EraLiveContent({ era }) {
         </div>
       </div>
       <div className="grid grid-cols-2 gap-2 text-xs">
-        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-indigo-300">
-          🎫 Ticket Wallet (.pkpass)
+        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-indigo-300 flex items-center justify-center gap-1.5">
+          <IoTicketOutline /> Ticket Wallet (.pkpass)
         </div>
-        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-indigo-300">
-          🍷 QR Pincér & Rendelés
+        <div className="p-2.5 rounded-xl bg-white/5 border border-white/10 text-center font-bold text-indigo-300 flex items-center justify-center gap-1.5">
+          <IoRestaurantOutline /> QR Pincér & Rendelés
         </div>
       </div>
     </div>
@@ -286,7 +294,7 @@ function LiveBuildModal({ era, onClose, onPrev, onNext, onSelect }) {
       <div className="w-full max-w-4xl flex items-center justify-between gap-3 mb-3 shrink-0">
         <div className="min-w-0">
           <div className="text-[10px] sm:text-xs font-mono text-indigo-400 font-bold uppercase tracking-wider flex items-center gap-2">
-            <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
+            <span className="w-2 h-2 rounded-full bg-emerald-400" />
             Valódi build · git {era.gitCommit}
           </div>
           <h3 className="text-base sm:text-2xl font-black text-white truncate">{era.name}</h3>
@@ -294,9 +302,9 @@ function LiveBuildModal({ era, onClose, onPrev, onNext, onSelect }) {
         </div>
         <button
           onClick={onClose}
-          className="shrink-0 text-xs bg-white/10 hover:bg-white/20 px-3 py-2 rounded-full text-slate-200 font-bold"
+          className="shrink-0 text-xs bg-white/10 hover:bg-white/20 px-3 py-2 rounded-full text-slate-200 font-bold flex items-center gap-1"
         >
-          Bezárás ✕
+          Bezárás <IoCloseOutline className="text-base" />
         </button>
       </div>
 
@@ -371,7 +379,7 @@ export default function EvolutionTimeMachine() {
       {/* Top Title Bar */}
       <div className="text-center mb-8">
         <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-indigo-500/20 text-indigo-400 border border-indigo-500/30 text-xs font-extrabold uppercase tracking-widest mb-3">
-          <IoTimeOutline className="w-4 h-4" /> visitKőszeg Verzió-Időgép (2025 ➔ 2026)
+          <IoTimeOutline className="w-4 h-4" /> visitKőszeg Verzió-Időgép (2025 → 2026)
         </div>
         <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-white mb-2">
           Az App Szoftver-Evolúciója
@@ -417,8 +425,8 @@ export default function EvolutionTimeMachine() {
               onClick={() => setShowModal(true)}
               className="text-[10px] font-extrabold text-white flex items-center gap-1.5 bg-indigo-600 hover:bg-indigo-500 px-3 py-1 rounded-full border border-indigo-400/40 shadow-lg shadow-indigo-600/30"
             >
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-              ▶ Élő build futtatása
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+              <IoPlay className="text-[10px]" /> Élő build futtatása
             </button>
           </div>
 

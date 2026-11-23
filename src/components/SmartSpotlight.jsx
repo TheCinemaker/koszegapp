@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { IoSparkles, IoChevronForward, IoClose } from 'react-icons/io5';
-import { differenceInCalendarDays, parseISO, isAfter, isBefore, addDays } from 'date-fns';
+import { differenceInCalendarDays, format, parseISO, isAfter, isBefore, addDays } from 'date-fns';
 import { motion, AnimatePresence } from 'framer-motion';
 
 /**
@@ -17,9 +17,11 @@ export default function SmartSpotlight({ appData }) {
         if (!appData || !appData.events) return null;
 
         const today = new Date();
+        const todayStr = format(today, 'yyyy-MM-dd');
         const highlightedEvents = appData.events.filter(event => event.highlight === true);
 
         const validHighlights = highlightedEvents.filter(event => {
+            if (event.date && event.date < todayStr) return false;
             const startDate = event._s || parseISO(event.date);
             const endDate = event._e || parseISO(event.end_date || event.date);
 

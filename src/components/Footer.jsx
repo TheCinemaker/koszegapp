@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
+import pkg from '../../package.json';
 
 export default function Footer() {
     const location = useLocation();
@@ -32,7 +33,7 @@ export default function Footer() {
                     <span className="opacity-70">AI with Antigravity</span>
                 </p>
                 <p className="text-[10px] sm:text-xs font-bold text-gold-text dark:text-gold-light tracking-wider pt-1">
-                    v5.0.0
+                    v{pkg.version}
                 </p>
             </div>
             {/* Extra spacing for FloatingNavbar */}

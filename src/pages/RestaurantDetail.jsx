@@ -119,7 +119,7 @@ export default function RestaurantDetail() {
       <p className="text-red-500 mb-6 text-lg font-bold">Hiba: {error || "A hely nem található."}</p>
       <button
         onClick={() => navigate('/gastronomy')}
-        className="px-6 py-3 bg-brand text-gold-light rounded-control font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+        className="px-6 py-3 bg-brand text-gold-light rounded-xl font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
       >
         Vissza a vendéglátáshoz
       </button>
@@ -192,7 +192,7 @@ export default function RestaurantDetail() {
       {/* ================================================================ */}
       <div className="relative z-10 -mt-16 sm:-mt-20 px-4 max-w-2xl mx-auto">
         <FadeUp>
-          <div className="bg-surface-card dark:bg-surface-card-dark rounded-card border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
+          <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
 
             {/* --- Kártya fő része --- */}
             <div className="p-6 sm:p-8">
@@ -200,7 +200,7 @@ export default function RestaurantDetail() {
                 {/* Eyebrow */}
                 <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-zinc-500">
                   {rest.type && (
-                    <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/40 shadow-card font-bold">
+                    <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/30 shadow-card font-bold">
                       {rest.type}
                     </span>
                   )}
@@ -244,7 +244,7 @@ export default function RestaurantDetail() {
                     href={`https://www.google.com/maps/dir/?api=1&destination=${rest.coords.lat},${rest.coords.lng}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-brand text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                    className="h-11 rounded-xl bg-brand text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
                   >
                     <IoCompassOutline className="text-base" /> Útvonal
                   </a>
@@ -253,7 +253,7 @@ export default function RestaurantDetail() {
                 {rest.phone && (
                   <a
                     href={`tel:${rest.phone}`}
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoCallOutline className="text-base text-gold-text dark:text-gold-light" /> Hívás
                   </a>
@@ -264,7 +264,7 @@ export default function RestaurantDetail() {
                     href={rest.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoGlobeOutline className="text-base text-gold-text dark:text-gold-light" /> Weboldal
                   </a>
@@ -272,7 +272,7 @@ export default function RestaurantDetail() {
 
                 <button
                   onClick={handleShare}
-                  className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                 >
                   <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" /> Megosztás
                 </button>
@@ -338,7 +338,7 @@ export default function RestaurantDetail() {
                 Útvonalterv →
               </a>
             </div>
-            <div className="h-64 rounded-card overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
+            <div className="h-64 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
               <iframe
                 title="Térkép"
                 src={`https://www.google.com/maps?q=${rest.coords.lat},${rest.coords.lng}&z=16&output=embed`}

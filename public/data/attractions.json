@@ -148,7 +148,8 @@
     "walkingDistanceFromCenter": 0,
     "bestSeason": [
       "all"
-    ]
+    ],
+    "hours": "K–V 10:00–17:00 (szezonálisan és felújítások idején eltérhet – infó: kvmkl.hu)"
   },
   {
     "id": "attraction-4",
@@ -174,7 +175,8 @@
     "romantic": 4,
     "gallery": [
       "/images/attractions/attraction-4/DSC07068.JPG"
-    ]
+    ],
+    "hours": "Kívülről egész évben megtekinthető • Ügyfélfogadás: hivatali időben"
   },
   {
     "id": "attraction-5",
@@ -193,7 +195,8 @@
       "lat": 47.388606,
       "lng": 16.5409641
     },
-    "image": "/images/tabornokhaz.jpg"
+    "image": "/images/tabornokhaz.jpg",
+    "hours": "K–V 10:00–17:00 (szezonálisan és felújítások idején eltérhet – infó: kvmkl.hu)"
   },
   {
     "id": "attraction-6",
@@ -211,7 +214,8 @@
       "lat": 47.388719,
       "lng": 16.5412358
     },
-    "image": "/images/labashaz.jpg"
+    "image": "/images/labashaz.jpg",
+    "hours": "Kívülről egész évben megtekinthető • Ügyfélfogadás: hivatali időben"
   },
   {
     "id": "attraction-7",
@@ -268,7 +272,8 @@
       "/images/attractions/patikamuz.jpg",
       "/images/attractions/patika_belso.jpg"
     ],
-    "accessibility": "A földszinti kiállítótér akadálymentesen látogatható."
+    "accessibility": "A földszinti kiállítótér akadálymentesen látogatható.",
+    "hours": "K–V 9:00–17:00 (Hétfőn zárva)"
   },
   {
     "id": "attraction-10",
@@ -286,7 +291,8 @@
       "lat": 47.3895355,
       "lng": 16.5399001
     },
-    "image": "/images/attractions/postamuz.jpg"
+    "image": "/images/attractions/postamuz.jpg",
+    "hours": "Előzetes bejelentkezéssel látogatható (Tel: +36 94 360 240)"
   },
   {
     "id": "attraction-11",
@@ -312,7 +318,8 @@
       "/images/jezus_szive_templom.jpg",
       "/images/attractions/jezus_szive_interior.jpg"
     ],
-    "accessibility": "A templom bejárata és belső tere teljesen akadálymentesített."
+    "accessibility": "A templom bejárata és belső tere teljesen akadálymentesített.",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-12",
@@ -339,7 +346,8 @@
       "/images/attractions/Jakab2.jpg",
       "/images/attractions/jakab_fresko.jpg"
     ],
-    "accessibility": "A gótikus küszöbök miatt korlátozottan akadálymentes."
+    "accessibility": "A gótikus küszöbök miatt korlátozottan akadálymentes.",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-13",
@@ -357,7 +365,8 @@
       "lat": 47.3892183,
       "lng": 16.5406828
     },
-    "image": "/images/attractions/imretemplom.jpg"
+    "image": "/images/attractions/imretemplom.jpg",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-14",
@@ -375,7 +384,8 @@
       "lat": 47.3918111,
       "lng": 16.5404791
     },
-    "image": "/images/attractions/evangelikus.jpg"
+    "image": "/images/attractions/evangelikus.jpg",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-15",
@@ -393,7 +403,8 @@
       "lat": 47.39045,
       "lng": 16.544199
     },
-    "image": "/images/attractions/reformatus.jpg"
+    "image": "/images/attractions/reformatus.jpg",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-16",
@@ -412,8 +423,16 @@
       "sunday": "10:00–13:00, 14:00–17:00"
     },
     "ticket_prices": [
-      { "type": "Felnőtt", "price": 2000, "currency": "Ft" },
-      { "type": "Diák, nyugdíjas, gyerek, kőszegi lakos", "price": 1000, "currency": "Ft" }
+      {
+        "type": "Felnőtt",
+        "price": 2000,
+        "currency": "Ft"
+      },
+      {
+        "type": "Diák, nyugdíjas, gyerek, kőszegi lakos",
+        "price": 1000,
+        "currency": "Ft"
+      }
     ],
     "visit_note": "Jelenleg a Zsinagóga az egyetlen iASK KRAFT épület, amely folyamatosan nyitva áll turisztikai célra, állandó nyitvatartással.",
     "website": "https://iask.hu/hu/kultura-es-orokseg/koszeg-kraft-program/",
@@ -453,7 +472,8 @@
       "lat": 47.3982929,
       "lng": 16.5296732
     },
-    "image": "/images/attractions/kalvaria.jpg"
+    "image": "/images/attractions/kalvaria.jpg",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-18",
@@ -471,7 +491,8 @@
       "lat": 47.3890546,
       "lng": 16.5407924
     },
-    "image": "/images/attractions/varoskut.jpg"
+    "image": "/images/attractions/varoskut.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-19",
@@ -489,7 +510,8 @@
       "lat": 47.3880254,
       "lng": 16.5415153
     },
-    "image": "/images/attractions/jurisics_ter.jpg"
+    "image": "/images/attractions/jurisics_ter.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-20",
@@ -508,7 +530,8 @@
       "lat": 47.3881106,
       "lng": 16.5416179
     },
-    "image": "/images/attractions/11harang.jpeg"
+    "image": "/images/attractions/11harang.jpeg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-21",
@@ -527,7 +550,8 @@
       "lat": 47.3883538,
       "lng": 16.5421414
     },
-    "image": "/images/fo_ter.jpg"
+    "image": "/images/fo_ter.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-22",
@@ -552,7 +576,8 @@
       "/images/attractions/attraction-22/DSC06261.JPG",
       "/images/attractions/attraction-22/DSC06277.JPG",
       "/images/attractions/attraction-22/DSC07166.JPG"
-    ]
+    ],
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-24",
@@ -574,7 +599,8 @@
       "lat": 47.3556863,
       "lng": 16.5114414
     },
-    "image": "/images/attractions/cak.jpg"
+    "image": "/images/attractions/cak.jpg",
+    "hours": "Szabadtéren egész évben látogatható • Múzeumi pincesor: szezonálisan K–V 10:00–17:00"
   },
   {
     "id": "attraction-25",
@@ -593,7 +619,8 @@
       "lat": 47.31976,
       "lng": 16.48628
     },
-    "image": "/images/attractions/sibrik.jpg"
+    "image": "/images/attractions/sibrik.jpg",
+    "hours": "Kívülről és a parkból megtekinthető (kastélyszállóként/magántulajdonként működik)"
   },
   {
     "id": "attraction-26",
@@ -612,7 +639,8 @@
       "lat": 47.3507656,
       "lng": 16.4785146
     },
-    "image": "/images/attractions/vid.jpg"
+    "image": "/images/attractions/vid.jpg",
+    "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
     "id": "attraction-27",
@@ -630,7 +658,8 @@
       "lat": 47.3862784,
       "lng": 16.5318467
     },
-    "image": "/images/attractions/kert.jpg"
+    "image": "/images/attractions/kert.jpg",
+    "hours": "Ápr. 1. – Szept. 30.: K–Szo 10:00–16:00 | Okt. 1. – Márc. 31.: H–P 10:00–14:00"
   },
   {
     "id": "attraction-28",
@@ -649,7 +678,8 @@
       "lat": 47.3859145,
       "lng": 16.5305044
     },
-    "image": "/images/attractions/latogatokp_1.jpg"
+    "image": "/images/attractions/latogatokp_1.jpg",
+    "hours": "Ápr. 1. – Szept. 30.: K–Szo 10:00–16:00 | Okt. 1. – Márc. 31.: H–P 10:00–14:00"
   },
   {
     "id": "attraction-29",
@@ -670,7 +700,8 @@
     "image": "/images/attractions/hetforr.jpg",
     "gallery": [
       "/images/attractions/attraction-29/DSC05785-2.jpg"
-    ]
+    ],
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-30",
@@ -688,7 +719,8 @@
       "lat": 47.3586462,
       "lng": 16.459957
     },
-    "image": "/images/attractions/hormann.jpg"
+    "image": "/images/attractions/hormann.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-31",
@@ -707,7 +739,8 @@
       "lat": 47.3816805,
       "lng": 16.5032043
     },
-    "image": "/images/attractions/ohaz.jpg"
+    "image": "/images/attractions/ohaz.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-32",
@@ -726,7 +759,8 @@
       "lat": 47.352762,
       "lng": 16.4333524
     },
-    "image": "/images/attractions/irottko.jpg"
+    "image": "/images/attractions/irottko.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-33",
@@ -744,7 +778,8 @@
       "lat": 47.3925459,
       "lng": 16.5319567
     },
-    "image": "/images/attractions/szul.jpg"
+    "image": "/images/attractions/szul.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-34",
@@ -762,7 +797,8 @@
       "lat": 47.370709,
       "lng": 16.467458
     },
-    "image": "/images/attractions/staj.jpg"
+    "image": "/images/attractions/staj.jpg",
+    "hours": "Környéke szabadon látogatható • Erdészeti Múzeum: ápr.–okt. hétvégén vagy bejelentkezéssel"
   },
   {
     "id": "attraction-35",
@@ -780,7 +816,8 @@
       "lat": 47.3984757,
       "lng": 16.5374214
     },
-    "image": "/images/attractions/csoto.jpg"
+    "image": "/images/attractions/csoto.jpg",
+    "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
     "id": "attraction-kraft-festetics",

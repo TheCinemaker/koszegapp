@@ -3,7 +3,7 @@
 
 import React, { useEffect, useState } from 'react';
 import { useSearchParams, Link } from 'react-router-dom';
-import { FaCheckCircle, FaEnvelope, FaApple, FaHome, FaDownload } from 'react-icons/fa';
+import { FaCheckCircle, FaEnvelope, FaApple, FaHome, FaDownload, FaCreditCard, FaExclamationTriangle } from 'react-icons/fa';
 import { supabase } from '../../lib/supabaseClient';
 import toast from 'react-hot-toast';
 
@@ -79,7 +79,7 @@ export default function TicketSuccess() {
 
                     {/* Title */}
                     <h1 className="text-3xl md:text-4xl font-bold text-gray-900 dark:text-white mb-4">
-                        {reservationId ? 'Sikeres foglalás! 🗓️' : 'Sikeres vásárlás! 🎉'}
+                        {reservationId ? 'Sikeres foglalás!' : 'Sikeres vásárlás!'}
                     </h1>
 
                     {/* Description */}
@@ -144,12 +144,12 @@ export default function TicketSuccess() {
                         <p className="text-sm text-gray-700 dark:text-gray-300">
                             {reservationId ? (
                                 <>
-                                    <strong>💳 Fizetés:</strong> Kérjük, fizesd ki a jegyedet a helyszínen ({ticket?.ticket_events?.location}).
+                                    <strong className="inline-flex items-center gap-1.5"><FaCreditCard className="inline" /> Fizetés:</strong> Kérjük, fizesd ki a jegyedet a helyszínen ({ticket?.ticket_events?.location}).
                                     A foglalásod rögzítésre került a rendszerünkben.
                                 </>
                             ) : (
                                 <>
-                                    <strong>⚠️ Fontos:</strong> A jegy csak egyszer használható fel. Kérjük, mutasd fel a QR kódot a belépéskor!
+                                    <strong className="inline-flex items-center gap-1.5"><FaExclamationTriangle className="inline" /> Fontos:</strong> A jegy csak egyszer használható fel. Kérjük, mutasd fel a QR kódot a belépéskor!
                                 </>
                             )}
                         </p>

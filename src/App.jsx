@@ -14,14 +14,12 @@ import {
   IoHeart,
   IoMoonOutline,
   IoSunnyOutline,
-  IoHomeOutline,
-  IoWineOutline
+  IoHomeOutline
 } from 'react-icons/io5';
 import { triggerHaptic, HapticType } from './utils/haptics';
 import AIFab from './components/AIFab';
 import { AIOrchestratorProvider } from './contexts/AIOrchestratorContext.jsx';
 import AIDebugPanel from './components/AIDebugPanel.jsx';
-import ProgramModal from './components/ProgramModal';
 
 import FavoritesDashboard from './components/FavoritesDashboard.jsx';
 import FloatingNavbar from './components/FloatingNavbar';
@@ -41,7 +39,6 @@ import { lazyWithRetry } from './utils/lazyWithRetry';
 const Admin = lazyWithRetry(() => import('./pages/Admin.jsx'));
 const MaintenancePage = lazyWithRetry(() => import('./pages/Maintenance.jsx'));
 const ARView = lazyWithRetry(() => import('./pages/ARView.jsx'));
-const CityPass = lazyWithRetry(() => import('./pages/CityPass.jsx'));
 
 import { LocationProvider } from './contexts/LocationContext';
 import { updateInterest } from './ai/BehaviorEngine';
@@ -128,15 +125,12 @@ function MainAppContent() {
     loading: true
   });
   const [showFavorites, setShowFavorites] = useState(false);
-  const [showProgramModal, setShowProgramModal] = useState(false);
-
-  const [showOstromDrawer, setShowOstromDrawer] = useState(false);
   const [showResidentModal, setShowResidentModal] = useState(false);
-  const isHome = location.pathname === '/' || location.pathname === '/szuret';
-  // Treat food-auth + QR Platform as "game mode" to hide the global header/UI
+  const isHome = location.pathname === '/';
+  // Treat food-auth + QR Platform + Kőszeg Quest as "game mode" to hide the global header/UI
   const isInGameMode = location.pathname.startsWith('/game/') ||
     location.pathname.startsWith('/gem/') ||
-    location.pathname === '/teaser' ||
+    location.pathname.startsWith('/quest') ||
     location.pathname === '/eats-auth' ||
     location.pathname.startsWith('/kiosk') ||
     location.pathname.startsWith('/menu');  // QR Platform – teljesen izolált
@@ -418,24 +412,24 @@ function MainAppContent() {
   return (
     <>
       {/* Deepest fallback layer (also covers iOS rubber-band overscroll area) */}
-      <div className="fixed inset-0 bg-slate-50 dark:bg-black -z-50 transition-colors duration-500" />
+      <div className="fixed inset-0 bg-surface-light dark:bg-surface-dark -z-50 transition-colors duration-500" />
       {/* Live atmospheric sky — the colored surface the frosted UI blurs against */}
       <AmbientBackground weather={weather} upcoming={upcomingWeather} dark={dark} />
       <div className="min-h-screen flex flex-col text-gray-900 dark:text-gray-100 font-sans transition-colors duration-500 relative">
         <AIOrchestratorProvider appData={appData} weather={weather}>
           {!isInGameMode && !isKioskMode && !location.pathname.startsWith('/eats') && !location.pathname.startsWith('/scanner') && !location.pathname.startsWith('/buy-pass') && !location.pathname.startsWith('/adatbekero') && !location.pathname.startsWith('/admin') && (
             <>
-              <header className="fixed top-2 left-2 right-2 sm:top-10 sm:left-4 sm:right-4 h-12 sm:h-16 z-50 transition-all duration-300 pointer-events-none flex justify-center">
+              <header className="fixed top-2 left-2 right-2 sm:top-6 sm:left-4 sm:right-4 h-12 sm:h-16 z-50 transition-all duration-300 pointer-events-none flex justify-center">
                 <div className="
                 pointer-events-auto
                 w-full max-w-5xl
                 h-full
                 flex items-center justify-between px-3 sm:px-6
-                bg-white/0 dark:bg-black/10
-                backdrop-blur-lg transform-gpu
+                bg-surface-card/85 dark:bg-[#12141a]/85
+                backdrop-blur-2xl backdrop-saturate-150 transform-gpu
                 rounded-2xl
-                border border-white/60 dark:border-white/10
-                shadow-[0_8px_30px_rgb(0,0,0,0.12)]
+                border border-slate-200/80 dark:border-white/10
+                shadow-[0_8px_32px_rgba(11,39,64,0.08)] dark:shadow-[0_12px_36px_rgba(0,0,0,0.45)]
                 relative
                 ">
                   {/* Apple Glass Trick (Glossy Edge) */}
@@ -563,29 +557,6 @@ function MainAppContent() {
                 !location.pathname.startsWith('/admin') && (
                   <SmartSpotlight appData={appData} />
                 )}
-
-
-              {/* Program Modal & Grape Icon (Szüreti Modal - kikommentelve) */}
-              {/*
-              {isHome && (showProgramModal || location.pathname === '/szuret') && (
-                <ProgramModal onClose={() => {
-                  setShowProgramModal(false);
-                  if (location.pathname === '/szuret') {
-                    navigate('/');
-                  }
-                }} />
-              )}
-
-              {isHome && !(showProgramModal || location.pathname === '/szuret') && (
-                <button
-                onClick={() => setShowProgramModal(true)}
-                className="w-14 h-14 fixed right-4 top-1/2 -translate-y-1/2 bg-brand text-gold-light rounded-full flex items-center justify-center border border-gold/40 shadow-floating hover:opacity-90 transition transform hover:scale-110 z-50"
-                aria-label="Programfüzet megnyitása"
-                >
-                <IoWineOutline className="text-2xl" />
-                </button>
-              )}
-              */}
             </>
           )}
 

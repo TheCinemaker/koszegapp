@@ -5,7 +5,7 @@ import React, { useState, useEffect } from 'react';
 import { useNavigate, useLocation } from 'react-router-dom';
 import { supabase } from '../../lib/supabaseClient';
 import { toast } from 'react-hot-toast';
-import { FaCalendarAlt, FaMapMarkerAlt, FaUsers, FaTicketAlt, FaCreditCard, FaArrowLeft } from 'react-icons/fa';
+import { FaCalendarAlt, FaMapMarkerAlt, FaUsers, FaTicketAlt, FaCreditCard, FaArrowLeft, FaExclamationTriangle, FaCheck } from 'react-icons/fa';
 
 export default function TicketPurchase() {
     const navigate = useNavigate();
@@ -397,8 +397,8 @@ export default function TicketPurchase() {
                                 </div>
 
                                 {selectedEvent.payment_type === 'on_site_reservation' && (
-                                    <p className="text-[10px] text-amber-600 font-bold uppercase tracking-wider text-center pt-2">
-                                        ⚠️ Fizetés a helyszínen, készpénzzel vagy kártyával!
+                                    <p className="text-[10px] text-amber-600 font-bold uppercase tracking-wider text-center pt-2 flex items-center justify-center gap-1.5">
+                                        <FaExclamationTriangle className="text-xs shrink-0" /> Fizetés a helyszínen, készpénzzel vagy kártyával!
                                     </p>
                                 )}
                             </div>
@@ -420,7 +420,7 @@ export default function TicketPurchase() {
                                 ) : (
                                     <>
                                         {selectedEvent.payment_type === 'on_site_reservation' ? (
-                                            <>✓ Jegy lefoglalása</>
+                                            <><FaCheck /> Jegy lefoglalása</>
                                         ) : (
                                             <>
                                                 <FaCreditCard /> Fizetés Stripe-pal

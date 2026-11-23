@@ -1,10 +1,15 @@
 <!DOCTYPE html>
-<html lang="hu">
+<html lang="hu" class="dark">
 
 <head>
   <script>
     // Synchronous flag to prevent Preamble detection errors
     window.__vite_plugin_react_preamble_installed__ = true;
+    if (localStorage.getItem('themePreference') === 'light') {
+      document.documentElement.classList.remove('dark');
+    } else {
+      document.documentElement.classList.add('dark');
+    }
   </script>
   <script type="module">
     if (location.port === '3002' || (location.hostname === 'localhost' && location.port === '8888')) {
@@ -28,7 +33,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;700;800&family=Sora:wght@400;600;700;800&display=swap" rel="stylesheet">
 
-  <meta name="theme-color" content="#A16207">
+  <meta name="theme-color" content="#0b2740">
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -73,27 +78,9 @@
     })();
   </script>
 
-  <!-- Lazy képbetöltés MutationObserver-rel (React-kompatibilis) -->
-  <script>
-    const observer = new MutationObserver((mutations) => {
-      mutations.forEach((mutation) => {
-        mutation.addedNodes.forEach((node) => {
-          if (node.tagName === 'IMG') {
-            if (!node.hasAttribute('loading')) node.setAttribute('loading', 'lazy');
-          } else if (node.querySelectorAll) {
-            node.querySelectorAll('img').forEach((img) => {
-              if (!img.hasAttribute('loading')) img.setAttribute('loading', 'lazy');
-            });
-          }
-        });
-      });
-    });
-    observer.observe(document.documentElement, { childList: true, subtree: true });
-  </script>
-
 </head>
 
-<body class="bg-gray-50 text-gray-800">
+<body class="bg-surface-light dark:bg-surface-dark text-slate-900 dark:text-zinc-100">
   <div id="root"></div>
   <script type="module" src="/src/main.jsx"></script>
 </body>

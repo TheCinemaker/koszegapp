@@ -40,14 +40,6 @@
     }
   },
   {
-    "id": "machine-6",
-    "address": "Várkör 61",
-    "coords": {
-      "lat": 47.387886391336096,
-      "lng": 16.54025402554943
-    }
-  },
-  {
     "id": "machine-7",
     "address": "Liszt Ferenc utca 1",
     "coords": {

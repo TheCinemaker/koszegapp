@@ -13,7 +13,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=47.352897,16.433974&travelmode=walking",
     "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/suedburgenland/alpannonia-hard-irottko-naturpark-vandorlas/45875992/",
-    "gpxUrl": "https://files.outdooractive.com/tour/45875992/gpx/Alpannonia-Irottko.gpx"
+    "gpxUrl": "https://files.outdooractive.com/tour/45875992/gpx/Alpannonia-Irottko.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-2",
@@ -29,7 +30,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=47.3882411,16.5418944&travelmode=walking",
     "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-irottko-koszeg/45875992/",
-    "gpxUrl": "https://files.outdooractive.com/tour/45875992/gpx/Alpannonia-Irottko-Koszeg.gpx"
+    "gpxUrl": "https://files.outdooractive.com/tour/45875992/gpx/Alpannonia-Irottko-Koszeg.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-3",
@@ -45,7 +47,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=47.373708,16.490981&destination=47.381207,16.499041&travelmode=walking",
     "moreInfoUrl": "https://www.google.com/maps/dir/47.373708,16.490981/47.381207,16.499041",
-    "gpxUrl": "https://www.gpsies.com/map.do?fileId=sampleSPlus.gpx"
+    "gpxUrl": "https://www.gpsies.com/map.do?fileId=sampleSPlus.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-4",
@@ -61,7 +64,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&destination=47.3354788,16.5767625&travelmode=walking",
     "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/koszeg-velem-kor/45780923/",
-    "gpxUrl": "https://files.outdooractive.com/tour/45780923/gpx/Koszeg-Velem-Kor.gpx"
+    "gpxUrl": "https://files.outdooractive.com/tour/45780923/gpx/Koszeg-Velem-Kor.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-5",
@@ -77,7 +81,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=47.4088589,16.4986229&destination=47.389000,16.540000&travelmode=walking",
     "moreInfoUrl": "https://mariaut.hu/utvonalak",
-    "gpxUrl": "https://mariaut.hu/downloads/M01-06B-Rattersdorf-Koszeg.gpx"
+    "gpxUrl": "https://mariaut.hu/downloads/M01-06B-Rattersdorf-Koszeg.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-6",
@@ -93,7 +98,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/dir/?api=1&origin=47.3814643,16.5555801&destination=47.389000,16.540000&travelmode=walking",
     "moreInfoUrl": "https://mapy.cz/s/katagocepe",
-    "gpxUrl": "https://example.com/kplus-koszeg-varosi.gpx"
+    "gpxUrl": "https://example.com/kplus-koszeg-varosi.gpx",
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-7",
@@ -109,7 +115,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.378366,16.5194065",
     "moreInfoUrl": "https://mapy.cz/s/kapudabofu",
-    "gpxUrl": "https://example.com/tornapalya-koszeg.gpx"
+    "gpxUrl": "https://example.com/tornapalya-koszeg.gpx",
+    "category": "Park & séta"
   },
   {
     "id": "leisure-8",
@@ -125,7 +132,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3880202,16.5390162",
     "moreInfoUrl": "https://www.koszeg.hu/hu/jurisics-var/",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-10",
@@ -141,7 +149,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38150,16.54496",
     "moreInfoUrl": "https://koszeg.hu/hu/onkormanyzat/projektek/content.php?id=13562",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-11",
@@ -157,7 +166,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3863513,16.5308423",
     "moreInfoUrl": "https://www.koszeg.hu/hu/latnivalok/bechtold-istvan-termeszetvedelmi-latogatokozpont",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-12",
@@ -173,7 +183,8 @@
     "type": "playground",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.387271,16.5495056",
     "moreInfoUrl": "https://www.koszeg.hu/hu/aktiv/csaladiprogramok/koszegi-jatszoterek-11647.html",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Játszótér"
   },
   {
     "id": "leisure-13",
@@ -189,7 +200,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.39656,16.53568",
     "moreInfoUrl": "https://www.koszeg.hu/hu/aktualis/fotok/bovul-a-koronaorzo-emlekhely-526.html",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-14",
@@ -205,7 +217,8 @@
     "type": "playground",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3883341,16.5388965",
     "moreInfoUrl": "https://ostromnapok.hu",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Játszótér"
   },
   {
     "id": "leisure-15",
@@ -221,7 +234,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3984967,16.537518",
     "moreInfoUrl": "https://www.koszeg.hu/hu/koszeg/tobbnyomon/halismereti-tanosveny-46.html",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Tanösvény"
   },
   {
     "id": "leisure-16",
@@ -237,7 +251,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.384522,16.529582",
     "moreInfoUrl": "https://koszeg.hu/hu/latnivalok/oreg-platanfa",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-17",
@@ -253,7 +268,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.371,16.495",
     "moreInfoUrl": "https://koszeg.kornyeke.hu/kiralyvolgyi-oreg-gesztenye-emlekhely",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-18",
@@ -269,7 +285,8 @@
     "type": "park",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.371350,16.494470",
     "moreInfoUrl": "https://www.turistautak.openstreetmap.hu/mentettutv?gpxup/t45862777_alpannonia-_hard_-.gpx",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-19",
@@ -285,7 +302,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3966,16.5357",
     "moreInfoUrl": "https://kirandulastippek.hu/koszegi-hegyseg-kalvaria-ohaz-teto-hetforras",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Tanösvény"
   },
   {
     "id": "leisure-20",
@@ -301,7 +319,8 @@
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3600,16.4800",
     "moreInfoUrl": "https://kirandulastippek.hu/koszegi-hegyseg-gerinctura",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Túraútvonal"
   },
   {
     "id": "leisure-21",
@@ -310,14 +329,15 @@
     "description": "A Velem melletti Szent Vid‑hegy könnyű és látványos sétaútvonala a városból indul. A 589 méteres hegy tetején egy fehérre meszelt kis kápolna áll, ahonnan szép kilátás nyílik a Kőszegi‑hegységre. Ideális rövid családi kirándulás vagy spontán délutáni séta.",
     "image": "vid.jpg",
     "coords": {
-      "lat": 47.388,
-      "lng": 16.541
+      "lat": 47.3458,
+      "lng": 16.4765
     },
     "lengthKm": 3,
     "type": "hike",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3880,16.5410",
     "moreInfoUrl": "https://kirandulastippek.hu/velem-szent-vid-kapolna",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Park & séta"
   },
   {
     "id": "leisure-22",
@@ -333,7 +353,8 @@
     "type": "nature",
     "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.39206,16.53867",
     "moreInfoUrl": "https://koszeg.hu/hu/koszeg/tobbnyomon/kiralyvolgyi-tanosveny-48.html",
-    "gpxUrl": null
+    "gpxUrl": null,
+    "category": "Tanösvény"
   },
   {
     "id": "light-1",
@@ -513,7 +534,12 @@
     "lengthKm": 17,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-koszeg-panoramakoer/45862777/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-koszeg-panoramakoer/45862777/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-2",
@@ -525,7 +551,12 @@
     "lengthKm": 29,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-muflonok-nyomaban/45862865/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-muflonok-nyomaban/45862865/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-3",
@@ -537,7 +568,12 @@
     "lengthKm": 14,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-boldogasszony-bora/45874637/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-boldogasszony-bora/45874637/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-4",
@@ -549,7 +585,12 @@
     "lengthKm": 22,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-nepek-kohoja/45874840/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-nepek-kohoja/45874840/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-5",
@@ -561,7 +602,12 @@
     "lengthKm": 22,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-mezok-szantok-erdok/45504805/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-mezok-szantok-erdok/45504805/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-6",
@@ -573,7 +619,12 @@
     "lengthKm": 12,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-hegymenet/45875315/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-hegymenet/45875315/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-7",
@@ -585,7 +636,12 @@
     "lengthKm": 28,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-csucs-ez-az-erzes-/45875509/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-csucs-ez-az-erzes-/45875509/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-8",
@@ -597,7 +653,12 @@
     "lengthKm": 27,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-tura-az-elhagyott-laktanyakhoz/45875756/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/alpannonia-hard-tura-az-elhagyott-laktanyakhoz/45875756/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-9",
@@ -609,7 +670,12 @@
     "lengthKm": 55,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/suedburgenland/alpannonia-hard-irottko-naturpark-vandorlas/45875992/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/suedburgenland/alpannonia-hard-irottko-naturpark-vandorlas/45875992/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   },
   {
     "id": "hard-10",
@@ -621,6 +687,11 @@
     "lengthKm": 28,
     "type": "hike",
     "external": true,
-    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/suedburgenland/alpannonia-hard-szarvasuzes-matyas-kirallyal/45876605/"
+    "moreInfoUrl": "https://www.outdooractive.com/hu/route/gyalogtura/suedburgenland/alpannonia-hard-szarvasuzes-matyas-kirallyal/45876605/",
+    "coords": {
+      "lat": 47.38815,
+      "lng": 16.54185
+    },
+    "location": "Kőszeg, Fő tér (Írottkő Natúrpark indulópont)"
   }
 ]

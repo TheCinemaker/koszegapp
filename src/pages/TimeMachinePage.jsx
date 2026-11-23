@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { IoLockClosedOutline, IoArrowBack } from 'react-icons/io5';
+import { IoLockClosedOutline, IoArrowBack, IoWarningOutline, IoArrowForward } from 'react-icons/io5';
 import { Link } from 'react-router-dom';
 import EvolutionTimeMachine from '../components/EvolutionTimeMachine';
 import SEO from '../components/SEO';
@@ -72,15 +72,15 @@ export default function TimeMachinePage() {
             />
           </div>
           {error && (
-            <p className="text-xs text-rose-400 font-semibold">
-              ⚠️ Helytelen belépési kulcs!
+            <p className="text-xs text-rose-400 font-semibold flex items-center justify-center gap-1.5">
+              <IoWarningOutline className="text-sm shrink-0" /> Helytelen belépési kulcs!
             </p>
           )}
           <button
             type="submit"
-            className="w-full py-3.5 rounded-xl bg-indigo-500 hover:opacity-90 font-bold text-sm text-white transition-all shadow-lg shadow-indigo-500/30"
+            className="w-full py-3.5 rounded-xl bg-indigo-500 hover:opacity-90 font-bold text-sm text-white transition-all shadow-lg shadow-indigo-500/30 flex items-center justify-center gap-1.5"
           >
-            Belépés az Időgépbe ➔
+            Belépés az Időgépbe <IoArrowForward />
           </button>
         </form>
       </motion.div>

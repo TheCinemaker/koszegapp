@@ -6,8 +6,9 @@
     "address": "Kőszeg belváros",
     "coords": { "lat": 47.3892, "lng": 16.5412 },
     "capacity": null,
-    "price": "440 Ft/óra, min. 110 Ft",
-    "hours": "H-P 8-17, hétvégén ingyenes",
+    "price": "440 Ft/óra (min. 110 Ft) • Napijegy: 2 200 Ft",
+    "hours": "H-P 8-17, hétvégén és ünnepnapokon ingyenes",
+    "note": "Kőszegen a zöld rendszámos járművek számára is díjköteles a parkolás.",
     "payment": ["Automata", "Mobilparkolás", "App"],
     "zones": [
       "Rákóczi F. utca Temető utcától Fő térig",
@@ -19,7 +20,7 @@
       "Kelcz-Adelffy utca",
       "Várkör Kossuth L. és Országzászló köz"
     ],
-    "image": "parking/zone1_1.jpg"
+    "image": "zone1_1.jpg"
   },
   {
     "id": "parking-2",
@@ -28,8 +29,9 @@
     "address": "Kőszeg környéki utcák",
     "coords": { "lat": 47.3875, "lng": 16.5435 },
     "capacity": null,
-    "price": "320 Ft/óra, min. 80 Ft",
-    "hours": "H-P 8-17, hétvégén ingyenes",
+    "price": "320 Ft/óra (min. 80 Ft) • Napijegy: 1 600 Ft",
+    "hours": "H-P 8-17, hétvégén és ünnepnapokon ingyenes",
+    "note": "Kőszegen a zöld rendszámos járművek számára is díjköteles a parkolás.",
     "payment": ["Automata", "Mobilparkolás", "App"],
     "zones": [
       "Győry János utca",
@@ -46,6 +48,6 @@
       "Táncsics M. utca",
       "Petőfi tér és töltőállomás környéke"
     ],
-    "image": "parking/zone2_2.jpg"
+    "image": "zone2_2.jpg"
   }
 ]

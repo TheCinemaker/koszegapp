@@ -25,21 +25,21 @@
     "category": "health",
     "icon": "FaPills",
     "title": "Szent Benedek Gyógyszertár",
-    "content": "Kossuth Lajos u. 9. Tel: +3694361450. H–P 7:30–18:30, Szo 7:30–12:30."
+    "content": "Kossuth Lajos u. 9. Tel: +36 94 361 450. H–P 7:30–18:30, Szo 7:30–12:30, V zárva."
   },
   {
     "id": "info-4",
     "category": "health",
     "icon": "FaPills",
     "title": "Szerecsen Gyógyszertár",
-    "content": "Rohonci u. 21. Tel: +3694563060. H–P 8:00–18:00, Szo 8:00–12:00."
+    "content": "Rohonci u. 21. Tel: +36 94 563 060. H–P 8:00–18:00, Szo 8:00–12:00, V zárva."
   },
   {
     "id": "info-5",
     "category": "health",
     "icon": "FaPills",
-    "title": "BENU Gyógyszertár",
-    "content": "Pogányi út 7. Tel: +3694563078. H–P 8:00–18:00, Szo 8:00–13:00."
+    "title": "BENU Gyógyszertár (Küttel)",
+    "content": "Pogányi út 7. (Tesco mellett) Tel: +36 94 563 078. H–Sze 8:00–18:00, Cs–P 8:00–19:00, Szo 8:00–16:00, V zárva."
   },
   {
     "id": "info-8",
@@ -53,19 +53,19 @@
     "category": "tourism",
     "icon": "FaInfoCircle",
     "title": "Tourinform Kőszeg",
-    "content": "Fő tér 2. Tel: +3694563120"
+    "content": "Fő tér 2. Tel: +36 94 563 120. E-mail: koszeg@tourinform.hu. H–P 13:00–17:00. A bejáratnál 0–24 elérhető a Kéktúra bélyegző."
   },
   {
     "id": "info-9",
     "category": "tourism",
     "icon": "FaRestroom",
     "title": "Nyilvános WC",
-    "content": "Piac, Károly Róbert tér."
+    "content": "Piac (Károly Róbert tér), valamint a Jurisics vár udvarán (nyitvatartási időben)."
   },
   {
     "id": "info-99",
-    "title": "KőszegAPP",
-    "content": "Nem csak egy app. Kőszeg digitális szövetének része. Offline térkép, Valós idejű események, Intelligens városirányítás. A jövő megérkezett'",
+    "title": "visitKőszeg",
+    "content": "visitKőszeg – Élmények. Élőben. Kőszeg digitális útitársa: élő térkép, programok, látnivalók, gasztronómia, parkolás és helyi információk egy helyen.",
     "category": "app",
     "icon": "FaMobileAlt"
   },
@@ -73,7 +73,7 @@
     "id": "info-12",
     "category": "tourism",
     "title": "Kormányablak Kőszeg",
-    "content": "Vezető\ndr. Tóthné Dolgos Zsanett\n\nCím\nKőszeg\nJurisics tér 6.\n9730 Magyarország\n\nLevelezési cím\n9730 Kőszeg, Jurisics tér 6.\nPf.: 45\n\nE-mail\nkab.koszeg@vas.gov.hu\n\nTelefonszámok\nFolyamatban lévő ügyek: 94/562-551\nInformáció, tájékoztatás, időpontfoglalás (0–24): 1818\n\nFax\n+36 (1) 550-1819",
+    "content": "Jurisics tér 6. (9730 Kőszeg). Vezető: dr. Tóthné Dolgos Zsanett. Nyitvatartás: H 8:00–18:00, K–Sze 8:00–16:00, Cs 8:00–18:00, P 8:00–12:00. Tel: +36 94 562 551 (folyamatban lévő ügyek) • 1818 (0–24 időpontfoglalás). E-mail: kab.koszeg@vas.gov.hu",
     "createdBy": "admin"
   },
   {

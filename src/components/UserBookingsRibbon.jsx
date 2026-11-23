@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { motion } from 'framer-motion';
-import { IoCalendar, IoTime } from 'react-icons/io5';
+import { IoCalendar, IoTime, IoCutOutline, IoSparklesOutline, IoColorWandOutline, IoBodyOutline } from 'react-icons/io5';
 import { format, isToday, isTomorrow, parseISO } from 'date-fns';
 import { hu } from 'date-fns/locale';
 import { supabase } from '../lib/supabaseClient';
@@ -138,9 +138,12 @@ export default function UserBookingsRibbon() {
                                         "
                                     >
                                         {/* Minimal Circle Icon */}
-                                        <div className="w-7 h-7 rounded-full bg-blue-500/10 dark:bg-blue-400/10 flex items-center justify-center text-xs shrink-0">
-                                            {booking.provider?.category === 'fodraszat' ? '💇' :
-                                                booking.provider?.category === 'kormos' ? '💅' : '✨'}
+                                        <div className="w-7 h-7 rounded-full bg-blue-500/10 dark:bg-blue-400/10 flex items-center justify-center text-xs shrink-0 text-brand dark:text-gold-light">
+                                            {booking.provider?.category === 'fodraszat' ? <IoCutOutline className="text-sm" /> :
+                                                booking.provider?.category === 'kormos' ? <IoSparklesOutline className="text-sm" /> :
+                                                booking.provider?.category === 'kozmetikus' ? <IoColorWandOutline className="text-sm" /> :
+                                                booking.provider?.category === 'masszazs' ? <IoBodyOutline className="text-sm" /> :
+                                                <IoSparklesOutline className="text-sm" />}
                                         </div>
 
                                         <div className="flex-1 min-w-0 flex flex-col justify-center">

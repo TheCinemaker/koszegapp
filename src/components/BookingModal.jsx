@@ -185,7 +185,7 @@ export default function BookingModal({ isOpen, onClose, provider }) {
             if (error) throw error;
             if (!data || data.length === 0) throw new Error("A lemondás nem sikerült, valószínűleg nincs rá jogosultságod (RLS)!");
             
-            toast.success('Foglalás sikeresen lemondva! ✨');
+            toast.success('Foglalás sikeresen lemondva!');
             fetchSlots(selectedDate);
             if (selectedSlot && selectedSlot.bookingId === cancellingSlot.bookingId) {
                 setSelectedSlot(null);
@@ -225,7 +225,7 @@ export default function BookingModal({ isOpen, onClose, provider }) {
 
             if (error) throw error;
 
-            toast.success('Foglalás sikeresen rögzítve! 🎉');
+            toast.success('Foglalás sikeresen rögzítve!');
             // Refresh slots to show the new status immediately
             // Instead of closing, we might want to let them see it became Yellow
             fetchSlots(selectedDate);
@@ -409,7 +409,7 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                         </div>
                     ) : (
                         <div className="flex flex-col items-center justify-center py-16 text-center px-8">
-                            <div className="text-4xl mb-4 opacity-20 filter grayscale">📅</div>
+                            <IoCalendar className="text-4xl mb-4 text-slate-300 dark:text-zinc-600" />
                             <h4 className="text-sm font-bold text-zinc-900 dark:text-white mb-1">Nincs szabad időpont</h4>
                             <p className="text-[11px] text-zinc-500 leading-relaxed">Sajnos erre a napra minden hely elkelt, vagy a szolgáltató nem fogad vendégeket.</p>
                         </div>

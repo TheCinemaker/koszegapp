@@ -24,7 +24,7 @@ const createMarkerHtml = (color, iconSvg, isPulsing = false) => `
       ${iconSvg}
     </div>
     <div class="w-0.5 h-3 bg-gray-400/50 rounded-full mt-[-2px] z-0"></div>
-    <div class="w-2 h-1 bg-black/20 rounded-[100%] blur-[1px]"></div>
+    <div class="w-2 h-1 bg-black/20 rounded-full blur-[1px]"></div>
   </div>
 `;
 
@@ -52,7 +52,7 @@ const ICONS = {
 
 const userIcon = L.divIcon({
   className: 'leaflet-user-icon',
-  html: `<div class="relative w-4 h-4 rounded-full bg-[#007AFF] border-[3px] border-white shadow-lg animate-pulse ring-1 ring-black/10"></div>`,
+  html: `<div class="relative w-4 h-4 rounded-full bg-[#007AFF] border-[3px] border-white shadow-lg ring-1 ring-black/10"></div>`,
   iconSize: [20, 20],
   iconAnchor: [10, 10],
 });
@@ -86,17 +86,17 @@ const AppleControls = () => {
   const map = useMap();
   return (
     <div className="absolute top-24 right-4 z-[900] flex flex-col gap-3 pointer-events-auto">
-      <div className="bg-white/80 backdrop-blur-xl rounded-xl shadow-[0_8px_16px_rgba(0,0,0,0.1)] border border-white/40 flex flex-col overflow-hidden">
-        <button onClick={() => map.zoomIn()} className="w-11 h-11 flex items-center justify-center text-black/70 hover:bg-black/5 active:bg-black/10 transition-colors border-b border-black/10">
+      <div className="bg-surface-card/90 dark:bg-surface-card-dark/90 backdrop-blur-xl rounded-xl shadow-card border border-slate-200/80 dark:border-white/10 flex flex-col overflow-hidden">
+        <button onClick={() => map.zoomIn()} className="w-11 h-11 flex items-center justify-center text-slate-700 dark:text-white/80 hover:bg-black/5 dark:hover:bg-white/5 active:bg-black/10 transition-colors border-b border-slate-200/80 dark:border-white/10">
           <FaPlus className="text-sm" />
         </button>
-        <button onClick={() => map.zoomOut()} className="w-11 h-11 flex items-center justify-center text-black/70 hover:bg-black/5 active:bg-black/10 transition-colors">
+        <button onClick={() => map.zoomOut()} className="w-11 h-11 flex items-center justify-center text-slate-700 dark:text-white/80 hover:bg-black/5 dark:hover:bg-white/5 active:bg-black/10 transition-colors">
           <FaMinus className="text-sm" />
         </button>
       </div>
       <button
         onClick={() => map.locate({ setView: true, maxZoom: 16 })}
-        className="w-11 h-11 flex items-center justify-center bg-white/80 backdrop-blur-xl rounded-xl shadow-[0_8px_16px_rgba(0,0,0,0.1)] border border-white/40 text-blue-500 hover:bg-white active:bg-blue-50 transition-colors"
+        className="w-11 h-11 flex items-center justify-center bg-surface-card/90 dark:bg-surface-card-dark/90 backdrop-blur-xl rounded-xl shadow-card border border-slate-200/80 dark:border-white/10 text-brand dark:text-gold-light hover:opacity-90 active:scale-95 transition-all"
       >
         <IoNavigateOutline className="text-xl transform rotate-45" />
       </button>
@@ -203,11 +203,11 @@ export default function LiveCityMap({
   const availableYears = [currentYear, currentYear + 1, currentYear + 2];
 
   return (
-    <div className="min-h-screen bg-[#f5f5f7] dark:bg-[#000000] text-zinc-900 dark:text-white pt-4 pb-28 px-4 sm:px-6">
+    <div className="min-h-screen bg-transparent dark:bg-surface-dark text-slate-900 dark:text-white pt-4 pb-28 px-4 sm:px-6">
       <SEO title="Élő Városi Térkép - Kőszeg" description="Interaktív térkép Kőszeg látnivalóival, eseményeivel, éttermeivel és szabadidős helyszíneivel." url="/live-map" />
 
       {/* Bento Card Container (CSEMPE - rounded-2xl, border, overflow-hidden) */}
-      <div className="max-w-6xl mx-auto relative rounded-2xl overflow-hidden border border-white/60 dark:border-white/10 shadow-2xl bg-white dark:bg-[#151515] h-[calc(100vh-180px)] min-h-[500px]">
+      <div className="max-w-5xl mx-auto relative rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card bg-surface-card dark:bg-surface-card-dark h-[calc(100vh-180px)] min-h-[500px]">
 
       {/* Global CSS for Popups */}
       <style>{`
@@ -215,7 +215,7 @@ export default function LiveCityMap({
           background: rgba(255, 255, 255, 0.95) !important;
           backdrop-filter: blur(20px) !important;
           -webkit-backdrop-filter: blur(20px) !important;
-          border-radius: 18px !important;
+          border-radius: 16px !important;
           box-shadow: 0 10px 40px -10px rgba(0,0,0,0.2) !important;
           padding: 0 !important;
         }
@@ -232,19 +232,19 @@ export default function LiveCityMap({
       <div className="absolute top-0 left-0 right-0 p-4 z-[900] pointer-events-none flex items-center justify-between gap-3 safe-area-top">
         <button
           onClick={() => navigate('/')}
-          className="pointer-events-auto shrink-0 w-11 h-11 rounded-full bg-white/90 dark:bg-zinc-800/90 backdrop-blur-xl shadow-md border border-white/40 dark:border-white/10 flex items-center justify-center text-zinc-800 dark:text-white cursor-pointer active:scale-95 transition-transform"
+          className="pointer-events-auto shrink-0 w-11 h-11 rounded-xl bg-surface-card/90 dark:bg-surface-card-dark/90 backdrop-blur-xl shadow-card border border-slate-200/80 dark:border-white/10 flex items-center justify-center text-slate-800 dark:text-white cursor-pointer active:scale-95 transition-transform"
         >
           <FaArrowLeft className="text-base" />
         </button>
 
-        <div className="flex-1 pointer-events-auto max-w-md shadow-md rounded-xl bg-white/90 dark:bg-zinc-800/90 backdrop-blur-xl border border-white/40 dark:border-white/10 flex items-center px-3.5 h-11 gap-2.5 transition-all">
-          <IoSearchOutline className="text-lg opacity-50 text-zinc-600 dark:text-zinc-300" />
+        <div className="flex-1 pointer-events-auto max-w-md shadow-card rounded-xl bg-surface-card/90 dark:bg-surface-card-dark/90 backdrop-blur-xl border border-slate-200/80 dark:border-white/10 flex items-center px-3.5 h-11 gap-2.5 transition-all">
+          <IoSearchOutline className="text-lg opacity-50 text-slate-600 dark:text-slate-300" />
           <input
             type="text"
             placeholder="Keress helyeket..."
             value={searchTerm}
             onChange={(e) => setSearchTerm(e.target.value)}
-            className="flex-1 bg-transparent border-none outline-none text-sm font-medium placeholder-zinc-400 text-zinc-900 dark:text-white"
+            className="flex-1 bg-transparent border-none outline-none text-sm font-medium placeholder-slate-400 text-slate-900 dark:text-white"
           />
         </div>
 
@@ -256,16 +256,16 @@ export default function LiveCityMap({
       <div
         className={`absolute bottom-0 left-0 right-0 z-[1000] transition-transform duration-500 cubic-bezier(0.32, 0.72, 0, 1) ${isPanelOpen ? 'translate-y-0' : 'translate-y-[calc(100%-60px)]'}`}
       >
-        <div className="mx-auto max-w-lg md:max-w-md w-full md:mr-4 md:mb-4 bg-white/90 dark:bg-[#1C1C1E]/90 backdrop-blur-2xl rounded-t-3xl md:rounded-3xl shadow-2xl border-t border-white/30 dark:border-white/10 overflow-hidden flex flex-col max-h-[60vh]">
+        <div className="mx-auto max-w-lg md:max-w-md w-full md:mr-4 md:mb-4 bg-surface-card/95 dark:bg-surface-card-dark/95 backdrop-blur-2xl rounded-t-3xl md:rounded-3xl shadow-floating border-t border-slate-200/80 dark:border-white/10 overflow-hidden flex flex-col max-h-[60vh]">
 
           {/* Grab Handle */}
           <div
             onClick={() => setIsPanelOpen(!isPanelOpen)}
             className="h-9 flex flex-col items-center justify-center cursor-pointer active:opacity-50 pt-2"
           >
-            <div className="w-12 h-1.5 bg-gray-300 dark:bg-white/20 rounded-full mb-1" />
+            <div className="w-12 h-1.5 bg-slate-300 dark:bg-white/20 rounded-full mb-1" />
             {!isPanelOpen && (
-              <FaChevronUp className="text-gray-400 text-xs opacity-70" />
+              <FaChevronUp className="text-slate-400 text-xs opacity-70" />
             )}
           </div>
 
@@ -276,17 +276,17 @@ export default function LiveCityMap({
             {/* Layer Toggles */}
             <div className="grid grid-cols-2 gap-3 mb-6">
               {[
-                { id: 'events', label: 'Események', icon: <FaCalendarAlt />, color: 'bg-pink-500', activeBg: 'bg-pink-500/10 text-pink-600' },
-                { id: 'attractions', label: 'Látnivalók', icon: <FaStar />, color: 'bg-indigo-500', activeBg: 'bg-indigo-500/10 text-indigo-500' },
-                { id: 'leisure', label: 'Szabadidő', icon: <FaWalking />, color: 'bg-emerald-500', activeBg: 'bg-emerald-500/10 text-emerald-600' },
-                { id: 'restaurants', label: 'Gasztro', icon: <FaUtensils />, color: 'bg-amber-500', activeBg: 'bg-amber-500/10 text-amber-600' },
+                { id: 'events', label: 'Események', icon: <FaCalendarAlt />, color: 'bg-rose-600 text-white', activeBg: 'bg-rose-600/10 text-rose-600 dark:text-rose-400' },
+                { id: 'attractions', label: 'Látnivalók', icon: <FaStar />, color: 'bg-brand text-gold-light border border-gold/30', activeBg: 'bg-brand/10 dark:bg-gold/15 text-brand dark:text-gold-light' },
+                { id: 'leisure', label: 'Szabadidő', icon: <FaWalking />, color: 'bg-emerald-600 text-white', activeBg: 'bg-emerald-600/10 text-emerald-600 dark:text-emerald-400' },
+                { id: 'restaurants', label: 'Gasztro', icon: <FaUtensils />, color: 'bg-amber-600 text-white', activeBg: 'bg-amber-600/10 text-amber-700 dark:text-amber-400' },
               ].map(layer => (
                 <button
                   key={layer.id}
                   onClick={() => setShow(s => ({ ...s, [layer.id]: !s[layer.id] }))}
-                  className={`flex items-center gap-3 p-3 rounded-xl transition-all duration-200 border border-transparent ${show[layer.id] ? `${layer.activeBg} ring-1 ring-inset ring-black/5` : 'bg-gray-100 dark:bg-white/5 opacity-60 grayscale'}`}
+                  className={`flex items-center gap-3 p-3 rounded-xl transition-all duration-200 border border-transparent ${show[layer.id] ? `${layer.activeBg} ring-1 ring-inset ring-black/5 dark:ring-white/10` : 'bg-slate-100 dark:bg-white/5 opacity-60 grayscale'}`}
                 >
-                  <div className={`w-8 h-8 rounded-full ${layer.color} text-white flex items-center justify-center text-xs shadow-sm`}>
+                  <div className={`w-8 h-8 rounded-full ${layer.color} flex items-center justify-center text-xs shadow-sm`}>
                     {layer.icon}
                   </div>
                   <span className="font-semibold text-sm">{layer.label}</span>
@@ -295,7 +295,7 @@ export default function LiveCityMap({
             </div>
 
             {/* Filters */}
-            <div className="bg-gray-100 dark:bg-white/5 rounded-xl p-4 mb-4">
+            <div className="bg-slate-100 dark:bg-white/5 rounded-xl p-4 mb-4">
               <div className="flex items-center justify-between mb-3">
                 <span className="text-xs font-bold uppercase tracking-wider opacity-50">Időszak</span>
                 <FaCalendarAlt className="opacity-30" />
@@ -326,7 +326,7 @@ export default function LiveCityMap({
         <MapContainer
           center={center}
           zoom={14}
-          className="w-full h-full outline-none bg-[#F2F2F7] dark:bg-[#1C1C1E]"
+          className="w-full h-full outline-none bg-surface-light dark:bg-surface-dark"
           zoomControl={false}
         >
           <TileLayer url={tile.url} attribution={tile.attr} />
@@ -335,7 +335,7 @@ export default function LiveCityMap({
           {/* User */}
           {userPos && (
             <Marker position={userPos} icon={userIcon}>
-              <Popup><div className="font-semibold text-center px-1">📍 Jelenlegi helyzeted</div></Popup>
+              <Popup><div className="font-semibold text-center px-1 flex items-center justify-center gap-1.5"><FaMapMarkerAlt className="text-brand" /> Jelenlegi helyzeted</div></Popup>
             </Marker>
           )}
 
@@ -345,11 +345,11 @@ export default function LiveCityMap({
               <Popup className="glass-popup">
                 <div className="p-3 min-w-[200px]">
                   {items.map(item => (
-                    <div key={item.id} className="mb-3 last:mb-0 border-b border-gray-100 last:border-0 pb-3 last:pb-0">
-                      <div className="text-[10px] font-bold text-pink-500 uppercase tracking-wider mb-1">Esemény</div>
-                      <h3 className="font-bold text-base leading-tight mb-1">{item.name}</h3>
-                      <p className="text-xs text-gray-500 mb-2">{formatEventWhen(item)}</p>
-                      <button onClick={() => navigate(`/events/${item.id}`)} className="w-full py-1.5 rounded-xl bg-indigo-500 hover:opacity-90 text-white text-xs font-bold transition-opacity">Megnyitás</button>
+                    <div key={item.id} className="mb-3 last:mb-0 border-b border-slate-100 last:border-0 pb-3 last:pb-0">
+                      <div className="text-[10px] font-bold text-rose-600 uppercase tracking-wider mb-1">Esemény</div>
+                      <h3 className="font-bold text-base leading-tight mb-1 text-slate-900">{item.name}</h3>
+                      <p className="text-xs text-slate-500 mb-2">{formatEventWhen(item)}</p>
+                      <button onClick={() => navigate(`/events/${item.id}`)} className="w-full py-1.5 rounded-xl bg-brand text-gold-light border border-gold/30 hover:opacity-90 text-xs font-bold transition-opacity">Megnyitás</button>
                     </div>
                   ))}
                 </div>
@@ -362,10 +362,10 @@ export default function LiveCityMap({
               <Marker key={key} position={[pos.lat, pos.lng]} icon={ICONS[type]}>
                 <Popup className="glass-popup">
                   <div className="p-3 min-w-[180px]">
-                    <h3 className="font-bold text-base leading-tight mb-2">{item.name}</h3>
+                    <h3 className="font-bold text-base leading-tight mb-2 text-slate-900">{item.name}</h3>
                     <button
                       onClick={() => navigate(`/${type === 'attractions' ? 'attractions' : type === 'restaurants' ? 'gastronomy' : 'leisure'}/${item.id}`)}
-                      className="text-xs font-bold text-indigo-500 hover:underline"
+                      className="text-xs font-bold text-brand hover:underline"
                     >
                       Adatlap megnyitása
                     </button>

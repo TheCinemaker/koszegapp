@@ -5,27 +5,27 @@ import { motion, AnimatePresence } from 'framer-motion';
 // Kőszeg Coordinates
 const COORDS = { lat: 47.3895, lng: 16.5410 };
 
-// Color Palettes for Phases
+// Editorial Luxury Color Palettes for Solar Phases (blends into Pergamen #f6f4ef)
 const PALETTES = {
     night: {
-        bg: 'linear-gradient(to bottom, #020617, #0f172a)', // Near black
-        sun: 'rgba(148, 163, 184, 0.15)', // Moon glow
-        particleColor: 'rgba(255, 255, 255, 0.4)',
+        bg: 'linear-gradient(to bottom, #071b2e 0%, #0b2740 38%, #0d0e10 100%)',
+        sun: 'rgba(179, 152, 94, 0.14)',
+        particleColor: 'rgba(255, 255, 255, 0.35)',
     },
     dawn: {
-        bg: 'linear-gradient(to bottom, #1e1b4b, #7c2d12, #ea580c)', // Indigo -> Deep Orange
-        sun: 'rgba(255, 186, 115, 0.35)',
-        particleColor: 'rgba(255, 255, 255, 0.5)',
+        bg: 'linear-gradient(to bottom, rgba(212, 188, 133, 0.36) 0%, rgba(246, 244, 239, 0.92) 42%, #f6f4ef 100%)',
+        sun: 'rgba(212, 188, 133, 0.28)',
+        particleColor: 'rgba(179, 152, 94, 0.45)',
     },
     day: {
-        bg: 'linear-gradient(to bottom, #0ea5e9, #38bdf8)', // Sky Blue
-        sun: 'rgba(255, 255, 255, 0.35)',
-        particleColor: 'rgba(255, 255, 255, 0.6)',
+        bg: 'linear-gradient(to bottom, rgba(210, 222, 234, 0.55) 0%, rgba(246, 244, 239, 0.94) 44%, #f6f4ef 100%)',
+        sun: 'rgba(212, 188, 133, 0.22)',
+        particleColor: 'rgba(11, 39, 64, 0.3)',
     },
     dusk: {
-        bg: 'linear-gradient(to bottom, #1e3a8a, #831843, #be185d)', // Deep Blue -> Pink/Red
-        sun: 'rgba(255, 113, 113, 0.4)',
-        particleColor: 'rgba(255, 255, 255, 0.4)',
+        bg: 'linear-gradient(to bottom, rgba(179, 152, 94, 0.26) 0%, rgba(233, 226, 214, 0.88) 44%, #f6f4ef 100%)',
+        sun: 'rgba(179, 152, 94, 0.26)',
+        particleColor: 'rgba(179, 152, 94, 0.4)',
     }
 };
 
@@ -125,22 +125,19 @@ export default function AmbientBackground({ weather, upcoming = [], dark }) {
         let bgStyle = palette.bg;
 
         if (dark) {
-            bgStyle = 'linear-gradient(to bottom, #020617, #0f172a)';
+            bgStyle = 'linear-gradient(to bottom, #071b2e 0%, #0d0e10 48%, #0d0e10 100%)';
         }
 
-        // Current Weather overrides
+        // Current Weather overrides (subtle atmospheric washes on Pergamen)
         if (weatherConfig.type === 'rain' || weatherConfig.type === 'storm' || weatherConfig.type === 'clouds') {
-            if (!dark) bgStyle = 'linear-gradient(to bottom, #475569, #94a3b8)'; // Slate grey sky
+            if (!dark) bgStyle = 'linear-gradient(to bottom, rgba(148, 163, 184, 0.32) 0%, rgba(246, 244, 239, 0.94) 48%, #f6f4ef 100%)';
         }
 
         if (predictiveStatus.imminentRain && !dark && weatherConfig.type === 'clear') {
-            // Moody pre-storm sky that respects the current time of day
             if (phase === 'day') {
-                bgStyle = 'linear-gradient(to bottom, #334155, #64748b)'; // Moody slate blue
-            } else if (phase === 'dusk') {
-                bgStyle = 'linear-gradient(to bottom, #0f172a, #4c0519, #881337)'; // Moody deep sunset red/indigo
-            } else if (phase === 'dawn') {
-                bgStyle = 'linear-gradient(to bottom, #1e1b4b, #451a03, #92400e)'; // Moody deep dawn orange/purple
+                bgStyle = 'linear-gradient(to bottom, rgba(143, 179, 209, 0.32) 0%, rgba(246, 244, 239, 0.92) 48%, #f6f4ef 100%)';
+            } else if (phase === 'dusk' || phase === 'dawn') {
+                bgStyle = 'linear-gradient(to bottom, rgba(179, 152, 94, 0.28) 0%, rgba(246, 244, 239, 0.92) 48%, #f6f4ef 100%)';
             }
         }
 

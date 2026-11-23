@@ -83,7 +83,7 @@ export default function PassLanding() {
                     
                     {/* Flip Hint */}
                     <div className="flex justify-center items-center gap-1.5 mt-3 text-gray-400 dark:text-gray-500 pointer-events-none">
-                        <IoSwapHorizontal size={12} className="animate-pulse text-indigo-500" />
+                        <IoSwapHorizontal size={12} className="text-indigo-500" />
                         <span className="text-[10px] font-bold uppercase tracking-wider">
                             Koppints a kártyára a bemutató forgatásához!
                         </span>

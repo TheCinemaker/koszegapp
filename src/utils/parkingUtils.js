@@ -1,4 +1,15 @@
-import { parse, getDay, isWithinInterval, setHours, setMinutes, setSeconds, isSameDay } from 'date-fns';
+import { parse, getDay, isWithinInterval, setHours, setMinutes, setSeconds, isSameDay, format } from 'date-fns';
+
+export const HUNGARIAN_HOLIDAYS = new Set([
+  '2026-01-01', '2026-03-15', '2026-04-03', '2026-04-06', '2026-05-01', '2026-05-25',
+  '2026-08-20', '2026-10-23', '2026-11-01', '2026-12-24', '2026-12-25', '2026-12-26',
+  '2027-01-01', '2027-03-15', '2027-03-26', '2027-03-29', '2027-05-01', '2027-05-17',
+  '2027-08-20', '2027-10-23', '2027-11-01', '2027-12-24', '2027-12-25', '2027-12-26'
+]);
+
+export function isHungarianHoliday(date = new Date()) {
+  return HUNGARIAN_HOLIDAYS.has(format(date, 'yyyy-MM-dd'));
+}
 
 export function isParkingPaidNow(hoursString) {
   if (!hoursString || typeof hoursString !== 'string') {
@@ -7,6 +18,9 @@ export function isParkingPaidNow(hoursString) {
 
   try {
     const now = new Date();
+    if (isHungarianHoliday(now)) {
+      return false;
+    }
     const currentDay = getDay(now); // Vasárnap = 0, Hétfő = 1, ...
 
     // Első lépés: levágjuk a felesleges részeket (pl. ", hétvégén ingyenes")

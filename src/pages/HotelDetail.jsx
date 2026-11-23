@@ -119,7 +119,7 @@ export default function HotelDetail() {
       <p className="text-red-500 mb-6 text-lg font-bold">Hiba: {error || "A szállás nem található."}</p>
       <button
         onClick={() => navigate('/hotels')}
-        className="px-6 py-3 bg-brand text-gold-light rounded-control font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+        className="px-6 py-3 bg-brand text-gold-light rounded-xl font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
       >
         Vissza a szállásokhoz
       </button>
@@ -192,14 +192,14 @@ export default function HotelDetail() {
       {/* ================================================================ */}
       <div className="relative z-10 -mt-16 sm:-mt-20 px-4 max-w-2xl mx-auto">
         <FadeUp>
-          <div className="bg-surface-card dark:bg-surface-card-dark rounded-card border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
+          <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
 
             {/* --- Kártya fő része --- */}
             <div className="p-6 sm:p-8">
               <div className="flex flex-col gap-3">
                 {/* Eyebrow */}
                 <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-zinc-500">
-                  <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/40 shadow-card font-bold">
+                  <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/30 shadow-card font-bold">
                     {hotel.type || "Szállás"}
                   </span>
                   {hotel.stars && (
@@ -236,7 +236,7 @@ export default function HotelDetail() {
                   href={hotel.bookingUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-control font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
                 >
                   <IoBedOutline className="text-lg" />
                   Foglalás a Booking.com-on
@@ -249,7 +249,7 @@ export default function HotelDetail() {
                     href={`https://www.google.com/maps/dir/?api=1&destination=${hotel.coords.lat},${hotel.coords.lng}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoCompassOutline className="text-base text-gold-text dark:text-gold-light" /> Útvonal
                   </a>
@@ -258,7 +258,7 @@ export default function HotelDetail() {
                 {hotel.phone && (
                   <a
                     href={`tel:${hotel.phone}`}
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoCallOutline className="text-base text-gold-text dark:text-gold-light" /> Hívás
                   </a>
@@ -269,7 +269,7 @@ export default function HotelDetail() {
                     href={hotel.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoGlobeOutline className="text-base text-gold-text dark:text-gold-light" /> Weboldal
                   </a>
@@ -277,7 +277,7 @@ export default function HotelDetail() {
 
                 <button
                   onClick={handleShare}
-                  className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                 >
                   <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" /> Megosztás
                 </button>
@@ -343,7 +343,7 @@ export default function HotelDetail() {
                 Útvonalterv →
               </a>
             </div>
-            <div className="h-64 rounded-card overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
+            <div className="h-64 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
               <iframe
                 title="Térkép"
                 src={`https://www.google.com/maps?q=${hotel.coords.lat},${hotel.coords.lng}&z=16&output=embed`}

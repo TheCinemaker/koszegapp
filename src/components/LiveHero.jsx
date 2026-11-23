@@ -1,215 +1,283 @@
 import React, { useMemo, useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
+import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import {
     Cloud,
     CloudRain,
     Sun,
     Moon,
+    CloudFog,
     Calendar,
     ArrowRight,
-    Ticket,
     Clock,
     MapPin,
-    TrendingUp,
-    Wind,
-    Droplets,
-    Mountain
+    TrendingUp
 } from 'lucide-react';
-import { isAfter, isBefore, differenceInSeconds, format } from 'date-fns';
+import { format, isAfter, isBefore, differenceInSeconds } from 'date-fns';
 import { Link } from 'react-router-dom';
-import VisitKoszegLogo from './VisitKoszegLogo';
+import { isParkingPaidNow } from '../utils/parkingUtils';
 
-const LiveHero = ({ appData, weather }) => {
-    const { t, i18n } = useTranslation('home');
-    const [now, setNow] = useState(new Date());
+function getHeroPhotoForHour(hour) {
+    if (hour >= 5 && hour < 12) return '/images/fo_ter.jpg';
+    if (hour >= 12 && hour < 17) return '/images/jurisics_var.jpg';
+    return '/images/attractions/attraction-1/jurisics_var_sunset.jpg';
+}
+
+function getWeatherIcon(iconCode) {
+    if (!iconCode) return Sun;
+    if (iconCode.includes('09') || iconCode.includes('10') || iconCode.includes('11')) return CloudRain;
+    if (iconCode.includes('03') || iconCode.includes('04')) return Cloud;
+    if (iconCode.includes('50')) return CloudFog;
+    if (iconCode.endsWith('n')) return Moon;
+    return Sun;
+}
+
+function EventCountdown({ targetDate, isRunning }) {
+    const [now, setNow] = useState(() => new Date());
 
     useEffect(() => {
         const timer = setInterval(() => setNow(new Date()), 1000);
         return () => clearInterval(timer);
     }, []);
 
+    if (isRunning) {
+        return (
+            <div className="flex items-center gap-1.5 text-rose-300 font-bold text-sm">
+                <TrendingUp className="w-4 h-4" />
+                <span>ÉLŐBEN</span>
+            </div>
+        );
+    }
+
+    if (!targetDate) return null;
+    const diff = differenceInSeconds(targetDate, now);
+    if (diff < 0) return null;
+
+    const days = Math.floor(diff / 86400);
+    const hours = Math.floor((diff % 86400) / 3600);
+    const minutes = Math.floor((diff % 3600) / 60);
+    const seconds = diff % 60;
+
+    return (
+        <div className="flex items-baseline gap-1 font-mono text-base sm:text-xl font-extrabold text-gold-light">
+            {days > 0 && (
+                <><span className="text-lg sm:text-2xl">{days}</span><span className="text-[11px] mr-1 font-bold opacity-80">nap</span></>
+            )}
+            {(days > 0 || hours > 0) && (
+                <><span className="text-lg sm:text-2xl">{days > 0 ? String(hours).padStart(2, '0') : hours}</span><span className="text-[11px] mr-1 font-bold opacity-80">ó</span></>
+            )}
+            <span className="text-lg sm:text-2xl">{String(minutes).padStart(2, '0')}</span><span className="text-[11px] mr-1 font-bold opacity-80">p</span>
+            <span className="text-lg sm:text-2xl">{String(seconds).padStart(2, '0')}</span><span className="text-[11px] font-bold opacity-80">mp</span>
+        </div>
+    );
+}
+
+const LiveHero = ({ appData, weather }) => {
+    const { t, i18n } = useTranslation('home');
+    const now = useMemo(() => new Date(), [appData?.events]);
+    const hour = now.getHours();
+
     const greeting = useMemo(() => {
-        const hour = now.getHours();
         if (hour >= 5 && hour < 10) return t('liveHero.greetingMorning');
         if (hour >= 10 && hour < 18) return t('liveHero.greetingDay');
         if (hour >= 18 && hour < 22) return t('liveHero.greetingEvening');
         return t('liveHero.greetingNight');
-    }, [now, t]);
+    }, [hour, t]);
 
-    const { upcomingEvents, runningEvents } = useMemo(() => {
-        if (!appData?.events || appData.events.length === 0) return { upcomingEvents: [], runningEvents: [] };
+    const heroPhoto = useMemo(() => getHeroPhotoForHour(hour), [hour]);
+    const WeatherIcon = getWeatherIcon(weather?.icon);
 
-        const upcoming = appData.events
-            .filter(e => isAfter(e._e, now))
+    const { upcomingEvents, runningEvents, nextEvent, otherEventsCount, isRunning } = useMemo(() => {
+        if (!appData?.events || appData.events.length === 0) {
+            return { upcomingEvents: [], runningEvents: [], nextEvent: null, otherEventsCount: 0, isRunning: false };
+        }
+        const current = new Date();
+        const todayStr = format(current, 'yyyy-MM-dd');
+        const active = appData.events
+            .filter(e => e._e && isAfter(e._e, current))
             .sort((a, b) => a._s - b._s);
 
-        const running = upcoming.filter(e => isBefore(e._s, now) && isAfter(e._e, now));
-        const strictlyUpcoming = upcoming.filter(e => isAfter(e._s, now));
+        const running = active.filter(e => {
+            const isMultiDay = Boolean(e.end_date && e.end_date !== e.date);
+            return !isMultiDay && e._s && isBefore(e._s, current) && isAfter(e._e, current);
+        });
+        const upcoming = active.filter(e => e._s && isAfter(e._s, current) && (!e.date || e.date >= todayStr));
+        const next = running[0] || upcoming[0] || null;
 
-        return { upcomingEvents: strictlyUpcoming, runningEvents: running };
-    }, [appData?.events, now]);
-
-    const nextEvent = useMemo(() => {
-        if (runningEvents.length > 0) return runningEvents[0];
-        return upcomingEvents[0] || null;
-    }, [runningEvents, upcomingEvents]);
-
-    const otherEventsCount = useMemo(() => {
-        if (runningEvents.length > 0) return runningEvents.length - 1;
-        if (upcomingEvents.length > 0) {
-            const firstStart = upcomingEvents[0]._s;
-            // Count how many others start at the same time
-            return upcomingEvents.filter(e => e.id !== upcomingEvents[0].id && e._s.getTime() === firstStart.getTime()).length;
+        let others = 0;
+        if (running.length > 0) {
+            others = running.length - 1;
+        } else if (upcoming.length > 0) {
+            const firstStart = upcoming[0]._s;
+            others = upcoming.filter(e => e.id !== upcoming[0].id && e._s.getTime() === firstStart.getTime()).length;
         }
-        return 0;
-    }, [runningEvents, upcomingEvents]);
 
-    const isRunning = useMemo(() => {
-        if (!nextEvent) return false;
-        return isBefore(nextEvent._s, now) && isAfter(nextEvent._e, now);
-    }, [nextEvent, now]);
+        const nextIsMultiDay = Boolean(next && next.end_date && next.end_date !== next.date);
+        const liveNow = Boolean(next && !nextIsMultiDay && next._s && isBefore(next._s, current) && isAfter(next._e, current));
+        return {
+            upcomingEvents: upcoming,
+            runningEvents: running,
+            nextEvent: next,
+            otherEventsCount: others,
+            isRunning: liveNow
+        };
+    }, [appData?.events]);
 
-    const timeToStart = useMemo(() => {
-        if (!nextEvent || isRunning) return null;
-        const diff = differenceInSeconds(nextEvent._s, now);
-        if (diff < 0) return null;
+    const parkingPaid = useMemo(() => {
+        if (!Array.isArray(appData?.parking) || appData.parking.length === 0) return null;
+        return isParkingPaidNow(appData.parking[0]?.hours);
+    }, [appData?.parking]);
 
-        const days = Math.floor(diff / 86400);
-        const hours = Math.floor((diff % 86400) / 3600);
-        const minutes = Math.floor((diff % 3600) / 60);
-        const seconds = diff % 60;
-
-        return { days, hours, minutes, seconds };
-    }, [nextEvent, isRunning, now]);
+    const upcomingCount = runningEvents.length + upcomingEvents.length;
+    const hasTemp = weather && weather.temp !== '--' && weather.temp !== undefined && weather.temp !== null;
 
     return (
-        <motion.div
-            initial={{ opacity: 0, y: 20 }}
+        <motion.section
+            initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
-            className="relative w-full mb-8"
+            transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
+            className="relative w-full"
         >
-            {/* Main Glass Card */}
-            <div className="relative overflow-hidden rounded-2xl bg-white/40 dark:bg-black/40 backdrop-blur-3xl border border-white/40 dark:border-white/10 shadow-[0_20px_50px_rgba(31,38,135,0.15)] p-6 md:p-8">
+            <div className="relative overflow-hidden rounded-2xl min-h-[370px] sm:min-h-[420px] bg-brand-deep border border-gold/25 shadow-floating flex flex-col justify-between p-5 sm:p-8">
+                {/* Full-bleed Editorial Kőszeg Photo */}
+                <img
+                    src={heroPhoto}
+                    alt="Kőszeg látképe"
+                    className="absolute inset-0 w-full h-full object-cover scale-[1.01]"
+                />
 
-                {/* Background Decor */}
-                <div className="absolute top-0 right-0 -mr-16 -mt-16 w-64 h-64 bg-indigo-500/10 blur-[100px] rounded-full" />
-                <div className="absolute bottom-0 left-0 -ml-16 -mb-16 w-64 h-64 bg-purple-500/10 blur-[100px] rounded-full" />
+                {/* Layered Éjkék Scrim for High Readability */}
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand/60 to-brand-deep/45" />
+                <div className="absolute inset-0 bg-gradient-to-r from-brand-deep/80 via-transparent to-transparent" />
 
-                <div className="relative z-10 flex flex-col md:flex-row gap-6 justify-between items-start md:items-center">
+                {/* TOP BAR: Eyebrow + Live Weather Pill */}
+                <div className="relative z-10 flex items-start justify-between gap-3 flex-wrap">
+                    <div className="flex items-center gap-2 pt-1">
+                        <span className="h-px w-5 bg-gold-light/80" />
+                        <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.22em] text-gold-light">
+                            visitKőszeg • Élmények. Élőben.
+                        </span>
+                    </div>
 
-                    {/* Left Section: Greeting & Weather Button */}
-                    <div className="flex-1 space-y-4">
-                        <div>
-                            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-gold-text dark:text-gold-light mb-1.5">
-                                visitKőszeg
-                            </p>
-                            <h1 className="text-xl md:text-2xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-gray-900 to-gray-600 dark:from-white dark:to-gray-400 leading-tight mb-2">
-                                {greeting}
-                            </h1>
-                        <div className="flex flex-col items-start">
-                            <Link
-                                to="/weather"
-                                className="inline-flex items-center gap-2.5 px-4 py-2.5 rounded-xl bg-white/40 dark:bg-white/5 border border-white/40 dark:border-white/10 hover:bg-white/80 dark:hover:bg-white/10 transition-all duration-300 group active:scale-95 text-gray-800 dark:text-white shadow-sm"
-                            >
-                                <Mountain className="w-5 h-5 text-gold-text dark:text-gold-light shrink-0" />
-                                <div className="text-left">
-                                    <div className="text-sm sm:text-base font-black text-gray-900 dark:text-white leading-tight mb-0.5">
-                                        Időjárás
-                                    </div>
-                                    <div className="text-[10px] font-bold text-gold-text dark:text-gold-light uppercase tracking-widest leading-none flex items-center gap-1.5">
-                                        Helyi mérések alapján
-                                        <ArrowRight className="w-3 h-3 text-gold-text dark:text-gold-light group-hover:translate-x-1 transition-transform" />
-                                    </div>
+                    <div className="flex flex-col items-end">
+                        <Link
+                            to="/weather"
+                            className="inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-xl border border-white/20 text-white transition-all active:scale-95"
+                        >
+                            <WeatherIcon className="w-4 h-4 sm:w-5 sm:h-5 text-gold-light shrink-0" />
+                            <div className="text-left leading-tight">
+                                <div className="text-xs sm:text-sm font-bold text-white">
+                                    {hasTemp ? `${weather.temp}°C` : 'Időjárás'}
                                 </div>
-                            </Link>
-                            <a 
-                                href="https://kiemet.hu" 
-                                target="_blank" 
-                                rel="noopener noreferrer" 
-                                className="mt-2 text-[10px] font-bold text-gray-500 dark:text-gray-400 hover:text-gold-text dark:hover:text-gold-light transition-colors px-1"
-                            >
-                                Minden adat: kiemet.hu
-                            </a>
-                        </div>
+                                <div className="text-[10px] font-medium text-white/80 max-w-[130px] truncate">
+                                    {weather?.description && weather.description !== 'Nincs adat' ? weather.description : 'Kőszeg élőben'}
+                                </div>
+                            </div>
+                        </Link>
+                        <a
+                            href="https://kiemet.hu"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1 text-[10px] font-medium text-white/65 hover:text-gold-light transition-colors px-1"
+                        >
+                            kiemet.hu
+                        </a>
+                    </div>
+                </div>
+
+                {/* CENTER / BOTTOM EDITORIAL CONTENT */}
+                <div className="relative z-10 mt-8 sm:mt-10 space-y-4">
+                    <div>
+                        <h1 className="text-3xl sm:text-5xl font-bold tracking-display text-white leading-[1.06] drop-shadow-sm max-w-2xl">
+                            {greeting}
+                        </h1>
+                        <div className="mt-3 flex flex-wrap items-center gap-2">
+                            {upcomingCount > 0 && (
+                                <Link
+                                    to="/events"
+                                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white text-[11px] font-semibold transition-colors"
+                                >
+                                    <Calendar className="w-3 h-3 text-gold-light" />
+                                    {upcomingCount} közelgő program
+                                </Link>
+                            )}
+                            {parkingPaid !== null && (
+                                <Link
+                                    to="/parking"
+                                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full backdrop-blur-md border text-[11px] font-semibold transition-colors ${
+                                        parkingPaid === false
+                                            ? 'bg-emerald-500/25 border-emerald-300/40 text-emerald-100 hover:bg-emerald-500/35'
+                                            : 'bg-gold/25 border-gold-light/40 text-gold-light hover:bg-gold/35'
+                                    }`}
+                                >
+                                    <span className={`w-1.5 h-1.5 rounded-full ${parkingPaid === false ? 'bg-emerald-300' : 'bg-gold-light'}`} />
+                                    {parkingPaid === false ? 'Parkolás most ingyenes' : 'Parkolás most fizetős'}
+                                </Link>
+                            )}
                         </div>
                     </div>
 
-                    {/* Right Section: Next Event / Magic CTA */}
-                    {nextEvent && (
-                        <motion.div
-                            initial={{ opacity: 0, y: 10 }}
-                            animate={{ opacity: 1, y: 0 }}
-                            transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
-                            className="w-full md:w-auto min-w-[280px]"
+                    {/* NEXT / LIVE EVENT GLASS TICKET STRIP */}
+                    {nextEvent ? (
+                        <Link
+                            to={`/events/${nextEvent.id}`}
+                            className="group flex items-center gap-3.5 sm:gap-4 p-3 sm:p-4 rounded-xl bg-white/12 hover:bg-white/20 backdrop-blur-xl border border-white/20 transition-all duration-300"
                         >
-                            <Link to={`/events/${nextEvent.id}`} className="block group">
-                                <div className="relative p-4 rounded-2xl bg-white/60 dark:bg-white/5 border border-white/60 dark:border-white/10 hover:bg-white/80 dark:hover:bg-white/10 transition-all duration-300">
-                                    <div className="flex items-start justify-between mb-3">
-                                        <div className="flex items-center gap-2">
-                                            <div className={`p-2 rounded-lg ${isRunning ? 'bg-rose-600' : 'bg-brand'} text-white shadow-card`}>
-                                                {isRunning ? <Clock className="w-4 h-4" /> : <Calendar className="w-4 h-4" />}
-                                            </div>
-                                            <span className="text-xs font-bold uppercase tracking-wider text-gray-500 dark:text-gray-400">
-                                                {isRunning ? t('liveHero.nowAt') : t('liveHero.nextEvent')}
-                                                {otherEventsCount > 0 && (
-                                                    <span className="ml-2 text-[10px] bg-gold/15 text-gold-text dark:text-gold-light px-1.5 py-0.5 rounded-full border border-gold/30">
-                                                        +{otherEventsCount}
-                                                    </span>
-                                                )}
-                                            </span>
-                                        </div>
-                                        <ArrowRight className="w-4 h-4 text-gray-400 group-hover:translate-x-1 transition-transform" />
-                                    </div>
+                            {/* Event Thumbnail */}
+                            <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-lg overflow-hidden shrink-0 bg-brand border border-white/15 flex items-center justify-center relative">
+                                {nextEvent.image ? (
+                                    <img
+                                        src={`/images/events/${nextEvent.image}`}
+                                        alt={nextEvent.nev?.[i18n.language] || nextEvent.nev?.hu || nextEvent.name}
+                                        className="w-full h-full object-cover"
+                                    />
+                                ) : isRunning ? (
+                                    <Clock className="w-5 h-5 text-rose-300" />
+                                ) : (
+                                    <Calendar className="w-5 h-5 text-gold-light" />
+                                )}
+                            </div>
 
-                                    <h2 className="text-lg font-bold text-gray-900 dark:text-white mb-2 line-clamp-1">
-                                        {nextEvent.nev?.[i18n.language] || nextEvent.nev?.hu || nextEvent.name}
-                                    </h2>
-
-                                    {/* Countdown or Status */}
-                                    <div className="flex items-center gap-3">
-                                        {timeToStart ? (
-                                            <div className="flex items-baseline gap-1 font-mono text-xl font-black text-gold-text dark:text-gold-light">
-                                                {timeToStart.days > 0 && (
-                                                    <><span className="text-2xl">{timeToStart.days}</span><span className="text-xs mr-1 font-bold">nap</span></>
-                                                )}
-                                                {(timeToStart.days > 0 || timeToStart.hours > 0) && (
-                                                    <><span className="text-2xl">{timeToStart.days > 0 ? String(timeToStart.hours).padStart(2, '0') : timeToStart.hours}</span><span className="text-xs mr-1 font-bold">ó</span></>
-                                                )}
-                                                <span className="text-2xl">{String(timeToStart.minutes).padStart(2, '0')}</span><span className="text-xs mr-1 font-bold">p</span>
-                                                <span className="text-2xl">{String(timeToStart.seconds).padStart(2, '0')}</span><span className="text-xs font-bold">mp</span>
-                                            </div>
-                                        ) : (
-                                            <div className="flex items-center gap-1.5 text-rose-500 font-bold text-sm">
-                                                <TrendingUp className="w-4 h-4" />
-                                                <span>ÉLŐBEN</span>
-                                            </div>
-                                        )}
-
-                                        <div className="flex items-center gap-1 text-xs text-gray-400 ml-auto">
-                                            <MapPin className="w-3 h-3" />
-                                            <span className="line-clamp-1">
-                                                {nextEvent.helyszin?.nev?.[i18n.language] || nextEvent.helyszin?.nev?.hu || nextEvent.location}
-                                            </span>
-                                        </div>
-                                    </div>
+                            {/* Event Info */}
+                            <div className="flex-1 min-w-0">
+                                <div className="flex items-center gap-2 mb-0.5">
+                                    <span className={`text-[10px] font-bold uppercase tracking-wider ${isRunning ? 'text-rose-300' : 'text-gold-light'}`}>
+                                        {isRunning ? t('liveHero.nowAt') : t('liveHero.nextEvent')}
+                                    </span>
+                                    {otherEventsCount > 0 && (
+                                        <span className="text-[10px] bg-gold/25 text-gold-light px-1.5 py-0.5 rounded-full border border-gold/30 font-semibold">
+                                            +{otherEventsCount}
+                                        </span>
+                                    )}
                                 </div>
-                            </Link>
-                        </motion.div>
-                    )}
+                                <h2 className="text-sm sm:text-base font-bold text-white line-clamp-1">
+                                    {nextEvent.nev?.[i18n.language] || nextEvent.nev?.hu || nextEvent.name}
+                                </h2>
+                                <div className="flex items-center gap-1 text-[11px] text-white/75 mt-0.5">
+                                    <MapPin className="w-3 h-3 shrink-0 text-gold-light/80" />
+                                    <span className="line-clamp-1">
+                                        {nextEvent.helyszin?.nev?.[i18n.language] || nextEvent.helyszin?.nev?.hu || nextEvent.location || 'Kőszeg'}
+                                    </span>
+                                </div>
+                            </div>
 
-                    {!nextEvent && (
-                        <Link to="/events" className="w-full md:w-auto">
-                            <button className="w-full px-8 py-4 rounded-xl bg-indigo-600 text-white font-bold hover:bg-indigo-700 transition-all flex items-center justify-center gap-2 group shadow-lg shadow-indigo-500/30">
+                            {/* Live Countdown + Arrow */}
+                            <div className="hidden xs:flex sm:flex items-center gap-3 shrink-0">
+                                <EventCountdown targetDate={nextEvent._s} isRunning={isRunning} />
+                                <ArrowRight className="w-4 h-4 text-gold-light group-hover:translate-x-1 transition-transform" />
+                            </div>
+                        </Link>
+                    ) : (
+                        <Link to="/events" className="inline-block">
+                            <span className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-brand text-gold-light border border-gold/40 font-semibold text-sm hover:opacity-90 transition-opacity shadow-card">
                                 {t('liveHero.ctaEvents')}
-                                <ArrowRight className="w-5 h-5 group-hover:translate-x-1 transition-transform" />
-                            </button>
+                                <ArrowRight className="w-4 h-4" />
+                            </span>
                         </Link>
                     )}
                 </div>
-
             </div>
-        </motion.div>
+        </motion.section>
     );
 };
 

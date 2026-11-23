@@ -205,8 +205,8 @@
     "reviews_count": 99,
     "price_from": 70,
     "currency": "EUR",
-    "phone": null,
-    "email": null,
+    "phone": "+36 30 204 9613",
+    "email": "foglalas@panoramapihenohaz.hu",
     "website": "https://panoramapihenohaz.hu/kucko-pihenohaz-koszeg/",
     "open_all_year": true,
     "notes": "Romantikus, erdőszéli kisház, teljesen önálló, 2023 őszén nyílt, 2025-ben is kiváló értékelésekkel.",
@@ -307,9 +307,9 @@
     "reviews_count": 48,
     "price_from": 60,
     "currency": "EUR",
-    "phone": "+36 30 123 4567",
-    "email": "info@mohasvendeghaz.hu",
-    "website": "https://mohasvendeghaz.hu",
+    "phone": "+36 30 927 9035",
+    "email": "mohasvendeghaz@gmail.com",
+    "website": "https://mohas.hu",
     "open_all_year": true,
     "notes": "Családbarát, kertkapcsolatos vendégház, kiváló ár-érték arány 2025-ben.",
     "description": "Hangulatos vendégház, saját kerttel és grillezővel. Csendes környezetben, közel a természethez, parkolással és ingyenes Wi‑Fi-vel. Ideális kis közösségek számára. (Forrás: szallas.hu, saját honlap)"
@@ -341,7 +341,7 @@
     "reviews_count": 55,
     "price_from": 60,
     "currency": "EUR",
-    "phone": "+36 30 0104-600",
+    "phone": "+36 30 010 4600",
     "email": null,
     "website": null,
     "open_all_year": true,
@@ -391,7 +391,7 @@
       "vendégház",
       "étterem"
     ],
-    "address": "9730 Kőszeg, Szombathelyi út 8‑10",
+    "address": "9730 Kőszeg, Szombathelyi út 8–10.",
     "coords": {
       "lat": 47.396,
       "lng": 16.54
@@ -410,7 +410,7 @@
     "reviews_count": 1000,
     "price_from": 65,
     "currency": "EUR",
-    "phone": "+3694360-056",
+    "phone": "+36 94 360 056",
     "email": "alpokaljapanzio@alpokaljapanzio.hu",
     "website": "https://alpokaljapanzio.hu",
     "open_all_year": true,
@@ -446,7 +446,7 @@
     "reviews_count": 261,
     "price_from": 70,
     "currency": "EUR",
-    "phone": null,
+    "phone": "+36 94 362 444",
     "email": null,
     "website": "https://csikarpanzio.hu",
     "open_all_year": true,
@@ -557,7 +557,7 @@
     "reviews_count": 63,
     "price_from": 65,
     "currency": "EUR",
-    "phone": "+36/70 7577 528",
+    "phone": "+36 70 757 7528",
     "email": "bluesryokan@gmail.com",
     "website": "https://bluespanzio.eu",
     "open_all_year": true,
@@ -590,7 +590,7 @@
     "reviews_count": 25,
     "price_from": 70,
     "currency": "EUR",
-    "phone": "+36 30 7257950",
+    "phone": "+36 30 725 7950",
     "email": "kokertpihenohaz@gmail.com",
     "website": "https://www.kokert-pihenohaz.hu/",
     "open_all_year": true,
@@ -623,7 +623,7 @@
     "reviews_count": 33,
     "price_from": 85,
     "currency": "EUR",
-    "phone": "+36707744722",
+    "phone": "+36 70 774 4722",
     "email": "vendeghaz@alpoktava.hu",
     "website": "https://alpoktava.hu/",
     "open_all_year": true,
@@ -722,9 +722,9 @@
     "reviews_count": 25,
     "price_from": 70,
     "currency": "EUR",
-    "phone": "+36 30 4633186",
+    "phone": "+36 30 463 3186",
     "email": "akacosvendeghaz@gmail.com",
-    "website": "www.akacosvendeghaz.hu",
+    "website": "https://www.akacosvendeghaz.hu",
     "open_all_year": true,
     "notes": "Családbarát vendégház játszótérrel és szalonnasütő hellyel – 2025-ös vendégértékelés: 9,8.",
     "description": "Hangulatos vendégház saját kerttel, játszótérrel és szalonnasütő hellyel. Ingyenes wifi, parkolás, és önellátásra alkalmas konyha is rendelkezésre áll. (Forrás: szallas.hu, saját honlap)"
@@ -737,7 +737,7 @@
       "apartman",
       "ház"
     ],
-    "address": " Kőszeg, Forintos Mátyás u. 8.",
+    "address": "9730 Kőszeg, Forintos Mátyás u. 8.",
     "coords": {
       "lat": 47.38161634949537,
       "lng": 16.551307411058524
@@ -756,7 +756,7 @@
     "currency": "HUF",
     "phone": "+36 30 986 6372",
     "email": "apartmankoszeg@gmail.com",
-    "website": "apartmankoszeg.hu",
+    "website": "https://apartmankoszeg.hu",
     "open_all_year": true,
     "notes": "Két kocsival beállási lehetőség a zárható udvarban",
     "description": "A házban összesen 6 fő fér el.  Földszinten lévő helyiségek:  Hálótér (2 fő részére) franciaágy ruhásszekrény WC (különálló helyiségben) Saját Konyha amerikai konyha (a konyha jól felszerelt) Amerikai konyhás nappali 1.emeleten lévő helyiségek:  Hálótér (2 fő részére) franciaágy ruhásszekrény Nappali (2 fő részére) kihúzható kanapé sarokülő, TV Saját fürdőszoba (fürdőkád) WC (különálló helyiségben)"
@@ -768,7 +768,7 @@
     "tags": [
       "apartman"
     ],
-    "address": "9730 Kőszeg, Kastélykert lakópark 21/c",
+    "address": "9730 Kőszeg, Kastélykert lakópark 21/C.",
     "coords": {
       "lat": 47.3845,
       "lng": 16.5471
@@ -786,8 +786,8 @@
     "reviews_count": 22,
     "price_from": 68,
     "currency": "EUR",
-    "phone": null,
-    "email": null,
+    "phone": "+36 30 382 6645",
+    "email": "bak.andras@t-online.hu",
     "website": null,
     "open_all_year": true,
     "notes": "Kedvező árú, komfortos apartman 2025-ben is népszerű, tágas terasszal.",
@@ -805,7 +805,7 @@
       "lat": 47.3868,
       "lng": 16.5462
     },
-    "image": "pek.png",
+    "image": "pek.jpg",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -819,7 +819,7 @@
     "reviews_count": 14,
     "price_from": 80,
     "currency": "EUR",
-    "phone": "+36 20 3574207",
+    "phone": "+36 20 357 4207",
     "email": "info@pekapartman.hu",
     "website": "https://pekapartman.hu",
     "open_all_year": true,
@@ -851,9 +851,9 @@
     "reviews_count": 17,
     "price_from": 65,
     "currency": "EUR",
-    "phone": "+36 30 0120 500",
+    "phone": "+36 30 012 0500",
     "email": "foglalas@panoramapihenohaz.hu",
-    "website": "panoramapihenohaz.hu",
+    "website": "https://panoramapihenohaz.hu",
     "open_all_year": true,
     "notes": "Családias pihenőház, kerttel és grillezővel, csendes utcában.",
     "description": "Nyugodt környezetben elhelyezkedő, saját kerttel és terasszal rendelkező pihenőház. Ideális családok és kisebb társaságok számára, ingyenes wifi és parkoló elérhető. (Forrás: szallas.hu)"
@@ -915,7 +915,7 @@
     "reviews_count": 18,
     "price_from": 70,
     "currency": "EUR",
-    "phone": "+36 30/256-2177",
+    "phone": "+36 30 256 2177",
     "email": "ildikolujber74@gmail.com",
     "website": "https://fortunakoszeg.hu/",
     "open_all_year": true,
@@ -1124,7 +1124,7 @@
     "tags": [
       "apartman"
     ],
-    "address": "9730 Kőszeg,Rákóczi F. u. 14",
+    "address": "9730 Kőszeg, Rákóczi F. u. 14.",
     "coords": {
       "lat": 47.3846,
       "lng": 16.5472
@@ -1188,7 +1188,7 @@
       "apartman",
       "ház"
     ],
-    "address": "9730 Kőszeg, Kalvaria u. 16.",
+    "address": "9730 Kőszeg, Kálvária u. 16.",
     "coords": {
       "lat": 47.386,
       "lng": 16.5459
@@ -1286,7 +1286,7 @@
       "vendégház",
       "panzió"
     ],
-    "address": "9730 Kőszeg Királyvölgyi u. 26.",
+    "address": "9730 Kőszeg, Királyvölgyi u. 26.",
     "coords": {
       "lat": 47.3837,
       "lng": 16.5479
@@ -1407,7 +1407,7 @@
     "reviews_count": 63,
     "price_from": 65,
     "currency": "EUR",
-    "phone": "+36/70 7577 528",
+    "phone": "+36 70 757 7528",
     "email": "bluesryokan@gmail.com",
     "website": "https://bluespanzio.eu",
     "open_all_year": true,
@@ -1442,7 +1442,7 @@
     "reviews_count": 20,
     "price_from": 88,
     "currency": "EUR",
-    "phone": "+36 94360373",
+    "phone": "+36 94 360 373",
     "email": "info@irottko.hu",
     "website": "https://topartkoszeg.hu",
     "open_all_year": true,
@@ -1476,7 +1476,7 @@
     "reviews_count": 14,
     "price_from": 85,
     "currency": "EUR",
-    "phone": "+36 94360373",
+    "phone": "+36 94 360 373",
     "email": "info@irottko.hu",
     "website": "https://www.keresztkut.hu/",
     "open_all_year": true,
@@ -1511,7 +1511,7 @@
     "reviews_count": 50,
     "price_from": 65,
     "currency": "EUR",
-    "phone": null,
+    "phone": "+36 70 285 1809",
     "email": null,
     "website": "https://koszegpanzio.hu",
     "open_all_year": true,

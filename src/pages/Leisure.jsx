@@ -1,33 +1,43 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { fetchLeisure } from '../api';
 import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import { FaHeart, FaRegHeart, FaSearch, FaMapMarkerAlt, FaHiking } from 'react-icons/fa';
-import { IoArrowBack } from 'react-icons/io5';
 import GhostImage from '../components/GhostImage';
 import { FadeUp } from '../components/AppleMotion';
 import SEO from '../components/SEO';
 import LoadingSpinner from '../components/LoadingSpinner';
+import EditorialPageHeader from '../components/EditorialPageHeader';
+import { createFairSalt, fairOrderItems, FEATURED_BY_CATEGORY } from '../utils/fairShuffle';
 
-export default function Leisure() {
+export default function Leisure({ leisure: propLeisure = [], loading: propLoading = false }) {
   const { t } = useTranslation('leisure');
-  const navigate = useNavigate();
-  const [list, setList] = useState([]);
+  const [list, setList] = useState(propLeisure);
   const [error, setError] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(propLoading && propLeisure.length === 0);
   const [searchTerm, setSearchTerm] = useState('');
   const [filterType, setFilterType] = useState('all');
+  const saltRef = useRef(createFairSalt());
 
   const { isFavorite, addFavorite, removeFavorite } = useFavorites();
 
   useEffect(() => {
+    if (propLeisure.length > 0) {
+      setList(propLeisure);
+      setLoading(false);
+      return;
+    }
+    if (propLoading) {
+      setLoading(true);
+      return;
+    }
     setLoading(true);
     fetchLeisure()
       .then(data => setList(data))
       .catch(err => setError(err.message))
       .finally(() => setLoading(false));
-  }, []);
+  }, [propLeisure, propLoading]);
 
   const types = useMemo(() => {
     const base = Array.from(new Set(list.map(item => item.category || 'Egyéb'))).filter(Boolean);
@@ -40,7 +50,7 @@ export default function Leisure() {
   }, [list]);
 
   const filteredList = useMemo(() => {
-    return list.filter(item => {
+    const filtered = list.filter(item => {
       const matchesSearch = item.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
         item.shortDescription?.toLowerCase().includes(searchTerm.toLowerCase());
 
@@ -55,6 +65,7 @@ export default function Leisure() {
 
       return matchesSearch && matchesType;
     });
+    return fairOrderItems(filtered, saltRef.current, FEATURED_BY_CATEGORY.leisure);
   }, [list, searchTerm, filterType, isFavorite]);
 
   if (loading) {
@@ -73,39 +84,31 @@ export default function Leisure() {
         url="/leisure"
         keywords="Kőszeg túra, Kőszeg kirándulás, Alpannonia Kőszeg, Kőszeg szabadidő"
       />
-      <div className="max-w-4xl mx-auto">
-        <div className="flex items-center gap-4 mb-6">
-          <button onClick={() => navigate('/')} className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-            <IoArrowBack className="text-xl text-brand dark:text-white" />
-          </button>
-          <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-            {t('title')}
-          </h1>
-        </div>
+      <div className="max-w-5xl mx-auto">
+        <EditorialPageHeader
+          title={t('title')}
+          eyebrow="Alpokalja & Természet"
+          image="/images/leisure/irottko.jpg"
+          backTo="/"
+          countLabel={`${filteredList.length} útvonal`}
+        />
 
         {/* Search Bar */}
         <div className="mb-4">
-          <div className="flex gap-3 h-10">
+          <div className="h-12 p-1.5 rounded-2xl bg-surface-card dark:bg-surface-card-dark backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-card flex items-center gap-2 focus-within:ring-2 focus-within:ring-brand/25 dark:focus-within:ring-gold/30 transition-all duration-300">
             <input
               type="search"
               placeholder={t('searchPlaceholder')}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="flex-1 h-full px-4 rounded-control
-                       bg-surface-card dark:bg-surface-card-dark
-                       backdrop-blur-md
-                       border border-slate-200/80 dark:border-white/10
-                       text-xs font-medium text-gray-900 dark:text-gray-100
-                       placeholder-gray-500 dark:placeholder-gray-400
-                       focus:outline-none focus:ring-2 focus:ring-brand
-                       shadow-card transition-all duration-300"
+              className="flex-1 h-full pl-3 pr-1 bg-transparent text-xs sm:text-sm font-medium text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none"
             />
             <button
+              type="button"
               aria-label="Keresés"
-              className="w-10 h-10 rounded-control flex items-center justify-center
+              className="w-9 h-9 rounded-xl flex items-center justify-center
                        bg-brand text-gold-light border border-gold/30 shadow-card
-                       hover:opacity-90 transition-all duration-300
-                       hover:scale-105 active:scale-95 flex-shrink-0"
+                       hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
             >
               <FaSearch className="text-xs" />
             </button>
@@ -113,7 +116,7 @@ export default function Leisure() {
         </div>
 
         {/* Filter Pills */}
-        <div className="flex items-center gap-2 mb-6 overflow-x-auto pb-2 flex-nowrap scrollbar-hide">
+        <div className="flex items-center gap-2 mb-4 overflow-x-auto pb-2 flex-nowrap scrollbar-hide">
           {types.map(type => (
             <button
               key={type}
@@ -132,13 +135,13 @@ export default function Leisure() {
         </div>
       </div>
 
-      <div className="max-w-4xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
           {filteredList.length > 0 ? (
             filteredList.map((item, index) => (
-              <FadeUp key={`${item.id}-${index}`} delay={index * 0.1} duration={1.2}>
+              <FadeUp key={`${item.id}-${index}`} delay={Math.min(index * 0.03, 0.25)} duration={0.4}>
                 <div
-                  className="group relative bg-surface-card dark:bg-surface-card-dark backdrop-blur-md rounded-card border border-slate-200/80 dark:border-white/10 overflow-hidden shadow-card hover:shadow-floating transition-all duration-300 hover:scale-[1.02] flex flex-col h-[22rem]"
+                  className="group relative bg-surface-card dark:bg-surface-card-dark backdrop-blur-md rounded-2xl border border-slate-200/80 dark:border-white/10 overflow-hidden shadow-card hover:shadow-floating transition-all duration-300 hover:scale-[1.02] flex flex-col h-[22rem]"
                 >
                   {/* Image Section */}
                   <div className="relative h-48 overflow-hidden z-10">
@@ -146,6 +149,7 @@ export default function Leisure() {
                       <img
                         src={`/images/leisure/${item.image}`}
                         alt={item.name}
+                        loading="lazy"
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         onError={(e) => { e.target.onerror = null; e.target.style.display = 'none'; e.target.nextSibling.style.display = 'flex'; }}
                       />

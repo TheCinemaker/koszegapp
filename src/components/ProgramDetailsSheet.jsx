@@ -2,6 +2,7 @@ import React from 'react';
 // ÚJ: Importáljuk a fordító hookot
 import { useTranslation } from 'react-i18next';
 import { format } from 'date-fns';
+import { IoStar, IoTimeOutline, IoLocationOutline } from 'react-icons/io5';
 
 export default function ProgramDetailsSheet({ program, onClose }) {
   // ÚJ: Használjuk a hookot, hogy megkapjuk az aktuális nyelvet
@@ -40,21 +41,21 @@ export default function ProgramDetailsSheet({ program, onClose }) {
 
         {/* Kiemelt jelzés */}
         {program.kiemelt && (
-          <div className="mt-2 inline-block bg-yellow-200 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full">
-            ⭐ Kiemelt esemény
+          <div className="mt-2 inline-flex items-center gap-1.5 bg-yellow-200 text-yellow-800 text-xs font-bold px-3 py-1 rounded-full">
+            <IoStar className="text-xs" /> Kiemelt esemény
           </div>
         )}
         
         <div className="mt-4 space-y-3 text-gray-700 dark:text-gray-300">
           {/* Időpont */}
           <div className="flex items-center gap-3">
-            <span className="text-xl">🕘</span>
+            <IoTimeOutline className="text-xl shrink-0" />
             <span>{format(program.start, 'yyyy. MMMM d. HH:mm')} – {format(program.end, 'HH:mm')}</span>
           </div>
 
           {/* Helyszín */}
           <div className="flex items-center gap-3">
-            <span className="text-xl">📍</span>
+            <IoLocationOutline className="text-xl shrink-0" />
             {/* JAVÍTVA: Az aktuális nyelvnek megfelelő helyszínnevet jelenítjük meg */}
             <span>{program.helyszin.nev[currentLang] || program.helyszin.nev.hu}</span>
           </div>

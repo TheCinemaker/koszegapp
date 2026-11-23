@@ -4,7 +4,7 @@ import { useTranslation } from 'react-i18next';
 import { motion, AnimatePresence } from 'framer-motion';
 import { IoCarSport, IoPhonePortraitOutline, IoSend, IoLocate, IoCheckmarkCircle, IoTimeOutline, IoStopCircleOutline, IoPlayCircleOutline } from 'react-icons/io5';
 import { fetchParkingZones } from '../api';
-import { getDistance, getDistanceFromPolyline } from '../utils/parkingUtils';
+import { getDistance, getDistanceFromPolyline, isHungarianHoliday } from '../utils/parkingUtils';
 import { triggerHaptic, HapticType } from '../utils/haptics';
 
 export default function SMSParkingCard() {
@@ -41,11 +41,11 @@ export default function SMSParkingCard() {
             const day = now.getDay(); // 0 = Sun, 6 = Sat
             const hour = now.getHours();
 
-            // Mon-Fri (1-5), 08:00 - 17:00
+            // Mon-Fri (1-5), 08:00 - 17:00, excluding public holidays
             const isWorkday = day >= 1 && day <= 5;
             const isWorkHour = hour >= 8 && hour < 17;
 
-            setIsPaidPeriod(isWorkday && isWorkHour);
+            setIsPaidPeriod(isWorkday && isWorkHour && !isHungarianHoliday(now));
         };
 
         checkTime();
@@ -141,14 +141,14 @@ export default function SMSParkingCard() {
     const isStopDisabled = mode === 'stop' && isFreeZone;
 
     return (
-        <div className="relative w-full overflow-hidden rounded-2xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 shadow-md mb-8 transition-all duration-300">
+        <div className="relative w-full overflow-hidden rounded-2xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 shadow-md mb-5 transition-all duration-300">
 
             {/* Header / Mode Switcher */}
-            <div className="p-2 flex gap-2 bg-gray-100/50 dark:bg-black/20 m-2 rounded-[24px]">
+            <div className="p-2 flex gap-2 bg-gray-100/50 dark:bg-black/20 m-2 rounded-2xl">
                 <button
                     onClick={() => { setMode('start'); triggerHaptic(HapticType.LIGHT); }}
-                    className={`flex-1 py-3 rounded-[20px] text-sm font-bold flex items-center justify-center gap-2 transition-all duration-300 ${mode === 'start'
-                        ? 'bg-white dark:bg-zinc-800 text-indigo-600 dark:text-indigo-400 shadow-md'
+                    className={`flex-1 py-3 rounded-xl text-sm font-bold flex items-center justify-center gap-2 transition-all duration-300 ${mode === 'start'
+                        ? 'bg-white dark:bg-zinc-800 text-brand dark:text-gold-light shadow-md'
                         : 'text-gray-500 dark:text-gray-400 hover:bg-white/50 dark:hover:bg-white/5'
                         }`}
                 >
@@ -157,7 +157,7 @@ export default function SMSParkingCard() {
                 </button>
                 <button
                     onClick={() => { setMode('stop'); triggerHaptic(HapticType.LIGHT); }}
-                    className={`flex-1 py-3 rounded-[20px] text-sm font-bold flex items-center justify-center gap-2 transition-all duration-300 ${mode === 'stop'
+                    className={`flex-1 py-3 rounded-xl text-sm font-bold flex items-center justify-center gap-2 transition-all duration-300 ${mode === 'stop'
                         ? 'bg-white dark:bg-zinc-800 text-rose-600 dark:text-rose-400 shadow-md'
                         : 'text-gray-500 dark:text-gray-400 hover:bg-white/50 dark:hover:bg-white/5'
                         }`}
@@ -177,7 +177,7 @@ export default function SMSParkingCard() {
                         </div>
                         <div>
                             <p className="text-xs font-bold uppercase tracking-wider opacity-70">Jelenleg Ingyenes</p>
-                            <p className="text-sm font-bold">Munkaidőn kívül vagyunk.</p>
+                            <p className="text-sm font-bold">Hétvége, munkaidőn kívül vagy ünnepnap.</p>
                         </div>
                     </div>
                 )}
@@ -189,7 +189,7 @@ export default function SMSParkingCard() {
                         <button
                             onClick={handleGPS}
                             disabled={isLocating}
-                            className="text-[10px] font-bold uppercase tracking-wider flex items-center gap-1.5 text-indigo-500 hover:text-indigo-600 disabled:opacity-50 transition-colors bg-indigo-50 dark:bg-indigo-900/20 px-3 py-1.5 rounded-full"
+                            className="text-[10px] font-bold uppercase tracking-wider flex items-center gap-1.5 text-brand dark:text-gold-light hover:opacity-90 disabled:opacity-50 transition-opacity bg-brand/10 dark:bg-white/10 px-3 py-1.5 rounded-full"
                         >
                             <IoLocate className={isLocating ? "animate-spin" : ""} size={12} />
                             {isLocating ? "Keresés..." : "GPS"}
@@ -208,7 +208,7 @@ export default function SMSParkingCard() {
                                     key={z}
                                     onClick={() => { setZone(z); triggerHaptic(HapticType.LIGHT); }}
                                     className={`
-                                        relative h-20 rounded-[20px] transition-all duration-300 border text-left px-4 flex flex-col justify-center gap-1 overflow-hidden group
+                                        relative h-20 rounded-xl transition-all duration-300 border text-left px-4 flex flex-col justify-center gap-1 overflow-hidden group
                                         ${isActive
                                             ? `${activeColor} text-white border-transparent shadow-lg ${activeShadow} scale-[1.02]`
                                             : 'bg-white dark:bg-zinc-800/50 text-gray-600 dark:text-gray-400 border-gray-100 dark:border-white/5 hover:bg-gray-50 dark:hover:bg-white/10'
@@ -291,14 +291,14 @@ export default function SMSParkingCard() {
                                 key={opt}
                                 onClick={() => { setCarrier(opt); triggerHaptic(HapticType.LIGHT); }}
                                 className={`
-                                    flex-1 h-10 rounded-xl text-sm font-bold transition-all duration-300 border
+                                    flex-1 h-10 rounded-xl text-xs sm:text-sm font-bold transition-all duration-300 border
                                     ${carrier === opt
                                         ? 'bg-gray-900 dark:bg-white text-white dark:text-black border-transparent shadow-lg scale-[1.02]'
                                         : 'bg-gray-50 dark:bg-white/5 text-gray-500 dark:text-gray-400 border-gray-200 dark:border-white/10 hover:bg-white dark:hover:bg-white/10'
                                     }
                                 `}
                             >
-                                {opt}
+                                {{ '20': 'Yettel (20)', '30': 'Telekom (30)', '70': 'One (70)' }[opt]}
                             </button>
                         ))}
                     </div>
@@ -310,12 +310,12 @@ export default function SMSParkingCard() {
                     onClick={handleAction}
                     disabled={mode === 'start' ? isStartDisabled : isStopDisabled}
                     className={`
-                        w-full h-[56px] rounded-[20px] flex items-center justify-center gap-3 text-base font-bold text-white shadow-xl transition-all duration-300
+                        w-full h-[56px] rounded-xl flex items-center justify-center gap-3 text-base font-bold text-white shadow-lg transition-all duration-300
                         ${(mode === 'start' ? isStartDisabled : isStopDisabled)
                             ? 'bg-gray-200 dark:bg-white/10 text-gray-400 dark:text-gray-500 cursor-not-allowed shadow-none'
                             : mode === 'start'
-                                ? 'bg-gradient-to-r from-indigo-600 to-purple-600 shadow-indigo-500/30 hover:shadow-indigo-500/40'
-                                : 'bg-gradient-to-r from-rose-500 to-red-600 shadow-rose-500/30 hover:shadow-rose-500/40'
+                                ? 'bg-brand text-gold-light border border-gold/30 hover:opacity-90'
+                                : 'bg-rose-600 text-white hover:opacity-90'
                         }
                     `}
                 >
@@ -337,16 +337,15 @@ export default function SMSParkingCard() {
                 <p className="text-[10px] text-center text-gray-400 font-medium">
                     Címzett: +36 {carrier} 763 {currentZone.code}
                 </p>
+                <p className="text-[11px] text-center text-amber-600 dark:text-amber-400 font-semibold -mt-3">
+                    Napijegy: Piros 2 200 Ft / Zöld 1 600 Ft • Zöld rendszámmal is fizetős!
+                </p>
 
             </div>
 
             {/* Background Decor */}
-            <div className="absolute -top-20 -right-20 w-60 h-60 bg-gradient-to-br from-indigo-500/10 to-purple-500/10 blur-[60px] rounded-full pointer-events-none" />
+            <div className="absolute -top-20 -right-20 w-60 h-60 bg-gradient-to-br from-brand/10 to-gold/10 blur-[60px] rounded-full pointer-events-none" />
         </div>
     );
 }
-
-// Helper icon import fix (IoHandLeftOutline not in original import)
-// Re-importing necessary icons to be safe
-// Note: IoHandLeftOutline might not be available, using IoStopCircle instead in button if needed, but text is enough.
 

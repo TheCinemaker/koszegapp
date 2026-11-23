@@ -20,36 +20,44 @@
         {
             "name": "Dr. Nedeczky Veronika",
             "district": "1. számú körzet",
-            "address": "Munkácsy Mihály utca 17.",
+            "address": "Gábor Áron utca 1. (szerdánként: Kőszegfalvi u. 50.)",
+            "phone": "+36 94 360 178",
+            "mobile": "+36 30 969 0422",
+            "email": "nedeczky55@freemail.hu",
             "hours": [
-                "Hétfő: 7:30 – 12:00",
-                "Kedd: 12:30 – 17:00",
-                "Szerda: 7:30 – 12:00",
-                "Csütörtök: 12:30 – 17:00",
-                "Péntek: 7:30 – 12:00"
+                "Hétfő: 8:00 – 12:00",
+                "Kedd: 12:30 – 16:00",
+                "Szerda: 8:00 – 12:00 (Kőszegfalva: 15:00 – 16:00)",
+                "Csütörtök: 12:30 – 16:00",
+                "Péntek: 8:00 – 12:00"
             ]
         },
         {
             "name": "Dr. Pusztai Gergő / Dr. Pusztai Szilveszter",
             "district": "2. számú körzet",
-            "address": "Kőszeg",
+            "address": "Gábor Áron utca 1.",
+            "phone": "+36 94 363 767",
+            "email": "pusztairecept@gmail.com",
             "hours": [
-                "Hétfő: 7:30 – 12:00",
-                "Kedd: 12:30 – 17:00",
-                "Szerda: 7:30 – 12:00",
-                "Csütörtök: 12:30 – 17:00",
-                "Péntek: 7:30 – 12:00"
+                "Hétfő: 8:00 – 12:00",
+                "Kedd: 12:30 – 16:00",
+                "Szerda: 8:00 – 12:00",
+                "Csütörtök: 12:30 – 16:00",
+                "Péntek: 8:00 – 12:00"
             ]
         },
         {
             "name": "Dr. Varga István",
             "district": "3. számú körzet",
             "address": "Gábor Áron utca 1.",
+            "phone": "+36 94 360 287",
+            "mobile": "+36 30 860 6079",
+            "email": "koszeg3korzet@gmail.com",
             "hours": [
-                "Hétfő: 7:30 – 12:30",
-                "Kedd: 12:00 – 17:00",
-                "Szerda: 12:00 – 15:00",
-                "Csütörtök: 7:30 – 12:30",
+                "Hétfő: 8:00 – 12:30",
+                "Kedd: 12:00 – 16:00",
+                "Szerda: 12:00 – 16:00",
+                "Csütörtök: 8:00 – 12:30",
                 "Péntek: 10:00 – 13:00"
             ]
         },
@@ -57,11 +65,14 @@
             "name": "Dr. Prugberger-Németh Lilla",
             "district": "4. számú körzet",
             "address": "Gábor Áron utca 1.",
+            "phone": "+36 94 656 106",
+            "mobile": "+36 70 701 5709",
+            "email": "rendelesprugberger@gmail.com",
             "hours": [
                 "Hétfő: 12:30 – 16:00",
-                "Kedd: 8:30 – 12:00",
+                "Kedd: 8:30 – 12:00 (helyettesítéssel)",
                 "Szerda: 12:30 – 16:00",
-                "Csütörtök: 8:30 – 12:00",
+                "Csütörtök: 8:30 – 12:00 (helyettesítéssel)",
                 "Péntek: 8:30 – 13:00"
             ]
         }
@@ -108,7 +119,7 @@
         {
             "name": "BENU Gyógyszertár (Küttel)",
             "address": "Pogányi út 7. (Tesco mellett)",
-            "phone": "+36 94 360 038",
+            "phone": "+36 94 563 078",
             "hours": [
                 "Hétfő-Szerda: 8:00 – 18:00",
                 "Csütörtök-Péntek: 8:00 – 19:00",
@@ -120,16 +131,16 @@
             "address": "Kossuth Lajos utca 9.",
             "phone": "+36 94 361 450",
             "hours": [
-                "Hétfő-Péntek: 8:00 – 17:00",
-                "Szombat: 8:00 – 12:00"
+                "Hétfő-Péntek: 7:30 – 18:30",
+                "Szombat: 7:30 – 12:30"
             ]
         },
         {
             "name": "Szerecsen Patika",
             "address": "Rohonci u. 21.",
-            "phone": "+36 94 360 118",
+            "phone": "+36 94 563 060",
             "hours": [
-                "Hétfő-Péntek: 8:00 – 16:30",
+                "Hétfő-Péntek: 8:00 – 18:00",
                 "Szombat: 8:00 – 12:00"
             ]
         }

@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from 'react';
+import React, { useEffect, useState, useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { fetchAttractions } from '../api';
 import { Link } from 'react-router-dom';
@@ -12,20 +12,21 @@ import {
   IoMapOutline,
   IoHeart,
   IoHeartOutline,
-  IoArrowBack,
   IoSearchOutline,
   IoLocationOutline,
   IoChevronForward
 } from 'react-icons/io5';
-import { motion, AnimatePresence } from 'framer-motion';
+import { AnimatePresence } from 'framer-motion';
 import { FadeUp } from '../components/AppleMotion';
+import EditorialPageHeader from '../components/EditorialPageHeader';
 import SEO from '../components/SEO';
+import { createFairSalt, fairOrderItems, FEATURED_BY_CATEGORY } from '../utils/fairShuffle';
 
-export default function Attractions() {
+export default function Attractions({ attractions = [], loading: propLoading = false }) {
   const { t } = useTranslation('attractions');
-  const [items, setItems] = useState([]);
+  const [items, setItems] = useState(attractions);
   const [error, setError] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(propLoading && attractions.length === 0);
   const [categories, setCategories] = useState(['Minden']);
   const [selectedCategory, setSelectedCategory] = useState('Minden');
   const [view, setView] = useState('list');
@@ -34,10 +35,20 @@ export default function Attractions() {
   const [userPosition, setUserPosition] = useState(null);
   const [isLocating, setIsLocating] = useState(false);
   const [locationError, setLocationError] = useState('');
+  const saltRef = useRef(createFairSalt());
 
   const { favorites, addFavorite, removeFavorite, isFavorite } = useFavorites();
 
   useEffect(() => {
+    if (attractions.length > 0) {
+      setItems(attractions);
+      setLoading(false);
+      return;
+    }
+    if (propLoading) {
+      setLoading(true);
+      return;
+    }
     setLoading(true);
     fetchAttractions()
       .then(data => {
@@ -49,7 +60,7 @@ export default function Attractions() {
       .finally(() => {
         setLoading(false);
       });
-  }, []);
+  }, [attractions, propLoading]);
 
   useEffect(() => {
     if (items.length === 0) return;
@@ -62,21 +73,24 @@ export default function Attractions() {
     setCategories(availableCategories);
   }, [items, favorites]);
 
-  const filteredItems = items
-    .filter(item => {
-      if (selectedCategory === 'Kedvenceim') {
-        return isFavorite(item.id);
-      }
-      return selectedCategory === 'Minden' || item.category === selectedCategory;
-    })
-    .filter(item => {
-      const query = searchQuery.toLowerCase().trim();
-      if (query === '') return true;
-      const nameMatch = (item.name || '').toLowerCase().includes(query);
-      const descriptionMatch = (item.description || '').toLowerCase().includes(query);
-      const tagsMatch = item.tags && item.tags.some(tag => (tag || '').toLowerCase().includes(query));
-      return nameMatch || descriptionMatch || tagsMatch;
-    });
+  const filteredItems = useMemo(() => {
+    const filtered = items
+      .filter(item => {
+        if (selectedCategory === 'Kedvenceim') {
+          return isFavorite(item.id);
+        }
+        return selectedCategory === 'Minden' || item.category === selectedCategory;
+      })
+      .filter(item => {
+        const query = searchQuery.toLowerCase().trim();
+        if (query === '') return true;
+        const nameMatch = (item.name || '').toLowerCase().includes(query);
+        const descriptionMatch = (item.description || '').toLowerCase().includes(query);
+        const tagsMatch = item.tags && item.tags.some(tag => (tag || '').toLowerCase().includes(query));
+        return nameMatch || descriptionMatch || tagsMatch;
+      });
+    return fairOrderItems(filtered, saltRef.current, FEATURED_BY_CATEGORY.attractions);
+  }, [items, selectedCategory, searchQuery, isFavorite]);
 
   const { location, requestLocation } = React.useContext(LocationContext);
 
@@ -113,81 +127,85 @@ export default function Attractions() {
         keywords="Kőszeg látnivalók, Kőszeg vár, Kőszeg Fő tér, Kőszeg nevezetességek"
       />
 
-      <div className="max-w-4xl mx-auto">
-        {/* Top Controls Area */}
-        <FadeUp delay={0.1} className="mb-8">
-          {/* Header Title with Back Button */}
-          <div className="flex items-center gap-4 mb-6 mt-2">
-            <Link to="/" aria-label="Vissza" className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-              <IoArrowBack className="text-xl text-brand dark:text-white" />
-            </Link>
-            <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-              {t('title')}
-            </h1>
-          </div>
+      <div className="max-w-5xl mx-auto">
+        {/* Editorial Header */}
+        <EditorialPageHeader
+          title={t('title')}
+          eyebrow="Történelmi kincsek"
+          image="/images/hosok_tornya.jpg"
+          backTo="/"
+          countLabel={`${filteredItems.length} helyszín`}
+          rightSlot={
+            <div className="bg-white/15 backdrop-blur-md p-1 rounded-full border border-white/20 flex gap-1">
+              <button
+                type="button"
+                onClick={() => setView('list')}
+                aria-label="Lista nézet"
+                className={`px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all ${
+                  view === 'list'
+                    ? 'bg-white text-brand-deep shadow-card'
+                    : 'text-white/85 hover:text-white hover:bg-white/10'
+                }`}
+              >
+                <IoListOutline className="text-sm" />
+                <span className="hidden sm:inline">Lista</span>
+              </button>
+              <button
+                type="button"
+                onClick={() => setView('map')}
+                aria-label="Térkép nézet"
+                className={`px-3 py-1.5 rounded-full text-xs font-semibold flex items-center gap-1.5 transition-all ${
+                  view === 'map'
+                    ? 'bg-white text-brand-deep shadow-card'
+                    : 'text-white/85 hover:text-white hover:bg-white/10'
+                }`}
+              >
+                <IoMapOutline className="text-sm" />
+                <span className="hidden sm:inline">Térkép</span>
+              </button>
+            </div>
+          }
+        />
 
+        {/* Top Controls Area */}
+        <FadeUp delay={0.1} className="mb-5">
           {/* Search Bar */}
-          <div className="relative mb-4 group">
-            <div className="relative flex items-center bg-surface-card dark:bg-surface-card-dark rounded-control border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden transition-all duration-300 focus-within:border-brand">
+          <div className="mb-4 group">
+            <div className="h-12 p-1.5 rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card flex items-center gap-2 focus-within:ring-2 focus-within:ring-brand/25 dark:focus-within:ring-gold/30 transition-all duration-300">
               <input
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={t('searchPlaceholder')}
-                className="w-full py-3.5 pl-4 pr-12 bg-transparent text-sm text-gray-900 dark:text-gray-100 placeholder-gray-400 focus:outline-none font-medium"
+                className="flex-1 h-full pl-3 pr-1 bg-transparent text-xs sm:text-sm text-gray-900 dark:text-gray-100 placeholder-gray-400 focus:outline-none font-medium"
               />
-              <div className="w-12 h-full flex items-center justify-center text-gray-400 group-focus-within:text-gold-text transition-colors">
-                <IoSearchOutline className="text-xl" />
+              <div className="w-9 h-9 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center shrink-0">
+                <IoSearchOutline className="text-base" />
               </div>
             </div>
           </div>
 
-          {/* Categories & View Toggle Row */}
-          <div className="flex flex-col sm:flex-row gap-4 items-start sm:items-center justify-between">
-            {/* Categories */}
-            <div className="flex items-center gap-2 overflow-x-auto pb-2 sm:pb-0 w-full sm:w-auto scrollbar-hide -mx-4 px-4 sm:mx-0 sm:px-0">
-              {categories.map(category => (
-                <button
-                  key={category}
-                  onClick={() => setSelectedCategory(category)}
-                  className={`flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-wide transition-all duration-300 border ${selectedCategory === category
-                    ? 'bg-brand dark:bg-brand text-gold-light border-gold/30 shadow-card'
-                    : 'bg-surface-card dark:bg-surface-card-dark text-gray-600 dark:text-gray-400 border-slate-200/80 dark:border-white/10 hover:bg-gold/10'
-                    }`}
-                >
-                  {category === 'Minden' ? t('all') : category === 'Kedvenceim' ? t('favorites') : category}
-                </button>
-              ))}
-            </div>
-
-            {/* View Toggle */}
-            <div className="bg-surface-card dark:bg-surface-card-dark backdrop-blur-md p-1 rounded-control border border-slate-200/80 dark:border-white/10 flex gap-1 self-end sm:self-auto shadow-card">
+          {/* Categories */}
+          <div className="flex items-center gap-2 overflow-x-auto pb-2 sm:pb-0 w-full scrollbar-hide -mx-4 px-4 sm:mx-0 sm:px-0">
+            {categories.map(category => (
               <button
-                onClick={() => setView('list')}
-                className={`w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-300 ${view === 'list'
-                  ? 'bg-brand text-gold-light shadow-card'
-                  : 'text-gray-400 hover:bg-gold/10'
+                key={category}
+                onClick={() => setSelectedCategory(category)}
+                className={`flex-shrink-0 px-4 py-2 rounded-full text-xs font-semibold tracking-wide transition-all duration-300 border ${selectedCategory === category
+                  ? 'bg-brand dark:bg-brand text-gold-light border-gold/30 shadow-card'
+                  : 'bg-surface-card dark:bg-surface-card-dark text-gray-600 dark:text-gray-400 border-slate-200/80 dark:border-white/10 hover:bg-gold/10'
                   }`}
               >
-                <IoListOutline className="text-lg" />
+                {category === 'Minden' ? t('all') : category === 'Kedvenceim' ? t('favorites') : category}
               </button>
-              <button
-                onClick={() => setView('map')}
-                className={`w-9 h-9 rounded-lg flex items-center justify-center transition-all duration-300 ${view === 'map'
-                  ? 'bg-brand text-gold-light shadow-card'
-                  : 'text-gray-400 hover:bg-gold/10'
-                  }`}
-              >
-                <IoMapOutline className="text-lg" />
-              </button>
-            </div>
+            ))}
           </div>
         </FadeUp>
 
         {locationError && <p className="text-center text-red-500 mb-4 text-sm">{locationError}</p>}
 
         {view === 'list' ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
             <AnimatePresence>
               {filteredItems.length === 0 && !loading && (
                 <FadeUp className="col-span-full text-center py-20 opacity-50">
@@ -197,12 +215,12 @@ export default function Attractions() {
               {filteredItems.map((item, idx) => (
                 <FadeUp
                   key={item.id}
-                  delay={idx * 0.1}
-                  duration={1.2}
+                  delay={Math.min(idx * 0.03, 0.25)}
+                  duration={0.4}
                   className="group relative"
                 >
                   <div className="
-                    relative h-full block rounded-card overflow-hidden
+                    relative h-full block rounded-2xl overflow-hidden
                     bg-surface-card dark:bg-surface-card-dark
                     backdrop-blur-md
                     border border-slate-200/80 dark:border-white/10
@@ -216,6 +234,7 @@ export default function Attractions() {
                       <img
                         src={item.image}
                         alt={item.name}
+                        loading="lazy"
                         className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 ease-out"
                         onError={(e) => { e.target.onerror = null; e.target.src = '/images/koeszeg_logo_nobg.png'; }}
                       />
@@ -279,7 +298,7 @@ export default function Attractions() {
             </AnimatePresence>
           </div>
         ) : (
-          <div className="h-[60vh] rounded-surface shadow-floating border border-slate-200/80 dark:border-white/10 overflow-hidden relative z-10">
+          <div className="h-[60vh] rounded-2xl shadow-floating border border-slate-200/80 dark:border-white/10 overflow-hidden relative z-10">
             <AttractionsMap items={filteredItems} onMarkerClick={(id) => setModalAttractionId(id)} onLocateMe={handleLocateMe} userPosition={userPosition} isLocating={isLocating} />
           </div>
         )}

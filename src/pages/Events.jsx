@@ -17,7 +17,6 @@ import {
 import { hu } from 'date-fns/locale';
 import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import {
-  FaArrowLeft,
   FaHeart,
   FaRegHeart,
   FaCalendarPlus,
@@ -28,10 +27,11 @@ import {
   FaSearch,
   FaTimes
 } from 'react-icons/fa';
-import { IoCalendarOutline, IoChevronForward, IoOpenOutline } from 'react-icons/io5';
+import { IoChevronForward, IoOpenOutline } from 'react-icons/io5';
 import { Toaster, toast } from 'react-hot-toast';
 import GhostImage from '../components/GhostImage';
 import { FadeUp } from '../components/AppleMotion';
+import EditorialPageHeader from '../components/EditorialPageHeader';
 import SEO from '../components/SEO';
 import LoadingSpinner from '../components/LoadingSpinner';
 
@@ -92,7 +92,7 @@ const GigatrendyCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
         whileHover={{ scale: 1.02, y: -2 }}
         whileTap={{ scale: 0.96 }}
         transition={{ type: 'spring', stiffness: 400, damping: 17, mass: 0.8 }}
-        className="relative h-full bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 rounded-card overflow-hidden shadow-card hover:shadow-floating transition-all duration-300"
+        className="relative h-full bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 rounded-2xl overflow-hidden shadow-card hover:shadow-floating transition-all duration-300"
       >
         {/* Image Container */}
         <div className="p-3 pb-0">
@@ -178,7 +178,7 @@ const GigatrendyCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
   );
 };
 
-export default function Events() {
+export default function Events({ events: propEvents = [], loading: propLoading = false }) {
   const { t } = useTranslation('events');
   const [events, setEvents] = useState([]);
   const [filter, setFilter] = useState('week');
@@ -194,25 +194,37 @@ export default function Events() {
   const { favorites, addFavorite, removeFavorite, isFavorite } = useFavorites();
 
   useEffect(() => {
+    const processEvents = (data) => {
+      const norm = data.map(e => ({
+        ...e,
+        end_date: e.end_date || e.endDate || e.date,
+        tags: (e.tags || []).map(t => String(t).toLowerCase())
+      }));
+      const sorted = norm.slice().sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+      setEvents(sorted);
+
+      const allTags = sorted.flatMap(event => event.tags || []);
+      const tagCounts = allTags.reduce((acc, tag) => { acc[tag] = (acc[tag] || 0) + 1; return acc; }, {});
+      const topTags = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a]).slice(0, 10);
+      setTags(topTags);
+    };
+
+    if (propEvents.length > 0) {
+      processEvents(propEvents);
+      setLoading(false);
+      return;
+    }
+    if (propLoading) {
+      setLoading(true);
+      return;
+    }
+
     setLoading(true);
     fetchEvents()
-      .then(data => {
-        const norm = data.map(e => ({
-          ...e,
-          end_date: e.end_date || e.date,
-          tags: (e.tags || []).map(t => String(t).toLowerCase())
-        }));
-        const sorted = norm.slice().sort((a, b) => a.date.localeCompare(b.date));
-        setEvents(sorted);
-
-        const allTags = sorted.flatMap(event => event.tags || []);
-        const tagCounts = allTags.reduce((acc, tag) => { acc[tag] = (acc[tag] || 0) + 1; return acc; }, {});
-        const topTags = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a]).slice(0, 10);
-        setTags(topTags);
-      })
+      .then(processEvents)
       .catch(err => setError(err.message))
       .finally(() => setLoading(false));
-  }, []);
+  }, [propEvents, propLoading]);
 
   const now = new Date();
   const wkStart = startOfWeek(now, { weekStartsOn: 1 });
@@ -264,54 +276,32 @@ export default function Events() {
       />
       <Toaster position="top-right" />
 
-      {/* 1. HEADER */}
-      <motion.div
-        layoutId="morph-events"
-        transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-        className="max-w-4xl mx-auto flex items-center gap-4 mb-6 mt-2 px-4 py-4 rounded-2xl bg-surface-card dark:bg-surface-card-dark backdrop-blur-xl border border-slate-200/80 dark:border-white/10 shadow-card"
-      >
-        <Link to="/" aria-label="Vissza" className="w-9 h-9 flex-shrink-0 flex items-center justify-center rounded-full hover:bg-black/5 dark:hover:bg-white/10 transition-colors text-gray-500 dark:text-gray-400">
-          <FaArrowLeft className="text-lg" />
-        </Link>
-        <motion.div
-          layoutId="morph-events-icon"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="w-10 h-10 flex-shrink-0 rounded-xl flex items-center justify-center text-2xl bg-gold/15 text-gold-text dark:text-gold-light border border-gold/30"
-        >
-          <IoCalendarOutline />
-        </motion.div>
-        <motion.h1
-          layoutId="morph-events-title"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="text-xl font-bold tracking-tight text-gray-900 dark:text-white"
-        >
-          Programok
-        </motion.h1>
-      </motion.div>
+      <div className="max-w-5xl mx-auto">
+        {/* 1. EDITORIAL HEADER */}
+        <EditorialPageHeader
+          title={t('title') || 'Programok'}
+          eyebrow="Élmények. Élőben."
+          image="/images/events/koszegi_advent_2026.jpg"
+          backTo="/"
+          countLabel={`${filtered.length} program`}
+        />
 
-      <div className="max-w-4xl mx-auto">
         {/* 2. SEARCH */}
         <div className="mb-4">
-          <div className="flex gap-3 h-11">
+          <div className="h-12 p-1.5 rounded-2xl bg-surface-card dark:bg-surface-card-dark backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-card flex items-center gap-2 focus-within:ring-2 focus-within:ring-brand/25 dark:focus-within:ring-gold/30 transition-all duration-300">
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={t('searchPlaceholder')}
-              className="flex-1 h-full px-4 rounded-control
-                         bg-surface-card dark:bg-surface-card-dark
-                         backdrop-blur-md
-                         border border-slate-200/80 dark:border-white/10
-                         text-xs font-medium text-gray-900 dark:text-gray-100
-                         placeholder-gray-500 dark:placeholder-gray-400
-                         focus:outline-none focus:ring-2 focus:ring-brand
-                         shadow-card transition-all duration-300"
+              className="flex-1 h-full pl-3 pr-1 bg-transparent text-xs sm:text-sm font-medium text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none"
             />
             <button
+              type="button"
               aria-label="Keresés"
-              className="w-11 h-11 rounded-control flex items-center justify-center
+              className="w-9 h-9 rounded-xl flex items-center justify-center
                          bg-brand text-gold-light shadow-card border border-gold/30
-                         hover:opacity-90 transition-opacity flex-shrink-0"
+                         hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
             >
               <FaSearch className="text-xs" />
             </button>
@@ -319,7 +309,7 @@ export default function Events() {
         </div>
 
         {/* 3. FILTERS */}
-        <div className="mb-8 overflow-x-auto pb-2 scrollbar-hide">
+        <div className="mb-5 overflow-x-auto pb-2 scrollbar-hide">
           <div className="flex p-1 bg-gray-200/50 dark:bg-white/10 backdrop-blur-xl rounded-full relative w-full sm:w-auto sm:inline-flex min-w-min">
             {[
               { id: 'week', label: t('filters.week'), icon: FaCalendarWeek },
@@ -358,9 +348,9 @@ export default function Events() {
 
         {/* 4. EVENT GRID */}
         {upcoming.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
             {upcoming.map((evt, idx) => (
-              <FadeUp key={evt.id} delay={idx * 0.08}>
+              <FadeUp key={evt.id} delay={Math.min(idx * 0.03, 0.25)} duration={0.4}>
                 <GigatrendyCard
                   evt={evt}
                   isFavorite={isFavorite(evt.id)}
@@ -371,10 +361,10 @@ export default function Events() {
           </div>
         ) : (
           <div className="text-center py-20">
-            <div className="text-6xl mb-4 grayscale opacity-30">📅</div>
+            <FaCalendarAlt className="text-5xl mx-auto mb-4 text-slate-300 dark:text-zinc-600" />
             <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('noResults.title')}</h3>
             <p className="text-gray-500 dark:text-gray-400">{t('noResults.desc')}</p>
-            <button onClick={() => { setFilter('all'); setSelectedTag(null); setSearchQuery('') }} className="mt-4 px-6 py-2 bg-brand text-gold-light rounded-control font-bold hover:opacity-90 transition shadow-card">
+            <button onClick={() => { setFilter('all'); setSelectedTag(null); setSearchQuery('') }} className="mt-4 px-6 py-2 bg-brand text-gold-light rounded-xl font-bold hover:opacity-90 transition shadow-card">
               {t('noResults.clearFilters')}
             </button>
           </div>
@@ -382,9 +372,9 @@ export default function Events() {
 
         {/* Past Events */}
         {past.length > 0 && filter !== 'favorites' && (
-          <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
-            <h3 className="text-xs font-semibold mb-6 text-gray-400 uppercase tracking-widest text-center">{t('pastEvents')}</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 opacity-60 hover:opacity-100 transition-opacity duration-500">
+          <div className="mt-10 pt-8 border-t border-gray-200 dark:border-gray-800">
+            <h3 className="text-xs font-semibold mb-5 text-gray-400 uppercase tracking-widest text-center">{t('pastEvents')}</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 opacity-60 hover:opacity-100 transition-opacity duration-500">
               {past.map(evt => (
                 <GigatrendyCard
                   key={evt.id}
@@ -403,7 +393,7 @@ export default function Events() {
       {openPicker && (
         <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4">
           <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" onClick={() => setOpenPicker(false)} />
-          <div className="relative bg-surface-card dark:bg-surface-card-dark rounded-surface p-6 w-full max-w-sm shadow-floating border border-slate-200/80 dark:border-white/10 animate-scale-in">
+          <div className="relative bg-surface-card dark:bg-surface-card-dark rounded-3xl p-6 w-full max-w-sm shadow-floating border border-slate-200/80 dark:border-white/10 animate-scale-in">
             <div className="flex justify-between items-center mb-6">
               <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('selectMonth')}</h3>
               <button onClick={() => setOpenPicker(false)} className="p-2 hover:bg-black/5 dark:hover:bg-white/10 rounded-full transition-colors">
@@ -416,7 +406,7 @@ export default function Events() {
                 <button
                   key={short}
                   onClick={() => { setSelectedMonth(idx + 1); setFilter('byMonth'); setOpenPicker(false); }}
-                  className={`py-3 rounded-control text-sm font-bold transition-all ${selectedMonth === idx + 1
+                  className={`py-3 rounded-xl text-sm font-bold transition-all ${selectedMonth === idx + 1
                     ? 'bg-brand text-gold-light shadow-card'
                     : 'bg-slate-100 dark:bg-white/5 text-gray-700 dark:text-gray-300 hover:bg-gold/10 hover:text-gold-text'
                     }`}

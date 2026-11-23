@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { fetchParking } from '../api';
 import { isParkingPaidNow } from '../utils/parkingUtils';
 import {
@@ -15,21 +15,30 @@ import { AnimatePresence } from 'framer-motion';
 import SMSParkingCard from '../components/SMSParkingCard';
 import LoadingSpinner from '../components/LoadingSpinner';
 import SEO from '../components/SEO';
+import EditorialPageHeader from '../components/EditorialPageHeader';
 
-export default function Parking() {
+export default function Parking({ parking: propParking = [], loading: propLoading = false }) {
   const { t } = useTranslation('parking');
-  const navigate = useNavigate();
-  const [parkingSpots, setParkingSpots] = useState([]);
+  const [parkingSpots, setParkingSpots] = useState(propParking);
   const [error, setError] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(propLoading && propParking.length === 0);
 
   useEffect(() => {
+    if (propParking.length > 0) {
+      setParkingSpots(propParking);
+      setLoading(false);
+      return;
+    }
+    if (propLoading) {
+      setLoading(true);
+      return;
+    }
     setLoading(true);
     fetchParking()
       .then(data => setParkingSpots(data))
       .catch(err => setError(err.message))
       .finally(() => setLoading(false));
-  }, []);
+  }, [propParking, propLoading]);
 
   if (loading) {
     return (
@@ -38,6 +47,11 @@ export default function Parking() {
   }
 
   if (error) return <p className="text-red-500 p-4 text-center">Hiba: {error}</p>;
+
+  const isPaidNow = isParkingPaidNow(parkingSpots[0]?.hours);
+  const statusLabel = isPaidNow === null
+    ? undefined
+    : `Jelenleg: ${isPaidNow ? t('paid') : t('free')}`;
 
   return (
     <div className="min-h-screen pb-32 pt-4 px-4 relative text-gray-900 dark:text-gray-100 transition-colors duration-300">
@@ -48,32 +62,33 @@ export default function Parking() {
         keywords="Kőszeg parkolás, Kőszeg parkoló, SMS parkolás Kőszeg"
       />
 
-      <div className="max-w-4xl mx-auto relative z-10">
+      <div className="max-w-5xl mx-auto relative z-10">
 
-        {/* 1. SIMPLE HEADER */}
-        <div className="flex items-center gap-4 mb-6">
-          <button onClick={() => navigate('/')} className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-            <IoArrowBack className="text-xl text-brand dark:text-white" />
-          </button>
-          <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-            {t('title')}
-          </h1>
-        </div>
+        {/* 1. EDITORIAL HEADER */}
+        <EditorialPageHeader
+          title={t('title')}
+          eyebrow="Közlekedés"
+          image="/images/jurisics_var.jpg"
+          backTo="/"
+          countLabel={statusLabel}
+          rightSlot={
+            <Link
+              to="/parking-map"
+              className="h-10 px-3.5 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white text-xs font-semibold inline-flex items-center gap-1.5 transition-all active:scale-95"
+            >
+              <IoMapOutline className="text-base" />
+              <span>Térkép</span>
+            </Link>
+          }
+        />
 
         {/* SMS PARKING CARD */}
         <FadeUp delay={0.05}>
           <SMSParkingCard />
         </FadeUp>
 
-        {/* 2. MAP BUTTON */}
-        <FadeUp delay={0.1} className="mb-6 flex justify-end">
-          <Link to="/parking-map" className="flex-shrink-0 relative group overflow-hidden rounded-xl shadow-sm hover:shadow-md transition-all duration-300 hover:scale-[1.02] w-12 h-12 flex items-center justify-center border border-white/60 dark:border-white/10 bg-brand text-white">
-            <IoMapOutline className="text-xl" />
-          </Link>
-        </FadeUp>
-
-        {/* 3. PARKING GRID */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* 2. PARKING GRID */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
           <AnimatePresence>
             {parkingSpots.length > 0 ? (
               parkingSpots.map((spot, index) => {
@@ -81,17 +96,17 @@ export default function Parking() {
                 return (
                   <FadeUp
                     key={`${spot.id}-${index}`}
-                    delay={index * 0.08}
-                    duration={1}
+                    delay={Math.min(index * 0.05, 0.2)}
+                    duration={0.4}
                     className="h-full"
                   >
                     <Link
                       to={`/parking/${spot.id}`}
                       className="
                             group relative block h-full
-                            bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10
+                            bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10
                             rounded-2xl overflow-hidden
-                            shadow-sm hover:shadow-md
+                            shadow-card hover:shadow-floating
                             transition-all duration-300 hover:scale-[1.02] active:scale-[0.98]
                             flex flex-col
                         "
@@ -102,6 +117,7 @@ export default function Parking() {
                           <img
                             src={`/images/parking/${spot.image}`}
                             alt={spot.name}
+                            loading="lazy"
                             className="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105 ease-out"
                             onError={(e) => {
                               e.target.onerror = null;
@@ -128,7 +144,7 @@ export default function Parking() {
                                     flex items-center gap-1.5 text-[10px] font-semibold text-white shadow-sm uppercase tracking-wider
                                     ${isPaid ? 'bg-rose-500/90' : 'bg-emerald-500/90'} backdrop-blur-md
                                 `}>
-                          <div className={`w-1.5 h-1.5 rounded-full ${isPaid ? 'bg-white' : 'bg-white animate-pulse'}`} />
+                          <div className="w-1.5 h-1.5 rounded-full bg-white" />
                           {isPaid ? t('paid') : t('free')}
                         </div>
                       </div>

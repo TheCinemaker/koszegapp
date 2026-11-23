@@ -219,7 +219,7 @@ const GigatrendyCard = ({ evt, isFavorite, toggleFavorite, isPast, onGeneratePas
             Infó
           </Link>
           <button
-            onClick={() => toast('Hamarosan elérhető a digitális foglalás!', { icon: '🎟️' })}
+            onClick={() => toast('Hamarosan elérhető a digitális foglalás!', { icon: <FaTicketAlt className="text-gold-text" /> })}
             className="py-3.5 rounded-2xl bg-brand text-gold-light font-black text-center text-xs uppercase tracking-widest shadow-lg shadow-gold/20 hover:opacity-90 transition-all active:scale-[0.98]"
           >
             Foglalás
@@ -447,15 +447,12 @@ export default function Varszinhaz() {
           </div>
         ) : (
           <div className="text-center py-20">
-            <div className="text-6xl mb-4 grayscale opacity-30">📅</div>
-            <div className="text-center py-20">
-              <div className="text-6xl mb-4 grayscale opacity-30">📅</div>
-              <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('noResults.title')}</h3>
-              <p className="text-gray-500 dark:text-gray-400">{t('noResults.desc')}</p>
-              <button onClick={() => { setFilter('all'); setSelectedTag(null); setSearchQuery('') }} className="mt-4 px-6 py-2 bg-gold/15 text-gold-text dark:bg-gold/20 dark:text-gold-light rounded-xl font-bold hover:bg-gold/25 transition">
-                {t('noResults.clearFilters')}
-              </button>
-            </div>
+            <FaCalendarAlt className="text-5xl mx-auto mb-4 text-slate-300 dark:text-zinc-600" />
+            <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('noResults.title')}</h3>
+            <p className="text-gray-500 dark:text-gray-400">{t('noResults.desc')}</p>
+            <button onClick={() => { setFilter('all'); setSelectedTag(null); setSearchQuery('') }} className="mt-4 px-6 py-2 bg-gold/15 text-gold-text dark:bg-gold/20 dark:text-gold-light rounded-xl font-bold hover:bg-gold/25 transition">
+              {t('noResults.clearFilters')}
+            </button>
           </div>
         )}
 

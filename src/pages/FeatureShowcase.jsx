@@ -14,7 +14,7 @@ const FEATURES = [
         desc: 'Élő időjárás, következő esemény visszaszámlálóval, KőszegReels feed — minden, amit Kőszegről tudni érdemes, egyetlen érintésre.',
         image: '/assets/showcase/dashboard_darkmode.png',
         link: '/',
-        accent: '#3B82F6',
+        accent: '#e5c787',
     },
     {
         id: 'eats',
@@ -23,7 +23,7 @@ const FEATURES = [
         desc: 'Kőszeg legjobb ízei egy helyen. Foglalj asztalt, böngészd az étlapokat, vagy kérd kedvencedet egyenesen a szállásodra.',
         image: '/assets/showcase/eats.png',
         link: '/eats',
-        accent: '#F97316',
+        accent: '#f59e0b',
     },
     {
         id: 'tickets',
@@ -32,7 +32,7 @@ const FEATURES = [
         desc: 'Vedd meg a jegyedet a múzeumokba vagy a Várszínházba pillanatok alatt. Csak mutasd fel a telefonodat, és már bent is vagy.',
         image: '/assets/showcase/ticket.png',
         link: '/tickets',
-        accent: '#8B5CF6',
+        accent: '#c5a059',
     },
     {
         id: 'map',
@@ -41,7 +41,7 @@ const FEATURES = [
         desc: 'Intelligens parkolási zónák, eső-detektálás, optimális útvonalak a látványosságok között. Soha ne tévedj el a városban.',
         image: '/assets/showcase/Realtime_map.png',
         link: '/live-map',
-        accent: '#10B981',
+        accent: '#34d399',
     },
     {
         id: 'booking',
@@ -50,7 +50,7 @@ const FEATURES = [
         desc: 'Fodrász, kozmetikus, masszázs, orvos — kösd le az időpontod percek alatt. Azonnali visszaigazolás, automatikus emlékeztető.',
         image: '/assets/showcase/booking_fodrász.png',
         link: '/idopontfoglalas',
-        accent: '#EC4899',
+        accent: '#fb7185',
     },
     {
         id: 'reels',
@@ -59,7 +59,7 @@ const FEATURES = [
         desc: 'Az igazi Kőszeg — hangulatok, pillanatok, helyszínek. Posztolj, nézz, élj. Minden pillanatkép 24 óra múlva örökre eltűnik.',
         image: '/assets/showcase/koszegreels.png',
         link: '/moments',
-        accent: '#06B6D4',
+        accent: '#e5c787',
     },
     {
         id: 'quest',
@@ -68,7 +68,7 @@ const FEATURES = [
         desc: 'A város, mint egy játéktér. Keress elrejtett nyomokat a macskaköves utcákon, és keltsd életre a történelmet AR-ben!',
         image: '/assets/showcase/koszeggame_for_turists.png',
         link: '/game/intro',
-        accent: '#F59E0B',
+        accent: '#fbbf24',
     },
 ];
 
@@ -142,7 +142,7 @@ const FeatureText = ({ feat, scrollYProgress, index, total }) => {
             </p>
             <Link
                 to={feat.link}
-                className="self-start inline-flex items-center gap-3 rounded-full px-7 py-3 font-bold text-sm text-black transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg shadow-black/50"
+                className="self-start inline-flex items-center gap-3 rounded-full px-7 py-3 font-bold text-sm text-brand-deep transition-all duration-300 hover:scale-105 active:scale-95 shadow-lg shadow-black/50"
                 style={{ backgroundColor: feat.accent }}
             >
                 Megnézem →
@@ -242,7 +242,7 @@ export default function FeatureShowcase() {
     const scrollContainer = useScrollContainer(rootRef);
 
     if (!scrollContainer) {
-        return <div ref={rootRef} className="min-h-[200vh] bg-black" />;
+        return <div ref={rootRef} className="min-h-[200vh] bg-brand-deep dark:bg-surface-dark" />;
     }
 
     const containerOpt = scrollContainer !== window ? { container: { current: scrollContainer } } : {};
@@ -266,7 +266,7 @@ function FeatureShowcaseInner({ containerOpt }) {
     const heroFilter = useTransform(pageProgress, [0, 0.05], ['blur(0px)', 'blur(20px)']);
 
     return (
-        <div className="bg-[#030303] text-white font-sans selection:bg-white selection:text-black">
+        <div className="bg-brand-deep dark:bg-surface-dark text-white font-sans selection:bg-gold selection:text-brand-deep">
 
             <SEO
                 title="VisitKőszeg – A szuperapp bemutatója"
@@ -278,15 +278,15 @@ function FeatureShowcaseInner({ containerOpt }) {
             {/* Top progress line */}
             <motion.div
                 style={{ scaleX: pageProgress, transformOrigin: 'left center' }}
-                className="fixed top-0 left-0 right-0 h-[2px] bg-white/30 z-[100]"
+                className="fixed top-0 left-0 right-0 h-[2px] bg-gold-light/50 z-[100]"
             />
 
             {/* Back button */}
             <Link
                 to="/"
                 className="fixed top-6 left-6 z-[100] w-12 h-12 flex items-center justify-center
-                           rounded-full bg-white/[0.05] backdrop-blur-2xl border border-white/[0.1]
-                           hover:bg-white/[0.15] hover:scale-110 active:scale-95 transition-all text-white shadow-2xl"
+                           rounded-xl bg-white/[0.08] backdrop-blur-2xl border border-gold/25
+                           hover:bg-white/[0.15] hover:scale-105 active:scale-95 transition-all text-white shadow-card"
             >
                 <IoArrowBack size={18} />
             </Link>
@@ -299,15 +299,15 @@ function FeatureShowcaseInner({ containerOpt }) {
             >
                 {/* Ambient background orbs (Static for cleaner look) */}
                 <div className="absolute inset-0 pointer-events-none overflow-hidden">
-                    <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full bg-indigo-600/10 blur-[150px]" />
-                    <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full bg-fuchsia-600/10 blur-[150px]" />
+                    <div className="absolute top-1/4 left-1/4 w-[600px] h-[600px] rounded-full bg-brand/15 blur-[150px]" />
+                    <div className="absolute bottom-1/4 right-1/4 w-[500px] h-[500px] rounded-full bg-gold/15 blur-[150px]" />
                 </div>
 
                 {/* Eyebrow */}
-                <div className="text-[11px] font-black uppercase tracking-[0.5em] mb-12 space-x-3">
+                <div className="text-[11px] font-black uppercase tracking-[0.5em] mb-12 space-x-3 text-gold-light">
                     <HeroWord delay={0.1}>Visit</HeroWord>
                     <HeroWord delay={0.2}>Kőszeg</HeroWord>
-                    <span className="opacity-20">·</span>
+                    <span className="opacity-30">·</span>
                     <HeroWord delay={0.3} dim>A</HeroWord>
                     <HeroWord delay={0.4} dim>Jövő</HeroWord>
                 </div>
@@ -410,9 +410,9 @@ function FeatureShowcaseInner({ containerOpt }) {
 
             {/* ── CTA ───────────────────────────────────────────────────────── */}
             <section className="relative z-30 min-h-screen flex flex-col items-center justify-center
-                                text-center px-6 bg-[#030303] border-t border-white/[0.03] overflow-hidden">
+                                text-center px-6 bg-brand-deep dark:bg-surface-dark border-t border-white/[0.06] overflow-hidden">
                 <div className="absolute inset-0 pointer-events-none">
-                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] rounded-full bg-indigo-500/15 blur-[180px]" />
+                    <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[600px] rounded-full bg-gold/15 blur-[180px]" />
                 </div>
 
                 <motion.p
@@ -420,7 +420,7 @@ function FeatureShowcaseInner({ containerOpt }) {
                     whileInView={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
                     viewport={{ once: true }}
                     transition={{ duration: 1.2, ease: [0.16, 1, 0.3, 1] }}
-                    className="text-[12px] font-black uppercase tracking-[0.5em] text-white/30 mb-10"
+                    className="text-[12px] font-black uppercase tracking-[0.5em] text-gold-light/70 mb-10"
                 >
                     Minden készen áll
                 </motion.p>
@@ -443,12 +443,12 @@ function FeatureShowcaseInner({ containerOpt }) {
                 >
                     <Link
                         to="/"
-                        className="group relative inline-flex items-center gap-5 bg-white text-black rounded-full
-                                   px-12 py-6 font-black tracking-tight text-2xl
-                                   hover:scale-105 active:scale-95 transition-all duration-400 shadow-[0_0_80px_rgba(255,255,255,0.2)] hover:shadow-[0_0_100px_rgba(255,255,255,0.4)]"
+                        className="group relative inline-flex items-center gap-5 bg-brand text-gold-light border border-gold/40 rounded-full
+                                   px-10 py-5 font-black tracking-tight text-xl sm:text-2xl
+                                   hover:opacity-90 hover:scale-105 active:scale-95 transition-all duration-400 shadow-floating"
                     >
                         <span className="relative z-10">Alkalmazás indítása</span>
-                        <span className="relative z-10 w-10 h-10 rounded-full bg-black/10 flex items-center justify-center
+                        <span className="relative z-10 w-10 h-10 rounded-full bg-gold/20 flex items-center justify-center
                                          group-hover:translate-x-2 transition-transform duration-300">
                             →
                         </span>
@@ -457,8 +457,8 @@ function FeatureShowcaseInner({ containerOpt }) {
             </section>
 
             {/* Footer */}
-            <footer className="relative z-30 py-12 text-center text-white/20 text-[11px] font-black
-                                tracking-[0.4em] uppercase border-t border-white/[0.03] bg-[#030303]">
+            <footer className="relative z-30 py-12 text-center text-white/30 text-[11px] font-black
+                                tracking-[0.4em] uppercase border-t border-white/[0.06] bg-brand-deep dark:bg-surface-dark">
                 VisitKőszeg · 2026 · Minden jog fenntartva
             </footer>
 

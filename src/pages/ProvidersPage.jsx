@@ -236,7 +236,7 @@ export default function ProvidersPage() {
                             ))
                         ) : (
                             <div className="flex flex-col items-center justify-center py-20 text-center px-10 bg-white/30 dark:bg-white/5 backdrop-blur-md rounded-[3rem] border border-zinc-200/50 dark:border-white/5">
-                                <div className="text-5xl mb-4 opacity-20">✨</div>
+                                <IoSparklesOutline className="text-5xl mb-4 text-slate-300 dark:text-zinc-600" />
                                 <h4 className="text-lg font-bold text-zinc-900 dark:text-white mb-1">Még nincs itt senki</h4>
                                 <p className="text-xs text-zinc-500 max-w-[200px]">Ebben a kategóriában hamarosan elérhetőek lesznek a szolgáltatók.</p>
                             </div>

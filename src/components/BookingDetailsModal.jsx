@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { createPortal } from 'react-dom';
 import { motion } from 'framer-motion';
-import { IoClose, IoCalendar, IoTime, IoTrash, IoLocation, IoAlertCircle } from 'react-icons/io5';
+import { IoClose, IoCalendar, IoTime, IoTrash, IoLocation, IoAlertCircle, IoCutOutline, IoSparklesOutline, IoColorWandOutline, IoBodyOutline, IoHourglassOutline } from 'react-icons/io5';
 import { format, parseISO } from 'date-fns';
 import { hu } from 'date-fns/locale';
 import { supabase } from '../lib/supabaseClient';
@@ -70,9 +70,12 @@ export default function BookingDetailsModal({ booking, onClose, onUpdate }) {
                     >
                         <IoClose />
                     </button>
-                    <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 rounded-2xl bg-white dark:bg-zinc-800 shadow-lg flex items-center justify-center text-3xl">
-                        {booking.provider?.category === 'fodraszat' ? '💇' :
-                            booking.provider?.category === 'kormos' ? '💅' : '✨'}
+                    <div className="absolute -bottom-8 left-1/2 -translate-x-1/2 w-16 h-16 rounded-2xl bg-white dark:bg-zinc-800 shadow-lg flex items-center justify-center text-3xl text-brand dark:text-gold-light">
+                        {booking.provider?.category === 'fodraszat' ? <IoCutOutline /> :
+                            booking.provider?.category === 'kormos' ? <IoSparklesOutline /> :
+                            booking.provider?.category === 'kozmetikus' ? <IoColorWandOutline /> :
+                            booking.provider?.category === 'masszazs' ? <IoBodyOutline /> :
+                            <IoSparklesOutline />}
                     </div>
                 </div>
 
@@ -115,7 +118,7 @@ export default function BookingDetailsModal({ booking, onClose, onUpdate }) {
                             disabled={loading}
                             className="w-full py-3 rounded-xl bg-red-50 dark:bg-red-900/20 text-red-600 dark:text-red-400 font-bold border border-red-100 dark:border-red-900/30 hover:bg-red-100 dark:hover:bg-red-900/40 transition-colors flex items-center justify-center gap-2"
                         >
-                            {loading ? <span className="animate-spin">⏳</span> : <IoTrash />}
+                            {loading ? <IoHourglassOutline className="animate-spin" /> : <IoTrash />}
                             Időpont Lemondása
                         </button>
 

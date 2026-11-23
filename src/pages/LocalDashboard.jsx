@@ -1,9 +1,10 @@
 import React, { useState, useMemo, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { IoTrashOutline, IoWarningOutline, IoArrowBack, IoArrowForward, IoLeafOutline, IoWaterOutline, IoInformationCircleOutline, IoSearchOutline, IoCheckmarkCircle, IoLogIn, IoLogOut, IoPerson, IoCalendar, IoQrCode } from "react-icons/io5";
-import { Link, useNavigate } from 'react-router-dom';
+import { IoTrashOutline, IoWarningOutline, IoArrowForward, IoLeafOutline, IoWaterOutline, IoInformationCircleOutline, IoSearchOutline, IoCheckmarkCircle, IoLogIn, IoLogOut, IoPerson, IoCalendar, IoQrCode, IoSyncOutline, IoMedkitOutline, IoBookOutline, IoCartOutline, IoBusinessOutline, IoBusOutline } from "react-icons/io5";
+import { useNavigate } from 'react-router-dom';
 import { supabase } from '../lib/supabaseClient';
 import toast from 'react-hot-toast';
+import EditorialPageHeader from '../components/EditorialPageHeader';
 
 import { useAuth } from '../contexts/AuthContext';
 import { format, parseISO, isAfter, isSameDay, addDays, getDay, startOfDay } from 'date-fns';
@@ -28,7 +29,7 @@ const DAY_MAP_HU = {
 };
 
 // --- HELPER COMPONENT: Feature Card ---
-const FeatureCard = ({ title, subtitle, icon, colorFrom, colorTo, onClick, delay }) => (
+const FeatureCard = ({ title, subtitle, icon, onClick, delay }) => (
     <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -39,34 +40,34 @@ const FeatureCard = ({ title, subtitle, icon, colorFrom, colorTo, onClick, delay
         className="
             cursor-pointer 
             relative overflow-hidden
-            bg-white/60 dark:bg-[#1a1c2e]/60 
-            backdrop-blur-[30px] saturate-150
+            bg-surface-card dark:bg-surface-card-dark
             rounded-2xl 
-            border border-white/60 dark:border-white/10 
-            shadow-[0_8px_32px_0_rgba(31,38,135,0.07)]
+            border border-slate-200/80 dark:border-white/10 
+            shadow-card hover:shadow-floating
+            transition-all duration-300
             p-5
             flex flex-col justify-between 
             h-full min-h-[110px]
             group
         "
     >
-        {/* Abstract Background Gradient */}
-        <div className={`absolute -top-10 -right-10 w-40 h-40 bg-gradient-to-br ${colorFrom} ${colorTo} opacity-20 blur-[50px] rounded-full group-hover:opacity-30 transition-opacity duration-500`} />
+        {/* Subtle Gold Ambient Glow */}
+        <div className="absolute -top-10 -right-10 w-40 h-40 bg-gold/10 blur-[50px] rounded-full group-hover:bg-gold/20 transition-colors duration-500 pointer-events-none" />
 
         <div className="relative z-10">
-            <div className={`w-12 h-12 rounded-xl bg-gradient-to-br ${colorFrom} ${colorTo} flex items-center justify-center text-white text-2xl shadow-lg mb-3 transform group-hover:scale-110 transition-transform duration-500`}>
+            <div className="w-12 h-12 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center text-2xl shadow-sm mb-3 transform group-hover:scale-105 transition-transform duration-300">
                 {icon}
             </div>
-            <h3 className="text-xl font-bold text-gray-900 dark:text-white leading-tight mb-1">
+            <h3 className="text-xl font-bold text-slate-900 dark:text-white leading-tight mb-1">
                 {title}
             </h3>
-            <p className="text-xs font-medium text-gray-500 dark:text-gray-400">
+            <p className="text-xs font-medium text-slate-500 dark:text-slate-400">
                 {subtitle}
             </p>
         </div>
 
         <div className="relative z-10 flex justify-end mt-4">
-            <div className="w-10 h-10 rounded-full bg-white/50 dark:bg-white/10 flex items-center justify-center text-gray-900 dark:text-white group-hover:bg-gray-900 group-hover:text-white dark:group-hover:bg-white dark:group-hover:text-black transition-all duration-300">
+            <div className="w-10 h-10 rounded-full bg-brand/10 dark:bg-white/10 flex items-center justify-center text-brand dark:text-gold-light group-hover:bg-brand group-hover:text-gold-light transition-all duration-300">
                 <IoArrowForward className="text-lg" />
             </div>
         </div>
@@ -98,6 +99,16 @@ export default function LocalDashboard() {
     const [showMassModal, setShowMassModal] = useState(false);
 
     // --- WASTE LOGIC ---
+    const scheduleEndDate = useMemo(() => {
+        const dates = Object.keys(scheduleData.schedule || {}).sort();
+        return dates.length > 0 ? dates[dates.length - 1] : null;
+    }, []);
+
+    const isScheduleExpired = useMemo(() => {
+        if (!scheduleEndDate) return true;
+        return isAfter(startOfDay(new Date()), parseISO(scheduleEndDate));
+    }, [scheduleEndDate]);
+
     const getNextDateForZone = (code) => {
         if (!code) return null;
         const today = startOfDay(new Date());
@@ -123,9 +134,8 @@ export default function LocalDashboard() {
         const tomorrowDoW = format(tomorrow, 'EEEE', { locale: hu });
         const blackDay = tomorrowDoW.charAt(0).toUpperCase() + tomorrowDoW.slice(1);
 
-        const tomorrow2026 = new Date(tomorrow);
-        tomorrow2026.setFullYear(2026);
-        const dateStr = format(tomorrow2026, 'yyyy-MM-dd');
+        const dateStr = format(tomorrow, 'yyyy-MM-dd');
+        const isExpired = Boolean(scheduleEndDate) && isAfter(startOfDay(tomorrow), parseISO(scheduleEndDate));
 
         const scheduleCodes = scheduleData.schedule[dateStr] || [];
         const activeYellow = scheduleCodes.filter(z => z.startsWith('SZ'));
@@ -142,16 +152,17 @@ export default function LocalDashboard() {
         });
 
         return {
-            date: formatDate(tomorrow2026),
+            date: formatDate(tomorrow),
             blackDay,
             yellowZones: activeYellow,
             greenZones: activeGreen,
             blackStreets: blackStreets.sort(),
             yellowStreets: yellowStreets.sort(),
             greenStreets: greenStreets.sort(),
-            hasPickup: blackStreets.length > 0 || yellowStreets.length > 0 || greenStreets.length > 0
+            hasPickup: blackStreets.length > 0 || yellowStreets.length > 0 || greenStreets.length > 0,
+            isExpired
         };
-    }, []);
+    }, [scheduleEndDate]);
 
     const filteredStreets = useMemo(() => {
         if (!searchTerm || searchTerm.length < 2) return [];
@@ -161,87 +172,70 @@ export default function LocalDashboard() {
         return entries
             .filter(([name]) => name.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").includes(term))
             .slice(0, 30)
-            .map(([name, codes]) => ({
-                street: name,
-                nextBlack: codes.black,
-                nextYellow: formatDate(getNextDateForZone(codes.yellow)),
-                nextGreen: formatDate(getNextDateForZone(codes.green)),
-                yellowCode: codes.yellow,
-                greenCode: codes.green
-            }));
+            .map(([name, codes]) => {
+                const nextYellowDate = getNextDateForZone(codes.yellow);
+                const nextGreenDate = getNextDateForZone(codes.green);
+                return {
+                    street: name,
+                    nextBlack: codes.black,
+                    nextYellow: nextYellowDate ? formatDate(nextYellowDate) : null,
+                    nextGreen: nextGreenDate ? formatDate(nextGreenDate) : null,
+                    yellowCode: codes.yellow,
+                    greenCode: codes.green
+                };
+            });
     }, [searchTerm]);
 
 
     return (
-        <div className="min-h-screen bg-[#f5f5f7] dark:bg-[#000000] overflow-x-hidden pt-2 pb-24">
-
-            {/* --- HERO SECTION --- */}
-            <div className="relative pt-12 pb-8 px-6">
-                <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 sm:gap-0">
-                    <div className="flex items-center gap-4">
-                        <Link to="/" className="w-12 h-12 shrink-0 rounded-full bg-white dark:bg-zinc-800 shadow-sm flex items-center justify-center hover:scale-105 transition-transform">
-                            <IoArrowBack className="text-xl text-zinc-900 dark:text-white" />
-                        </Link>
-                        <div>
-                            <h1 className="text-3xl sm:text-4xl font-black text-zinc-900 dark:text-white tracking-tight">Kőszegieknek</h1>
-                            <p className="text-zinc-500 dark:text-zinc-400 font-medium">Helyi információk és szolgáltatások</p>
-                        </div>
-                    </div>
-
-                    <div className="flex items-center gap-3 w-full sm:w-auto justify-end">
-                        {/* Auth Button */}
-                        {/* Auth Button - DISABLED */}
-                        {/* {user ? (
-                            <button
-                                onClick={logout}
-                                className="flex px-4 py-2 bg-red-100 dark:bg-red-900/30 text-red-600 dark:text-red-400 rounded-full text-xs font-bold items-center gap-2 hover:bg-red-200 dark:hover:bg-red-900/50 transition-colors shadow-lg border border-red-200 dark:border-red-900/50"
-                            >
-                                <IoLogOut className="text-lg" />
-                                <span>Kilépés</span>
-                            </button>
-                        ) : (
-                            <Link to="/auth" className="flex px-4 py-2 bg-zinc-900 dark:bg-white text-white dark:text-black rounded-full text-xs font-bold items-center gap-2 hover:scale-105 transition-transform shadow-lg">
-                                <IoLogIn className="text-lg" />
-                                <span>Belépés</span>
-                            </Link>
-                        )} */}
-                    </div>
-                </div>
-            </div>
-
-            <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-12">
+        <div className="min-h-screen bg-transparent dark:bg-surface-dark overflow-x-hidden pt-4 pb-28">
+            <div className="max-w-5xl mx-auto px-4 sm:px-6 space-y-6">
+                {/* --- HERO SECTION --- */}
+                <EditorialPageHeader
+                    title="Kőszegieknek"
+                    subtitle="Helyi információk és városi szolgáltatások"
+                    eyebrow="Helyieknek"
+                    image="/images/fo_ter.jpg"
+                    backTo="/"
+                />
 
                 {/* --- WASTE MONITOR SECTION (FEATURED) --- */}
                 <FadeUp delay={0.1}>
                     <motion.div
                         className="
                             relative overflow-hidden
-                            bg-white dark:bg-[#151515]
+                            bg-surface-card dark:bg-surface-card-dark
                             rounded-2xl
-                            border border-zinc-100 dark:border-white/10
-                            shadow-2xl shadow-zinc-200/50 dark:shadow-black/50
+                            border border-slate-200/80 dark:border-white/10
+                            shadow-card hover:shadow-floating
+                            transition-shadow duration-300
                         "
                     >
-                        {/* Decorative background blob */}
-                        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-orange-100/50 to-transparent dark:from-orange-900/10 pointer-events-none blur-3xl rounded-full translate-x-1/3 -translate-y-1/3" />
+                        {/* Subtle ambient glow */}
+                        <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gradient-to-bl from-gold/15 to-transparent dark:from-gold/10 pointer-events-none blur-3xl rounded-full translate-x-1/3 -translate-y-1/3" />
 
-                        <div className="p-8 sm:p-10 relative z-10">
+                        <div className="p-6 sm:p-10 relative z-10">
                             <div className="flex flex-col md:flex-row md:items-start gap-8">
 
                                 {/* Left: Search & Info */}
                                 <div className="flex-1 space-y-6">
-                                    <div className="flex items-center gap-3">
-                                        <div className="w-12 h-12 rounded-xl bg-orange-500 text-white flex items-center justify-center text-2xl shadow-lg shadow-orange-500/30">
-                                            ♻️
+                                    <div className="flex items-center justify-between gap-3">
+                                        <div className="flex items-center gap-3">
+                                            <div className="w-12 h-12 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center text-2xl shadow-sm">
+                                                <IoSyncOutline />
+                                            </div>
+                                            <div>
+                                                <h2 className="text-2xl font-bold text-slate-900 dark:text-white">Hulladéknaptár</h2>
+                                            </div>
                                         </div>
-                                        <div>
-                                            <h2 className="text-2xl font-bold text-zinc-900 dark:text-white">Hulladéknaptár</h2>
-                                        </div>
+                                        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-600/10 text-emerald-700 dark:text-emerald-400 border border-emerald-600/20 text-[11px] font-bold uppercase tracking-wider">
+                                            <IoLeafOutline className="text-xs" /> Öko
+                                        </span>
                                     </div>
 
                                     {/* Search Input */}
                                     <div className="relative group">
-                                        <IoSearchOutline className="absolute left-4 top-1/2 -translate-y-1/2 text-zinc-400 group-focus-within:text-orange-500 transition-colors text-lg" />
+                                        <IoSearchOutline className="absolute left-4 top-1/2 -translate-y-1/2 text-slate-400 group-focus-within:text-brand dark:group-focus-within:text-gold-light transition-colors text-lg" />
                                         <input
                                             type="text"
                                             placeholder="Keresd meg az utcádat..."
@@ -249,11 +243,11 @@ export default function LocalDashboard() {
                                             onChange={(e) => setSearchTerm(e.target.value)}
                                             className="
                                                 w-full h-14 pl-12 pr-4 rounded-xl
-                                                bg-zinc-100 dark:bg-zinc-800/50
-                                                border-2 border-transparent focus:border-orange-500/50
-                                                text-zinc-900 dark:text-white font-medium
-                                                placeholder-zinc-400
-                                                focus:outline-none focus:ring-4 focus:ring-orange-500/10
+                                                bg-slate-100/80 dark:bg-white/5
+                                                border border-slate-200/80 dark:border-white/10 focus:border-gold/60
+                                                text-slate-900 dark:text-white font-medium
+                                                placeholder-slate-400
+                                                focus:outline-none focus:ring-4 focus:ring-gold/15
                                                 transition-all
                                             "
                                         />
@@ -261,37 +255,66 @@ export default function LocalDashboard() {
 
                                     {/* Quick Status / Global Info */}
                                     {!searchTerm && (
-                                        <div className="bg-zinc-50 dark:bg-zinc-800/30 rounded-xl p-5 border border-zinc-100 dark:border-white/5">
+                                        <div className="bg-surface-light/80 dark:bg-white/5 rounded-xl p-5 border border-slate-200/70 dark:border-white/10">
                                             <div className="flex items-center gap-2 mb-3">
-                                                <div className="w-2 h-2 rounded-full bg-green-500 animate-pulse" />
-                                                <span className="text-xs font-bold text-zinc-400 uppercase tracking-widest">Holnapi körkép</span>
+                                                <div className="w-2 h-2 rounded-full bg-emerald-600" />
+                                                <span className="text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-widest">Holnapi körkép</span>
                                             </div>
 
-                                            {tomorrowInfo.hasPickup ? (
+                                            {(isScheduleExpired || tomorrowInfo.isExpired) ? (
                                                 <div className="space-y-3">
-                                                    <p className="text-zinc-600 dark:text-zinc-300 font-medium text-sm">
-                                                        Holnap (<span className="text-zinc-900 dark:text-white font-bold">{tomorrowInfo.date}</span>) az alábbi hulladékokat szállítják:
+                                                    <div className="flex items-start gap-2.5 text-amber-800 dark:text-amber-300 bg-amber-50 dark:bg-amber-900/20 border border-amber-200/80 dark:border-amber-500/30 rounded-xl p-3.5">
+                                                        <IoWarningOutline className="text-lg shrink-0 mt-0.5" />
+                                                        <div className="text-xs leading-relaxed space-y-2">
+                                                            <p className="font-semibold">
+                                                                A 2026-os szelektív és zöldhulladék naptár lejárt ({scheduleEndDate}), a 2027-es menetrend feltöltés alatt áll. A heti kommunális szállítási nap utcakeresővel továbbra is lekérdezhető.
+                                                            </p>
+                                                            <div className="flex flex-wrap gap-2 pt-0.5">
+                                                                <a
+                                                                    href="https://stkh.hu"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-brand text-gold-light border border-gold/30 font-semibold hover:opacity-90 transition-opacity"
+                                                                >
+                                                                    STKH.hu <IoArrowForward className="text-[10px]" />
+                                                                </a>
+                                                                <a
+                                                                    href="https://mohu.hu"
+                                                                    target="_blank"
+                                                                    rel="noopener noreferrer"
+                                                                    className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-surface-card dark:bg-surface-card-dark text-brand dark:text-gold-light border border-slate-200/80 dark:border-white/10 font-semibold hover:opacity-90 transition-opacity"
+                                                                >
+                                                                    MOHU.hu <IoArrowForward className="text-[10px]" />
+                                                                </a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            ) : tomorrowInfo.hasPickup ? (
+                                                <div className="space-y-3">
+                                                    <p className="text-slate-600 dark:text-slate-300 font-medium text-sm">
+                                                        Holnap (<span className="text-slate-900 dark:text-white font-bold">{tomorrowInfo.date}</span>) az alábbi hulladékokat szállítják:
                                                     </p>
                                                     <div className="flex flex-wrap gap-2">
                                                         {tomorrowInfo.blackStreets.length > 0 && (
-                                                            <span className="px-3 py-1 rounded-full bg-zinc-200 dark:bg-zinc-700 text-zinc-700 dark:text-zinc-200 text-xs font-bold flex items-center gap-1">
-                                                                🗑️ Vegyes ({tomorrowInfo.blackDay})
+                                                            <span className="px-3 py-1 rounded-full bg-slate-200 dark:bg-white/10 text-slate-700 dark:text-slate-200 text-xs font-bold inline-flex items-center gap-1.5">
+                                                                <IoTrashOutline className="text-sm" /> Vegyes ({tomorrowInfo.blackDay})
                                                             </span>
                                                         )}
                                                         {tomorrowInfo.yellowStreets.length > 0 && (
-                                                            <span className="px-3 py-1 rounded-full bg-yellow-100 dark:bg-yellow-900/30 text-yellow-700 dark:text-yellow-400 text-xs font-bold flex items-center gap-1">
-                                                                🟡 Szelektív
+                                                            <span className="px-3 py-1 rounded-full bg-amber-100 dark:bg-amber-900/30 text-amber-800 dark:text-amber-300 text-xs font-bold inline-flex items-center gap-1.5">
+                                                                <IoSyncOutline className="text-sm" /> Szelektív
                                                             </span>
                                                         )}
                                                         {tomorrowInfo.greenStreets.length > 0 && (
-                                                            <span className="px-3 py-1 rounded-full bg-green-100 dark:bg-green-900/30 text-green-700 dark:text-green-400 text-xs font-bold flex items-center gap-1">
-                                                                🌿 Zöld
+                                                            <span className="px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 text-xs font-bold inline-flex items-center gap-1.5">
+                                                                <IoLeafOutline className="text-sm" /> Zöld
                                                             </span>
                                                         )}
                                                     </div>
                                                     <button
                                                         onClick={() => setShowTomorrowDetails(!showTomorrowDetails)}
-                                                        className="text-xs text-orange-600 dark:text-orange-400 font-bold hover:underline mt-1 inline-flex items-center gap-1"
+                                                        className="text-xs text-brand dark:text-gold-light font-bold hover:underline mt-1 inline-flex items-center gap-1"
                                                     >
                                                         <IoInformationCircleOutline />
                                                         {showTomorrowDetails ? 'Részletes utcalista elrejtése' : 'Melyik utcákban?'}
@@ -305,18 +328,18 @@ export default function LocalDashboard() {
                                                                 exit={{ height: 0, opacity: 0 }}
                                                                 className="overflow-hidden"
                                                             >
-                                                                <div className="pt-3 text-xs text-zinc-500 dark:text-zinc-400 space-y-2 border-t border-zinc-200 dark:border-white/5 mt-3">
-                                                                    {tomorrowInfo.blackStreets.length > 0 && <p><strong className="text-zinc-700 dark:text-zinc-300">Vegyes:</strong> {tomorrowInfo.blackStreets.join(', ')}</p>}
-                                                                    {tomorrowInfo.yellowStreets.length > 0 && <p><strong className="text-yellow-600">Szelektív:</strong> {tomorrowInfo.yellowStreets.join(', ')}</p>}
-                                                                    {tomorrowInfo.greenStreets.length > 0 && <p><strong className="text-green-600">Zöld:</strong> {tomorrowInfo.greenStreets.join(', ')}</p>}
+                                                                <div className="pt-3 text-xs text-slate-500 dark:text-slate-400 space-y-2 border-t border-slate-200 dark:border-white/10 mt-3">
+                                                                    {tomorrowInfo.blackStreets.length > 0 && <p><strong className="text-slate-700 dark:text-slate-200">Vegyes:</strong> {tomorrowInfo.blackStreets.join(', ')}</p>}
+                                                                    {tomorrowInfo.yellowStreets.length > 0 && <p><strong className="text-amber-700 dark:text-amber-400">Szelektív:</strong> {tomorrowInfo.yellowStreets.join(', ')}</p>}
+                                                                    {tomorrowInfo.greenStreets.length > 0 && <p><strong className="text-emerald-600 dark:text-emerald-400">Zöld:</strong> {tomorrowInfo.greenStreets.join(', ')}</p>}
                                                                 </div>
                                                             </motion.div>
                                                         )}
                                                     </AnimatePresence>
                                                 </div>
                                             ) : (
-                                                <div className="flex items-center gap-3 text-zinc-500">
-                                                    <IoCheckmarkCircle className="text-xl text-green-500" />
+                                                <div className="flex items-center gap-3 text-slate-500 dark:text-slate-400">
+                                                    <IoCheckmarkCircle className="text-xl text-emerald-600" />
                                                     <span className="text-sm">Holnap nincs tervezett szállítás Kőszegen.</span>
                                                 </div>
                                             )}
@@ -335,18 +358,24 @@ export default function LocalDashboard() {
                                                     animate={{ opacity: 1, x: 0 }}
                                                     exit={{ opacity: 0, scale: 0.9 }}
                                                     transition={{ delay: idx * 0.05 }}
-                                                    className="bg-zinc-50 dark:bg-zinc-800/80 rounded-xl p-4 border border-zinc-100 dark:border-white/5"
+                                                    className="bg-surface-light/80 dark:bg-white/5 rounded-xl p-4 border border-slate-200/70 dark:border-white/10"
                                                 >
-                                                    <h3 className="font-bold text-zinc-900 dark:text-white mb-3 text-lg">{item.street}</h3>
-                                                    <div className="grid grid-cols-2 gap-2 text-sm">
-                                                        <div className="bg-white dark:bg-black/20 rounded-lg p-2 flex flex-col items-center justify-center border border-zinc-100 dark:border-white/5">
-                                                            <span className="text-[10px] font-bold text-zinc-400 uppercase">Kommunális</span>
-                                                            <span className="font-bold text-zinc-700 dark:text-zinc-200">{item.nextBlack}</span>
+                                                    <h3 className="font-bold text-slate-900 dark:text-white mb-3 text-lg">{item.street}</h3>
+                                                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-2 text-sm">
+                                                        <div className="bg-surface-card dark:bg-surface-card-dark rounded-lg p-2 flex flex-col items-center justify-center text-center border border-slate-200/70 dark:border-white/10">
+                                                            <span className="text-[10px] font-bold text-slate-400 uppercase">Kommunális</span>
+                                                            <span className="font-bold text-slate-700 dark:text-slate-200">{item.nextBlack}</span>
                                                         </div>
-                                                        {(item.nextYellow || item.nextGreen) && (
-                                                            <div className={`rounded-lg p-2 flex flex-col items-center justify-center border ${item.nextYellow ? 'bg-yellow-50 dark:bg-yellow-900/10 border-yellow-100' : 'bg-green-50 dark:bg-green-900/10 border-green-100'}`}>
-                                                                <span className="text-[10px] font-bold opacity-60 uppercase">{item.nextYellow ? 'Szelektív' : 'Zöld'}</span>
-                                                                <span className="font-bold">{item.nextYellow || item.nextGreen}</span>
+                                                        {item.yellowCode && (
+                                                            <div className="rounded-lg p-2 flex flex-col items-center justify-center text-center border bg-amber-50 dark:bg-amber-900/15 border-amber-200/80 dark:border-amber-500/20">
+                                                                <span className="text-[10px] font-bold text-amber-800 dark:text-amber-400 uppercase">Szelektív ({item.yellowCode})</span>
+                                                                <span className="font-bold text-xs text-slate-800 dark:text-slate-100">{item.nextYellow || '2027-es naptár hamarosan'}</span>
+                                                            </div>
+                                                        )}
+                                                        {item.greenCode && (
+                                                            <div className="rounded-lg p-2 flex flex-col items-center justify-center text-center border bg-emerald-50 dark:bg-emerald-900/15 border-emerald-200/80 dark:border-emerald-500/20">
+                                                                <span className="text-[10px] font-bold text-emerald-700 dark:text-emerald-400 uppercase">Zöld ({item.greenCode})</span>
+                                                                <span className="font-bold text-xs text-slate-800 dark:text-slate-100">{item.nextGreen || '2027-es naptár hamarosan'}</span>
                                                             </div>
                                                         )}
                                                     </div>
@@ -355,7 +384,7 @@ export default function LocalDashboard() {
                                         </AnimatePresence>
 
                                         {searchTerm.length >= 2 && filteredStreets.length === 0 && (
-                                            <div className="text-center py-8 text-zinc-400">
+                                            <div className="text-center py-8 text-slate-400">
                                                 Nincs találat...
                                             </div>
                                         )}
@@ -368,47 +397,20 @@ export default function LocalDashboard() {
                 </FadeUp>
 
                 {/* --- SERVICES GRID --- */}
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-
-                    {/* KőszegPass Card (Disabled for now) */}
-                    {/* <FeatureCard
-                        title="KőszegPass"
-                        subtitle="Digitális városkártya, kedvezmények és pontgyűjtés"
-                        icon={<IoQrCode />}
-                        colorFrom="from-indigo-500"
-                        colorTo="to-purple-600"
-                        delay={0.1}
-                        onClick={() => navigate('/pass')}
-                    /> */}
-
-                    {/* Booking Card - Disabled */}
-                    {/* <FeatureCard
-                        title="Időpontfoglaló"
-                        subtitle="Közeli szakemberek és foglalás"
-                        icon={<span>📅</span>}
-                        colorFrom="from-purple-500"
-                        colorTo="to-indigo-600"
-                        delay={0.15}
-                        onClick={() => navigate('/idopontfoglalas')}
-                    /> */}
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
 
                     <FeatureCard
                         title="Orvosi Rendelők"
                         subtitle="Háziorvosok, szakrendelések és ügyeleti információk"
-                        icon={<span>🏥</span>}
-                        colorFrom="from-red-400"
-                        colorTo="to-pink-600"
+                        icon={<IoMedkitOutline />}
                         delay={0.2}
                         onClick={() => setShowDoctorsModal(true)}
                     />
 
-
                     <FeatureCard
                         title="Templomok & Hitélet"
                         subtitle="Miserendek és egyházi hírek"
-                        icon={<span>⛪</span>}
-                        colorFrom="from-orange-400"
-                        colorTo="to-amber-600"
+                        icon={<IoBookOutline />}
                         delay={0.25}
                         onClick={() => setShowMassModal(true)}
                     />
@@ -416,9 +418,7 @@ export default function LocalDashboard() {
                     <FeatureCard
                         title="Boltok & Üzletek"
                         subtitle="Nyitvatartások, elérhetőségek és helyi vállalkozások"
-                        icon={<span>🛒</span>}
-                        colorFrom="from-yellow-400"
-                        colorTo="to-orange-500"
+                        icon={<IoCartOutline />}
                         delay={0.3}
                         onClick={() => setShowShopsModal(true)}
                     />
@@ -426,9 +426,7 @@ export default function LocalDashboard() {
                     <FeatureCard
                         title="Városi Szolgáltatások"
                         subtitle="Posta, Kormányablak, Piac és egyéb hivatalok"
-                        icon={<span>🏙️</span>}
-                        colorFrom="from-purple-400"
-                        colorTo="to-indigo-600"
+                        icon={<IoBusinessOutline />}
                         delay={0.4}
                         onClick={() => setShowCityServicesModal(true)}
                     />
@@ -436,9 +434,7 @@ export default function LocalDashboard() {
                     <FeatureCard
                         title="Menetrendek"
                         subtitle="Busz és vonat indulások, helyi közlekedés"
-                        icon={<span>🚌</span>}
-                        colorFrom="from-green-400"
-                        colorTo="to-emerald-600"
+                        icon={<IoBusOutline />}
                         delay={0.5}
                         onClick={() => setShowTransportModal(true)}
                     />

@@ -3,7 +3,13 @@ import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useNavigate } from 'react-router-dom';
 import { toast } from 'react-hot-toast';
-import { IoAlertCircleOutline, IoCloseCircleOutline, IoHome } from 'react-icons/io5';
+import {
+    IoClose,
+    IoArrowForward,
+    IoTrashOutline,
+    IoMedkitOutline,
+    IoBusOutline
+} from 'react-icons/io5';
 
 export default function ResidentCheckModal({ onClose }) {
     const navigate = useNavigate();
@@ -15,13 +21,12 @@ export default function ResidentCheckModal({ onClose }) {
 
     const handleNo = () => {
         onClose();
-        // Subtle toast for non-residents
-        toast('Jó nézelődést! 😊', {
-            icon: '👋',
+        toast('Jó nézelődést Kőszegen!', {
             style: {
-                borderRadius: '16px',
-                background: '#333',
-                color: '#fff',
+                borderRadius: '14px',
+                background: '#0b2740',
+                color: '#fffdf9',
+                border: '1px solid rgba(179,152,94,0.4)'
             },
         });
     };
@@ -32,85 +37,115 @@ export default function ResidentCheckModal({ onClose }) {
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 exit={{ opacity: 0 }}
-                className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-black/40 backdrop-blur-sm"
+                className="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-brand-deep/55 backdrop-blur-md"
                 onClick={onClose}
             >
                 <motion.div
-                    initial={{ scale: 0.85, opacity: 0, y: 10 }}
+                    initial={{ scale: 0.92, opacity: 0, y: 12 }}
                     animate={{
                         scale: 1,
                         opacity: 1,
                         y: 0,
-                        transition: { type: "spring", damping: 25, stiffness: 300 }
+                        transition: { type: 'spring', damping: 26, stiffness: 320 }
                     }}
-                    exit={{ scale: 0.9, opacity: 0, transition: { duration: 0.15 } }}
+                    exit={{ scale: 0.94, opacity: 0, transition: { duration: 0.15 } }}
                     onClick={(e) => e.stopPropagation()}
                     className="
-                        relative w-full max-w-[340px]
-                        bg-white/90 dark:bg-zinc-900/90
-                        backdrop-blur-3xl saturate-150
+                        relative w-full max-w-[380px]
+                        bg-surface-card dark:bg-surface-card-dark
+                        border border-slate-200/80 dark:border-white/10
                         rounded-3xl
-                        p-6 pt-8
-                        shadow-2xl ring-1 ring-black/5
-                        text-center
+                        shadow-floating
                         overflow-hidden
                     "
                 >
-                    {/* Decorative blurred blob behind */}
-                    <div className="absolute -top-10 left-1/2 -translate-x-1/2 w-40 h-40 bg-indigo-500/20 rounded-full blur-[50px] pointer-events-none" />
+                    {/* Editorial Photo Header */}
+                    <div className="relative h-36 bg-brand-deep flex flex-col justify-between p-5">
+                        <img
+                            src="/images/fo_ter.jpg"
+                            alt=""
+                            aria-hidden="true"
+                            className="absolute inset-0 w-full h-full object-cover"
+                        />
+                        <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand/60 to-brand-deep/35" />
 
-                    {/* Close Button */}
-                    <button
-                        onClick={onClose}
-                        className="absolute top-4 right-4 p-1 rounded-full bg-black/5 dark:bg-white/10 text-zinc-500 dark:text-zinc-400 hover:bg-black/10 dark:hover:bg-white/20 transition-colors"
-                    >
-                        <IoCloseCircleOutline className="text-xl" />
-                    </button>
+                        <div className="relative z-10 flex items-center justify-between">
+                            <div className="flex items-center gap-2">
+                                <span className="h-px w-4 bg-gold-light/80" />
+                                <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-light">
+                                    Helyi felület
+                                </span>
+                            </div>
 
-                    {/* Icon - Solid Indigo-500 Squircle */}
-                    <div className="w-20 h-20 mx-auto mb-6 rounded-xl bg-indigo-500 text-white flex items-center justify-center shadow-lg shadow-indigo-500/30">
-                        <IoHome className="text-3xl" />
+                            <button
+                                type="button"
+                                onClick={onClose}
+                                aria-label="Bezárás"
+                                className="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-colors"
+                            >
+                                <IoClose className="text-base" />
+                            </button>
+                        </div>
+
+                        <h2 className="relative z-10 text-2xl font-bold tracking-display text-white leading-tight drop-shadow-sm">
+                            Kőszegen élsz?
+                        </h2>
                     </div>
 
-                    <h2 className="text-2xl font-bold text-zinc-900 dark:text-white mb-3 tracking-tight">
-                        Kőszegi vagy?
-                    </h2>
+                    {/* Modal Body */}
+                    <div className="p-6">
+                        <p className="text-sm text-slate-600 dark:text-zinc-300 leading-relaxed font-medium mb-4">
+                            Hulladéknaptár, orvosi rendelők, városi szolgáltatások és menetrendek — kőszegi lakosoknak összeállítva.
+                        </p>
 
-                    <p className="text-zinc-500 dark:text-zinc-400 mb-8 text-[15px] leading-relaxed font-medium">
-                        Ez a felület kifejezetten a helyi lakosoknak készült (hulladéknaptár, helyi szolgáltatások).
-                    </p>
+                        {/* Clean Vector Feature Pills */}
+                        <div className="flex flex-wrap gap-2 mb-6">
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-light dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-[11px] font-semibold text-slate-700 dark:text-zinc-300">
+                                <IoTrashOutline className="text-gold-text dark:text-gold-light" />
+                                Hulladéknaptár
+                            </span>
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-light dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-[11px] font-semibold text-slate-700 dark:text-zinc-300">
+                                <IoMedkitOutline className="text-gold-text dark:text-gold-light" />
+                                Rendelők
+                            </span>
+                            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-light dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-[11px] font-semibold text-slate-700 dark:text-zinc-300">
+                                <IoBusOutline className="text-gold-text dark:text-gold-light" />
+                                Menetrendek
+                            </span>
+                        </div>
 
-                    <div className="flex flex-col gap-3">
-                        {/* Primary Action - Solid Indigo-500 (Hover: opacity-90) */}
-                        <motion.button
-                            whileHover={{ scale: 1.02 }}
-                            whileTap={{ scale: 0.96 }}
-                            onClick={handleYes}
-                            className="
-                                w-full h-12 rounded-xl
-                                bg-indigo-500 hover:opacity-90
-                                text-white font-semibold text-[17px]
-                                shadow-lg shadow-indigo-500/25
-                                transition-all duration-200
-                            "
-                        >
-                            Igen, itt élek
-                        </motion.button>
+                        <div className="flex flex-col gap-2.5">
+                            <button
+                                type="button"
+                                onClick={handleYes}
+                                className="
+                                    w-full h-12 rounded-xl
+                                    bg-brand text-gold-light border border-gold/30
+                                    font-semibold text-sm
+                                    hover:opacity-90 active:scale-[0.98]
+                                    transition-all flex items-center justify-center gap-2 shadow-card
+                                "
+                            >
+                                <span>Igen, megnyitom</span>
+                                <IoArrowForward className="text-base" />
+                            </button>
 
-                        {/* Secondary Action - Solid Indigo-500 Text */}
-                        <motion.button
-                            whileHover={{ backgroundColor: 'rgba(99,102,241,0.08)' }}
-                            whileTap={{ scale: 0.98 }}
-                            onClick={handleNo}
-                            className="
-                                w-full h-12 rounded-xl
-                                text-indigo-500 dark:text-indigo-400
-                                font-medium text-[17px]
-                                transition-colors
-                            "
-                        >
-                            Nem, csak nézelődöm
-                        </motion.button>
+                            <button
+                                type="button"
+                                onClick={handleNo}
+                                className="
+                                    w-full h-11 rounded-xl
+                                    bg-surface-light dark:bg-white/5
+                                    hover:bg-gold/10
+                                    text-slate-700 dark:text-zinc-300
+                                    border border-slate-200/80 dark:border-white/10
+                                    font-medium text-sm
+                                    transition-colors
+                                "
+                            >
+                                Nem, látogatóként nézelődöm
+                            </button>
+                        </div>
                     </div>
                 </motion.div>
             </motion.div>

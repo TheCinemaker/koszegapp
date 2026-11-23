@@ -13,7 +13,7 @@ This file contains persistent workspace rules and historical context for AI agen
 - Do not spend time heavily pre-documenting rules before user confirmation.
 
 ### 3. Core Design System Standard
-- **Primary Design Mode:** All components, pages, and dialogs are designed for **Light Mode first** with perfect dark mode contrast fallback.
+- **Primary Design Mode:** **Dark Mode default** (`#0d0e10` Obsidian / `#16171a` Card) with full **Light Mode** Pergamen (`#f6f4ef` / `#fffdf9`) support when explicitly toggled by the user.
 - **Primary Brand Accent Color:** Strictly use **`bg-indigo-500`** / **`bg-brand`** (`#0e2f47`) for primary icons, accent buttons, action badges, and key interactive highlights.
 - **Hover Accent State:** Strictly use **`hover:opacity-90`** on all `bg-indigo-500` / `bg-brand` interactive buttons and action elements for a smooth, premium hover feedback without color distortion.
 - **Accent Text Color:** Strictly use **`text-indigo-500 dark:text-indigo-400`** / **`text-brand dark:text-brand-light`**.
@@ -65,6 +65,14 @@ This file contains persistent workspace rules and historical context for AI agen
   GRANT SELECT, INSERT, UPDATE, DELETE ON public.<table_name> TO service_role;
   ```
 - **RLS Reminder:** Always enable RLS (`ALTER TABLE public.<table_name> ENABLE ROW LEVEL SECURITY;`) and define explicit policies in addition to the role GRANTs.
+
+### 9. Strict Zero-Emoji Policy ("SOHA TÖBBET EMOJI!")
+- **CRITICAL RULE:** Unicode emojis (`😊`, `👋`, `✨`, `📅`, `📍`, `♻️`, `🇭🇺`, etc.) MUST NEVER be used anywhere in the user-facing UI, modals, toasts, labels, buttons, or badges.
+- **Standard Replacement:** Always use crisp vector icons from `react-icons/io5`, `react-icons/fa`, or `lucide-react`, and plain uppercase text badges (`HU`, `EN`, `DE`) for language selectors.
+
+### 10. Fair Random Ordering & Featured Pinning
+- **Zero Unpaid Ranking:** Since venues are not paying for placement, NEVER sort non-featured places alphabetically, by JSON position, or by photo presence on the Home spotlight rail or directory pages (`Attractions`, `Gastronomy`, `Hotels`, `Leisure`).
+- **Implementation:** Always use `fairOrderItems` + `createFairSalt` + `FEATURED_BY_CATEGORY` from `src/utils/fairShuffle.js` (keeping only explicitly featured entries like `gastro-10` — *Tóth Pincészet* pinned first, and shuffling all other items freshly on every page visit). Events remain chronological by date.
 
 ## 🧠 SESSION MEMORY & ACTIVE RULES
 

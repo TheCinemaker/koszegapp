@@ -185,7 +185,7 @@ export default function PassProfile() {
 
                     {/* Card Flip Hint */}
                     <div className="flex justify-center items-center gap-2 mb-6 pointer-events-none">
-                        <IoSwapHorizontal className="text-brand dark:text-brand-light text-xs animate-pulse" />
+                        <IoSwapHorizontal className="text-brand dark:text-brand-light text-xs" />
                         <span className="text-[10px] font-semibold text-gray-400 dark:text-gray-500 uppercase tracking-widest">
                             Koppints a kártyára a QR-kódhoz!
                         </span>

@@ -1,7 +1,7 @@
 import React, { useEffect } from 'react';
 import { createPortal } from 'react-dom';
 import { motion, AnimatePresence } from 'framer-motion';
-import { IoCheckmarkCircle, IoCalendar, IoTime, IoPerson, IoInformationCircle, IoAlertCircle } from 'react-icons/io5';
+import { IoCheckmarkCircle, IoCalendar, IoTime, IoPerson, IoInformationCircle, IoAlertCircle, IoMailOutline, IoThumbsUpOutline } from 'react-icons/io5';
 import { format, parseISO } from 'date-fns';
 import { hu } from 'date-fns/locale';
 
@@ -51,7 +51,7 @@ export default function NewBookingNotification({ booking, type = 'booking', onCl
                     p-8 text-center relative overflow-hidden
                     ${isCancelled ? 'bg-red-600' : 'bg-gradient-to-r from-indigo-600 to-purple-600'}
                 `}>
-                    {!isCancelled && <div className="absolute top-0 left-0 w-full h-full bg-white/10 opacity-50 animate-pulse" />}
+                    {!isCancelled && <div className="absolute top-0 left-0 w-full h-full bg-white/10 opacity-50" />}
                     <motion.div
                         initial={{ scale: 0 }}
                         animate={{ scale: 1 }}
@@ -64,7 +64,7 @@ export default function NewBookingNotification({ booking, type = 'booking', onCl
                         {isCancelled ? 'IDŐPONT LEMONDVA!' : 'Új Foglalás Érkezett!'}
                     </h2>
                     <p className="text-white/80 font-medium mt-1">
-                        {isCancelled ? 'Egy vendég lemondta a foglalását 😢' : 'Valaki bejelentkezett a naptáradba 🎉'}
+                        {isCancelled ? 'Egy vendég lemondta a foglalását' : 'Valaki bejelentkezett a naptáradba'}
                     </p>
                 </div>
 
@@ -118,18 +118,18 @@ export default function NewBookingNotification({ booking, type = 'booking', onCl
                         {booking.client_id && !isCancelled && (
                             <button
                                 onClick={onReply}
-                                className="flex-1 py-4 text-indigo-600 bg-indigo-50 dark:bg-indigo-900/30 dark:text-indigo-400 font-black text-lg rounded-2xl shadow-sm hover:scale-105 active:scale-95 transition-all border border-indigo-100 dark:border-indigo-900"
+                                className="flex-1 py-4 text-indigo-600 bg-indigo-50 dark:bg-indigo-900/30 dark:text-indigo-400 font-black text-lg rounded-2xl shadow-sm hover:scale-105 active:scale-95 transition-all border border-indigo-100 dark:border-indigo-900 flex items-center justify-center gap-2"
                             >
-                                Válasz írása ✉️
+                                Válasz írása <IoMailOutline />
                             </button>
                         )}
                         <button
                             onClick={onClose}
-                            className={`flex-1 py-4 text-white font-black text-lg rounded-2xl shadow-xl hover:scale-105 active:scale-95 transition-all
+                            className={`flex-1 py-4 text-white font-black text-lg rounded-2xl shadow-xl hover:scale-105 active:scale-95 transition-all flex items-center justify-center gap-2
                                 ${isCancelled ? 'bg-red-600 hover:bg-red-700 w-full' : 'bg-zinc-900 dark:bg-white dark:text-black'}
                             `}
                         >
-                            {isCancelled ? 'Tudomásul vettem' : 'Rendben! 👍'}
+                            {isCancelled ? 'Tudomásul vettem' : <>Rendben! <IoThumbsUpOutline /></>}
                         </button>
                     </div>
 

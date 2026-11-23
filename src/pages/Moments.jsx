@@ -2,7 +2,7 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { formatDistanceToNow, differenceInMinutes } from 'date-fns';
 import { hu } from 'date-fns/locale';
-import { IoCameraOutline, IoCloseOutline, IoLocationOutline, IoSendOutline, IoImagesOutline, IoTimeOutline, IoArrowBack } from 'react-icons/io5';
+import { IoCameraOutline, IoCloseOutline, IoLocationOutline, IoSendOutline, IoImagesOutline, IoTimeOutline, IoArrowBack, IoCheckmark } from 'react-icons/io5';
 import { supabase } from '../lib/supabaseClient';
 import { containsProfanity } from '../utils/badWordsHU';
 import { FadeUp } from '../components/AppleMotion';
@@ -63,7 +63,7 @@ export default function Moments() {
   useEffect(() => { 
     fetchMoments(); 
 
-    // ⚡ REALTIME CSATORNA BEKÖTÉSE
+    // REALTIME CSATORNA BEKÖTÉSE
     const channel = supabase
       .channel('realtime_moments_page')
       .on('postgres_changes', { event: 'INSERT', schema: 'public', table: 'city_moments' }, (payload) => {
@@ -100,7 +100,7 @@ export default function Moments() {
   const handlePost = async () => {
     if (!file) return;
     if (caption && containsProfanity(caption)) {
-      setPostError('Kérjük, kulturált szöveget írj! 🙏');
+      setPostError('Kérjük, kulturált szöveget írj!');
       return;
     }
     setPosting(true);
@@ -160,7 +160,7 @@ export default function Moments() {
             </button>
             <div>
               <h1 className="text-2xl font-black text-gray-900 dark:text-white tracking-tight flex items-center gap-2">
-                📸 KőszegReels
+                <IoCameraOutline className="text-gold-text dark:text-gold-light" /> KőszegReels
               </h1>
               <p className="text-xs text-gray-500 dark:text-gray-400 font-semibold mt-0.5">
                 Pillanatok amelyek 24 óra múlva eltűnnek · {moments.length} aktív
@@ -181,13 +181,15 @@ export default function Moments() {
       {loading ? (
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
           {[...Array(6)].map((_, i) => (
-            <div key={i} className="aspect-square rounded-2xl bg-gray-200 dark:bg-zinc-800 animate-pulse" />
+            <div key={i} className="aspect-square rounded-2xl bg-gray-200 dark:bg-zinc-800" />
           ))}
         </div>
       ) : moments.length === 0 ? (
         <FadeUp>
           <div className="flex flex-col items-center justify-center py-24 gap-4 text-center">
-            <div className="text-6xl">📸</div>
+            <div className="w-16 h-16 rounded-2xl bg-gold/15 dark:bg-gold/20 border border-gold/30 flex items-center justify-center text-gold-text dark:text-gold-light">
+              <IoCameraOutline className="text-3xl" />
+            </div>
             <h3 className="text-xl font-black text-gray-900 dark:text-white">Még nincs egy pillanat sem!</h3>
             <p className="text-gray-500 dark:text-gray-400 text-sm font-semibold max-w-xs">
               Légy te az első aki megmutatja milyen most Kőszeg!
@@ -252,7 +254,9 @@ export default function Moments() {
             onClick={e => e.stopPropagation()}
           >
             <div className="flex items-center justify-between">
-              <h3 className="text-lg font-black text-gray-900 dark:text-white">📸 Pillanat megosztása</h3>
+              <h3 className="text-lg font-black text-gray-900 dark:text-white flex items-center gap-2">
+                <IoCameraOutline className="text-gold-text dark:text-gold-light" /> Pillanat megosztása
+              </h3>
               <button onClick={closePost} className="p-2 rounded-xl text-gray-400 hover:text-gray-700 dark:hover:text-gray-200 transition-colors">
                 <IoCloseOutline className="text-xl" />
               </button>
@@ -274,7 +278,7 @@ export default function Moments() {
                   </div>
                   <div className="text-center px-4">
                     <span className="text-sm font-black text-gray-800 dark:text-zinc-200 block">Kamera megnyitása</span>
-                    <span className="text-[10px] font-semibold text-gray-500 dark:text-zinc-400 mt-1 block">Kattints ide egy élő fotó készítéséhez! 📸</span>
+                    <span className="text-[10px] font-semibold text-gray-500 dark:text-zinc-400 mt-1 block">Kattints ide egy élő fotó készítéséhez!</span>
                   </div>
                 </div>
               )}
@@ -300,7 +304,11 @@ export default function Moments() {
               }`}
             >
               <IoLocationOutline className="text-lg" />
-              {useLocation && coords ? 'Helyzet hozzáadva ✓' : 'Helyzet hozzáadása (opcionális)'}
+              {useLocation && coords ? (
+                <span className="inline-flex items-center gap-1">Helyzet hozzáadva <IoCheckmark /></span>
+              ) : (
+                'Helyzet hozzáadása (opcionális)'
+              )}
             </button>
 
             {postError && (
@@ -313,7 +321,7 @@ export default function Moments() {
               className="flex items-center justify-center gap-2 w-full py-4 rounded-2xl bg-brand hover:opacity-90 disabled:opacity-40 text-gold-light font-black text-sm shadow-lg shadow-gold/20 border border-gold/30 active:scale-95 transition-all"
             >
               {posting ? (
-                <span className="animate-pulse">Feltöltés...</span>
+                <span>Feltöltés...</span>
               ) : (
                 <>
                   <IoSendOutline className="text-lg" />

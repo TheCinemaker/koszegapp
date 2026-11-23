@@ -1,15 +1,15 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { IoClose, IoArrowBack, IoPerson, IoCalendar, IoSearch, IoArrowForward } from 'react-icons/io5';
+import { IoClose, IoArrowBack, IoPerson, IoCalendar, IoSearch, IoArrowForward, IoCutOutline, IoSparklesOutline, IoColorWandOutline, IoBodyOutline, IoEllipsisHorizontalOutline } from 'react-icons/io5';
 import { supabase } from '../lib/supabaseClient';
 import BookingModal from './BookingModal';
 
 const CATEGORIES = [
-    { id: 'fodraszat', label: 'Fodrászat', icon: '💇' },
-    { id: 'kormos', label: 'Körmös', icon: '💅' },
-    { id: 'kozmetikus', label: 'Kozmetikus', icon: '✨' },
-    { id: 'masszazs', label: 'Masszázs', icon: '💆' },
-    { id: 'egyeb', label: 'Egyéb', icon: '🎨' },
+    { id: 'fodraszat', label: 'Fodrászat', icon: IoCutOutline },
+    { id: 'kormos', label: 'Körmös', icon: IoSparklesOutline },
+    { id: 'kozmetikus', label: 'Kozmetikus', icon: IoColorWandOutline },
+    { id: 'masszazs', label: 'Masszázs', icon: IoBodyOutline },
+    { id: 'egyeb', label: 'Egyéb', icon: IoEllipsisHorizontalOutline },
 ];
 
 export default function ProvidersModal({ isOpen, onClose }) {
@@ -176,8 +176,8 @@ export default function ProvidersModal({ isOpen, onClose }) {
                                                         "
                                                     >
                                                         <div className="flex items-center gap-4">
-                                                            <div className="w-12 h-12 bg-white dark:bg-zinc-700/50 rounded-full flex items-center justify-center text-2xl shadow-sm group-hover:scale-110 transition-transform duration-300">
-                                                                {CATEGORIES.find(c => c.id === provider.category)?.icon}
+                                                            <div className="w-12 h-12 bg-white dark:bg-zinc-700/50 rounded-full flex items-center justify-center text-2xl shadow-sm group-hover:scale-110 transition-transform duration-300 text-brand dark:text-gold-light">
+                                                                {(() => { const IconComp = CATEGORIES.find(c => c.id === provider.category)?.icon; return IconComp ? <IconComp className="text-xl" /> : null; })()}
                                                             </div>
                                                             <div>
                                                                 <h4 className="font-bold text-zinc-900 dark:text-white group-hover:text-blue-600 transition-colors">
@@ -218,8 +218,8 @@ export default function ProvidersModal({ isOpen, onClose }) {
                                                         transition-all duration-300
                                                     "
                                                 >
-                                                    <div className="text-4xl mb-3 group-hover:scale-110 transition-transform duration-300 filter drop-shadow-sm">
-                                                        {cat.icon}
+                                                    <div className="text-4xl mb-3 group-hover:scale-110 transition-transform duration-300 filter drop-shadow-sm text-brand dark:text-gold-light">
+                                                        {(() => { const CatIcon = cat.icon; return <CatIcon />; })()}
                                                     </div>
                                                     <h3 className="font-bold text-zinc-800 dark:text-white mb-1 group-hover:text-blue-600 transition-colors">
                                                         {cat.label}

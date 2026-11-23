@@ -1,30 +1,40 @@
-import React, { useEffect, useState, useMemo } from 'react';
+import React, { useEffect, useState, useMemo, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
 import { fetchHotels } from '../api';
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { FaSearch, FaMapMarkerAlt, FaBed } from 'react-icons/fa';
-import { IoArrowBack } from 'react-icons/io5';
 import GhostImage from '../components/GhostImage';
 import { FadeUp } from '../components/AppleMotion';
 import SEO from '../components/SEO';
 import LoadingSpinner from '../components/LoadingSpinner';
+import EditorialPageHeader from '../components/EditorialPageHeader';
+import { createFairSalt, fairOrderItems, FEATURED_BY_CATEGORY } from '../utils/fairShuffle';
 
-export default function Hotels() {
+export default function Hotels({ hotels: propHotels = [], loading: propLoading = false }) {
   const { t } = useTranslation('hotels');
-  const navigate = useNavigate();
-  const [hotels, setHotels] = useState([]);
+  const [hotels, setHotels] = useState(propHotels);
   const [error, setError] = useState(null);
-  const [loading, setLoading] = useState(true);
+  const [loading, setLoading] = useState(propLoading && propHotels.length === 0);
   const [searchTerm, setSearchTerm] = useState('');
   const [filterType, setFilterType] = useState('all');
+  const saltRef = useRef(createFairSalt());
 
   useEffect(() => {
+    if (propHotels.length > 0) {
+      setHotels(propHotels);
+      setLoading(false);
+      return;
+    }
+    if (propLoading) {
+      setLoading(true);
+      return;
+    }
     setLoading(true);
     fetchHotels()
       .then(data => setHotels(data))
       .catch(err => setError(err.message))
       .finally(() => setLoading(false));
-  }, []);
+  }, [propHotels, propLoading]);
 
   const types = useMemo(() => {
     const base = Array.from(new Set(hotels.map(h => h.type))).filter(Boolean);
@@ -32,7 +42,7 @@ export default function Hotels() {
   }, [hotels]);
 
   const filteredHotels = useMemo(() => {
-    return hotels.filter(hotel => {
+    const filtered = hotels.filter(hotel => {
       const matchesSearch = hotel.name.toLowerCase().includes(searchTerm.toLowerCase()) ||
         hotel.address?.toLowerCase().includes(searchTerm.toLowerCase());
 
@@ -41,6 +51,7 @@ export default function Hotels() {
 
       return matchesSearch && matchesType;
     });
+    return fairOrderItems(filtered, saltRef.current, FEATURED_BY_CATEGORY.hotels);
   }, [hotels, searchTerm, filterType]);
 
   if (loading) {
@@ -59,39 +70,31 @@ export default function Hotels() {
           url="/hotels"
           keywords="Kőszeg szállás, Kőszeg hotel, Kőszeg panzió, Kőszeg vendégház"
       />
-      <div className="max-w-4xl mx-auto">
-        <div className="flex items-center gap-4 mb-6">
-          <button onClick={() => navigate('/')} className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-            <IoArrowBack className="text-xl text-brand dark:text-white" />
-          </button>
-          <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-            {t('title')}
-          </h1>
-        </div>
+      <div className="max-w-5xl mx-auto">
+        <EditorialPageHeader
+          title={t('title')}
+          eyebrow="Pihenés Kőszegen"
+          image="/images/fo_ter.jpg"
+          backTo="/"
+          countLabel={`${filteredHotels.length} szállás`}
+        />
 
         {/* Search Bar */}
         <div className="mb-4">
-          <div className="flex gap-3 h-10">
+          <div className="h-12 p-1.5 rounded-2xl bg-surface-card dark:bg-surface-card-dark backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-card flex items-center gap-2 focus-within:ring-2 focus-within:ring-brand/25 dark:focus-within:ring-gold/30 transition-all duration-300">
             <input
               type="search"
               placeholder={t('searchPlaceholder')}
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              className="flex-1 h-full px-4 rounded-control
-                       bg-surface-card dark:bg-surface-card-dark
-                       backdrop-blur-md
-                       border border-slate-200/80 dark:border-white/10
-                       text-xs font-medium text-gray-900 dark:text-gray-100
-                       placeholder-gray-500 dark:placeholder-gray-400
-                       focus:outline-none focus:ring-2 focus:ring-brand
-                       shadow-card transition-all duration-300"
+              className="flex-1 h-full pl-3 pr-1 bg-transparent text-xs sm:text-sm font-medium text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none"
             />
             <button
+              type="button"
               aria-label="Keresés"
-              className="w-10 h-10 rounded-control flex items-center justify-center
+              className="w-9 h-9 rounded-xl flex items-center justify-center
                        bg-brand text-gold-light border border-gold/30 shadow-card
-                       hover:opacity-90 transition-all duration-300
-                       hover:scale-105 active:scale-95 flex-shrink-0"
+                       hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
             >
               <FaSearch className="text-xs" />
             </button>
@@ -99,7 +102,7 @@ export default function Hotels() {
         </div>
 
         {/* Filter Pills */}
-        <div className="flex items-center gap-2 mb-6 overflow-x-auto pb-2 flex-nowrap scrollbar-hide">
+        <div className="flex items-center gap-2 mb-4 overflow-x-auto pb-2 flex-nowrap scrollbar-hide">
           {types.map(type => (
             <button
               key={type}
@@ -118,14 +121,14 @@ export default function Hotels() {
         </div>
       </div>
 
-      <div className="max-w-4xl mx-auto">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div className="max-w-5xl mx-auto">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
           {filteredHotels.length > 0 ? (
             filteredHotels.map((hotel, index) => (
-              <FadeUp key={`${hotel.id}-${index}`} delay={index * 0.1} duration={1.2}>
+              <FadeUp key={`${hotel.id}-${index}`} delay={Math.min(index * 0.03, 0.25)} duration={0.4}>
                 <Link
                   to={`/hotels/${hotel.id}`}
-                  className="group relative bg-surface-card dark:bg-surface-card-dark backdrop-blur-md rounded-card border border-slate-200/80 dark:border-white/10 overflow-hidden shadow-card hover:shadow-floating transition-all duration-300 hover:scale-[1.02] flex flex-col h-72"
+                  className="group relative bg-surface-card dark:bg-surface-card-dark backdrop-blur-md rounded-2xl border border-slate-200/80 dark:border-white/10 overflow-hidden shadow-card hover:shadow-floating transition-all duration-300 hover:scale-[1.02] flex flex-col h-72"
                 >
                   {/* Image Section */}
                   <div className="relative h-44 overflow-hidden z-10">
@@ -133,6 +136,7 @@ export default function Hotels() {
                       <img
                         src={`/images/hotels/${hotel.image}`}
                         alt={hotel.name}
+                        loading="lazy"
                         className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
                         onError={(e) => { e.target.onerror = null; e.target.style.display = 'none'; e.target.nextSibling.style.display = 'flex'; }}
                       />

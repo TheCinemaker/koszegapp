@@ -153,7 +153,7 @@ export default function AttractionDetail() {
       <p className="text-red-500 mb-6 text-lg font-bold">Hiba: {error || "A látnivaló nem található."}</p>
       <button
         onClick={() => navigate('/attractions')}
-        className="px-6 py-3 bg-brand text-gold-light rounded-control font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+        className="px-6 py-3 bg-brand text-gold-light rounded-xl font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
       >
         Vissza a látnivalókhoz
       </button>
@@ -226,14 +226,14 @@ export default function AttractionDetail() {
       {/* ================================================================ */}
       <div className="relative z-10 -mt-16 sm:-mt-20 px-4 max-w-2xl mx-auto">
         <FadeUp>
-          <div className="bg-surface-card dark:bg-surface-card-dark rounded-card border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
+          <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
 
             {/* --- Kártya fő része --- */}
             <div className="p-6 sm:p-8">
               <div className="flex flex-col gap-3">
                 {/* Eyebrow */}
                 <div className="flex flex-wrap items-center gap-2 text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-zinc-500">
-                  <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/40 shadow-card font-bold">
+                  <span className="px-3 py-1 rounded-full bg-brand text-gold-light border border-gold/30 shadow-card font-bold">
                     {attr.category || "Látnivaló"}
                   </span>
                   {attr.rainSafe && (
@@ -265,13 +265,13 @@ export default function AttractionDetail() {
 
                 {/* Nyitvatartás részletezés */}
                 {attr.opening_hours && (
-                  <div className="mt-4 p-4 rounded-control bg-slate-50 dark:bg-white/5 border border-slate-200/60 dark:border-white/5">
+                  <div className="mt-4 p-4 rounded-xl bg-surface-light dark:bg-white/5 border border-slate-200/80 dark:border-white/10">
                     <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-slate-400 dark:text-zinc-500 mb-2">Részletes nyitvatartás</p>
                     <div className="grid grid-cols-2 gap-x-4 gap-y-1 text-xs font-medium">
                       {[['Hétfő','monday'],['Kedd','tuesday'],['Szerda','wednesday'],['Csütörtök','thursday'],['Péntek','friday'],['Szombat','saturday'],['Vasárnap','sunday']].map(([label, key]) => (
                         <div key={key} className="flex justify-between">
                           <span className="text-slate-500 dark:text-zinc-400">{label}</span>
-                          <span className={`font-semibold ${attr.opening_hours[key] === 'Zárva' ? 'text-red-500 dark:text-red-400' : 'text-slate-700 dark:text-zinc-200'}`}>{attr.opening_hours[key]}</span>
+                          <span className={`font-semibold ${attr.opening_hours[key] === 'Zárva' ? 'text-rose-500 dark:text-rose-400' : 'text-slate-700 dark:text-zinc-200'}`}>{attr.opening_hours[key]}</span>
                         </div>
                       ))}
                     </div>
@@ -280,7 +280,7 @@ export default function AttractionDetail() {
 
                 {/* Belépőjegy árak */}
                 {attr.ticket_prices && attr.ticket_prices.length > 0 && (
-                  <div className="mt-4 p-4 rounded-control bg-brand/5 dark:bg-brand/10 border border-gold/20">
+                  <div className="mt-4 p-4 rounded-xl bg-gold/15 dark:bg-gold/20 border border-gold/30">
                     <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-gold-text dark:text-gold-light mb-2 flex items-center gap-1.5">
                       <IoTicketOutline className="text-sm" /> Belépőjegy
                     </p>
@@ -297,11 +297,11 @@ export default function AttractionDetail() {
 
                 {/* Látogatási megjegyzés */}
                 {attr.visit_note && (
-                  <div className="mt-4 p-4 rounded-control bg-amber-50 dark:bg-amber-500/10 border border-amber-200 dark:border-amber-500/20">
-                    <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-amber-600 dark:text-amber-400 mb-1 flex items-center gap-1.5">
+                  <div className="mt-4 p-4 rounded-xl bg-gold/15 dark:bg-gold/20 border border-gold/30">
+                    <p className="text-[10px] font-bold uppercase tracking-[0.15em] text-gold-text dark:text-gold-light mb-1 flex items-center gap-1.5">
                       <IoInformationCircleOutline className="text-sm" /> Fontos tudnivaló
                     </p>
-                    <p className="text-xs text-amber-800 dark:text-amber-200 font-medium leading-relaxed">{attr.visit_note}</p>
+                    <p className="text-xs text-slate-700 dark:text-zinc-200 font-medium leading-relaxed">{attr.visit_note}</p>
                   </div>
                 )}
               </div>
@@ -318,7 +318,7 @@ export default function AttractionDetail() {
                     href={`https://www.google.com/maps/dir/?api=1&destination=${attr.coordinates.lat},${attr.coordinates.lng}`}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-brand text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                    className="h-11 rounded-xl bg-brand text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
                   >
                     <IoCompassOutline className="text-base" /> Útvonal
                   </a>
@@ -327,7 +327,7 @@ export default function AttractionDetail() {
                 {attr.phone && (
                   <a
                     href={`tel:${attr.phone}`}
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoCallOutline className="text-base text-gold-text dark:text-gold-light" /> Hívás
                   </a>
@@ -338,7 +338,7 @@ export default function AttractionDetail() {
                     href={attr.website}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                    className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                   >
                     <IoGlobeOutline className="text-base text-gold-text dark:text-gold-light" /> Weboldal
                   </a>
@@ -346,7 +346,7 @@ export default function AttractionDetail() {
 
                 <button
                   onClick={handleShare}
-                  className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                 >
                   <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" /> Megosztás
                 </button>
@@ -390,7 +390,7 @@ export default function AttractionDetail() {
       {attr.tips && (
         <FadeUp delay={0.2}>
           <div className="max-w-2xl mx-auto px-4 mt-8">
-            <div className="bg-brand p-6 rounded-card shadow-card text-gold-light border border-gold/30 flex items-start gap-4">
+            <div className="bg-brand p-6 rounded-2xl shadow-card text-gold-light border border-gold/30 flex items-start gap-4">
               <IoBulbOutline className="text-2xl text-gold-light shrink-0 mt-0.5" />
               <div>
                 <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-gold-light/80 mb-1">Tipp neked</p>
@@ -412,7 +412,7 @@ export default function AttractionDetail() {
               {events.map((ev, i) => (
                 <div
                   key={i}
-                  className="p-4 rounded-control bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card flex flex-col justify-between"
+                  className="p-4 rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card hover:shadow-floating transition-shadow flex flex-col justify-between"
                 >
                   <div>
                     <span className="text-[10px] font-semibold text-gold-text dark:text-gold-light uppercase mb-1 block">{ev.date} • {ev.time}</span>
@@ -443,7 +443,7 @@ export default function AttractionDetail() {
                 <div
                   key={idx}
                   onClick={() => setShowImageModal(true)}
-                  className="min-w-[200px] h-32 rounded-control overflow-hidden snap-center relative shadow-card border border-slate-200/60 dark:border-white/10 shrink-0 cursor-zoom-in"
+                  className="min-w-[200px] h-32 rounded-xl overflow-hidden snap-center relative shadow-card border border-slate-200/60 dark:border-white/10 shrink-0 cursor-zoom-in"
                 >
                   <img src={img} alt={`${attr.name} kép ${idx + 1}`} className="w-full h-full object-cover" />
                 </div>
@@ -472,7 +472,7 @@ export default function AttractionDetail() {
                 Útvonalterv →
               </a>
             </div>
-            <div className="h-64 rounded-card overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
+            <div className="h-64 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
               <iframe
                 title="Térkép"
                 src={`https://www.google.com/maps?q=${attr.coordinates.lat},${attr.coordinates.lng}&z=16&output=embed`}

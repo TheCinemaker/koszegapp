@@ -50,7 +50,7 @@ export default function UserMessageRibbon() {
                 (payload) => {
                     console.log("New message:", payload);
                     // Provide visual feedback
-                    toast("Új üzeneted érkezett!", { icon: '📩' });
+                    toast("Új üzeneted érkezett!", { icon: <IoMail className="text-brand dark:text-gold-light" /> });
                     fetchMessages();
                 }
             )

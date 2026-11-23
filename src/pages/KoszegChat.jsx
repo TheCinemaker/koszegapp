@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useCallback } from 'react';
 import { Link } from 'react-router-dom';
 import { IoSend, IoArrowBack, IoLocateOutline, IoSparkles } from 'react-icons/io5';
+import { FaUserTie } from 'react-icons/fa';
 
 // KőszegAI – szituációs, adat-földelt chatbot felülete.
 // A /.netlify/functions/koszeg-chat végpontot hívja (Claude Sonnet 5).
@@ -13,7 +14,7 @@ const LS_PROFILE = 'koszegai_profile';
 const GREETING = {
     role: 'assistant',
     content:
-        'Szervusz! Dimitryj vagyok, Kőszeg kalauza – öröm, hogy itt vagy. 🎩\n' +
+        'Szervusz! Dimitryj vagyok, Kőszeg kalauza – öröm, hogy itt vagy.\n' +
         'Mondd csak: kivel jöttél, mennyi időd van, mihez volna kedved? Program, látnivaló, ' +
         'egy jó ebéd vagy épp egy legenda a régi falak közül – állok rendelkezésedre.'
 };
@@ -124,7 +125,7 @@ export default function KoszegChat() {
                         <IoArrowBack size={20} />
                     </Link>
                     <div className="w-10 h-10 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center text-xl">
-                        🎩
+                        <FaUserTie className="text-gold-light text-lg" />
                     </div>
                     <div className="min-w-0">
                         <h1 className="font-black text-sm tracking-wide leading-tight text-gold-light">Dimitryj</h1>
@@ -145,7 +146,7 @@ export default function KoszegChat() {
                         <div key={i} className={`flex ${m.role === 'user' ? 'justify-end' : 'justify-start'}`}>
                             {m.role === 'assistant' && (
                                 <div className="w-8 h-8 shrink-0 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center text-sm mr-2 mt-0.5">
-                                    🎩
+                                    <FaUserTie className="text-gold-light text-sm" />
                                 </div>
                             )}
                             <div
@@ -163,7 +164,7 @@ export default function KoszegChat() {
                     {loading && (
                         <div className="flex justify-start">
                             <div className="w-8 h-8 shrink-0 rounded-full bg-gold/20 border border-gold/30 flex items-center justify-center text-sm mr-2">
-                                🎩
+                                <FaUserTie className="text-gold-light text-sm" />
                             </div>
                             <div className="bg-white/10 border border-white/20 rounded-[18px] rounded-bl-[4px] px-4 py-3 shadow-sm">
                                 <div className="flex gap-1">

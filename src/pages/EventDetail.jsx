@@ -43,10 +43,6 @@ const NOTCH_BG = 'bg-surface-light dark:bg-surface-dark';
 // Platform detektálás
 // ---------------------------------------------------------------------------
 const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
-const IS_IOS =
-  /iPad|iPhone|iPod/.test(ua) ||
-  (typeof navigator !== 'undefined' && navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-const IS_ANDROID = /Android/.test(ua);
 const IS_TOUCH = typeof window !== 'undefined' && ('ontouchstart' in window || navigator.maxTouchPoints > 0);
 
 // ---------------------------------------------------------------------------
@@ -287,50 +283,6 @@ function Perforation() {
 }
 
 // ---------------------------------------------------------------------------
-// Wallet gombok — platform szerint
-// ---------------------------------------------------------------------------
-function WalletButtons({ onApple, onGoogle }) {
-  const apple = (
-    <button
-      key="apple"
-      onClick={onApple}
-      className="h-11 flex items-center justify-center rounded-xl bg-black hover:opacity-90 transition-opacity p-2 border border-white/10"
-      title="Hozzáadás Apple Wallethez"
-    >
-      <img
-        src="/images/apple_badges/addtoapplewallet.png"
-        alt="Add to Apple Wallet"
-        className="h-full w-auto object-contain"
-      />
-    </button>
-  );
-
-  const google = (
-    <button
-      key="google"
-      onClick={onGoogle}
-      className="h-11 flex items-center justify-center rounded-xl bg-black hover:opacity-90 transition-opacity p-2 border border-white/10"
-      title="Hozzáadás Google Wallethez"
-    >
-      <img
-        src="/images/google_badges/hu_add_to_google_wallet_add-wallet-badge.svg"
-        alt="Add to Google Wallet"
-        className="h-full w-auto object-contain"
-      />
-    </button>
-  );
-
-  if (IS_IOS) return apple;
-  if (IS_ANDROID) return google;
-  return (
-    <>
-      {apple}
-      {google}
-    </>
-  );
-}
-
-// ---------------------------------------------------------------------------
 // EventDetail
 // ---------------------------------------------------------------------------
 export default function EventDetail() {
@@ -413,57 +365,6 @@ export default function EventDetail() {
     navigate(`/booking?checkin=${checkin}&checkout=${checkout}`);
   };
 
-  const handleGeneratePass = async () => {
-    if (!evt) return;
-    const toastId = toast.loading('Apple Wallet pass készítése...');
-    try {
-      const res = await fetch('/.netlify/functions/create-event-pass', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(evt),
-      });
-
-      if (!res.ok) {
-        const err = await res.json();
-        throw new Error(err.error || 'Generálási hiba');
-      }
-
-      const blob = await res.blob();
-      const url = window.URL.createObjectURL(blob);
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = `event-${evt.id}.pkpass`;
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      window.URL.revokeObjectURL(url);
-
-      toast.success('Letöltve!', { id: toastId });
-    } catch (e) {
-      console.error(e);
-      toast.error(`Hiba: ${e.message}`, { id: toastId });
-    }
-  };
-
-  const handleGoogleWallet = async () => {
-    if (!evt) return;
-    const toastId = toast.loading('Google Wallet mentés...');
-    try {
-      const res = await fetch('/.netlify/functions/create-event-pass-google', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(evt),
-      });
-      if (!res.ok) throw new Error('Generálási hiba');
-      const { url } = await res.json();
-      toast.success('Átirányítás...', { id: toastId });
-      window.open(url, '_blank');
-    } catch (e) {
-      console.error(e);
-      toast.error(`Hiba: ${e.message}`, { id: toastId });
-    }
-  };
-
   const handleShare = () => {
     if (navigator.share) {
       navigator
@@ -527,7 +428,7 @@ export default function EventDetail() {
   const imgSrc = evt.image ? (evt.image.startsWith('/') ? evt.image : `/images/events/${evt.image}`) : '';
 
   return (
-    <div className={`min-h-screen pb-24 ${PAGE_BG} selection:bg-indigo-500 selection:text-white`}>
+    <div className={`min-h-screen pb-24 ${PAGE_BG} selection:bg-brand selection:text-gold-light`}>
       <Toaster position="top-right" />
 
       {showImageModal && hasImage && <ImageModal src={imgSrc} onClose={() => setShowImageModal(false)} />}
@@ -545,7 +446,7 @@ export default function EventDetail() {
               aria-hidden="true"
               className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 dark:opacity-40"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-[#f4f3f0] dark:to-[#0c0c0e]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-surface-light dark:to-surface-dark" />
 
             {/* Maga a plakát */}
             <div className="absolute inset-0 flex items-center justify-center p-4 pt-14 pb-8">
@@ -565,7 +466,7 @@ export default function EventDetail() {
         ) : (
           <div className="absolute inset-0 flex items-center justify-center p-6">
             <GhostImage className="w-full h-full max-w-md rounded-xl opacity-60" />
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-[#f4f3f0] dark:to-[#0c0c0e]" />
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent to-surface-light dark:to-surface-dark" />
           </div>
         )}
 
@@ -594,7 +495,7 @@ export default function EventDetail() {
       {/* ================================================================ */}
       <div className="relative z-10 -mt-16 sm:-mt-20 px-4 max-w-2xl mx-auto">
         <FadeUp>
-          <div className="bg-surface-card dark:bg-surface-card-dark rounded-card border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
+          <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
 
             {/* --- Jegy fő része --- */}
             <div className="p-6 sm:p-8">
@@ -655,7 +556,7 @@ export default function EventDetail() {
               {ticketEvent && (
                 <button
                   onClick={() => navigate('/tickets', { state: { directEventId: ticketEvent.id } })}
-                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-control font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
                 >
                   <IoTicketOutline className="text-lg" />
                   Jegyvásárlás · {ticketEvent.price} Ft
@@ -666,28 +567,26 @@ export default function EventDetail() {
               {!ticketEvent && evt.ticketUrl && (
                 <button
                   onClick={() => setShowTicketModal(true)}
-                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-control font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/40 hover:opacity-90 transition-opacity"
+                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
                 >
                   <IoTicketOutline className="text-lg" />
-                  🎟️ Jegyvásárlás helyben
+                  Jegyvásárlás helyben
                 </button>
               )}
 
-              {/* Wallet + gyorsműveletek */}
-              <div className={`grid gap-2.5 ${IS_IOS || IS_ANDROID ? 'grid-cols-3' : 'grid-cols-2 sm:grid-cols-4'}`}>
-                <WalletButtons onApple={handleGeneratePass} onGoogle={handleGoogleWallet} />
-
+              {/* Gyorsműveletek: naptárba mentés és megosztás */}
+              <div className="grid grid-cols-2 gap-3">
                 <a
                   href={`data:text/calendar;charset=utf8,${encodeURIComponent(evt ? toICS(evt, s, e) : '')}`}
                   download={`${(evt?.name || 'esemeny').replace(/\s+/g, '_')}.ics`}
-                  className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                 >
                   <IoCalendarClearOutline className="text-base text-gold-text dark:text-gold-light" /> Naptárba
                 </a>
 
                 <button
                   onClick={handleShare}
-                  className="h-11 rounded-control bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
                 >
                   <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" /> Megosztás
                 </button>
@@ -701,7 +600,7 @@ export default function EventDetail() {
                       href={evt.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 h-11 rounded-control text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
+                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
                     >
                       <IoGlobeOutline className="text-base" /> Hivatalos weboldal
                     </a>
@@ -709,7 +608,7 @@ export default function EventDetail() {
                   {location && getDistanceKm(location.lat, location.lng, 47.389, 16.54) > 100 && (
                     <button
                       onClick={handleBookingClick}
-                      className="flex-1 h-11 rounded-control text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
+                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
                     >
                       <IoBedOutline className="text-base" /> Szállásfoglalás
                     </button>
@@ -799,7 +698,7 @@ export default function EventDetail() {
                   href={`https://www.google.com/maps/dir/?api=1&destination=${poi.lat},${poi.lng}`}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group bg-white dark:bg-zinc-900 p-3.5 rounded-xl border border-slate-200/80 dark:border-white/10 shadow-xs hover:border-gold/50 dark:hover:border-gold/50 transition-all flex flex-col justify-between"
+                  className="group bg-surface-card dark:bg-surface-card-dark p-3.5 rounded-xl border border-slate-200/80 dark:border-white/10 shadow-card hover:shadow-floating hover:border-gold/50 dark:hover:border-gold/50 transition-all flex flex-col justify-between"
                 >
                   <div>
                     <div className="flex items-center gap-2 mb-1">
@@ -837,8 +736,8 @@ export default function EventDetail() {
             exit={{ opacity: 0, y: 100, scale: 0.9 }}
             className="fixed bottom-24 left-4 right-4 z-[100] sm:left-auto sm:right-6 sm:w-80"
           >
-            <div className="bg-white dark:bg-zinc-900 border border-slate-200 dark:border-white/10 p-5 rounded-2xl shadow-2xl flex items-center gap-4 relative overflow-hidden">
-              <div className="w-12 h-12 bg-brand text-gold-light rounded-xl flex items-center justify-center shrink-0 shadow-sm">
+            <div className="bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 p-5 rounded-2xl shadow-floating flex items-center gap-4 relative overflow-hidden">
+              <div className="w-12 h-12 bg-brand text-gold-light border border-gold/30 rounded-xl flex items-center justify-center shrink-0 shadow-sm">
                 <IoBedOutline className="text-2xl" />
               </div>
 

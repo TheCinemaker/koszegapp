@@ -1,256 +1,282 @@
 import React, { useContext, useMemo, useEffect, useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { MapPin, ArrowRight, Navigation, Coffee, Utensils, Pizza, Beer, IceCream, Landmark, Camera, Footprints, RotateCcw } from 'lucide-react';
+import {
+    MapPin,
+    ArrowRight,
+    Navigation,
+    Coffee,
+    Utensils,
+    Pizza,
+    Beer,
+    IceCream,
+    Landmark,
+    Camera,
+    Footprints,
+    RotateCcw,
+    Compass
+} from 'lucide-react';
 import { LocationContext } from '../contexts/LocationContext';
 import { Link } from 'react-router-dom';
+
+const KOSZEG_CENTER = { lat: 47.3895, lng: 16.5410 };
+const IN_TOWN_RADIUS_KM = 25;
 
 const calculateDistance = (lat1, lon1, lat2, lon2) => {
     if (!lat1 || !lon1 || !lat2 || !lon2) return Infinity;
     const R = 6371;
     const dLat = (lat2 - lat1) * Math.PI / 180;
     const dLon = (lon2 - lon1) * Math.PI / 180;
-    const a = Math.sin(dLat/2) * Math.sin(dLat/2) +
-              Math.cos(lat1*Math.PI/180) * Math.cos(lat2*Math.PI/180) * 
-              Math.sin(dLon/2) * Math.sin(dLon/2);
-    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+    const a = Math.sin(dLat / 2) * Math.sin(dLat / 2) +
+              Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) *
+              Math.sin(dLon / 2) * Math.sin(dLon / 2);
+    const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
     return R * c;
 };
 
-const formatHumanDistance = (distKm) => {
+const formatInTownDistance = (distKm) => {
     const m = distKm * 1000;
-    if (m < 50) return "Itt a szomszédban!";
-    if (m < 150) return "Csak egy köpésre tőled.";
-    if (m < 300) return "Pár lépés tőled a sarkon.";
-    if (m < 600) return "Két-három perc séta tőled.";
-    return "Egy kis séta, de megéri!";
+    if (m < 60) return 'Itt melletted • ~1 perc';
+    if (m < 1000) {
+        const mins = Math.max(1, Math.round(m / 75));
+        return `${Math.round(m)} m • ~${mins} perc séta`;
+    }
+    return `${distKm.toFixed(1)} km távolságra`;
+};
+
+const formatDriveTime = (roadKm) => {
+    const hours = roadKm / 78;
+    const totalMins = Math.max(15, Math.round(hours * 60));
+    const h = Math.floor(totalMins / 60);
+    const m = totalMins % 60;
+    if (h === 0) return `${m} perc`;
+    return m > 0 ? `${h} óra ${m} perc` : `${h} óra`;
 };
 
 const getContextualSettings = (mode) => {
     const hour = new Date().getHours();
-    
-    // SÉTA MÓD (Fókuszban a nevezetességek)
+
     if (mode === 'walking') {
         return {
             categories: ['attraction'],
             icon: Landmark,
             greetings: [
-                "Nézd, milyen szép ez az épület melletted!",
-                "Kőszegi titok a sarkon, nézz be ide!",
-                "Szia! Ezt a nevezetességet ismered már?",
-                "Tipp: Itt a közelben van valami érdekes!",
-                "Sétálj egy kicsit erre, megéri!"
+                'Kőszegi látnivaló a közeledben',
+                'Séta közben érdemes benézni',
+                'Történelmi érték pár lépésre'
             ]
         };
     }
 
-    // KONTEXTUS MÓD (Gasztro focus by time)
     if (hour >= 5 && hour < 10) return {
         categories: ['pékség', 'tejivó'],
         icon: Coffee,
-        greetings: [
-            "Szia! Egy friss péksütit reggelire?",
-            "Jó reggelt! Tudok egy szuper reggelizőhelyet.",
-            "Indítsd a napot egy finom falattal!"
-        ]
+        greetings: ['Reggeli kávé & friss pékáru a közeledben', 'Indítsd a napot itt a közelben']
     };
-    
+
     if ((hour >= 10 && hour < 12) || (hour >= 15 && hour < 17)) return {
         categories: ['kávézó', 'cukrászda'],
         icon: Coffee,
-        greetings: [
-            "Mit szólnál egy tökéletes kávéhoz?",
-            "Jöhet egy kis kávészünet?",
-            "Itt van melletted egy hangulatos hely egy kávéra."
-        ]
+        greetings: ['Egy jó kávé vagy sütemény pár lépésre', 'Hangulatos kávészünet a közelben']
     };
 
     if (hour >= 12 && hour < 15) return {
         categories: ['étterem', 'pizzéria'],
         icon: Utensils,
-        greetings: [
-            "Itt az ebédidő, nézd mit találtam!",
-            "Megéheztél? Szuper ebédlehetőség a közelben:",
-            "Szia! Egy jó ebéd a szomszédban?"
-        ]
+        greetings: ['Ebédidő — ajánlatunk a közeledből', 'Finom ebéd pár perc sétára']
     };
 
     if (hour >= 17 && hour < 18) return {
         categories: ['fagyizó', 'cukrászda'],
         icon: IceCream,
-        greetings: [
-            "Jöhet egy hűsítő kézműves fagyi?",
-            "Egy kis délutáni édesség a sarkon?",
-            "Nézd csak, itt egy remek sütiző!"
-        ]
+        greetings: ['Délutáni édesség a közelben', 'Fagylalt vagy sütemény a közeledben']
     };
 
     if (hour >= 18 && hour < 21) return {
         categories: ['étterem', 'pizzéria'],
         icon: Pizza,
-        greetings: [
-            "Esti falatok? Itt egy remek tipp:",
-            "Mit szólnál egy hangulatos vacsorához?",
-            "Befejezésül egy jó pizza vagy magyaros fogás?"
-        ]
+        greetings: ['Vacsoraötlet a közeledben', 'Hangulatos esti asztal vár']
     };
 
-    if (hour >= 21 || hour < 5) return {
+    return {
         categories: ['borozó', 'söröző'],
         icon: Beer,
-        greetings: [
-            "Zárásként egy jó fröccs vagy sör?",
-            "Itt a borozás ideje Kőszeg szívében:",
-            "Keresel egy hangulatos helyet az estére?"
-        ]
+        greetings: ['Esti kőszegi borozás a közeledben', 'Zárás előtt egy jó pohár bor']
     };
-
-    return { categories: [], icon: Landmark, greetings: ["Fedezd fel Kőszeget!"] };
 };
 
 const NearbyDiscoveryCard = ({ appData }) => {
-    const { location, locationError, requestLocation, startWatching, stopWatching } = useContext(LocationContext);
+    const { location, requestLocation, startWatching, stopWatching } = useContext(LocationContext);
     const [greetingIndex, setGreetingIndex] = useState(0);
-    const [mode, setMode] = useState('contextual'); // 'contextual' or 'walking'
+    const [mode, setMode] = useState('contextual');
 
     useEffect(() => {
         startWatching();
         const interval = setInterval(() => {
-            setGreetingIndex(prev => (prev + 1) % 5);
-        }, 15000); // Shift greetings faster
+            setGreetingIndex(prev => (prev + 1) % 3);
+        }, 15000);
         return () => {
             stopWatching();
             clearInterval(interval);
         };
     }, []);
 
+    const distFromKoszeg = useMemo(() => {
+        if (!location?.lat || !location?.lng) return null;
+        return calculateDistance(location.lat, location.lng, KOSZEG_CENTER.lat, KOSZEG_CENTER.lng);
+    }, [location]);
+
+    const isInTown = distFromKoszeg !== null && distFromKoszeg <= IN_TOWN_RADIUS_KM;
+
     const closestItem = useMemo(() => {
-        if (!location || (!appData?.restaurants && !appData?.attractions)) return null;
+        if (!isInTown || (!appData?.restaurants && !appData?.attractions)) return null;
 
         const settings = getContextualSettings(mode);
-        
         let pool = [];
+
         if (mode === 'walking') {
-            pool = (appData.attractions || []).map(a => ({ ...a, type: 'attraction', to: `/attractions/${a.id}`, icon: Camera }));
+            pool = (appData.attractions || []).map(a => ({ ...a, kind: 'attraction', to: `/attractions/${a.id}`, icon: Camera }));
         } else {
             pool = (appData.restaurants || [])
                 .filter(r => settings.categories.includes(r.type))
-                .map(r => ({ ...r, type: 'gastro', to: `/gastronomy/${r.id}`, icon: settings.icon }));
-            
-            // Fallback to attractions if no matching gastro
+                .map(r => ({ ...r, kind: 'gastro', to: `/gastronomy/${r.id}`, icon: settings.icon }));
+
             if (pool.length === 0) {
-                pool = (appData.attractions || []).map(a => ({ ...a, type: 'attraction', to: `/attractions/${a.id}`, icon: Camera }));
+                pool = (appData.attractions || []).map(a => ({ ...a, kind: 'attraction', to: `/attractions/${a.id}`, icon: Camera }));
             }
         }
 
         if (pool.length === 0) return null;
 
-        const sorted = pool.sort((a, b) => {
+        const sorted = [...pool].sort((a, b) => {
             const latA = a.coords?.lat || a.coordinates?.lat;
             const lngA = a.coords?.lng || a.coordinates?.lng;
             const latB = b.coords?.lat || b.coordinates?.lat;
             const lngB = b.coords?.lng || b.coordinates?.lng;
-            const distA = calculateDistance(location.lat, location.lng, latA, lngA);
-            const distB = calculateDistance(location.lat, location.lng, latB, lngB);
-            return distA - distB;
+            return calculateDistance(location.lat, location.lng, latA, lngA) - calculateDistance(location.lat, location.lng, latB, lngB);
         });
 
         const closest = sorted[0];
         const latCl = closest.coords?.lat || closest.coordinates?.lat;
         const lngCl = closest.coords?.lng || closest.coordinates?.lng;
         const dist = calculateDistance(location.lat, location.lng, latCl, lngCl);
-        
+
+        const thumbSrc = closest.image
+            ? (closest.image.startsWith('/') ? closest.image : closest.kind === 'gastro' ? `/images/gastro/${closest.image}` : `/images/${closest.image}`)
+            : null;
+
         return {
             ...closest,
-            humanDist: formatHumanDistance(dist),
+            thumbSrc,
+            humanDist: formatInTownDistance(dist),
             greeting: settings.greetings[greetingIndex % settings.greetings.length],
             settingsIcon: closest.icon || settings.icon || Landmark
         };
-    }, [location, appData, greetingIndex, mode]);
+    }, [isInTown, location, appData, greetingIndex, mode]);
 
-    const Icon = closestItem?.settingsIcon || Landmark;
-
-    return (
-        <div className="mb-8 relative">
-            {!location && locationError ? (
-                <div
-                    className="bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 rounded-2xl p-5 flex items-center justify-between gap-3 backdrop-blur-[20px]"
-                >
-                    <div className="flex items-center gap-3 min-w-0">
-                        <Navigation className="w-4 h-4 text-gold-text dark:text-gold-light shrink-0" />
-                        <span className="text-xs font-medium text-slate-500 dark:text-zinc-400 tracking-wide">
-                            {locationError === 'denied'
-                                ? 'Nincs engedély a helymeghatározáshoz.'
-                                : 'Nem sikerült meghatározni a pozíciódat.'}
-                        </span>
-                    </div>
+    // IN-TOWN DISCOVERY MODE
+    if (isInTown && closestItem) {
+        const Icon = closestItem.settingsIcon || Landmark;
+        return (
+            <div className="relative group">
+                <div className="relative overflow-hidden rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-gold/25 dark:border-gold/30 shadow-card hover:shadow-floating transition-all duration-300">
                     <button
-                        onClick={requestLocation}
-                        className="shrink-0 px-3 py-1.5 rounded-full bg-gold/15 dark:bg-gold/20 text-gold-text dark:text-gold-light text-[11px] font-bold uppercase tracking-wide hover:bg-gold/25 transition-colors"
+                        onClick={(e) => {
+                            e.preventDefault();
+                            e.stopPropagation();
+                            setMode(mode === 'contextual' ? 'walking' : 'contextual');
+                        }}
+                        className="absolute bottom-3 right-3 z-20 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-light dark:bg-white/10 text-[10px] font-bold uppercase tracking-wider text-gold-text dark:text-gold-light border border-gold/30 hover:bg-brand hover:text-gold-light transition-colors active:scale-95"
                     >
-                        Újra
+                        {mode === 'contextual' ? (
+                            <><Footprints className="w-3 h-3" /> Séta mód</>
+                        ) : (
+                            <><RotateCcw className="w-3 h-3" /> Most ajánlott</>
+                        )}
                     </button>
-                </div>
-            ) : !location ? (
-                <div
-                    className="bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 rounded-2xl p-5 flex items-center justify-center gap-3 backdrop-blur-[20px]"
-                >
-                    <Navigation className="w-4 h-4 text-gold-text dark:text-gold-light" />
-                    <span className="text-xs font-medium text-slate-500 dark:text-zinc-400 tracking-wide">
-                        GPS pozíció meghatározása...
-                    </span>
-                </div>
-            ) : closestItem && (
-                <div className="relative group">
-                    {/* THE CARD CONTENT */}
-                    <div className="relative overflow-hidden rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-gold/20 dark:border-gold/30 shadow-card transition-all duration-500 group-hover:border-gold/50">
-                        
-                        {/* Mode Toggle Button (Floating Bottom-Right) */}
-                        <button 
-                            onClick={(e) => {
-                                e.preventDefault();
-                                e.stopPropagation();
-                                setMode(mode === 'contextual' ? 'walking' : 'contextual');
-                            }}
-                            className="absolute bottom-3 right-3 z-20 flex items-center gap-1 px-3 py-1 rounded-full bg-white/80 dark:bg-white/10 text-[9px] font-semibold uppercase tracking-widest text-gold-text dark:text-gold-light border border-gold/30 shadow-card hover:bg-brand hover:text-white transition-all active:scale-95"
-                        >
-                            {mode === 'contextual' ? (
-                                <><Footprints className="w-2.5 h-2.5" /> Csak sétálok</>
-                            ) : (
-                                <><RotateCcw className="w-2.5 h-2.5" /> Gasztro</>
-                            )}
-                        </button>
 
-                        <Link to={closestItem.to} className="block p-3 sm:p-5 pb-8 sm:pb-5">
-                            <div className="relative z-10 flex items-center gap-4 sm:gap-6">
-                                <div className={`aspect-square w-12 h-12 sm:w-16 sm:h-16 flex-shrink-0 flex items-center justify-center rounded-xl sm:rounded-2xl shadow-card transition-transform duration-500 group-hover:scale-105 ${mode === 'walking' ? 'bg-emerald-600 text-white' : 'bg-brand text-gold-light'}`}>
-                                    <Icon className="w-6 h-6 sm:w-8 sm:h-8" />
-                                </div>
-                                
-                                <div className="flex-1 min-w-0 mt-1">
-                                    <div className="flex items-center gap-1.5 mb-0.5">
-                                        <p className="text-[11px] sm:text-sm font-semibold tracking-display text-gold-text dark:text-gold-light leading-tight">
-                                            {closestItem.greeting}
-                                        </p>
-                                    </div>
-                                    <h3 className="text-lg sm:text-2xl font-bold text-slate-800 dark:text-white leading-tight mb-1 truncate">
-                                        {closestItem.name}
-                                    </h3>
-                                    <div className="flex items-center gap-1.5 text-slate-500 dark:text-zinc-400 line-clamp-1">
-                                        <MapPin className="w-3 h-3 sm:w-3.5 h-3.5" />
-                                        <span className="text-[10px] sm:text-xs font-bold uppercase tracking-wide">
-                                            {closestItem.humanDist}
-                                        </span>
-                                    </div>
-                                </div>
+                    <Link to={closestItem.to} className="block p-4 sm:p-5 pb-11 sm:pb-5">
+                        <div className="flex items-center gap-4 sm:gap-5">
+                            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl overflow-hidden shrink-0 bg-brand text-gold-light flex items-center justify-center border border-slate-200/80 dark:border-white/10 shadow-card">
+                                {closestItem.thumbSrc ? (
+                                    <img
+                                        src={closestItem.thumbSrc}
+                                        alt={closestItem.name}
+                                        className="w-full h-full object-cover"
+                                    />
+                                ) : (
+                                    <Icon className="w-6 h-6" />
+                                )}
+                            </div>
 
-                                <div className="hidden md:flex bg-slate-100 dark:bg-white/5 p-4 rounded-xl text-slate-400 group-hover:text-gold-text dark:group-hover:text-gold-light transition-colors">
-                                    <ArrowRight className="w-6 h-6" />
+                            <div className="flex-1 min-w-0">
+                                <p className="text-[11px] font-bold uppercase tracking-wider text-gold-text dark:text-gold-light mb-0.5 truncate">
+                                    {closestItem.greeting}
+                                </p>
+                                <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-tight mb-1 truncate">
+                                    {closestItem.name}
+                                </h3>
+                                <div className="flex items-center gap-1.5 text-slate-500 dark:text-zinc-400">
+                                    <MapPin className="w-3.5 h-3.5 text-gold-text dark:text-gold-light shrink-0" />
+                                    <span className="text-xs font-semibold">
+                                        {closestItem.humanDist}
+                                    </span>
                                 </div>
                             </div>
-                        </Link>
+
+                            <div className="hidden md:flex w-10 h-10 rounded-xl bg-brand text-gold-light border border-gold/30 items-center justify-center group-hover:opacity-90 transition-opacity shrink-0">
+                                <ArrowRight className="w-5 h-5" />
+                            </div>
+                        </div>
+                    </Link>
+                </div>
+            </div>
+        );
+    }
+
+    // NATIONAL / REMOTE VISITOR & DEFAULT TRIP PLANNER MODE
+    const roadKm = distFromKoszeg !== null ? Math.max(25, Math.round(distFromKoszeg * 1.18)) : null;
+
+    return (
+        <div className="rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card p-5 sm:p-6">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                <div className="flex items-start gap-3.5 min-w-0">
+                    <div className="w-11 h-11 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center shrink-0 shadow-card">
+                        <Compass className="w-5 h-5" />
+                    </div>
+                    <div className="min-w-0">
+                        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gold-text dark:text-gold-light mb-0.5">
+                            {roadKm ? `Kőszegtől ~${roadKm} km-re jársz` : 'Tervezd meg a kőszegi utad'}
+                        </p>
+                        <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                            {roadKm
+                                ? `Kb. ${formatDriveTime(roadKm)} autóval az Alpokalja ékszerdobozáig`
+                                : 'Hétvégi kiruccanás, borozók és történelmi séták egy helyen'}
+                        </h3>
                     </div>
                 </div>
-            )}
+
+                <div className="flex items-center gap-2 shrink-0 flex-wrap">
+                    {roadKm ? (
+                        <a
+                            href="https://www.google.com/maps/dir/?api=1&destination=47.3895,16.5410"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand text-gold-light border border-gold/30 text-xs font-semibold hover:opacity-90 transition-opacity shadow-card"
+                        >
+                            <Navigation className="w-3.5 h-3.5" />
+                            Útvonal Kőszegre
+                        </a>
+                    ) : (
+                        <button
+                            type="button"
+                            onClick={requestLocation}
+                            className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-brand text-gold-light border border-gold/30 text-xs font-semibold hover:opacity-90 transition-opacity shadow-card"
+                        >
+                            <Navigation className="w-3.5 h-3.5" />
+                            Közelemben (GPS)
+                        </button>
+                    )}
+                </div>
+            </div>
         </div>
     );
 };

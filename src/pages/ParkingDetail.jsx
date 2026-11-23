@@ -71,7 +71,7 @@ export default function ParkingDetail() {
         <p className="text-red-500 mb-6 text-lg font-medium">Hiba: {error || "A parkoló nem található."}</p>
         <button
           onClick={() => navigate('/parking')}
-          className="px-6 py-3 bg-brand text-gold-light rounded-control font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+          className="px-6 py-3 bg-brand text-gold-light rounded-xl font-semibold shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
         >
           Vissza a listához
         </button>
@@ -128,12 +128,12 @@ export default function ParkingDetail() {
       </div>
 
       {/* --- CONTENT SHEET --- */}
-      <div className="relative -mt-8 px-4 z-20 max-w-7xl mx-auto">
+      <div className="relative -mt-8 px-4 z-20 max-w-5xl mx-auto">
         <FadeUp duration={1}>
           <div className="
               bg-surface-card dark:bg-surface-card-dark
               backdrop-blur-md
-              rounded-card
+              rounded-2xl
               border border-slate-200/80 dark:border-white/10
               shadow-card
               p-6 sm:p-10
@@ -147,18 +147,18 @@ export default function ParkingDetail() {
 
                 {/* Map Section */}
                 <FadeUp delay={0.2}>
-                  <h2 className="text-xl font-bold text-gray-900 dark:text-white flex items-center gap-3 mb-4">
+                  <h2 className="text-xl font-bold text-slate-900 dark:text-white flex items-center gap-3 mb-4">
                     <IoMapOutline className="text-gold-text dark:text-gold-light" />
                     Térkép
                     <button
                       onClick={handleLocateMe}
-                      className="ml-auto text-xs font-semibold bg-gold/15 text-gold-text dark:text-gold-light px-3 py-1.5 rounded-control border border-gold/30 hover:bg-brand hover:text-gold-light transition-colors"
+                      className="ml-auto text-xs font-semibold bg-gold/15 dark:bg-gold/20 text-gold-text dark:text-gold-light px-3 py-1.5 rounded-xl border border-gold/30 hover:bg-brand hover:text-gold-light transition-colors"
                     >
                       Hol vagyok?
                     </button>
                   </h2>
 
-                  <div className="h-80 w-full rounded-card overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card relative z-0">
+                  <div className="h-80 w-full rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card relative z-0">
                     {park.coords && zone ? (
                       <MapContainer
                         center={[park.coords.lat, park.coords.lng]}
@@ -190,10 +190,10 @@ export default function ParkingDetail() {
 
                 {park.zones && park.zones.length > 0 && (
                   <div>
-                    <p className="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2 pl-2">Érintett Utcák</p>
+                    <p className="text-xs font-semibold uppercase tracking-wider text-slate-400 dark:text-zinc-500 mb-2 pl-2">Érintett Utcák</p>
                     <div className="flex flex-wrap gap-2">
                       {park.zones.map((zone, idx) => (
-                        <span key={idx} className="bg-slate-100 dark:bg-white/5 text-gray-600 dark:text-gray-300 px-4 py-2 rounded-full text-xs font-semibold border border-slate-200/60 dark:border-white/5">
+                        <span key={idx} className="bg-surface-light dark:bg-white/5 text-slate-700 dark:text-zinc-300 px-4 py-2 rounded-full text-xs font-semibold border border-slate-200/80 dark:border-white/10">
                           {zone}
                         </span>
                       ))}
@@ -208,18 +208,22 @@ export default function ParkingDetail() {
                 {/* Info Grid */}
                 <FadeUp delay={0.1}>
                   <div className="grid grid-cols-2 gap-4">
-                    <div className="bg-slate-100 dark:bg-white/5 p-4 rounded-control border border-slate-200/60 dark:border-white/5 flex flex-col items-center justify-center text-center gap-1.5">
+                    <div className="bg-surface-light dark:bg-white/5 p-4 rounded-xl border border-slate-200/80 dark:border-white/10 flex flex-col items-center justify-center text-center gap-1.5">
                       <IoCarSportOutline className="text-2xl text-gold-text dark:text-gold-light" />
                       <div className="flex flex-col">
-                        <span className="text-lg font-bold text-gray-900 dark:text-white">{park.capacity || 'N/A'}</span>
-                        <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-500">Kapacitás</span>
+                        <span className="text-lg font-bold text-slate-900 dark:text-white">
+                          {park.capacity ? park.capacity : (park.zone_id === 1 ? '9733' : '9731')}
+                        </span>
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-zinc-400">
+                          {park.capacity ? 'Kapacitás' : 'SMS Zónakód'}
+                        </span>
                       </div>
                     </div>
-                    <div className="bg-slate-100 dark:bg-white/5 p-4 rounded-control border border-slate-200/60 dark:border-white/5 flex flex-col items-center justify-center text-center gap-1.5">
+                    <div className="bg-surface-light dark:bg-white/5 p-4 rounded-xl border border-slate-200/80 dark:border-white/10 flex flex-col items-center justify-center text-center gap-1.5">
                       <IoWalletOutline className="text-2xl text-gold-text dark:text-gold-light" />
                       <div className="flex flex-col">
-                        <span className="text-sm font-bold text-gray-900 dark:text-white leading-tight">{park.price || 'Ingyenes'}</span>
-                        <span className="text-[10px] font-semibold uppercase tracking-wider text-gray-500">Ár / Óra</span>
+                        <span className="text-sm font-bold text-slate-900 dark:text-white leading-tight">{park.price || 'Ingyenes'}</span>
+                        <span className="text-[10px] font-semibold uppercase tracking-wider text-slate-500 dark:text-zinc-400">Ár / Óra</span>
                       </div>
                     </div>
                   </div>
@@ -227,26 +231,34 @@ export default function ParkingDetail() {
 
                 {/* Details Card */}
                 <FadeUp delay={0.2}>
-                  <div className="bg-slate-100 dark:bg-white/5 rounded-control p-6 border border-slate-200/60 dark:border-white/5">
-                    <h3 className="text-base font-bold text-gray-900 dark:text-white mb-4 flex items-center gap-2">
+                  <div className="bg-surface-light dark:bg-white/5 rounded-2xl p-6 border border-slate-200/80 dark:border-white/10">
+                    <h3 className="text-base font-bold text-slate-900 dark:text-white mb-4 flex items-center gap-2">
                       <IoTimeOutline className="text-gold-text dark:text-gold-light" />
                       Részletek
                     </h3>
                     <div className="space-y-3">
                       <div>
-                        <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider block mb-1">Időszak</span>
-                        <span className="text-sm font-bold text-gray-900 dark:text-white block">{park.hours}</span>
+                        <span className="text-xs font-semibold text-slate-500 dark:text-zinc-400 uppercase tracking-wider block mb-1">Időszak</span>
+                        <span className="text-sm font-bold text-slate-900 dark:text-white block">{park.hours}</span>
                       </div>
                       <div className="w-full h-px bg-slate-200 dark:bg-white/10" />
                       <div>
-                        <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider block mb-1">Fizetés</span>
-                        <span className="text-sm font-bold text-gray-900 dark:text-white block">{park.payment && park.payment.join(', ')}</span>
+                        <span className="text-xs font-semibold text-slate-500 dark:text-zinc-400 uppercase tracking-wider block mb-1">Fizetés</span>
+                        <span className="text-sm font-bold text-slate-900 dark:text-white block">{park.payment && park.payment.join(', ')}</span>
                       </div>
                       <div className="w-full h-px bg-slate-200 dark:bg-white/10" />
                       <div>
-                        <span className="text-xs font-semibold text-gray-500 uppercase tracking-wider block mb-1">Cím</span>
-                        <span className="text-sm font-medium text-gray-700 dark:text-gray-300 block">{park.address}</span>
+                        <span className="text-xs font-semibold text-slate-500 dark:text-zinc-400 uppercase tracking-wider block mb-1">Cím</span>
+                        <span className="text-sm font-medium text-slate-700 dark:text-zinc-300 block">{park.address}</span>
                       </div>
+                      {park.note && (
+                        <>
+                          <div className="w-full h-px bg-slate-200 dark:bg-white/10" />
+                          <div className="text-xs font-semibold text-amber-600 dark:text-amber-400 bg-amber-500/10 border border-amber-500/20 rounded-xl p-3">
+                            {park.note}
+                          </div>
+                        </>
+                      )}
                     </div>
                   </div>
                 </FadeUp>
@@ -258,7 +270,7 @@ export default function ParkingDetail() {
                       href={`https://www.google.com/maps/dir/?api=1&destination=${park.coords.lat},${park.coords.lng}`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="w-full bg-brand text-gold-light p-4 rounded-control flex items-center justify-center gap-3 transition-opacity hover:opacity-90 group shadow-card border border-gold/30"
+                      className="w-full bg-brand text-gold-light p-4 rounded-xl flex items-center justify-center gap-3 transition-opacity hover:opacity-90 group shadow-card border border-gold/30"
                     >
                       <IoNavigateOutline className="text-xl group-hover:scale-110 transition-transform" />
                       <span className="font-semibold text-base">Odaút Tervezése</span>

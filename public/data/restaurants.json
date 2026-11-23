@@ -81,7 +81,7 @@
       "lat": 47.388605544166026,
       "lng": 16.542428363691183
     },
-    "image": "ibrahim_boutique.jpg",
+    "image": "ibrahim.jpg",
     "gallery": [
       "ibrahim_boutique_g1.jpg"
     ],
@@ -363,7 +363,7 @@
     "reviews_count": 20,
     "price_from": 250,
     "currency": "HUF",
-    "phone": "+36203437380",
+    "phone": "+36 20 343 7380",
     "email": "stella@fagyizo.hu",
     "website": null,
     "facebook": "https://www.facebook.com/Stella-Fagyizó-100049499337232",
@@ -403,7 +403,7 @@
     "currency": "HUF",
     "phone": "+36 94 360 638",
     "email": "varkor@cukraszda.hu",
-    "website": "https://varpark-cukraszda.eatbu.com",
+    "website": "",
     "facebook": null,
     "delivery": false,
     "open_all_year": true,
@@ -896,7 +896,7 @@
       "borkóstoló",
       "helyi bor"
     ],
-    "address": "9730 Kőszeg, Várkör 54",
+    "address": "9730 Kőszeg, Várkör 54.",
     "coords": {
       "lat": 47.390608628572295,
       "lng": 16.539174672150505
@@ -915,7 +915,7 @@
     "reviews_count": 85,
     "price_from": 1400,
     "currency": "HUF",
-    "phone": "+36 30 9936 880",
+    "phone": "+36 30 993 6880",
     "email": null,
     "website": null,
     "facebook": "https://www.facebook.com/Poncichter-Borozó-100045433495810/",
@@ -1141,7 +1141,7 @@
       "családbarát",
       "parkoló"
     ],
-    "address": "9730 Kőszeg, Kőszegi út 41.",
+    "address": "9730 Kőszeg, Szombathelyi út 8–10.",
     "coords": {
       "lat": 47.377351363424026,
       "lng": 16.55824591553288
@@ -1161,7 +1161,7 @@
     "reviews_count": 55,
     "price_from": 2800,
     "currency": "HUF",
-    "phone": "+36 94 563 050",
+    "phone": "+36 94 360 056",
     "email": "info@alpokaljapanzio.hu",
     "website": "https://alpokaljapanzio.hu",
     "facebook": "https://www.facebook.com/AlpokaljaPanzio",
@@ -1202,7 +1202,7 @@
     "reviews_count": 40,
     "price_from": 1800,
     "currency": "HUF",
-    "phone": "+36 94 367377",
+    "phone": "+36 94 367 377",
     "email": null,
     "website": "https://zombieskoszeg.hu/",
     "facebook": "https://www.facebook.com/zombiesenlostacos",
@@ -1301,7 +1301,7 @@
       "kávé",
       "kültéri ülőhely"
     ],
-    "address": "9730 Kőszeg, Várkör 70.",
+    "address": "9730 Kőszeg, Várkör 68.",
     "coords": {
       "lat": 47.390072102529565,
       "lng": 16.537822693350257
@@ -1319,9 +1319,9 @@
     "reviews_count": 23,
     "price_from": 350,
     "currency": "HUF",
-    "phone": null,
+    "phone": "+36 94 363 717",
     "email": null,
-    "website": null,
+    "website": "https://varpark-cukraszda.eatbu.com",
     "facebook": null,
     "delivery": false,
     "open_all_year": true,
@@ -1341,7 +1341,7 @@
       "torta",
       "elvitel"
     ],
-    "address": "9730 Kőszeg, Rohonci utca 14.",
+    "address": "9730 Kőszeg, Rákóczi Ferenc utca 14.",
     "coords": {
       "lat": 47.38648499711119,
       "lng": 16.542339895231503
@@ -1360,7 +1360,7 @@
     "reviews_count": 53,
     "price_from": 500,
     "currency": "HUF",
-    "phone": null,
+    "phone": "+36 70 883 3000",
     "email": null,
     "website": null,
     "facebook": null,
@@ -1438,7 +1438,7 @@
     "reviews_count": 8,
     "price_from": 1200,
     "currency": "HUF",
-    "phone": null,
+    "phone": "+36 20 541 3003",
     "email": null,
     "website": null,
     "facebook": null,

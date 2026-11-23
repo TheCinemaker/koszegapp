@@ -44,10 +44,8 @@ const ProviderSetup = lazyWithRetry(() => import('../pages/ProviderSetup'));
 const BusinessDashboard = lazyWithRetry(() => import('../pages/BusinessDashboard'));
 const Admin = lazyWithRetry(() => import('../pages/Admin.jsx'));
 const SecretRegister = lazyWithRetry(() => import('../pages/SecretRegister.jsx'));
-const CityPass = lazyWithRetry(() => import('../pages/CityPass'));
 const LegalNotice = lazyWithRetry(() => import('../pages/LegalNotice'));
 const GameRules = lazyWithRetry(() => import('../pages/GameRules'));
-const TeaserPage = lazyWithRetry(() => import('../pages/TeaserPage'));
 const FoodOrderPage = lazyWithRetry(() => import('../pages/FoodOrderPage'));
 const FoodAdmin = lazyWithRetry(() => import('../pages/FoodAdmin'));
 const FoodAuthPage = lazyWithRetry(() => import('../pages/FoodAuthPage'));
@@ -64,10 +62,8 @@ const Partners = lazyWithRetry(() => import('../pages/Partners'));
 const SuperAdmin = lazyWithRetry(() => import('../pages/SuperAdmin'));
 const TermsProvider = lazyWithRetry(() => import('../pages/TermsProvider'));
 const FeatureShowcase = lazyWithRetry(() => import('../pages/FeatureShowcase'));
-const NearbyDiscoveryDemo = lazyWithRetry(() => import('../pages/NearbyDiscoveryDemo'));
 const EatsLanding = lazyWithRetry(() => import('../pages/EatsLanding'));
 const Moments = lazyWithRetry(() => import('../pages/Moments'));
-const OstromPage = lazyWithRetry(() => import('../pages/OstromPage'));
 const KoszegChat = lazyWithRetry(() => import('../pages/KoszegChat'));
 const Adatbekero = lazyWithRetry(() => import('../pages/Adatbekero'));
 const TimeMachinePage = lazyWithRetry(() => import('../pages/TimeMachinePage'));
@@ -90,6 +86,10 @@ const KioskIdleWrapper = lazyWithRetry(() => import('./Kiosk/KioskIdleWrapper'))
 // VisitPointer Standalone Apps
 const VisitPointerDisplay = lazyWithRetry(() => import('../pages/VisitPointer/Display'));
 const VisitPointerPhone = lazyWithRetry(() => import('../pages/VisitPointer/Phone'));
+
+// Kőszeg Quest – Interaktív nyomozójáték
+const QuestHub = lazyWithRetry(() => import('../quest/pages/QuestHub'));
+const QuestAdmin = lazyWithRetry(() => import('../quest/pages/QuestAdmin'));
 
 // Footer is small and used everywhere, keep static to avoid flicker
 import Footer from './Footer';
@@ -143,7 +143,6 @@ export default function AnimatedRoutes({ appData, weather }) {
         <AnimatePresence custom={direction} initial={false}>
           <Routes location={location} key={location.pathname}>
           <Route path="/" element={<PageWrapper morph><Home appData={appData} weather={weather} /></PageWrapper>} />
-          <Route path="/szuret" element={<PageWrapper morph><Home appData={appData} weather={weather} /></PageWrapper>} />
 
           <Route path="/attractions" element={<PageWrapper><Attractions attractions={appData.attractions} loading={appData.loading} /></PageWrapper>} />
           <Route path="/attractions/:id" element={<PageWrapper><AttractionDetail /></PageWrapper>} />
@@ -195,13 +194,11 @@ export default function AnimatedRoutes({ appData, weather }) {
           <Route path="/game/intro-experience" element={<PageWrapper><IntroExperience /></PageWrapper>} />
           <Route path="/game/start" element={<PageWrapper><SoftStart /></PageWrapper>} />
           <Route path="/game/gem/:id" element={<PageWrapper><GemDetail /></PageWrapper>} />
-          <Route path="/game/gem/:id" element={<PageWrapper><GemDetail /></PageWrapper>} />
           <Route path="/game/treasure-chest" element={<PageWrapper><MyGems /></PageWrapper>} />
           <Route path="/game/scan" element={<PageWrapper><ScanIntro /></PageWrapper>} />
           <Route path="/game/scan/live" element={<ScanLive />} />
           <Route path="/game/legal" element={<PageWrapper><LegalNotice /></PageWrapper>} />
           <Route path="/game/rules" element={<PageWrapper><GameRules /></PageWrapper>} />
-          <Route path="/teaser" element={<TeaserPage />} />
 
           {/* <Route path="/kronoszkop" element={
             <motion.div
@@ -232,7 +229,6 @@ export default function AnimatedRoutes({ appData, weather }) {
           <Route path="/provider-setup" element={<PageWrapper><ProviderSetup /></PageWrapper>} />
           <Route path="/business" element={<PageWrapper><BusinessDashboard /></PageWrapper>} />
           <Route path="/secret-setup" element={<PageWrapper><SecretRegister /></PageWrapper>} />
-          <Route path="/city-pass" element={<PageWrapper><CityPass /></PageWrapper>} />
           <Route path="/eats" element={<PageWrapper showFooter={false}><FoodOrderPage appData={appData} /></PageWrapper>} />
           <Route path="/eats-admin" element={<PageWrapper><FoodAdmin /></PageWrapper>} />
           <Route path="/eats-auth" element={<PageWrapper showFooter={false}><FoodAuthPage /></PageWrapper>} />
@@ -257,13 +253,9 @@ export default function AnimatedRoutes({ appData, weather }) {
           {/* Ticket System Routes (Isolated Module) */}
           <Route path="/tickets" element={<PageWrapper><TicketPurchase /></PageWrapper>} />
           <Route path="/tickets/success" element={<PageWrapper><TicketSuccess /></PageWrapper>} />
-          <Route path="/ostrom" element={<PageWrapper><OstromPage /></PageWrapper>} />
           <Route path="/tickets/scanner" element={<PageWrapper showFooter={false}><TicketScanner /></PageWrapper>} />
           <Route path="/tickets/admin" element={<PageWrapper><TicketAdmin /></PageWrapper>} />
           <Route path="/tickets/print/:ticketId" element={<PageWrapper showFooter={false}><TicketPrint /></PageWrapper>} />
-
-          {/* Redesign Preview (Temporary) */}
-          <Route path="/nearby-demo" element={<PageWrapper><NearbyDiscoveryDemo appData={appData} weather={weather} /></PageWrapper>} />
 
           {/* New Eats Landing */}
           <Route path="/eats-landing" element={<EatsLanding />} />
@@ -297,6 +289,10 @@ export default function AnimatedRoutes({ appData, weather }) {
           <Route path="/menu/:restaurantId/:tableId" element={<QRMenu />} />
           <Route path="/menu-admin" element={<QRAdmin />} />
 
+          {/* Kőszeg Quest – Városi nyomozójáték */}
+          <Route path="/quest" element={<PageWrapper showFooter={false}><QuestHub /></PageWrapper>} />
+          <Route path="/quest/admin" element={<PageWrapper showFooter={false}><QuestAdmin /></PageWrapper>} />
+
           </Routes>
         </AnimatePresence>
         </LayoutGroup>
@@ -321,7 +317,9 @@ const PageWrapper = ({ children, showFooter = true, morph = false }) => {
 
   // Detemine if the current route has the global header (mirrors App.jsx logic)
   const isKioskMode = localStorage.getItem('kiosk_mode') === 'true';
+  const isQuestRoute = location.pathname.startsWith('/quest');
   const hasHeader = !isKioskMode &&
+                    !isQuestRoute &&
                     !location.pathname.startsWith('/eats') &&
                     !location.pathname.startsWith('/scanner') &&
                     !location.pathname.startsWith('/buy-pass') &&
@@ -357,7 +355,7 @@ const PageWrapper = ({ children, showFooter = true, morph = false }) => {
       overflowX: 'hidden'
     }}
   >
-    <div className={`min-h-screen flex flex-col ${hasHeader ? 'pt-20' : 'pt-4'}`}>
+    <div className={`min-h-screen flex flex-col ${hasHeader ? 'pt-20' : isQuestRoute ? '' : 'pt-4'}`}>
       <div className="flex-1">
         {children}
       </div>

@@ -30,7 +30,7 @@ export default function MessageModal({ isOpen, onClose, recipientId, recipientNa
             if (error) throw error;
             if (!data || data.length === 0) throw new Error("A mentés nem sikerült (RLS blokkolás lehet az oka)!");
 
-            toast.success('Üzenet elküldve! 📨');
+            toast.success('Üzenet elküldve!');
             setMessage('');
             onClose();
         } catch (error) {

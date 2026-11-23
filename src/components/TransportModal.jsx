@@ -12,21 +12,21 @@ export default function TransportModal({ isOpen, onClose }) {
             subtitle: "Szombathely - Kőszeg vonal",
             icon: <IoTrainOutline className="text-2xl" />,
             url: "https://jegy.mav.hu/",
-            color: "bg-blue-100 text-blue-600 dark:bg-blue-900/30 dark:text-blue-400"
+            color: "bg-brand text-gold-light border border-gold/30"
         },
         {
             title: "Utas.hu (Busz)",
             subtitle: "Helyi és távolsági buszok",
             icon: <IoBusOutline className="text-2xl" />,
             url: "https://utas.hu/",
-            color: "bg-yellow-100 text-yellow-600 dark:bg-yellow-900/30 dark:text-yellow-400"
+            color: "bg-gold/15 text-gold-text dark:bg-gold/20 dark:text-gold-light border border-gold/30"
         },
         {
             title: "Volánbusz.hu",
             subtitle: "Hivatalos menetrend",
             icon: <IoCalendarOutline className="text-2xl" />,
             url: "https://www.volanbusz.hu/hu",
-            color: "bg-gray-100 text-gray-600 dark:bg-gray-900/30 dark:text-gray-400"
+            color: "bg-slate-100 text-slate-700 dark:bg-white/10 dark:text-slate-300 border border-slate-200/80 dark:border-white/10"
         }
     ];
 
@@ -43,19 +43,22 @@ export default function TransportModal({ isOpen, onClose }) {
                     initial={{ scale: 0.9, opacity: 0, y: 20 }}
                     animate={{ scale: 1, opacity: 1, y: 0 }}
                     exit={{ scale: 0.9, opacity: 0, y: 20 }}
-                    className="bg-white dark:bg-[#1a1c2e] rounded-3xl shadow-2xl w-full max-w-2xl max-h-[85vh] overflow-hidden flex flex-col"
+                    className="bg-surface-card dark:bg-surface-card-dark rounded-3xl border border-slate-200/80 dark:border-white/10 shadow-2xl w-full max-w-2xl max-h-[85vh] overflow-hidden flex flex-col"
                     onClick={(e) => e.stopPropagation()}
                 >
                     {/* Header */}
-                    <div className="p-6 border-b border-gray-100 dark:border-white/10 flex items-center justify-between">
-                        <h2 className="text-2xl font-bold text-gray-900 dark:text-white flex items-center gap-2">
-                            <span className="text-3xl">🚌</span> Menetrendek
+                    <div className="p-6 border-b border-slate-200/80 dark:border-white/10 flex items-center justify-between">
+                        <h2 className="text-2xl font-bold text-slate-900 dark:text-white flex items-center gap-3">
+                            <span className="w-10 h-10 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center text-xl shrink-0">
+                                <IoBusOutline />
+                            </span>
+                            Menetrendek
                         </h2>
                         <button
                             onClick={onClose}
-                            className="p-2 rounded-full hover:bg-gray-100 dark:hover:bg-white/10 transition-colors"
+                            className="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-white/10 transition-colors"
                         >
-                            <IoClose className="text-2xl text-gray-500 dark:text-gray-400" />
+                            <IoClose className="text-2xl text-slate-500 dark:text-slate-400" />
                         </button>
                     </div>
 
@@ -68,18 +71,18 @@ export default function TransportModal({ isOpen, onClose }) {
                                     href={link.url}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="group flex items-center justify-between p-5 rounded-2xl bg-white dark:bg-white/5 border border-gray-100 dark:border-white/5 shadow-sm hover:shadow-md hover:border-blue-200 transition-all"
+                                    className="group flex items-center justify-between p-5 rounded-2xl bg-surface-light/60 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 shadow-card hover:shadow-floating hover:border-gold/40 transition-all"
                                 >
                                     <div className="flex items-center gap-4">
-                                        <div className={`w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 ${link.color}`}>
+                                        <div className={`w-12 h-12 rounded-xl flex items-center justify-center shrink-0 ${link.color}`}>
                                             {link.icon}
                                         </div>
                                         <div>
-                                            <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-1 group-hover:text-blue-600 transition-colors">{link.title}</h3>
-                                            <p className="text-sm text-gray-500 dark:text-gray-400">{link.subtitle}</p>
+                                            <h3 className="text-lg font-bold text-slate-900 dark:text-white mb-1 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">{link.title}</h3>
+                                            <p className="text-sm text-slate-500 dark:text-slate-400">{link.subtitle}</p>
                                         </div>
                                     </div>
-                                    <div className="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center group-hover:bg-blue-500 group-hover:text-white transition-all">
+                                    <div className="w-10 h-10 rounded-full bg-brand/10 dark:bg-white/10 text-brand dark:text-gold-light flex items-center justify-center group-hover:bg-brand group-hover:text-gold-light transition-all">
                                         <IoArrowForward className="text-xl" />
                                     </div>
                                 </a>
@@ -88,8 +91,8 @@ export default function TransportModal({ isOpen, onClose }) {
                     </div>
 
                     {/* Footer */}
-                    <div className="p-4 bg-gray-50 dark:bg-white/5 border-t border-gray-100 dark:border-white/10 text-center">
-                        <p className="text-xs text-gray-400">
+                    <div className="p-4 bg-surface-light dark:bg-white/5 border-t border-slate-200/80 dark:border-white/10 text-center">
+                        <p className="text-xs text-slate-400 dark:text-slate-500">
                             A linkek külső oldalakra mutatnak.
                         </p>
                     </div>

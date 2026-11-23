@@ -15,7 +15,6 @@ import {
 import { hu } from 'date-fns/locale';
 import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import {
-  FaArrowLeft,
   FaHeart,
   FaRegHeart,
   FaMapMarkerAlt,
@@ -26,10 +25,11 @@ import {
   FaList,
   FaCalendarPlus
 } from 'react-icons/fa';
-import { IoCalendarOutline, IoChevronForward } from 'react-icons/io5';
+import { IoChevronForward } from 'react-icons/io5';
 import { Toaster, toast } from 'react-hot-toast';
 import GhostImage from '../components/GhostImage';
 import { FadeUp } from '../components/AppleMotion';
+import EditorialPageHeader from '../components/EditorialPageHeader';
 import SEO from '../components/SEO';
 
 const MONTH_SHORT = ['Jan', 'Feb', 'Már', 'Ápr', 'Máj', 'Jún', 'Júl', 'Aug', 'Szep', 'Okt', 'Nov', 'Dec'];
@@ -86,7 +86,7 @@ const SurroundingEventCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
         whileHover={{ scale: 1.02 }}
         whileTap={{ scale: 0.98 }}
         transition={{ duration: 0.3 }}
-        className="relative h-full bg-white/70 dark:bg-white/5 backdrop-blur-[30px] rounded-2xl overflow-hidden shadow-sm hover:shadow-md border border-white/60 dark:border-white/10 flex flex-col"
+        className="relative h-full bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card hover:shadow-floating rounded-2xl overflow-hidden flex flex-col transition-all duration-300"
       >
         <div className="p-3 pb-0">
           <div className="relative aspect-[3/2] overflow-hidden rounded-xl isolate bg-gray-100 dark:bg-zinc-800 flex items-center justify-center">
@@ -117,9 +117,9 @@ const SurroundingEventCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
               <GhostImage className="w-full h-full" />
             </div>
 
-            <div className="absolute top-3 left-3 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md rounded-xl p-1.5 min-w-[52px] text-center shadow-md border border-white/20 z-20">
-              <div className="text-[10px] font-bold uppercase text-brand dark:text-brand-light tracking-wider">{monthStr}</div>
-              <div className="text-xl font-black text-gray-800 dark:text-white leading-none">{dayStr}</div>
+            <div className="absolute top-3 left-3 bg-white/90 dark:bg-gray-900/90 backdrop-blur-md rounded-xl p-1.5 min-w-[52px] text-center shadow-card border border-white/20 z-20">
+              <div className="text-[10px] font-bold uppercase text-gold-text dark:text-gold-light tracking-wider">{monthStr}</div>
+              <div className="text-xl font-bold text-gray-800 dark:text-white leading-none">{dayStr}</div>
             </div>
 
             {!isPast && (
@@ -133,12 +133,12 @@ const SurroundingEventCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
 
             <div className="absolute bottom-3 left-3 flex gap-2 overflow-hidden max-w-[80%] z-20">
               {isMultiDay && (
-                <span className="px-2.5 py-0.5 rounded-full bg-amber-400/90 text-amber-900 text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm shadow-sm">
+                <span className="px-2.5 py-0.5 rounded-full bg-gold text-brand-deep text-[10px] font-bold uppercase tracking-wider shadow-card">
                   Többnapos
                 </span>
               )}
               {evt.settlement && (
-                <span className="px-2.5 py-0.5 rounded-full bg-brand text-gold-light text-[10px] font-bold uppercase tracking-wider backdrop-blur-sm shadow-sm">
+                <span className="px-2.5 py-0.5 rounded-full bg-brand text-gold-light border border-gold/40 text-[10px] font-bold uppercase tracking-wider shadow-card">
                   {evt.settlement}
                 </span>
               )}
@@ -146,15 +146,15 @@ const SurroundingEventCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
           </div>
         </div>
 
-        <div className="p-4 flex-1 flex flex-col justify-between relative">
+        <div className="p-5 flex-1 flex flex-col justify-between relative">
           <div>
-            <h3 className="text-lg font-bold text-gray-900 dark:text-white tracking-tight line-clamp-2 leading-snug mb-2 min-h-[3rem]">
+            <h3 className="text-base font-semibold text-gray-900 dark:text-white tracking-display line-clamp-2 leading-snug mb-2 min-h-[2.5rem]">
               {evt.name}
             </h3>
             <div className="flex items-center gap-2 text-xs text-gray-500 dark:text-gray-400 font-medium">
               {evt.location && (
                 <span className="flex items-center gap-1 truncate">
-                  <FaMapMarkerAlt className="text-brand dark:text-brand-light shrink-0" />
+                  <FaMapMarkerAlt className="text-gold-text dark:text-gold-light shrink-0" />
                   <span className="truncate">{evt.settlement ? `${evt.settlement}, ` : ''}{evt.location}</span>
                 </span>
               )}
@@ -164,8 +164,8 @@ const SurroundingEventCard = ({ evt, isFavorite, toggleFavorite, isPast }) => {
           </div>
 
           <div className="flex items-center justify-between mt-3 pt-2 border-t border-gray-100 dark:border-white/10">
-            <span className="text-xs font-semibold text-brand dark:text-brand-light">Részletek</span>
-            <IoChevronForward className="text-brand dark:text-brand-light text-sm opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all duration-300" />
+            <span className="text-xs font-semibold text-gold-text dark:text-gold-light">Részletek</span>
+            <IoChevronForward className="text-gold-text dark:text-gold-light text-sm opacity-0 group-hover:opacity-100 -translate-x-2 group-hover:translate-x-0 transition-all duration-300" />
           </div>
         </div>
       </motion.div>
@@ -190,6 +190,8 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
     if (propEvents && propEvents.length > 0) {
       setEvents(propEvents);
       setLoading(false);
+    } else if (propLoading) {
+      setLoading(true);
     } else {
       setLoading(true);
       fetchSurroundingEvents()
@@ -205,7 +207,7 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
         .catch(err => setError(err.message))
         .finally(() => setLoading(false));
     }
-  }, [propEvents]);
+  }, [propEvents, propLoading]);
 
   const now = new Date();
   const wkStart = startOfWeek(now, { weekStartsOn: 1 });
@@ -248,31 +250,16 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
 
   if (loading) return (
     <div className="min-h-screen pb-32 pt-4 px-4 relative text-gray-900 dark:text-gray-100">
-      <motion.div
-        layoutId="morph-surrounding-events"
-        transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-        className="max-w-4xl mx-auto flex items-center gap-4 mb-6 mt-2 px-4 py-4 rounded-2xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 shadow-sm"
-      >
-        <Link to="/" aria-label="Vissza" className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-          <FaArrowLeft className="text-lg text-brand dark:text-white" />
-        </Link>
-        <motion.div
-          layoutId="morph-surrounding-events-icon"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="w-10 h-10 flex-shrink-0 rounded-xl flex items-center justify-center text-2xl bg-gold/15 text-gold-text dark:text-gold-light border border-gold/30"
-        >
-          <IoCalendarOutline />
-        </motion.div>
-        <motion.h1
-          layoutId="morph-surrounding-events-title"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="text-xl font-bold tracking-tight text-gray-900 dark:text-white"
-        >
-          Hegyaljai programok
-        </motion.h1>
-      </motion.div>
-      <div className="flex justify-center mt-20">
-        <div className="w-12 h-12 border-4 border-brand dark:border-gold border-t-transparent rounded-2xl animate-spin"></div>
+      <div className="max-w-5xl mx-auto">
+        <EditorialPageHeader
+          title="Hegyaljai programok"
+          eyebrow="Kőszeg környéke"
+          image="/images/jurisics_ter.jpg"
+          backTo="/"
+        />
+        <div className="flex justify-center mt-20">
+          <div className="w-12 h-12 border-4 border-brand dark:border-gold border-t-transparent rounded-2xl animate-spin"></div>
+        </div>
       </div>
     </div>
   );
@@ -289,56 +276,32 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
       />
       <Toaster position="top-right" />
 
-      {/* 1. HEADER */}
-      <motion.div
-        layoutId="morph-surrounding-events"
-        transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-        className="max-w-4xl mx-auto flex items-center gap-4 mb-6 mt-2 px-4 py-4 rounded-2xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 shadow-sm"
-      >
-        <Link to="/" aria-label="Vissza" className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-          <FaArrowLeft className="text-lg text-brand dark:text-white" />
-        </Link>
-        <motion.div
-          layoutId="morph-surrounding-events-icon"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="w-10 h-10 flex-shrink-0 rounded-xl flex items-center justify-center text-2xl bg-gold/15 text-gold-text dark:text-gold-light border border-gold/30"
-        >
-          <IoCalendarOutline />
-        </motion.div>
-        <motion.h1
-          layoutId="morph-surrounding-events-title"
-          transition={{ layout: { type: 'spring', stiffness: 90, damping: 18, mass: 1 } }}
-          className="text-xl font-bold tracking-tight text-gray-900 dark:text-white"
-        >
-          Hegyaljai programok
-        </motion.h1>
-      </motion.div>
+      <div className="max-w-5xl mx-auto">
+        {/* 1. EDITORIAL HEADER */}
+        <EditorialPageHeader
+          title="Hegyaljai programok"
+          eyebrow="Kőszeg környéke"
+          image="/images/jurisics_ter.jpg"
+          backTo="/"
+          countLabel={`${filtered.length} program`}
+        />
 
-      <div className="max-w-4xl mx-auto">
         {/* 2. SEARCH */}
         <div className="mb-4">
-          <div className="flex gap-3 h-8">
+          <div className="h-12 p-1.5 rounded-2xl bg-surface-card dark:bg-surface-card-dark backdrop-blur-md border border-slate-200/80 dark:border-white/10 shadow-card flex items-center gap-2 focus-within:ring-2 focus-within:ring-brand/25 dark:focus-within:ring-gold/30 transition-all duration-300">
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder="Keress program névre, településre, leírásra..."
-              className="flex-1 h-full px-4 rounded-lg
-                         bg-white/60 dark:bg-gray-800/60
-                         backdrop-blur-md
-                         border border-white/40 dark:border-gray-700/50
-                         text-xs font-medium text-gray-900 dark:text-gray-100
-                         placeholder-gray-500 dark:placeholder-gray-400
-                         focus:outline-none focus:ring-2 focus:ring-brand/30
-                         shadow-sm transition-all duration-300
-                         hover:bg-white/80 dark:hover:bg-gray-800/80"
+              className="flex-1 h-full pl-3 pr-1 bg-transparent text-xs sm:text-sm font-medium text-gray-900 dark:text-gray-100 placeholder-gray-500 dark:placeholder-gray-400 focus:outline-none"
             />
             <button
-              className="w-8 h-8 rounded-lg flex items-center justify-center
-                         bg-brand text-gold-light shadow-sm border border-gold/30
-                         hover:opacity-90 hover:scale-105
-                         transition-all duration-300
-                         active:scale-95"
+              type="button"
+              aria-label="Keresés"
+              className="w-9 h-9 rounded-xl flex items-center justify-center
+                         bg-brand text-gold-light shadow-card border border-gold/30
+                         hover:opacity-90 active:scale-95 transition-all flex-shrink-0"
             >
               <FaSearch className="text-xs" />
             </button>
@@ -348,7 +311,7 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
         {/* 3. SETTLEMENT FILTER PILLS (Removed) */}
 
         {/* 4. DATE FILTERS (iOS style control) */}
-        <div className="mb-8 overflow-x-auto pb-2 scrollbar-hide">
+        <div className="mb-5 overflow-x-auto pb-2 scrollbar-hide">
           <div className="flex p-1 bg-gray-200/50 dark:bg-white/10 backdrop-blur-xl rounded-full relative w-full sm:w-auto sm:inline-flex min-w-min">
             {[
               { id: 'all', label: 'Mindegyik', icon: FaList },
@@ -387,9 +350,9 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
 
         {/* 5. EVENT GRID */}
         {upcoming.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-3">
             {upcoming.map((evt, idx) => (
-              <FadeUp key={evt.id} delay={idx * 0.08}>
+              <FadeUp key={evt.id} delay={Math.min(idx * 0.03, 0.25)} duration={0.4}>
                 <SurroundingEventCard
                   evt={evt}
                   isFavorite={isFavorite(evt.id)}
@@ -400,12 +363,12 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
           </div>
         ) : (
           <div className="text-center py-20">
-            <div className="text-6xl mb-4 grayscale opacity-30">📅</div>
+            <FaCalendarAlt className="text-5xl mx-auto mb-4 text-slate-300 dark:text-zinc-600" />
             <h3 className="text-lg font-bold text-gray-900 dark:text-white">Nincs találat</h3>
             <p className="text-gray-500 dark:text-gray-400">Nincs a szűrésnek megfelelő program ebben az időszakban.</p>
             <button 
               onClick={() => { setFilter('all'); setSearchQuery('') }} 
-              className="mt-4 px-6 py-2 bg-gold/15 text-gold-text dark:bg-gold/20 dark:text-gold-light rounded-xl font-bold hover:bg-gold/25 transition"
+              className="mt-4 px-6 py-2 bg-brand text-gold-light rounded-xl font-bold hover:opacity-90 transition shadow-card"
             >
               Szűrők törlése
             </button>
@@ -414,9 +377,9 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
 
         {/* Past Events */}
         {past.length > 0 && filter === 'all' && (
-          <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
-            <h3 className="text-sm font-bold mb-6 text-gray-400 uppercase tracking-widest text-center">Lezajlott programok</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 opacity-60 hover:opacity-100 transition-opacity duration-500">
+          <div className="mt-10 pt-8 border-t border-gray-200 dark:border-gray-800">
+            <h3 className="text-sm font-bold mb-5 text-gray-400 uppercase tracking-widest text-center">Lezajlott programok</h3>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 opacity-60 hover:opacity-100 transition-opacity duration-500">
               {past.map(evt => (
                 <SurroundingEventCard
                   key={evt.id}
@@ -435,10 +398,10 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
       {openPicker && (
         <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4">
           <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" onClick={() => setOpenPicker(false)} />
-          <div className="relative bg-white dark:bg-gray-800 rounded-2xl p-6 w-full max-w-sm shadow-xl animate-scale-in">
+          <div className="relative bg-surface-card dark:bg-surface-card-dark rounded-3xl p-6 w-full max-w-sm shadow-floating border border-slate-200/80 dark:border-white/10 animate-scale-in">
             <div className="flex justify-between items-center mb-6">
               <h3 className="text-lg font-bold text-gray-900 dark:text-white">Hónap választása</h3>
-              <button onClick={() => setOpenPicker(false)} className="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors">
+              <button onClick={() => setOpenPicker(false)} className="p-2 hover:bg-black/5 dark:hover:bg-white/10 rounded-full transition-colors">
                 <FaTimes className="text-gray-500" />
               </button>
             </div>
@@ -449,8 +412,8 @@ export default function SurroundingEvents({ events: propEvents, loading: propLoa
                   key={short}
                   onClick={() => { setSelectedMonth(idx + 1); setFilter('byMonth'); setOpenPicker(false); }}
                   className={`py-3 rounded-xl text-sm font-bold transition-all ${selectedMonth === idx + 1
-                    ? 'bg-brand text-gold-light shadow-md'
-                    : 'bg-gray-50 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gold/10 dark:hover:bg-gray-600 hover:text-gold-text'
+                    ? 'bg-brand text-gold-light shadow-card'
+                    : 'bg-slate-100 dark:bg-white/5 text-gray-700 dark:text-gray-300 hover:bg-gold/10 hover:text-gold-text'
                     }`}
                 >
                   {short}.
