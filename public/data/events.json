@@ -1,154 +1,5 @@
 [
   {
-    "id": "textil_es_ido_kiallitas_2026",
-    "name": "Textil és Idő – A Kortárs Textilművészeti Alkotóház kiállítása",
-    "date": "2026-10-23",
-    "endDate": "2026-11-30",
-    "end_date": "2026-11-30",
-    "time": "14:00",
-    "location": "Írottkő Natúrpark (Kőszeg, Fő tér 2.)",
-    "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
-    },
-    "description": "A Kortárs Textilművészeti Alkotóház szeretettel meghívja Önt és barátait a TEXTIL ÉS IDŐ című kiállítására!\n\n🧵 Kiállításmegnyitó: 2026. október 23. (péntek) • 14:00\n📍 Helyszín: Írottkő Natúrpark, Kőszeg, Fő tér 2.\n🗓 A kiállítás megtekinthető: 2026. november 30-ig\n\nA Kortárs Textilművészeti Alkotócsoport a textilben rejlő kreatív lehetőségeket kutatja a slow fashion és a fenntarthatóság jegyében.\n\nKörnyezettudatos, természetes és újrahasznosított anyagokból készítenek kortárs textilműalkotásokat, miközben új formákkal és technikákkal kísérleteznek.",
-    "tags": [
-      "kiállítás",
-      "textilművészet",
-      "kortárs művészet",
-      "slow fashion",
-      "fenntarthatóság",
-      "újrahasznosítás",
-      "kiállításmegnyitó",
-      "írottkő natúrpark",
-      "fő tér",
-      "kőszeg"
-    ],
-    "image": "textil_es_ido_kiallitas_2026.jpg",
-    "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "🧵 KIÁLLÍTÁS – NOV. 30-IG",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "makovecz_90_templomok_es_angyalok_2026",
-    "name": "Makovecz 90 – Templomok és Angyalok kiállítás",
-    "date": "2026-11-12",
-    "endDate": "2027-01-10",
-    "end_date": "2027-01-10",
-    "time": "17:00",
-    "location": "Jurisics vár, lovagterem",
-    "coords": {
-      "lat": 47.389692,
-      "lng": 16.538482
-    },
-    "description": "Makovecz Imre Kossuth-díjas építész 90. születési évfordulója alkalmából rendezett emlékkiállítás: „Templomok és Angyalok”.\n\n🏛️ Ünnepélyes megnyitó: 2026. november 12. (csütörtök) • 17:00\n📍 Helyszín: Jurisics vár, lovagterem\n🗓 A kiállítás megtekinthető: 2026. november 12. – 2027. január 10. között a Jurisics vár nyitvatartási idejében.\n\nA kiállítás Makovecz Imre szakrális építészetét, ikonikus templomait és angyalmotívumait mutatja be látványos tablókon, fotókon és terveken keresztül.\n\n★ A megnyitó és a kiállítás ingyenesen látogatható! ★\n\nℹ️ Szervező: Jurisics-vár Művelődési Központ és Várszínház (9730 Kőszeg, Rajnis u. 9., tel: 94/360-113, jurisics@koszeg.hu)",
-    "tags": [
-      "makovecz imre",
-      "kiállítás",
-      "építészet",
-      "templomok és angyalok",
-      "jurisics vár",
-      "lovagterem",
-      "ingyenes",
-      "várszínház"
-    ],
-    "image": "makovecz_90_2026.jpg",
-    "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "🏛️ MAKOVECZ 90 KIÁLLÍTÁS",
-    "isVarszinhaz": true
-  },
-  {
-    "id": "advent_a_naturparkban_2026",
-    "name": "Advent a Natúrparkban – Ahogy mi szeretjük...",
-    "date": "2026-11-20",
-    "endDate": "2026-12-23",
-    "end_date": "2026-12-23",
-    "time": "10:00-18:00",
-    "location": "Bakos Virágudvar – Műhelygaléria",
-    "coords": {
-      "lat": 47.38945,
-      "lng": 16.53985
-    },
-    "description": "ADVENT A NATÚRPARKBAN – AHOGY MI SZERETJÜK... 🎄✨\n34. Kiállítás és vásár az Írottkő Natúrpark kézműveseinek termékeiből.\n\n🎉 Ünnepélyes megnyitó: 2026. november 20. • 17:30\n🗓 Megtekinthető: 2026. december 23-ig, naponta 10:00–18:00 óra között\n📍 Helyszín: Bakos Virágudvar – Műhelygaléria (Kőszeg)\n\nEgyedi, helyi kézműves alkotások, ünnepi díszek és ajándékötletek az Írottkő Natúrpark alkotóitól.",
-    "tags": [
-      "advent",
-      "natúrpark",
-      "kézműves vásár",
-      "kiállítás",
-      "bakos virágudvar",
-      "kőszegi advent"
-    ],
-    "image": "koszegi_advent_2026.jpg",
-    "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "🎄 ADVENT A NATÚRPARKBAN",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "naturparki_puszedliportya_20261121",
-    "name": "Kincskereső Játék – Natúrparki Puszedliportya (Ingyenes családi program)",
-    "date": "2026-11-21",
-    "endDate": "2026-11-27",
-    "end_date": "2026-11-27",
-    "time": "09:00-20:00",
-    "location": "Kőszeg, Natúrparki kirakatok (Bem József utca, Várkör felőli rész)",
-    "coords": {
-      "lat": 47.38865,
-      "lng": 16.54315
-    },
-    "description": "KINCSKERESŐ JÁTÉK 🔍👀 Natúrparki Puszedliportya – Egyénileg, családilag teljesíthető pecsétgyűjtő játék Kőszeg történelmi belvárosában!\n\n🗓 Mikor teljesíthető? 2026. november 21–27. között bármikor!\n📍 Induló állomás: Kőszeg, Natúrparki kirakatok (Bem József utca Várkör felőli részén, a Várkör 39. szám alatt található Cerka Bt. papírbolt melletti kis utcában)\n⏱ A játék hossza: kb. 1–2 óra\n🎟️ A részvétel INGYENES!\n\n🌱 Idén is részt veszünk az Európai Hulladékcsökkentési Héten a KisKöszi hét akciónkkal!\nNovember 21. és 27. között izgalmas nyomozós kalandjátékra hívunk titeket Kőszeg történelmi belvárosába, a Várkörre. Négy állomás rejtőzik a régi házak, kapualjak és kirakatok között, mindegyiken egy feladat vár, a megoldások mellé pedig aranyos pecséteket kell gyűjtenetek menetleveletekbe.\n\n📬 A játékszabályt és a válaszlapot a natúrparki kirakatoknál találjátok a Bem József utcában. A kitöltött lapot ugyanitt, a natúrparki postaládába dobhatjátok be, a beküldőket pedig meglepetés várja!\nCsaláddal, barátokkal vagy csapatban is nekivághattok, és a játékhéten bármikor, a saját tempótokban teljesíthetitek.\nA játék a natúrparki (nem)vetélkedő családi kategóriájának is része!\n\n🍪 A kaland zárásaként november 28-án közös puszedlizésre várunk titeket a TÉRben (Fő tér 2.) a KisKöszi Napon!\n\n🔗 További infó: https://naturpark.hu/hu/turizmus/programnaptar/?pid=4960\nTinyGreen – A kevesebb zöldebb! | Interreg Programme Austria–Hungary",
-    "tags": [
-      "kincskereső",
-      "puszedliportya",
-      "pecsétgyűjtő",
-      "kisköszi",
-      "írottkő natúrpark",
-      "családi",
-      "gyerekprogram",
-      "ingyenes",
-      "kalandjáték"
-    ],
-    "image": "naturparki_puszedliportya_20261121.jpg",
-    "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "🔍 KINCSKERESŐ PUSZEDLIPORTYA",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "szonyi_ferenc_transcanada_ultra_20261124",
-    "name": "TransCanada Ultra – Filmvetítés, könyvbemutató és közönségtalálkozó Szőnyi Ferenccel",
-    "date": "2026-11-24",
-    "endDate": "2026-11-24",
-    "end_date": "2026-11-24",
-    "time": "18:00",
-    "location": "Jurisics vár (Kőszeg, Rajnis u. 9.)",
-    "coords": {
-      "lat": 47.389692,
-      "lng": 16.538482
-    },
-    "description": "TransCanada Ultra – Exkluzív filmvetítés, könyvbemutató és közönségtalálkozó Szőnyi Ferenccel! 🚴‍♂️🎬📖\n\n📍 Helyszín: Kőszegi Vár (9730 Kőszeg, Rajnis utca 9.)\n📅 Időpont: 2026. november 24. (kedd)\n🕕 Kezdés: 18:00 (Kapunyitás: kb. 17:30-tól)\n🔞 Korhatár: 16 év\n🎥 Trailer: https://youtu.be/2_mJa7n68Gs\n🎟️ Részvétel: Díjmentes (a helyszínen becsületkasszán keresztül lehet támogatást elhelyezni a világbajnok következő ausztráliai kalandjához)\n\n🌍 Világrekord a vásznon – Új, 80 perces verzióban!\nÉld át a komáromi Vasember, Szőnyi Ferenc felfoghatatlan, 12 500 km-es kanadai küldetését! A film a Yukon zord hegyeitől az Atlanti-óceánig kíséri végig a 45 napos, világrekordot jelentő emberfeletti küzdelmet.\nA film nemzetközileg is bizonyított: a rangos AIPS Sportfotó és Filmfesztiválon 1987 nevezett alkotás közül a 8. helyezést érte el!\n\n📖 EXKLUZÍV KÖNYVBEMUTATÓ & KÖZÖNSÉGTALÁLKOZÓ\nAz esemény egyben Szőnyi Ferenc legújabb könyvének bemutatója is, amely most még kizárólag a mozikban kapható!\nA vetítés után Feri személyesen mesél a kulisszatitkokról, a fizikai és mentális mélypontokról, és arról, mit tanít 12 500 kilométernyi küzdelem.\n\n✨ A vetítés után:\n• Exkluzív dedikálási lehetőség a legújabb könyvhöz\n• Kérdezz-felelek és kötetlen beszélgetés\n• Közös fotó a Vasemberrel\n• Megvásárolható lesz támogatói póló, pulóver és az új könyv\n\nGyere el, és inspirálódj egy történetből, ahol a kitartás és a hit nem ismer határokat!\n\nℹ️ A film a MindfreeK Productions közreműködésével készült.\nExecutive producer: Sárospataki Albert | Producer: Makrai Balázs | Rendező: Haris Péter (2025)",
-    "tags": [
-      "szőnyi ferenc",
-      "vasember",
-      "transcanada ultra",
-      "filmvetítés",
-      "könyvbemutató",
-      "közönségtalálkozó",
-      "kerékpár",
-      "sport",
-      "jurisics vár",
-      "ingyenes",
-      "várszínház"
-    ],
-    "image": "szonyi_ferenc_transcanada_ultra_20261124.jpg",
-    "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "🚴‍♂️ SZŐNYI FERENC – NOV. 24.",
-    "isVarszinhaz": true
-  },
-  {
     "id": "karacsonyfa_diszites_tuzoltok_20261128",
     "name": "Díszítsük fel együtt Kőszeg karácsonyfáját!",
     "date": "2026-11-28",
@@ -739,6 +590,26 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "image": "koszegi_advent_2026.jpg"
+  },
+  {
+    "name": "A Szent Korona Kőszegen (1944-1945)",
+    "date": "2026-12-08",
+    "time": "17:00",
+    "location": "Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Jurisics tér 6.)",
+    "coords": {
+      "lat": 47.388831,
+      "lng": 16.54079
+    },
+    "description": "Csiki István: A Szent Korona Kőszegen (1944-1945)\nSzeretettel várunk minden kedves érdeklődöt Csiki István történész, levéltárunk munkatársának előadására. \n📅: 2026. december 8. (kedd), 17 óra\n📍: Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Várkör 35-37)\nTovábbi részletek az esemény leírásában. \nA rendezvény a Magyar Levéltárosok Egyesülete által meghirdetett \"Nyitott Levéltárak\" 2026/2027. évi országos programsorozat keretében és támogatásával valósul meg.",
+    "tags": [
+      "bemutató"
+    ],
+    "image": "korona.jpg",
+    "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "id": "event-2026-1795516310096"
   },
   {
     "id": "bringadvent_biego_2026",
