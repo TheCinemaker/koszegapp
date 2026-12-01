@@ -1,31 +1,52 @@
 [
   {
-    "id": "karacsonyfa_diszites_tuzoltok_20261128",
-    "name": "Díszítsük fel együtt Kőszeg karácsonyfáját!",
-    "date": "2026-11-28",
-    "endDate": "2026-11-28",
-    "end_date": "2026-11-28",
-    "time": "10:00",
-    "location": "Kőszeg, Fő tér",
+    "id": "koszeg_csipkebogyo_alma_4952",
+    "name": "Csipkebogyó álma",
+    "date": "2026-11-07",
+    "endDate": "2026-12-04",
+    "end_date": "2026-12-04",
+    "time": "17:00",
+    "location": "Hotel Írottkő, Kőszeg (Fő tér 4.)",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38837,
+      "lng": 16.54249
     },
-    "description": "DÍSZÍTSÜK FEL EGYÜTT KŐSZEG KARÁCSONYFÁJÁT!\n\nIdőpont: 2026. november 28. (szombat) délelőtt\nHelyszín: Kőszeg, Fő tér\n\nIdén szeretnénk, ha Kőszeg karácsonyfája valóban mindannyiunk közös karácsonyfája lenne!\n\nA kőszegi tűzoltók különleges élménnyel készülnek: létrás tűzoltóautójuk segítségével a magasba emelik a résztvevőket, hogy saját díszeiket akár a karácsonyfa legmagasabb ágaira is felhelyezhessék!\n\nHOZZ MAGADDAL EGY KARÁCSONYFADÍSZT!\nÖrömmel fogadjuk a nagyobb, akár 20–30 cm-es, látványos díszeket, de a kisebb, szívünknek kedves karácsonyfadíszeknek is megtaláljuk a helyét!\n\nKépzeld el, milyen jó érzés lesz karácsonykor végigsétálni a Fő téren, felnézni a ragyogó fára, és azt mondani: „Ott van az én díszem is! Én is részese vagyok Kőszeg karácsonyának!”\n\nGyertek családostul, hozzátok a gyerekeket, nagyszülőket, barátokat! Töltsük meg együtt a város karácsonyfáját díszekkel, szeretettel és közös emlékekkel!\n\nMert ez a karácsonyfa a MIÉNK. Mindannyiunké!\n\nSzervezők: Kőszegi Turisztikai Szövetség és Kőszegi Önkéntes Tűzoltó Egyesület\n\nOsszátok meg az eseményt, hogy minél többen együtt ünnepelhessünk!",
+    "description": "Kálovicsné Káldi Betti kiállítása. Nyitva 2026. 12.04-ig.\n\n📍 Helyszín: Hotel Írottkő, Kőszeg (Fő tér 4.)\n🗓 Időpont: 2026. November 7. - 2026. December 4., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/csipkebogyo-alma-4952.html",
     "tags": [
-      "advent",
-      "karácsonyfa",
-      "karácsonyfa-díszítés",
       "fő tér",
-      "tűzoltók",
-      "közösségi",
-      "családi",
-      "ingyenes"
+      "hotel írottkő",
+      "ingyenes",
+      "kiállítás",
+      "kőszeg"
     ],
-    "image": "karacsonyfa_diszites_tuzoltok_20261128.jpg",
+    "image": "koszeg_csipkebogyo_alma_4952.jpg",
     "createdBy": "admin",
-    "highlight": true,
-    "highlightLabel": "KÖZÖS KARÁCSONYFA",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_makovecz_90_templomok_es_angyalok_4941",
+    "name": "Makovecz 90 - Templomok és Angyalok",
+    "date": "2026-11-12",
+    "endDate": "2027-01-10",
+    "end_date": "2027-01-10",
+    "time": "17:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Makovecz 90 - Templomok és Angyalok – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2026. November 12. - 2027. Január 10., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/makovecz-90-templomok-es-angyalok-4941.html",
+    "tags": [
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "koszeg_makovecz_90_templomok_es_angyalok_4941.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
@@ -55,6 +76,35 @@
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "💃 ADVENTI PERDÜLŐ",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "karacsonyfa_diszites_tuzoltok_20261128",
+    "name": "Díszítsük fel együtt Kőszeg karácsonyfáját!",
+    "date": "2026-11-28",
+    "endDate": "2026-11-28",
+    "end_date": "2026-11-28",
+    "time": "10:00",
+    "location": "Kőszeg, Fő tér",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "DÍSZÍTSÜK FEL EGYÜTT KŐSZEG KARÁCSONYFÁJÁT!\n\nIdőpont: 2026. november 28. (szombat) délelőtt\nHelyszín: Kőszeg, Fő tér\n\nIdén szeretnénk, ha Kőszeg karácsonyfája valóban mindannyiunk közös karácsonyfája lenne!\n\nA kőszegi tűzoltók különleges élménnyel készülnek: létrás tűzoltóautójuk segítségével a magasba emelik a résztvevőket, hogy saját díszeiket akár a karácsonyfa legmagasabb ágaira is felhelyezhessék!\n\nHOZZ MAGADDAL EGY KARÁCSONYFADÍSZT!\nÖrömmel fogadjuk a nagyobb, akár 20–30 cm-es, látványos díszeket, de a kisebb, szívünknek kedves karácsonyfadíszeknek is megtaláljuk a helyét!\n\nKépzeld el, milyen jó érzés lesz karácsonykor végigsétálni a Fő téren, felnézni a ragyogó fára, és azt mondani: „Ott van az én díszem is! Én is részese vagyok Kőszeg karácsonyának!”\n\nGyertek családostul, hozzátok a gyerekeket, nagyszülőket, barátokat! Töltsük meg együtt a város karácsonyfáját díszekkel, szeretettel és közös emlékekkel!\n\nMert ez a karácsonyfa a MIÉNK. Mindannyiunké!\n\nSzervezők: Kőszegi Turisztikai Szövetség és Kőszegi Önkéntes Tűzoltó Egyesület\n\nOsszátok meg az eseményt, hogy minél többen együtt ünnepelhessünk!",
+    "tags": [
+      "advent",
+      "karácsonyfa",
+      "karácsonyfa-díszítés",
+      "fő tér",
+      "tűzoltók",
+      "közösségi",
+      "családi",
+      "ingyenes"
+    ],
+    "image": "karacsonyfa_diszites_tuzoltok_20261128.jpg",
+    "createdBy": "admin",
+    "highlight": true,
+    "highlightLabel": "KÖZÖS KARÁCSONYFA",
     "isVarszinhaz": false
   },
   {
@@ -119,6 +169,38 @@
     "image": "advent_var_2026.jpg"
   },
   {
+    "id": "koszeg_koszegi_advent_4965",
+    "name": "Kőszegi Advent 2026 – Ünnepi programsorozat",
+    "date": "2026-11-28",
+    "endDate": "2026-12-24",
+    "end_date": "2026-12-24",
+    "time": "",
+    "location": "Kőszeg belváros (Fő tér, Jurisics vár, Jurisics tér)",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Kőszegi Advent 2026.\n\nNovember 28-29. 14.00 és 20.00 óra között Jurisics vár ADVENT VÁR\n\nJótékonysági Adventi Vásár és zenés-táncos ráhangolódás Kőszeg Város Fúvószenekara, a Concordia-Barátság Énekegyesület és a Hajnalcsillag Néptáncegyüttes közösségeivel.\n\nNovember 28. 10.00-16.00 Írottkő Natúrpark – „a Tér” (Fő tér 2.) Kincskereső játék: natúrparki puszedli portya, Kisköszi nap: KisKözösségi Szívességtár\n\nNovember 28. 10.00 a Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme Adventi perdülő - Téli tánc és ének a Hajnalcsillag Néptáncegyüttessel\n\nNovember 29. 17.30 Jurisics tér Adventi gyertyagyújtás Közreműködik az Evangélikus Gyülekezet és Kőszeg Város Fúvószenekarának tagjai\n\nDecember 1-24. között Adventi ablakdíszítés a belvárosban a Kőszegi Városi Múzeum, Könyvtár és Levéltár szervezésében\n\nDecember 1. Gyermekszínházi Bérlet előadásai – Ziránó Színház 10.00 Pulcinella kertészkedik 13.30 Zöldszakállú király\n\nDecember 3. Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme– Téli filmklub – Boros Ferenc: Magyar zenés filmek\n\nDecember 4. 17:00 - 20:00 Írottkő Natúrpark – „a Tér” Helyi termékek árusítása, Mikulás-készítés Földes Szilviával\n\nDecember 5. 10.00 Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme, Téli csoda „Dióhéj\" – módra, téli koncert a Kőszegi Vonósokkal\n\nDecember 5. 16.30 Jurisics vár Mindenki Mikulása\n\nDecember 5. Varnyúvadászok a Jurisics várban – történelmi íjászverseny\n\nDecember 5. 16.00 Írottkő Hotel CSIM Adventi jótékonysági tárlat és árverés\n\nDecember 5. 14.00 -20.00 Írottkő Natúrpark – „a Tér” Helyi termékek árusítása, 14.00-18.00 Mézeskalács-díszítés Vértes Ildikóval\n\nDecember 6. 14.00 – 17.00 Írottkő Natúrpark – „a Tér” Gyermekdélután: mesehallgatás, társasjátékok, kakaó.\n\nDecember 6. 17.30 Jurisics tér Adventi gyertyagyújtás – Közreműködik a Református Egyházközség és Kőszeg Város Fúvószenekarának tagjai\n\nDecember 8. 17.00 Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme -Levéltári Estek - Csiki István: A Szent Korona Kőszegen\n\nDecember 12–13. Fő tér I. Kőszegi Adventum Karácsonyi vásár helyi termelőkkel és szolgáltatókkal, zenés programokkal a Kőszegi Turisztikai Szövetség szervezésében! Fellép Szulák Andrea, Szabi, a pék pedig pizzaworkshopot tart.\n\nDecember 12. 16.00-19.00 Fő tér CSÓK ZSÚR - a Csók István Művészkör zenés délutánja\n\nDecember 12. 19:00 Jurisics-vár lovagterem A Kőszegi Vonósok adventi koncertje\n\nDecember 13. 17.30 Jurisics tér Adventi gyertyagyújtás a betlehemi láng érkezése\n\nKözreműködik a Római Katolikus Egyházközség és Kőszeg Város Fúvószenekarának tagjai\n\nDecember 15. 18.00 Evangélikus Templom Adventi zenés áhitat\n\nDecember 17. 17 .00 Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme És megnyílik az ég, mindenkinek című karácsonyi műsor a Vasi Múzeumbarát Egylet versmondó körének közreműködésével\n\nDecember 19. A Chernel Kálmán Városi Könyvtár gyermekrészlege 9.30−10.15-ig karácsonyi diafilmvetítéssel, majd 10.30−11.45-ig kézműves foglalkozással várja az érdeklődőket.\n\nDecember 19. 10.00-16.00 Jurisics vár - Adventi kézműves foglalkozás\n\nDecember 19. 14.00-20.00 Írottkő Natúrpark – „a Tér” Helyi termékek árusítása\n\nDecember 19. 14.00-16.00 Hotel Írottkő Karácsonyfakészítő makraméworkshop\n\nDecember 19. 18:00 Jurisics vár lovagterem Stellatus adventi koncert\n\nDecember 20. 9.00 -14.00 Írottkő Natúrpark – „a Tér” Helyi termékek árusítása\n\n10.00-13.00 Karácsonyi pontfestő workshop, karácsonyfa készítés\n\nDecember 20. 17.30 Jurisics tér Ökumenikus Adventi gyertyagyújtás az Evangélikus Gyülekezet vezetésével, Közreműködnek a Kőszegi Tornyosok\n\nDecember 20. 19.00 Jézus Szíve Templom Concordia-Barátság Énekegyesület karácsonyi hangversenye: Legyen Karácsony!\n\nDecember 22. 17.00 Árpád-házi Iskola díszterme – A Hajnalcsillag Néptáncegyüttes karácsonyi műsora: „Menjünk mi is Betlehembe”\n\nDecember 24. 14.00 Jurisics vár Karácsonyi Jézuskaváró ingyenes filmvetítés\n\nDecember 24. 16.00 Jézus Szíve Plébániatemplom Jézuska várás\n\nBakos Virágudvar – Műhelygaléria ADVENT A NATÚRPARKBAN – AHOGY MI SZERETJÜK…\n\n34. Kiállítás és vásár az Írottkő Natúrpark kézműveseinek termékeiből\n\nMegtekinthető: december 23-ig naponta 10-18 óra között, megnyitó 2026.11.20. 17.30\n\nInformáció: koszeg.hu; Jurisics-vár Művelődési Központ és Várszínház: jurisics@koszeg.hu; 94/360-113\n\n📍 Helyszín: Kőszeg belváros (Fő tér, Jurisics vár, Jurisics tér)\n🗓 Időpont: 2026. November 28. - 2026. December 24.\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/koszegi-advent-4965.html",
+    "tags": [
+      "advent",
+      "fő tér",
+      "hotel írottkő",
+      "ingyenes",
+      "jurisics vár",
+      "jótékonyság",
+      "karácsony",
+      "kiállítás",
+      "kőszeg",
+      "mikulás",
+      "natúrpark"
+    ],
+    "image": "koszeg_koszegi_advent_4965.jpg",
+    "createdBy": "admin",
+    "highlight": true,
+    "highlightLabel": "🎄 KŐSZEGI ADVENT",
+    "isVarszinhaz": false
+  },
+  {
     "id": "adventi_gyertyagyujtas_1_20261129",
     "name": "I. Adventi gyertyagyújtás a Jurisics téren",
     "date": "2026-11-29",
@@ -173,7 +255,31 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszeg_pulcinella_kerteszkedik_4946.jpg"
+  },
+  {
+    "id": "koszeg_kraft_minikonferencia_4956",
+    "name": "Kraft minikonferencia",
+    "date": "2026-12-01",
+    "endDate": "2026-12-01",
+    "end_date": "2026-12-01",
+    "time": "13:00",
+    "location": "Zwinger – Öregtorony (Kőszeg, Chernel u. 16.)",
+    "coords": {
+      "lat": 47.3881338,
+      "lng": 16.5395646
+    },
+    "description": "Kraft Minikonferencia 2026.\n\nFelsőbbfokú Tanulmányok Intézete\n\n2026. december 1., kedd\n\nKőszeg, Zwinger-Öregtorony (Chernel u. 16.)\n\n12:45 Regisztráció\n\n13:00 Köszöntő, a konferencia megnyitása Sőbér Aurélia (iASK megbízott főigazgató-helyettes)\n\n13:05 Hazai területi politika (új) irányai Vidék- és Településfejlesztési Minisztérium által delegált előadó\n\n13:25 Programok bemutatása Vidék- és Településfejlesztési Minisztérium által delegált előadó\n\n13:45 Kérdések\n\n14:00 Bemutatkozik az iASK\n\n14:10 Az iASK tevékenysége és eredményei Novák Tamás (iASK hazai és nemzetközi kapcsolatokért felelős szakértő)\n\n14:20 Stratégiai irányok és jövőkép Fülöp József (iASK kutató)\n\n14:30 Kávészünet\n\n15:00 Kőszeg, mint központi hely – az iASK Kőszegi járást felmérő kutatásának eredményei Morvay Szabolcs (iASK kutató), Stefánich Éva (iASK kutató), Katona Linda (iASK kutató)\n\n15:00 A kutatás bemutatása, funkciók és szolgáltatások\n\n15:15 Kötődés, identitás (lakossági és önkormányzati felmérés eredményei)\n\n15:30 Kulturális örökség (lakossági és önkormányzati felmérés eredményei)\n\n15:45 SOLO-projekt eredményei, további kapcsolódások\n\n15:50 Kérdések\n\n16:00 Kapcsolódások – város- és régiófejlesztés az iASK további kutatásainak tükrében kerekasztalbeszélgetés az iASK kutatóival\n\n16:40 Kérdések\n\n16:55 Zárszó\n\n17:00 Kraft-terek – séta belvárosban: a Kraft-programban felújított épületek megtekintése\n\n📍 Helyszín: Zwinger – Öregtorony (Kőszeg, Chernel u. 16.)\n🗓 Időpont: 2026. December 1., 13:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/kraft-minikonferencia-4956.html",
+    "tags": [
+      "előadás",
+      "ingyenes",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   },
   {
     "id": "a_zoldszakallu_kiraly_2026",
@@ -204,7 +310,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszeg_a_zoldszakallu_kiraly_4947.jpg"
   },
   {
     "id": "adventi_ablakdiszites_2026",
@@ -229,6 +335,31 @@
       "családi"
     ],
     "image": "koszegi_advent_2026.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_sugd_meg_a_mikulasnak_4967",
+    "name": "Súgd meg a Mikulásnak",
+    "date": "2026-12-03",
+    "endDate": "2026-12-03",
+    "end_date": "2026-12-03",
+    "time": "17:00",
+    "location": "Fő tér, Kőszeg",
+    "coords": {
+      "lat": 47.3883538,
+      "lng": 16.5421414
+    },
+    "description": "Idén már december 3-án találkozhattok a Mikulással és öt kis Manójával egy látványos rendezvényen Kőszeg főterén és előtte a Mikulás vonaton.\n\nDecember 3-án csütörtökön 17.00-tól a Főtéren vár mindenkit nagy szeretettel és persze Manóival, Csücsök, Cumi, Csingilingi, Huncut és Benő Manókkal a Mikulás, hogy meghallgassa a gyerekek kívánságait, verseit, ígéreteit...\n\nCsücsök Manó különleges meglepetésre készül\n\nSúgd meg a Mikulásnak mit szeretnél kapni tőle, ha írtál levelet a Jézuskának azt is hozd magaddal és dobd be a levelesládájába, hogy időben kézbesíthesse azokat..\n\nA rendezvényre a gyerekeket A Kőszegi Kisvasút feldíszített vonatkocsija szállítja, ahol együtt utazhatsz a Manókkal a helyszínre. Több megállót tervezünk. Ezekről, a pontos időpontokról, helyszínekről hamarosan írunk még.\n\nFőtéri sátrában természetesen lesz lehetőség a Mikulással és Manóival közös fotózásra!\n\nForralt borral, teával, idén is készülünk!\n\nRendezvényünk 100%-ban hulladék és műanyagmentes!!\n\n!! A rendezvényre szívesen várunk szaloncukor adományokat, melyet a főtéri Líra könyvesboltban várnak szeretettel, december 3 csütörtök 13.00-ig!! Adományaikat nagyon köszönjük, a gyerekek nevében is!!\n\nKérdésekre szívesen válaszolunk!\n\ntel: +36/30 4069811\n\n📍 Helyszín: Fő tér, Kőszeg\n🗓 Időpont: 2026. December 3., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/sugd-meg-a-mikulasnak-4967.html",
+    "tags": [
+      "fő tér",
+      "ingyenes",
+      "kőszeg",
+      "mikulás"
+    ],
+    "image": "koszeg_sugd_meg_a_mikulasnak_4967.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -260,7 +391,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszeg_boros_ferenc_magyar_zenes_filmek_4663.jpg"
   },
   {
     "id": "a_ter_mikulas_keszites_20261204",
@@ -291,6 +422,32 @@
     "isVarszinhaz": false
   },
   {
+    "id": "koszeg_naturparki_advent_dec_3_20_ig_4987",
+    "name": "Natúrparki Advent (dec. 3–20.)",
+    "date": "2026-12-04",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "",
+    "location": "a Tér (Kőszeg, Fő tér 2.)",
+    "coords": {
+      "lat": 47.3885,
+      "lng": 16.5422
+    },
+    "description": "Natúrparki Advent (dec. 3–20.) – program Kőszegen.\n\n📍 Helyszín: a Tér (Kőszeg, Fő tér 2.)\n🗓 Időpont: 2026. December 4. - 2026. December 20.\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/naturparki-advent-dec-3-20-ig-4987.html",
+    "tags": [
+      "advent",
+      "fő tér",
+      "ingyenes",
+      "kőszeg",
+      "natúrpark"
+    ],
+    "image": "koszeg_naturparki_advent_dec_3_20_ig_4987.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
     "name": "Jumpplus Mikulás Kupa",
     "date": "2026-12-05",
     "time": "09:00",
@@ -309,6 +466,33 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "id": "event-2026-1792409386885"
+  },
+  {
+    "id": "varnyuvadaszok_ijaszverseny_20261205",
+    "name": "Varnyúvadászok a Jurisics várban – Történelmi íjászverseny",
+    "date": "2026-12-05",
+    "endDate": "2026-12-05",
+    "end_date": "2026-12-05",
+    "time": "10:00",
+    "location": "Jurisics vár",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Varnyúvadászok a Jurisics várban – Történelmi íjászverseny! 🏹🏰\n\n📍 Helyszín: Jurisics vár\n🗓 Időpont: 2026. december 5. (szombat)\n\nLátványos történelmi íjászverseny a kőszegi Jurisics vár falai között.\n\nℹ️ Információ: Jurisics-vár Művelődési Központ és Várszínház (tel: 94/360-113, jurisics@koszeg.hu)",
+    "tags": [
+      "íjászverseny",
+      "varnyúvadászok",
+      "történelmi",
+      "jurisics vár",
+      "advent",
+      "várszínház"
+    ],
+    "image": "koszegi_advent_2026.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": true
   },
   {
     "id": "diohej_teli_koncert_koszegi_vonosok_2026",
@@ -338,33 +522,6 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
-  },
-  {
-    "id": "varnyuvadaszok_ijaszverseny_20261205",
-    "name": "Varnyúvadászok a Jurisics várban – Történelmi íjászverseny",
-    "date": "2026-12-05",
-    "endDate": "2026-12-05",
-    "end_date": "2026-12-05",
-    "time": "10:00",
-    "location": "Jurisics vár",
-    "coords": {
-      "lat": 47.389692,
-      "lng": 16.538482
-    },
-    "description": "Varnyúvadászok a Jurisics várban – Történelmi íjászverseny! 🏹🏰\n\n📍 Helyszín: Jurisics vár\n🗓 Időpont: 2026. december 5. (szombat)\n\nLátványos történelmi íjászverseny a kőszegi Jurisics vár falai között.\n\nℹ️ Információ: Jurisics-vár Művelődési Központ és Várszínház (tel: 94/360-113, jurisics@koszeg.hu)",
-    "tags": [
-      "íjászverseny",
-      "varnyúvadászok",
-      "történelmi",
-      "jurisics vár",
-      "advent",
-      "várszínház"
-    ],
-    "image": "koszegi_advent_2026.jpg",
-    "createdBy": "admin",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": true
   },
   {
     "id": "a_ter_mezeskalacs_20261205",
@@ -415,7 +572,7 @@
       "írottkő hotel",
       "advent"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszeg_karacsonyi_kiallitas_jotekonysagi_festmenyarveres_4968.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -443,7 +600,7 @@
       "ingyenes",
       "várszínház"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszeg_mindenki_mikulasa_4969.jpg",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "🎅 MINDENKI MIKULÁSA",
@@ -564,6 +721,50 @@
     "isVarszinhaz": false
   },
   {
+    "name": "A Szent Korona Kőszegen (1944-1945)",
+    "date": "2026-12-08",
+    "time": "17:00",
+    "location": "Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Jurisics tér 6.)",
+    "coords": {
+      "lat": 47.388831,
+      "lng": 16.54079
+    },
+    "description": "Csiki István: A Szent Korona Kőszegen (1944-1945)\nSzeretettel várunk minden kedves érdeklődöt Csiki István történész, levéltárunk munkatársának előadására. \n📅: 2026. december 8. (kedd), 17 óra\n📍: Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Várkör 35-37)\nTovábbi részletek az esemény leírásában. \nA rendezvény a Magyar Levéltárosok Egyesülete által meghirdetett \"Nyitott Levéltárak\" 2026/2027. évi országos programsorozat keretében és támogatásával valósul meg.",
+    "tags": [
+      "bemutató"
+    ],
+    "image": "korona.jpg",
+    "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "id": "event-2026-1795516310096"
+  },
+  {
+    "id": "koszeg_hanuka_unnepseg_4961",
+    "name": "Hanuka ünnepség",
+    "date": "2026-12-08",
+    "endDate": "2026-12-08",
+    "end_date": "2026-12-08",
+    "time": "17:00",
+    "location": "Kőszegi Zsinagóga (Várkör 38.)",
+    "coords": {
+      "lat": 47.3910882,
+      "lng": 16.5417318
+    },
+    "description": "Ezúton tisztelettel meghívjuk Önöket a kőszegi zsinagógában megrendezésre kerülő ismeretterjesztő előadásra és Hanuka ünnepségre, amelynek keretében közösen emlékezünk meg a zsidó hagyomány egyik kiemelkedő ünnepéről, a fény ünnepéről. A rendezvény lehetőséget teremt a hanuka hagyományainak és kulturális jelentőségének megismerésére, valamint az ünnep közösségi megélésére egy különleges történelmi helyszínen, a kőszegi zsinagógában.\n\nAz esemény részletei:\n\n• Időpont: 2026. december 8. (kedd), 17:00\n\n• Helyszín: Kőszegi Zsinagóga, 9730 Kőszeg, Várkör 38.\n\nA rendezvény minden érdeklődő számára nyitott.\n\nAz esemény támogatói:\n\n• EMIH – Egységes Magyarországi Izraelita Hitközség\n\n• MAZSÖK – Magyarországi Zsidó Örökség Közalapítvány\n\n• Társadalmi Kapcsolatokért és Kultúráért Felelős Minisztérium\n\n• Bethlen Gábor Alap\n\n• iASK – Felsőbbfokú Tanulmányok Intézete\n\n📍 Helyszín: Kőszegi Zsinagóga (Várkör 38.)\n🗓 Időpont: 2026. December 8., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/hanuka-unnepseg-4961.html",
+    "tags": [
+      "hanuka",
+      "ingyenes",
+      "kőszeg"
+    ],
+    "image": "koszeg_hanuka_unnepseg_4961.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
     "id": "csiki_istvan_szent_korona_koszegen_2026",
     "name": "Levéltári Estek – Csiki István: A Szent Korona Kőszegen",
     "date": "2026-12-08",
@@ -590,26 +791,6 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "image": "koszegi_advent_2026.jpg"
-  },
-  {
-    "name": "A Szent Korona Kőszegen (1944-1945)",
-    "date": "2026-12-08",
-    "time": "17:00",
-    "location": "Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Jurisics tér 6.)",
-    "coords": {
-      "lat": 47.388831,
-      "lng": 16.54079
-    },
-    "description": "Csiki István: A Szent Korona Kőszegen (1944-1945)\nSzeretettel várunk minden kedves érdeklődöt Csiki István történész, levéltárunk munkatársának előadására. \n📅: 2026. december 8. (kedd), 17 óra\n📍: Kőszegi Városi Múzeum, Könyvtár és Levéltár rendezvényterme (Várkör 35-37)\nTovábbi részletek az esemény leírásában. \nA rendezvény a Magyar Levéltárosok Egyesülete által meghirdetett \"Nyitott Levéltárak\" 2026/2027. évi országos programsorozat keretében és támogatásával valósul meg.",
-    "tags": [
-      "bemutató"
-    ],
-    "image": "korona.jpg",
-    "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false,
-    "id": "event-2026-1795516310096"
   },
   {
     "id": "bringadvent_biego_2026",
@@ -672,15 +853,15 @@
     "id": "i_koszegi_adventum_karacsonyi_vasar_2026",
     "name": "I. Kőszegi Adventum – Karácsonyi Vásár (Szulák Andrea, Szabi a pék)",
     "date": "2026-12-12",
-    "endDate": "2026-12-13",
-    "end_date": "2026-12-13",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
     "time": "14:00",
     "location": "Fő tér",
     "coords": {
       "lat": 47.38815,
       "lng": 16.54185
     },
-    "description": "I. KŐSZEGI ADVENTUM – KARÁCSONYI VÁSÁR A FŐ TÉREN! 🎄✨🎶\n\nHelyi termelőkkel és szolgáltatókkal, ünnepi ízekkel és zenés programokkal vár mindenkit az I. Kőszegi Adventum a Kőszegi Turisztikai Szövetség szervezésében!\n\n📍 Helyszín: Kőszeg, Fő tér\n🗓 Időpont: 2026. december 12–13. (szombat–vasárnap)\n\n🌟 Kiemelt vendégek és programok:\n• 🎤 Fellép: SZULÁK ANDREA\n• 🍕 SZABI, A PÉK pizzaworkshopot tart!\n• 🎁 Helyi termelők, kézművesek és ünnepi gasztronómia\n\nℹ️ Szervező: Kőszegi Turisztikai Szövetség (KTSZE)",
+    "description": "KŐSZEGI ADVENTUM 2026 - PROGRAMOK\n\nDecember 12–13. és 19. | Kőszeg, Fő tér\n\nÜnnepi programokkal, karácsonyi dallamokkal, finom falatokkal és kézműves portékákkal várnak mindenkit Kőszeg szívében.\n\nDECEMBER 12. – SZOMBAT 15:00-tól Pizza Party Szabi a pékkel és Baliko Bencével 15:00 Megnyitó 15:15 Mad Dance School – táncbemutató 16:00 Szulák Andrea karácsonyi műsora 16:40 Bersek József Általános Iskola – karácsonyi énekek 17:15 Központi Óvoda – lucázás 17:45 Kőszegi Cimborák Táncegyüttes 18:30 Hegedüs Barbara – tűztánc 18:45 Nagy Csaba – ének és gitár 19:45 Ajándéksorsolás 20:00 Karácsonyi hangulatzene\n\nDECEMBER 13. – VASÁRNAP 14:45 Felsővárosi Tagóvoda – karácsonyi műsor 15:00 Mad Dance School – táncbemutató 15:30 Adventi keringő – Táncol a tér! 16:00 FARI – Farkas Gábor: Sinatra Christmas 17:15 Kőszegfalvi Tagóvoda – karácsonyi műsor 17:30 Gyertyagyújtás a Jurisics téren 18:15 RM Acoustic-koncert 19:30 SilverBirds Bellydance – LED-show 20:00 Karácsonyi hangulatzene\n\nDECEMBER 19. – SZOMBAT 14:00–16:00 Makramé Workshop – Írottkő Hotel 15:30 Újvárosi Tagóvoda – karácsonyi műsor 16:00 Napsugár Egyesület 17:00 NotSexies 18:15 Geiger Niki Énekstúdió 19:00 Karácsonyi hangulatzene KÉZMŰVES VÁSÁR – Mindhárom napon 14:00–20:00 AJÁNDÉKSORSOLÁS – Fődíj: egy wellnesshétvége! FINOMSÁGOK EGY JÓ CÉLÉRT! Egytálételek adományokért a Turisztikai Szövetség faházánál. Adománygyűjtésünk célja a következő rendezvényünk megvalósítása. Szervező: Kőszegi Turisztikai Szövetség A programváltoztatás jogát fenntartjuk!\n\n🎟 A belépés INGYENES!\n🌐 Forrás: https://koszeg.hu/hu/programok/programnaptar/i-koszegi-adventum-4957.html",
     "tags": [
       "adventum",
       "karácsonyi vásár",
@@ -692,10 +873,36 @@
       "koncert",
       "gasztronómia"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszeg_i_koszegi_adventum_4957.jpg",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "🎄 I. KŐSZEGI ADVENTUM – DEC. 12–13.",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_naturparki_adventi_utca_4988",
+    "name": "Natúrparki Adventi Utca",
+    "date": "2026-12-12",
+    "endDate": "2026-12-13",
+    "end_date": "2026-12-13",
+    "time": "14:00-19:00",
+    "location": "a Tér (Kőszeg, Fő tér 2.)",
+    "coords": {
+      "lat": 47.3885,
+      "lng": 16.5422
+    },
+    "description": "Natúrparki Adventi Utca – program Kőszegen.\n\n📍 Helyszín: a Tér (Kőszeg, Fő tér 2.)\n🗓 Időpont: 2026. December 12. - 2026. December 13., 14:00 - 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/naturparki-adventi-utca-4988.html",
+    "tags": [
+      "advent",
+      "fő tér",
+      "ingyenes",
+      "kőszeg",
+      "natúrpark"
+    ],
+    "image": "koszeg_naturparki_adventi_utca_4988.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
@@ -747,7 +954,7 @@
       "advent",
       "várszínház"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszeg_unnepi_ragyogas_a_koszegi_vonosok_adventi_hangversenye_4964.jpg",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "🎻 KŐSZEGI VONÓSOK ADVENT",
@@ -859,7 +1066,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszeg_karacsonyi_musor_es_megnyilik_az_eg_mindenkinek_4667.jpg"
   },
   {
     "id": "karacsonyi_diafilmvetites_kezmuves_20261219",
@@ -923,12 +1130,12 @@
     "endDate": "2026-12-19",
     "end_date": "2026-12-19",
     "time": "14:00-16:00",
-    "location": "Hotel Írottkő",
+    "location": "Hotel Írottkő, Kőszeg (Fő tér 4.)",
     "coords": {
-      "lat": 47.38818699780327,
-      "lng": 16.54257481347287
+      "lat": 47.38837,
+      "lng": 16.54249
     },
-    "description": "Karácsonyfakészítő makramé workshop a Hotel Írottkőben! 🧶🎄✨\n\n📍 Helyszín: Hotel Írottkő (Kőszeg, Fő tér 4.)\n🕑 Időpont: 2026. december 19. (szombat) • 14:00–16:00\n\nKészítsd el saját, egyedi makramé karácsonyfádat és ünnepi díszeidet!",
+    "description": "Készülj velünk a karácsonyra makramé karácsonyfadísz és angyalka készítésével!\n\nSzeretettel várunk mindenkit, aki egy hangulatos délutánon velünk alkotna. A foglalkozást Földes Szilvia és Mártfai Márta tartja.\n\n📍 Helyszín: Hotel Írottkő, Kőszeg (Fő tér 4.)\n🗓 Időpont: 2026. december 19. (szombat) · 14:00–16:00\n🎟 Részvételi díj: 1.000 Ft/fő\nℹ️ A program a Turisztikai Szövetség szervezésében valósul meg!",
     "tags": [
       "makramé",
       "workshop",
@@ -937,7 +1144,7 @@
       "advent",
       "kézműves"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "makrame_workshop_2026.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -964,6 +1171,33 @@
       "vásár"
     ],
     "image": "koszegi_advent_2026.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "sushi_workshop_irottko_2026",
+    "name": "Tekerj velünk! – Sushi Workshop (Bacha Sushi Shop)",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
+    "time": "17:00",
+    "location": "Hotel Írottkő, Kőszeg (Fő tér 4.)",
+    "coords": {
+      "lat": 47.38837,
+      "lng": 16.54249
+    },
+    "description": "Tekerj velünk! Hangulatos Sushi Workshop a Bacha Sushi Shop szervezésében a kőszegi Hotel Írottkőben!\n\n📍 Helyszín: Hotel Írottkő, Kőszeg (Fő tér 4.)\n🗓 Időpont: 2026. december 19. (szombat) · 17:00\n📩 Jelentkezés és információ: Facebook üzenetben (Bacha Sushi Shop)",
+    "tags": [
+      "sushi",
+      "workshop",
+      "gasztronómia",
+      "bacha sushi shop",
+      "hotel írottkő",
+      "kőszeg"
+    ],
+    "image": "sushi_workshop_2026.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -997,7 +1231,7 @@
     "highlight": true,
     "highlightLabel": "🎶 STELLATUS ADVENT",
     "isVarszinhaz": true,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszeg_stellatus_adventi_koncert_4936.jpg"
   },
   {
     "id": "a_ter_pontfesto_workshop_20261220",
@@ -1021,6 +1255,31 @@
       "advent"
     ],
     "image": "koszegi_advent_2026.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_jotekonysagi_etelosztas_4989",
+    "name": "Jótékonysági ételosztás",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "12:00",
+    "location": "Fő tér, Kőszeg",
+    "coords": {
+      "lat": 47.3883538,
+      "lng": 16.5421414
+    },
+    "description": "Kovács Miklós az idei évben is folytatja jótékonysági főzését és 2026. december 20-án délben vár minden rászorulót a Fő téren saját készítésű toros káposztájával!\n\n📍 Helyszín: Fő tér, Kőszeg\n🗓 Időpont: 2026. December 20., 12:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/jotekonysagi-etelosztas-4989.html",
+    "tags": [
+      "fő tér",
+      "ingyenes",
+      "jótékonyság",
+      "kőszeg"
+    ],
+    "image": "koszeg_jotekonysagi_etelosztas_4989.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1074,7 +1333,7 @@
       "jézus szíve templom",
       "advent"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszeg_legyen_karacsony_4972.jpg",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "🎶 CONCORDIA KARÁCSONYI KONCERT",
@@ -1082,17 +1341,17 @@
   },
   {
     "id": "hajnalcsillag_karacsonyi_musora_20261221",
-    "name": "A Hajnalcsillag Néptáncegyüttes karácsonyi műsora: „Menjünk mi is Betlehembe”",
-    "date": "2026-12-21",
-    "endDate": "2026-12-21",
-    "end_date": "2026-12-21",
+    "name": "„Menjünk mi is Betlehembe” – Hajnalcsillag Néptáncegyüttes karácsonyi műsora",
+    "date": "2026-12-22",
+    "endDate": "2026-12-22",
+    "end_date": "2026-12-22",
     "time": "17:00",
-    "location": "Árpád-házi iskola díszterme",
+    "location": "Árpád-házi Szent Margit Óvoda, Ált. Iskola, Gimnázium és Kollégium díszterme (Kőszeg, Várkör 34.)",
     "coords": {
-      "lat": 47.390545007358845,
-      "lng": 16.542711057201704
+      "lat": 47.39085,
+      "lng": 16.54135
     },
-    "description": "A Hajnalcsillag Néptáncegyüttes ünnepi karácsonyi műsora: „Menjünk mi is Betlehembe”! 💃🎄✨\n\n📍 Helyszín: Árpád-házi Szent Margit Iskola díszterme\n🕔 Időpont: 2026. december 21. (hétfő) • 17:00",
+    "description": "A Hajnalcsillag Néptáncegyüttes szeretettel meghívja Önt és kedves családját a 2026. december 22-én 17:00 órakor megrendezésre kerülő „Menjünk mi is Betlehembe” című karácsonyi műsorára.\n\n📍 Helyszín: Kőszeg, Árpád-házi Szent Margit Óvoda, Ált. Iskola, Gimnázium és Kollégium díszterme (Várkör 34.)\n🗓 Időpont: 2026. december 22. (kedd) · 17:00\n🎟 A belépés díjtalan, adományaikat köszönettel fogadjuk!",
     "tags": [
       "hajnalcsillag",
       "néptánc",
@@ -1101,7 +1360,7 @@
       "advent",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "menjunk_mi_is_betlehembe_2026.jpg",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1164,6 +1423,60 @@
     "isVarszinhaz": false
   },
   {
+    "id": "varosnezo_seta_koszeg_2026_12_29",
+    "name": "Ingyenes vezetett városnéző séta Kőszegen",
+    "date": "2026-12-29",
+    "endDate": "2026-12-29",
+    "end_date": "2026-12-29",
+    "time": "15:00-16:30",
+    "location": "Indulás: Hotel Írottkő, Kőszeg (Fő tér 4.)",
+    "coords": {
+      "lat": 47.38837,
+      "lng": 16.54249
+    },
+    "description": "Fedezd fel Kőszeg történeteit és különleges helyszíneit egy kellemes, vezetett belvárosi séta keretében!\n\n📍 Indulás: Hotel Írottkő elől (Kőszeg, Fő tér 4.)\n🗓 Időpont: 2026. december 29. (kedd) · 15:00 órától\n⏱ Időtartam: 1,5 óra\n🎟 A részvétel INGYENES!\n\n📞 További információk és regisztráció:\n• Csordás Eszter, Földes Szilvia: +36 20 917 6017\n• Szalay Beáta: +36 70 601 9096\n\nℹ️ A program a Kőszegi Turisztikai Szövetség szervezésében valósul meg!",
+    "tags": [
+      "városnézés",
+      "városnéző séta",
+      "vezetett séta",
+      "ingyenes",
+      "hotel írottkő",
+      "kőszeg",
+      "turisztikai szövetség"
+    ],
+    "image": "varosnezo_seta_koszeg_2026_12_29.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_szilveszteri_jelmezes_kocogas_4971",
+    "name": "Szilveszteri jelmezes kocogás",
+    "date": "2026-12-31",
+    "endDate": "2026-12-31",
+    "end_date": "2026-12-31",
+    "time": "11:00",
+    "location": "Jurisics vár, belváros",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Szilveszteri\n\nkocogás\n\nsportos családi óévbúcsúztató\n\n2026. December 31-én a 11 órás harangszóra indul a hagyományos jelmezes kocogás, melyre minden vállalkozó kedvű családot szeretettel várunk, akik bolondozva szeretnék búcsúztatni az óévet.\n\nA kocogás során a Jurisics várból a belváros néhány nevezetességét érintve ellenőrzött körülmények között lehet kocogni. Kötelező a zaj és riadalomkeltő berendezések használata és a jelmez! Öltözési lehetőség a Jurisics várban.\n\nA legjobb jelmezeket díjazzuk!\n\nA kocogás után közösen koccintunk a vár udvarán a hozott italokból!\n\n📍 Helyszín: Jurisics vár, belváros\n🗓 Időpont: 2026. December 31., 11:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/szilveszteri-jelmezes-kocogas-4971.html",
+    "tags": [
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg",
+      "sport",
+      "szilveszter"
+    ],
+    "image": "koszeg_szilveszteri_jelmezes_kocogas_4971.jpg",
+    "createdBy": "admin",
+    "highlight": true,
+    "highlightLabel": "🎉 SZILVESZTER",
+    "isVarszinhaz": false
+  },
+  {
     "name": "Szilveszter az Írottkő Hotelben",
     "date": "2026-12-31",
     "time": "18:00",
@@ -1205,6 +1518,325 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "id": "event-2026-1792572027673"
+  },
+  {
+    "id": "koszeg_orszagh_laszlo_kiallitasmegnyitoja_4973",
+    "name": "Országh László kiállításmegnyitója",
+    "date": "2027-01-07",
+    "endDate": "2027-01-07",
+    "end_date": "2027-01-07",
+    "time": "17:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Országh László kiállításmegnyitója – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 7., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/orszagh-laszlo-kiallitasmegnyitoja-4973.html",
+    "tags": [
+      "ingyenes",
+      "jurisics vár",
+      "kiállítás",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_svab_bal_4974",
+    "name": "Sváb Bál",
+    "date": "2027-01-16",
+    "endDate": "2027-01-16",
+    "end_date": "2027-01-16",
+    "time": "19:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Sváb Bál – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 16., 19:00\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/svab-bal-4974.html",
+    "tags": [
+      "bál",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_magyar_kultura_napja_4975",
+    "name": "Magyar Kultúra Napja",
+    "date": "2027-01-21",
+    "endDate": "2027-01-21",
+    "end_date": "2027-01-21",
+    "time": "18:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Magyar Kultúra Napja – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 21., 18:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/magyar-kultura-napja-4975.html",
+    "tags": [
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_horvat_bal_4976",
+    "name": "Horvát Bál",
+    "date": "2027-01-23",
+    "endDate": "2027-01-23",
+    "end_date": "2027-01-23",
+    "time": "19:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Horvát Bál – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 23., 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/horvat-bal-4976.html",
+    "tags": [
+      "bál",
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_xxv_bersek_bal_4977",
+    "name": "XXV. Bersek Bál",
+    "date": "2027-01-23",
+    "endDate": "2027-01-23",
+    "end_date": "2027-01-23",
+    "time": "19:00",
+    "location": "Dr. Nagy EGYMI",
+    "coords": {
+      "lat": 47.3931,
+      "lng": 16.5349
+    },
+    "description": "XXV. Bersek Bál – program Kőszegen.\n\n📍 Helyszín: Dr. Nagy EGYMI\n🗓 Időpont: 2027. Január 23., 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/xxv-bersek-bal-4977.html",
+    "tags": [
+      "bál",
+      "ingyenes",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_gyogybal_4980",
+    "name": "Gyógybál",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "19:00",
+    "location": "Dr. Nagy EGYMI",
+    "coords": {
+      "lat": 47.3931,
+      "lng": 16.5349
+    },
+    "description": "Dr. Nagy EGYMI jótékonysági bál\n\n📍 Helyszín: Dr. Nagy EGYMI\n🗓 Időpont: 2027. Január 30., 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/gyogybal-4980.html",
+    "tags": [
+      "bál",
+      "ingyenes",
+      "jótékonyság",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_iparos_bal_4979",
+    "name": "Iparos Bál",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "19:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Iparos Bál – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 30., 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/iparos-bal-4979.html",
+    "tags": [
+      "bál",
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_koszeg_varos_fuvoszenekara_jelmezes_balja_4981",
+    "name": "Kőszeg Város Fúvószenekara jelmezes bálja",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "19:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Kőszeg Város Fúvószenekara jelmezes bálja – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Január 30., 19:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/koszeg-varos-fuvoszenekara-jelmezes-balja-4981.html",
+    "tags": [
+      "bál",
+      "ingyenes",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_farsangi_bortura_4978",
+    "name": "Farsangi bortúra",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "",
+    "location": "Pogányok és Cák",
+    "coords": {
+      "lat": 47.3691353,
+      "lng": 16.5243788
+    },
+    "description": "Farsangi bortúra – program Kőszegen.\n\n📍 Helyszín: Pogányok és Cák\n🗓 Időpont: 2027. Január 30.\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/farsangi-bortura-4978.html",
+    "tags": [
+      "bortúra",
+      "farsang",
+      "ingyenes",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_arpad_hazi_bal_4982",
+    "name": "Árpád-házi Bál",
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "end_date": "2027-02-06",
+    "time": "19:00",
+    "location": "Árpád-házi Iskola",
+    "coords": {
+      "lat": 47.39085,
+      "lng": 16.54135
+    },
+    "description": "Árpád-házi Bál – program Kőszegen.\n\n📍 Helyszín: Árpád-házi Iskola\n🗓 Időpont: 2027. Február 6., 19:00\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/arpad-hazi-bal-4982.html",
+    "tags": [
+      "bál",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_farsangfarka_4983",
+    "name": "Farsangfarka",
+    "date": "2027-02-09",
+    "endDate": "2027-02-09",
+    "end_date": "2027-02-09",
+    "time": "09:45-18:00",
+    "location": "Kőszeg, Fő tér és belváros",
+    "coords": {
+      "lat": 47.3883538,
+      "lng": 16.5421414
+    },
+    "description": "FARSANGFARKA\n\nKŐSZEGEN\n\n2027. Február 9-én, Húshagyó Kedden\n\nprogramok a Fő téren:\n\n9.45 gyermekcsoportok részére jelmezes felvonulás és műsoruk bemutatása\n\n(ajándékot csak jelmezesek kapnak!)\n\nRépaRetekMogyoró Társulat interaktív gyerekműsora\n\n15.00-tól UTCABÁL\n\nBolond esküvő a Hajnalcsillag Néptáncegyüttessel\n\nzene: KVARC tánc- és szórakoztató zene\n\n17.00 EREDMÉNYHIRDETÉS\n\n📍 Helyszín: Kőszeg, Fő tér és belváros\n🗓 Időpont: 2027. Február 9., 09:45 - 18:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/farsangfarka-4983.html",
+    "tags": [
+      "bál",
+      "farsang",
+      "fő tér",
+      "ingyenes",
+      "kőszeg"
+    ],
+    "image": "koszeg_farsangfarka_4983.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_turcsan_miklos_kiallitasanak_megnyitoja_4984",
+    "name": "Turcsán Miklós kiállításának megnyitója",
+    "date": "2027-02-11",
+    "endDate": "2027-02-11",
+    "end_date": "2027-02-11",
+    "time": "17:00",
+    "location": "Jurisics vár lovagterme",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Turcsán Miklós kiállításának megnyitója – program Kőszegen.\n\n📍 Helyszín: Jurisics vár lovagterme\n🗓 Időpont: 2027. Február 11., 17:00\n🎟 A belépés INGYENES!\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/turcsan-miklos-kiallitasanak-megnyitoja-4984.html",
+    "tags": [
+      "ingyenes",
+      "jurisics vár",
+      "kiállítás",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "koszeg_balog_iskola_szm_balja_4985",
+    "name": "Balog Iskola SZM bálja",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "19:00",
+    "location": "Balog Iskola Sportcsarnoka",
+    "coords": {
+      "lat": 47.3924,
+      "lng": 16.5356
+    },
+    "description": "Balog Iskola SZM bálja – program Kőszegen.\n\n📍 Helyszín: Balog Iskola Sportcsarnoka\n🗓 Időpont: 2027. Február 13., 19:00\n🌐 Forrás / részletek: https://koszeg.hu/hu/programok/programnaptar/balog-iskola-szm-balja-4985.html",
+    "tags": [
+      "bál",
+      "kőszeg"
+    ],
+    "image": "",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   },
   {
     "id": "kommunizmus_aldozatainak_emleknapja_2027",
