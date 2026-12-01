@@ -279,7 +279,7 @@ export default function Events({ events: propEvents = [], loading: propLoading =
       <div className="max-w-5xl mx-auto">
         {/* 1. EDITORIAL HEADER */}
         <EditorialPageHeader
-          title={t('title') || 'Programok'}
+          title={t('title', { defaultValue: 'Események' })}
           eyebrow="Élmények. Élőben."
           image="/images/events/koszegi_advent_2026.jpg"
           backTo="/"
