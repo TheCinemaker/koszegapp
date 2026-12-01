@@ -74,11 +74,12 @@ function isEventToday(e) {
 
 const MONTHS_HU = ['Jan', 'Feb', 'Már', 'Ápr', 'Máj', 'Jún', 'Júl', 'Aug', 'Szep', 'Okt', 'Nov', 'Dec'];
 
-// Clean Light Mode map with Apple-like tones
+// Free OpenStreetMap tiles (CARTO basemaps require an API key since Sep 2026)
 const TILE_STYLES = {
-  CartoLight: { url: 'https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png', attr: '&copy; CARTO' },
-  CartoDark: { url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', attr: '&copy; CARTO' },
-  OSM: { url: 'https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', attr: '&copy; OSM' }
+  OSM: {
+    url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attr: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }
 };
 
 // --- CONTROLS ---
@@ -113,7 +114,7 @@ export default function LiveCityMap({
   const navigate = useNavigate();
   const center = [47.3896, 16.5402];
 
-  const [tileKey, setTileKey] = useState('CartoLight');
+  const [tileKey, setTileKey] = useState('OSM');
   const [year, setYear] = useState(new Date().getFullYear());
   const [month, setMonth] = useState(new Date().getMonth());
   const [show, setShow] = useState({ events: true, attractions: true, leisure: true, restaurants: true });
@@ -198,7 +199,7 @@ export default function LiveCityMap({
     };
   }, [monthlyEvents, attractions, leisure, restaurants, searchTerm]);
 
-  const tile = TILE_STYLES[tileKey] || TILE_STYLES.CartoLight;
+  const tile = TILE_STYLES[tileKey] || TILE_STYLES.OSM;
   const currentYear = new Date().getFullYear();
   const availableYears = [currentYear, currentYear + 1, currentYear + 2];
 

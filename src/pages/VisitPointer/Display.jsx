@@ -329,7 +329,7 @@ export default function VisitPointerDisplay({ appData }) {
           {/* Backdrop map */}
           <div className="absolute inset-0 z-0 opacity-15 grayscale filter blur-[2px]">
             <MapContainer center={[47.389, 16.54]} zoom={15} style={{ width: '100%', height: '100%' }} zoomControl={false} scrollWheelZoom={false} doubleClickZoom={false} touchZoom={false} dragging={false}>
-              <TileLayer url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" />
+              <TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" attribution="&copy; OpenStreetMap contributors" className="dark-osm-tiles" />
             </MapContainer>
           </div>
 
@@ -399,7 +399,7 @@ export default function VisitPointerDisplay({ appData }) {
               style={{ height: '100%' }}
               zoomControl={false}
             >
-              <TileLayer url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png" />
+              <TileLayer url="https://tile.openstreetmap.org/{z}/{x}/{y}.png" attribution="&copy; OpenStreetMap contributors" className="dark-osm-tiles" />
               
               {/* Concentric rings */}
               <Circle center={[KIOSK_LAT, KIOSK_LNG]} radius={400} pathOptions={{ color: '#eab308', weight: 1.5, dashArray: '8, 8', fillColor: '#eab308', fillOpacity: 0.03 }} />

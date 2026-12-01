@@ -471,8 +471,8 @@ export default function KioskMap() {
             ref={setMap}
           >
             <TileLayer
-              url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-              attribution="&copy; CARTO"
+              url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+              attribution="&copy; OpenStreetMap contributors"
             />
 
             {/* ── 5-Minute and 15-Minute Walking Range Ring Circles ── */}
