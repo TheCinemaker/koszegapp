@@ -1865,5 +1865,56 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true
+  },
+  {
+    "id": "jmg_karacsonyi_hangverseny_20261216",
+    "name": "JMG karácsonyi hangverseny – A Jurisich Miklós Gimnázium diákjainak koncertje",
+    "date": "2026-12-16",
+    "endDate": "2026-12-16",
+    "end_date": "2026-12-16",
+    "time": "17:00",
+    "location": "Jurisich Miklós Gimnázium",
+    "coords": {
+      "lat": 47.3891,
+      "lng": 16.5398
+    },
+    "description": "A Jurisich Miklós Gimnázium tanulóinak karácsonyi hangversenye.\n\n📍 Helyszín: Jurisich Miklós Gimnázium\n🕔 Időpont: 2026. december 16. (szerda) • 17:00\n🎟️ A részvétel ingyenes.\n\nForrás: koszeg.hu programnaptár.",
+    "tags": [
+      "karácsony",
+      "hangverseny",
+      "gimnázium",
+      "diákok",
+      "ingyenes"
+    ],
+    "image": "jmg_karacsonyi_hangverseny_20261216.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "varosi_veradas_20270106",
+    "name": "Városi Véradás",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "end_date": "2027-01-06",
+    "time": "15:00-18:00",
+    "location": "Jurisics vár, KÖSZHÁZ",
+    "coords": {
+      "lat": 47.389692,
+      "lng": 16.538482
+    },
+    "description": "Városi véradás a Jurisics vár KÖSZHÁZ-ában. Kérjük, hozd magaddal a TAJ-kártyádat, személyi igazolványodat és lakcímkártyádat.\n\n📍 Helyszín: Jurisics vár, KÖSZHÁZ (Kőszeg, Rajnis u. 9.)\n🕒 Időpont: 2027. január 6. (szerda) • 15:00–18:00\n🎟️ A részvétel ingyenes.\n\nForrás: koszeg.hu programnaptár.",
+    "tags": [
+      "véradás",
+      "egészség",
+      "önkéntesség",
+      "ingyenes"
+    ],
+    "image": "varosi_veradas_20270106.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]

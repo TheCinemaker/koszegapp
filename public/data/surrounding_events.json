@@ -30,5 +30,32 @@
     "highlight": true,
     "highlightLabel": "🚚 COCA-COLA GYŰJTEMÉNY – BOZSOK",
     "isVarszinhaz": false
+  },
+  {
+    "id": "surrounding-event-evzaro-borongolo-poganyok-20261228",
+    "name": "Évzáró Borongoló 2026 – Pogányok szőlőhegy és Cák borospincéi",
+    "settlement": "Pogányok / Cák",
+    "date": "2026-12-28",
+    "endDate": "2026-12-28",
+    "end_date": "2026-12-28",
+    "time": "13:00",
+    "location": "Pogányok szőlőhegy és Cák borospincéi (Alasz Pince – Panoráma Kóstoló, Kampits Családi Pince, Stefanich Pincészet, Mándli Borház)",
+    "coords": {
+      "lat": 47.335,
+      "lng": 16.495
+    },
+    "description": "Évzáró borongolás a Pogányok szőlőhegy és Cák borospincéi között – nyitott pincék, forralt bor, must, tea és harapnivalók. December 27-én (vasárnap) már az Alasz Pince és a Stefanich Pincészet is várja a látogatókat, a fő program december 28-án (hétfő) 13:00-tól zajlik, részt vesz az Alasz Pince (Panoráma Kóstoló), a Kampits Családi Pince (házi sajtokkal is), a Stefanich Pincészet és a Mándli Borház.\n\n📍 Helyszín: Pogányok szőlőhegy és Cák borospincéi\n🗓 Időpont: 2026. december 27–28.\n🎟️ A belépés ingyenes, az ételt-italt helyben kell megvásárolni.\nℹ️ Szervező: Kőszegi Borászok Egyesülete. Részletes program: koszegibor.hu\n\n⚠️ A koordináták és a pontos helyszín-elérés becsült értékek, a térkép-pontosítást admin oldalon érdemes ellenőrizni.\n\nForrás: koszeg.hu programnaptár.",
+    "tags": [
+      "bor",
+      "borászat",
+      "pincetúra",
+      "hegyalja",
+      "ingyenes belépő"
+    ],
+    "image": "evzaro_borongolo_poganyok_20261228.jpg",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
