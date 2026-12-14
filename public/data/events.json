@@ -1916,5 +1916,32 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "hotel_irottko_barzene_kendik_daniel_20261219",
+    "name": "Bárzene – Kendik Dániel zongoraestje",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
+    "time": "19:00",
+    "location": "Hotel Írottkő, Kőszeg, Fő tér 4.",
+    "coords": {
+      "lat": 47.38837,
+      "lng": 16.54249
+    },
+    "description": "Hangulatos és igényes bárzene az Írottkő Hotelben, Kendik Dániel zongoraközreműködésével.\n\n📍 Helyszín: Hotel Írottkő, Kőszeg, Fő tér 4.\n🗓 Időpont: 2026. december 19. (szombat) • 19:00\n🎹 Zongora: Kendik Dániel",
+    "tags": [
+      "bárzene",
+      "zene",
+      "zongora",
+      "Kendik Dániel",
+      "Hotel Írottkő",
+      "Kőszeg"
+    ],
+    "image": "hotel_barzene_20261219.png",
+    "createdBy": "admin",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
