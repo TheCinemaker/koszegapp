@@ -1,0 +1,308 @@
+{
+  "generated_at": "2026-12-15T14:36:21+01:00",
+  "source": "muse",
+  "schema": "public/data/hotels.json",
+  "round": 2,
+  "hotels": [
+    {
+      "id": 103,
+      "name": "Hermina Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "magánszálláshely"
+      ],
+      "address": "9730 Kőszeg, Hermina utca 29",
+      "coords": {
+        "lat": 47.37985,
+        "lng": 16.52743
+      },
+      "image": "hermina_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "jakuzzi",
+        "finn szauna",
+        "kerti tó",
+        "terasz",
+        "klíma",
+        "wifi",
+        "saját parkoló",
+        "grillezési lehetőség",
+        "akadálymentes",
+        "elektromos autó töltési lehetőség",
+        "cserépkályha"
+      ],
+      "rating": 9.9,
+      "reviews_count": 58,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 20 620 1834",
+      "email": null,
+      "website": "https://szallas.hu/hermina-apartman-koszeg",
+      "open_all_year": null,
+      "notes": "",
+      "description": "6 fős, kéthálószobás faház a Kőszegi-hegység lábánál, a belvárostól sétatávolságra, kerti tóval, beltéri jakuzzival, finn szaunával, cserépkályhás nappalival és fedett parkolóval. NTAK: MA24094312; 4 csillagos minősítő tanúsítványa 2027-ig érvényes.",
+      "_muse_notes": "Tisztázva 2026-12-15: igazolt kőszegi szállás (szallas.hu-listázás, NTAK MA24094312 egyezik az FB-vendégposzttal). A balatonlellei Hermina Apartman külön szállás. Cím és telefon a szallas.hu oldaláról; coords geokódolva (FULL_ADDRESS). Kép: hermina_apartman.webp (exportcsomagban)."
+    },
+    {
+      "id": 111,
+      "name": "St. Donát Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Várkör 58",
+      "coords": {
+        "lat": 47.39062,
+        "lng": 16.53885
+      },
+      "image": "st_donat_apartman.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 927 9035",
+      "email": "mohasvendeghaz@gmail.com",
+      "website": "https://www.mohas.hu",
+      "open_all_year": null,
+      "notes": "Tisztázva 2026-12-15: a Mohás Vendégház belvárosi egysége — a mohas.hu főoldala külön címként tünteti fel („St. Donát Apartman 9730 Kőszeg, Várkör 58. (belváros)\"), üzemeltető telefon +36 30 927 9035. NEM azonos a Várfal apartmannal (Várkör 58. fsz. 3, tel. +36 30 914 3553, másik üzemeltető) — ugyanaz az épület, két külön szállás. Kép: st_donat_apartman.webp (exportcsomagban).",
+      "description": "A Mohás Vendégház belvárosi apartmanegysége a Várkör 58. alatt."
+    },
+    {
+      "id": 120,
+      "name": "Várfal Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Várkör 58. fsz. 3",
+      "coords": {
+        "lat": 47.390571,
+        "lng": 16.538871
+      },
+      "image": "varfal_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "klíma",
+        "konyha",
+        "TV",
+        "ingyenes parkolás a közelben",
+        "kerékpárkölcsönzés"
+      ],
+      "rating": 9.9,
+      "reviews_count": 125,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 914 3553",
+      "email": null,
+      "website": "https://szallas.hu/varfal-apartman-koszeg",
+      "open_all_year": null,
+      "notes": "",
+      "description": "Egyhálószobás, légkondicionált apartman a Jurisics-vár közvetlen közelében, felszerelt konyhával, óvárosra néző kilátással és ingyenes wifivel.",
+      "_muse_notes": "Új tétel a St. Donát-tisztázás során (2026-12-15): a Várkör 58. fsz. 3 alatti apartman külön üzemeltetővel (tel. +36 30 914 3553), nem azonos a Mohás St. Donát egységével. Coords a Google/Meta helyadatból. Kép pótlandó: varfal_apartman.webp."
+    },
+    {
+      "id": 17,
+      "name": "Blues Ryokan",
+      "type": "panzió",
+      "tags": [
+        "panzió",
+        "motel",
+        "szoba"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc utca 22",
+      "coords": {
+        "lat": 47.386004,
+        "lng": 16.542665
+      },
+      "image": "blues.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "parkoló",
+        "kert",
+        "konyhasarok",
+        "mosogatógép",
+        "hűtő",
+        "mikrohullámú",
+        "TV",
+        "24h recepció",
+        "állatbarát"
+      ],
+      "rating": 7.9,
+      "reviews_count": 305,
+      "price_from": 65,
+      "currency": "EUR",
+      "phone": "+36 70 757 7528",
+      "email": "bluesryokan@gmail.com",
+      "website": "https://bluespanzio.eu",
+      "open_all_year": true,
+      "notes": "",
+      "description": "7 apartmannal, teljes konyhasarokkal (hűtő, mikró, tea/kávéfőző), ingyenes wifi, kert és 24 órás recepció jellemzi. Háziállatot fogad; nincs reggeli, de tágas önellátó lehetőség. :contentReference[oaicite:3]{index=3}",
+      "_muse_notes": "Összevonási javaslat (2026-12-15): a 47-es „Blues Ryokan II.\" rekord bájtazonos duplikátum — törlendő, ez a 17-es rekord marad. Egyetlen szálláshely működik ezen a néven (bluespanzio.eu, Blues Panzió Kft.); a portálok egy listázásban kínálják a szobatípusokat. Coords javítva a helyadat alapján (a korábbi 47.3898/16.541 pontatlan volt); értékelés a Booking-aggregátumból (7,9/10, 305 értékelés)."
+    },
+    {
+      "id": 115,
+      "name": "Hanna 3 Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Liszt Ferenc utca 4.",
+      "coords": {
+        "lat": 47.38709,
+        "lng": 16.54457
+      },
+      "image": "hanna_3_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "parkoló",
+        "kert",
+        "konyha"
+      ],
+      "rating": 8.8,
+      "reviews_count": 112,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "",
+      "description": "Kéthálószobás, 6 fős apartman az óváros közelében, felszerelt konyhával és saját kerttel.",
+      "_muse_notes": "Tisztázva 2026-12-15: cím (Liszt Ferenc utca 4.) portállistázással igazolva; coords geokódolva (FULL_ADDRESS), egyezik a listázó helyadatával (47.387119, 16.544661). Telefon/e-mail/weboldal továbbra sincs — foglalás portálon át. Kép: hanna_3_apartman.webp (exportcsomagban)."
+    },
+    {
+      "id": 116,
+      "name": "Boros Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Űrhajósok utcája 13/B (1. emelet)",
+      "coords": {
+        "lat": 47.38237,
+        "lng": 16.54065
+      },
+      "image": "boros_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "parkoló",
+        "családbarát"
+      ],
+      "rating": 9.9,
+      "reviews_count": 55,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "",
+      "description": "Kéthálószobás apartman Kőszegen, ingyenes wifivel és parkolással, családbarát felszereléssel (listázó oldalak alapján).",
+      "_muse_notes": "Tisztázva 2026-12-15: cím (Űrhajósok utcája 13/B) portállistázással igazolva; coords geokódolva (FULL_ADDRESS). Nem azonos a Boros Vendégházzal (Temető u. 14, tel. +36 70 328 9726, borosvendeghaz.hu) — az külön szállás, a 18-as csomagban nem szerepelt, későbbi körben felvehető. Telefon/e-mail/weboldal a Boros Apartmanhoz nem került elő. Kép: boros_apartman.webp (exportcsomagban)."
+    },
+    {
+      "id": 110,
+      "name": "Sábi Prána Vendégház",
+      "type": "vendégház",
+      "tags": [
+        "vendégház",
+        "ház"
+      ],
+      "address": "9730 Kőszeg, Ciklámen tér 13",
+      "coords": {
+        "lat": 47.37631,
+        "lng": 16.52449
+      },
+      "image": "sabi_prana_vendeghaz.webp",
+      "gallery": [],
+      "amenities": [
+        "panorámás terasz",
+        "kert",
+        "parkoló",
+        "wifi",
+        "e-bike bérlés"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 420 1887",
+      "email": "info@sabi-vendeghazak.hu",
+      "website": "https://sabi-vendeghazak.hu/prana-koszeg/",
+      "open_all_year": null,
+      "notes": "",
+      "description": "2 fős hegyvidéki vendégház a Szabó-hegyen, panorámás terasszal, saját kerttel és udvari parkolással; a Sábi Vendégházak Prána egysége. Fürdőszobája a pincében, szabad téren át közelíthető meg.",
+      "_muse_notes": "Tisztázva 2026-12-15: az üzemeltető (Sábi Vendégházak) kapcsolati címe Ciklámen tér 13; geokódolva (FULL_ADDRESS, 47.37631/16.52449), egyezik a Google-helyadattal (47.376438, 16.524687). Airbnb-regisztráció: EG23067576. Kép: sabi_prana_vendeghaz.webp (exportcsomagban)."
+    },
+    {
+      "id": 107,
+      "name": "Korzó Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc u. 10",
+      "coords": {
+        "lat": 47.38715,
+        "lng": 16.54193
+      },
+      "image": "korzo_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "konyha",
+        "klíma",
+        "wifi",
+        "bababarát felszerelés",
+        "sóterápia"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 70 332 8339; +36 70 332 8336",
+      "email": "info@korzoapartman.hu",
+      "website": "http://www.korzoapartman.hu",
+      "open_all_year": null,
+      "notes": "Tisztázva 2026-12-15: mindkét telefonszám hivatalos — a szállás saját kapcsolati oldala (koszegiapartman.hu) mindkettőt feltünteti. Kép: korzo_apartman.webp (exportcsomagban).",
+      "description": "Két önellátó apartman (60 és 90 m²) Kőszeg történelmi belvárosában, a Fő tér közelében; az exkluzív apartmanban fény- és sóterápiás fürdőszoba."
+    }
+  ],
+  "merges": [
+    {
+      "keep_id": 17,
+      "delete_id": 47,
+      "name": "Blues Ryokan",
+      "reason": "duplikátum: bájtazonos rekordok, egyetlen szállás (bluespanzio.eu)"
+    }
+  ],
+  "run": {
+    "checked_at": "2026-12-15T14:36:21+01:00",
+    "hotel_ids": [
+      103,
+      111,
+      120,
+      17,
+      115,
+      116,
+      110,
+      107
+    ],
+    "status": "masodik kor: 8 tisztazott rekord, 1 osszevonas"
+  }
+}
