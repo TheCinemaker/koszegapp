@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T12:37:25+01:00",
+  "generated_at": "2026-12-15T12:53:33+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
     "to": "2027-02-25"
   },
-  "count": 54,
+  "count": 47,
   "sources": [
     "Facebook-események (Kőszeg 6 mérföldes körzete)",
     "koszeg.hu (hírek + 2027-es rendezvénynaptár)",
@@ -14,67 +14,20 @@
     "onenight.irottko.hu"
   ],
   "run": {
-    "checked_at": "2026-12-15T12:37:25+01:00",
+    "checked_at": "2026-12-15T12:53:33+01:00",
     "new_event_ids": [],
-    "modified_event_ids": [
-      "makovecz_90_templomok_es_angyalok_kiallitas_2026-11-12",
-      "naturparki_kezmuves_kiallitas_es_vasar_2026-11-20",
-      "aranyezustora_felvasarlas_2026-12-15",
-      "adventi_zenes_ahitat_2026-12-15",
-      "kozmeghallgatas_2026-12-16",
-      "quizard_kupa_xvi_fordulo_2026-12-16",
-      "es_megnyilik_az_eg_mindenkinek_karacsonyvaro_musor_2026-12-17",
-      "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18",
-      "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19",
+    "modified_event_ids": [],
+    "removed_event_ids": [
       "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
-      "adventi_kezmuves_foglalkozas_2026-12-19",
-      "i_koszegi_adventum_2026-12-19",
-      "karacsonyfakeszito_makrameworkshop_2026-12-19",
-      "helyi_termekek_vasara_2026-12-19",
-      "stellatus_adventi_koncert_2026-12-19",
-      "zenes_est_a_barban_kendik_daniel_2026-12-19",
-      "karacsonyi_pontfesto_workshop_2026-12-20",
-      "csendseta_a_karacsonyi_zajban_2026-12-20",
-      "teli_napfordulo_unnepe_2026-12-20",
-      "negyedik_adventi_gyertyagyujtas_2026-12-20",
-      "legyen_karacsony_hangverseny_2026-12-20",
-      "menjunk_mi_is_betlehembe_hajnalcsillag_2026-12-22",
-      "karacsonyi_jezuskavaro_filmvetites_2026-12-24",
-      "jezuska_varas_2026-12-24",
       "bejgli_lejaro_tura_2026-12-27",
-      "szilveszteri_bal_2026-12-31",
-      "pedagogus_nyugdijas_klub_2027-01-04",
-      "varosi_veradas_2027-01-06",
-      "orszagh_laszlo_kiallitasa_2027-01-07",
-      "butorszovetgyari_nyugdijas_klub_2027-01-08",
-      "one_night_at_irottko_2027-01-15",
-      "svab_bal_2027-01-16",
       "kitelepitesi_megemlekezes_2027-01-19",
-      "magyar_kultura_napja_2027-01-21",
-      "horvat_bal_2027-01-23",
-      "xxv_bersek_bal_2027-01-23",
-      "winter_reset_joga_es_pilates_hetvege_2027-01-29",
-      "iparosbal_2027-01-30",
-      "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
-      "korol_kore_a_koszegi_hegysegben_10_20_40_2027-01-30",
       "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
-      "pedagogus_nyugdijas_klub_2027-02-01",
-      "vfsz_palinka_verseny_2027-02-01",
-      "butorszovetgyari_nyugdijas_klub_2027-02-05",
       "koszegfalva_farsangi_hagyomanyok_2027-02-06",
-      "arpad_hazi_bal_2027-02-06",
-      "koszeg_varos_fuvoszenekar_balja_2027-02-06",
       "mingas_farsang_2027-02-07",
-      "farsangfarka_2027-02-09",
-      "turcsan_miklos_kiallitasa_2027-02-11",
-      "balogh_szm_bal_2027-02-13",
-      "valentin_napi_paros_dartsverseny_2027-02-13",
-      "152_lepes_auschwitz_2027-02-17",
-      "kommunizmus_aldozatainak_emleknapja_filmvetites_2027-02-25"
+      "valentin_napi_paros_dartsverseny_2027-02-13"
     ],
-    "removed_event_ids": [],
     "no_new_events": false,
-    "status": "modosult: 54 (site schema: leirasok, tagek, webp kepek, coords objektum)"
+    "status": "elmaradt: 7 (atkerult a surrounding-latest.json-ba)"
   },
   "events": [
     {
@@ -390,40 +343,6 @@
       "all_day": false,
       "time_known": true,
       "source": "csodalatosmagyarorszag.hu"
-    },
-    {
-      "id": "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
-      "name": "„Játssz az agyaggal!” kreatív workshop",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "10:00",
-      "location": "Petőfi u. 6.",
-      "coords": {
-        "lat": 47.34705,
-        "lng": 16.48829
-      },
-      "description": "🧡 Énidő, meditáció, élmény, „földelés”, lassulás, terápia, játék, teremtő erő… alkotás és különleges, egyedi alkotások.\n\n🧡 Ha saját készítésű, egyedi tárgyakkal szereted körülvenni magadat, ilyenekből szeretnél teázni, kávézni vagy ilyen különleges ajándékkal lepnéd meg szeretteidet – itt a helyed!\n\n🧡 Több ezer éves technika a \"primitív fazekasság\" és van ahol ma is élő hagyomány! A wokshopon elsajátított technikákkal most Te is megtapasztalhatod a belefeledkezés élményét, az alkotás izgalmát, örömét.\n\n🧡 „Marokedények” készítése, agyaghurkákból való építkezés, felületdíszítések, kézikorongok használata...\n\n🧡 A foglalkozáson az un. \"primitív fazekasság\" az agyag megmunkálásának a módja, viszont PROFESSZIONÁLIS alapanyaggal, MAGASTŰZŰ fehérre kiégő samottos masszából alkothattok, és a mázak is ehhez illeszkednek. Alkotásaitok 1200 fokon (vagy fölötte) kerülnek kiégetésre, a mai használati igényeket teljes mértékben kielégítik. Készülhetnek csészék, bögrék, tálkák, kaspó, kincses dobozok...\n\n🧡 Az utómunkálatokat elvégzem (retusálás, mázazás, 2 db égetés) és január végén vehetitek át a remekműveiteket!\n\n🧡 A foglalkozás díja 32.000 Ft/fő (mely magában foglalja az alapanyagokat, a tanítást, utómunkálatokat, égetési költséget) és nagyságtól függően 2-3-4 db tárgyat készíthettek, ha többet szeretnétek arra is van lehetőség a helyszínen való plusz díj fizetésével!\n\n🧡 Jelentkezzetek az arttherapy.hu@gmail.com email címen, amit visszaigazolok, majd a megadott számlaszámra 16.000 Ft befizetésével tudtok helyet foglalni. A maradékot a foglalkozás megkezdése előtt a helyszínen kp. szükséges rendezni.\nLemondás esetén, ha legalább 48 órával előbb jelzitek a foglaló 1 alkalommal díjmentesen áthelyezhető másik meghirdetett alkalomra (a szabad helyek függvényében). További módosítások költsége 5.000 Ft/fő/alkalom. A foglaló visszatérítésére sajnos nincs lehetőség, de szabadon átadhatjátok a lehetőséget másik résztvevőnek.\n\n🧡 Kiscsoportos a foglalkozás felnőtteknek, alkalmanként 2-7 fő jöhet.\n\n🧡 Ha egyéni vagy családi, baráti programként más időpontban szeretnétek jönni, arra is van lehetőség. Megszervezitek, időpontot egyeztetünk és szeretettel várlak Benneteket.\n\n🧡 🅿️ Parkolni a busz végállomás előtti parkolóban lehet, a stúdió onnan 150 m!\n\n🧡 Regisztráljatok, szeretettel várlak Benneteket a Golden Bird Ceramics & Art Therapy Stúdióban!\n🏡 9726 Velem, Petőfi u. 6.\nKiss Katalin művészetterapeuta, rajztanár, keramikus\narttherapy.hu@gmail.com",
-      "tags": [
-        "játssz",
-        "agyaggal",
-        "kreatív",
-        "workshop",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "jatssz_az_agyaggal_kreativ_workshop_2026-12-19.webp",
-      "url": "https://www.facebook.com/events/1647209879633562/",
-      "category": "workshop",
-      "settlement": "Velem",
-      "coords_precision": "address",
-      "image_source": "repo",
-      "all_day": false,
-      "time_known": true,
-      "source": "Facebook"
     },
     {
       "id": "adventi_kezmuves_foglalkozas_2026-12-19",
@@ -901,41 +820,6 @@
       "source": "csodalatosmagyarorszag.hu"
     },
     {
-      "id": "bejgli_lejaro_tura_2026-12-27",
-      "name": "Bejgli Lejáró Túra",
-      "date": "2026-12-27",
-      "endDate": "2026-12-27",
-      "end_date": "2026-12-27",
-      "time": "09:00",
-      "location": "Velem",
-      "coords": {
-        "lat": 47.34705,
-        "lng": 16.48829
-      },
-      "description": "Rajt: Hősök Kapuja\nTáv: kb. 7km\nÚtvonal: Szt.Vid, források, erdő",
-      "tags": [
-        "bejgli",
-        "lejáró",
-        "túra",
-        "kirándulás",
-        "természet",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "bejgli_lejaro_tura_2026-12-27.webp",
-      "url": "https://www.facebook.com/events/2190647488515113/",
-      "category": "túra",
-      "settlement": "Velem",
-      "coords_precision": "settlement",
-      "image_source": "repo",
-      "all_day": false,
-      "time_known": true,
-      "source": "Facebook"
-    },
-    {
       "id": "szilveszteri_bal_2026-12-31",
       "name": "Szilveszteri Bál",
       "date": "2026-12-31",
@@ -1167,38 +1051,6 @@
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
-      "id": "kitelepitesi_megemlekezes_2027-01-19",
-      "name": "Kitelepítési megemlékezés",
-      "date": "2027-01-19",
-      "endDate": "2027-01-19",
-      "end_date": "2027-01-19",
-      "time": "",
-      "location": "temető, kultúrház",
-      "coords": {
-        "lat": 47.36355,
-        "lng": 16.57649
-      },
-      "description": "",
-      "tags": [
-        "kitelepítési",
-        "megemlékezés",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "kitelepitesi_megemlekezes_2027-01-19.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "megemlékezés",
-      "settlement": "Kőszegfalva",
-      "coords_precision": "settlement",
       "image_source": "image-search",
       "all_day": true,
       "time_known": false,
@@ -1447,43 +1299,6 @@
       "source": "programradar.hu"
     },
     {
-      "id": "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
-      "name": "Kéktúra (OKT és RPDDK): Tömörd–Kőszeg, Bozsok–Írott-kő–Kőszeg",
-      "date": "2027-01-30",
-      "endDate": "2027-01-30",
-      "end_date": "2027-01-30",
-      "time": "10:00",
-      "location": "Kőszeg",
-      "coords": {
-        "lat": 47.3892,
-        "lng": 16.5413
-      },
-      "description": "Ez lesz az első 2 napos kéktúránk, aminek során összekötjük a \"két kéket\" az ikonikus Írott-kőn álló kilátónál és egyben elkezdjük a Rockenbauer Pál Dél-dunántúli Kéket.\nAz első nap Tömördről megyünk Kőszegig, itt alszunk. A szállást előre foglaljuk, segítünk ebben, írj, ha biztosan jönnél és szükséged van szállásra! Másnap korán indulunk busszal Bozsokra, onnan túrázunk az Írott-kőre, majd vissza Kőszegre. Természetesen 1 napra is lehet csatlakozni.\n\nTalálkozó: Tömördön, az autóbusz-fordulóban 10.12-kor.\nTömegközlekedéssel a Kelenföldről 6.28-kor Savaria IC-vel tudtok jönni. A vonat 8.49-kor ér Szombathelyre, az állomás előtt kell átszállni a 9.50-kor induló 6611-es Volánbuszra, ami 10.12-re ér Tömördre.\nElső napi táv: 15,8 km\nszint: 180 m\nszállás Kőszegen, vacsora fakultatív este közösen, vásárolni még tudunk másnapra.\n\nMásodik nap Kőszegről 6.35-kor indulunk Bozsokra busszal, 7 órakor kezdjük a gyaloglást. \nMásodik napi táv: 21 km\nszint: 885 m\nVárhatóan 14-15 óra felé érünk Kőszegre, innen több járat van még Budapestre, reális a 16.32-es vonat, szombathelyi átszállással, 19.32-re ér Kelenföldre (ha sokat kell várni, akkor még tudunk Kőszegen meleg ételt enni).\n\nHa valaki ragaszkodik az autóhoz, Kőszegen tegye le, ott tud szombaton 9-kor buszra szállni és Szombathelyen ugyanarra a buszra átszállni Tömörd felé, amin a vonatosok is lesznek. A vasárnapi túrához is Kőszegen érdemes parkolni és ugyanarra, a 6.35-kor Bozsokra induló buszra felszállni.\n\nRészvételi díj: 5000 Ft/túranap, tehát csak arra a napra kell fizetned, amikor túrázol is velem\nTúravezető: Kálmán Dóra bronzjelvényes gyalogos túravezető\nJelentkezés: erdokcsajoksatobbi@gmail.com vagy az űrlapon:\nhttps://forms.gle/31etQ6qbe6J6YSeN8",
-      "tags": [
-        "kéktúra",
-        "okt",
-        "rpddk",
-        "tömörd",
-        "túra",
-        "kirándulás",
-        "természet",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30.webp",
-      "url": "https://www.facebook.com/events/1463074859272743/",
-      "category": "túra",
-      "settlement": "Kőszeg",
-      "coords_precision": "settlement",
-      "image_source": "repo",
-      "all_day": false,
-      "time_known": true,
-      "source": "Facebook"
-    },
-    {
       "id": "pedagogus_nyugdijas_klub_2027-02-01",
       "name": "Pedagógus Nyugdíjas Klub",
       "date": "2027-02-01",
@@ -1585,39 +1400,6 @@
       "source": "koszeg.hu rendezvénynaptár"
     },
     {
-      "id": "koszegfalva_farsangi_hagyomanyok_2027-02-06",
-      "name": "Kőszegfalva farsangi hagyományok",
-      "date": "2027-02-06",
-      "endDate": "2027-02-06",
-      "end_date": "2027-02-06",
-      "time": "",
-      "location": "Kőszegfalva",
-      "coords": {
-        "lat": 47.36355,
-        "lng": 16.57649
-      },
-      "description": "",
-      "tags": [
-        "kőszegfalva",
-        "farsangi",
-        "hagyományok",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "koszegfalva_farsangi_hagyomanyok_2027-02-06.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "farsang",
-      "settlement": "Kőszegfalva",
-      "coords_precision": "settlement",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
       "id": "arpad_hazi_bal_2027-02-06",
       "name": "Árpád-házi Bál",
       "date": "2027-02-06",
@@ -1683,38 +1465,6 @@
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
-      "id": "mingas_farsang_2027-02-07",
-      "name": "Mingás farsang",
-      "date": "2027-02-07",
-      "endDate": "2027-02-07",
-      "end_date": "2027-02-07",
-      "time": "",
-      "location": "kultúrház",
-      "coords": {
-        "lat": 47.36355,
-        "lng": 16.57649
-      },
-      "description": "",
-      "tags": [
-        "mingás",
-        "farsang",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "mingas_farsang_2027-02-07.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "farsang",
-      "settlement": "Kőszegfalva",
-      "coords_precision": "settlement",
-      "image_source": "image-search",
       "all_day": true,
       "time_known": false,
       "source": "koszeg.hu rendezvénynaptár"
@@ -1816,40 +1566,6 @@
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
-      "id": "valentin_napi_paros_dartsverseny_2027-02-13",
-      "name": "Valentin napi páros dartsverseny",
-      "date": "2027-02-13",
-      "endDate": "2027-02-13",
-      "end_date": "2027-02-13",
-      "time": "",
-      "location": "Kőszegfalvi Klub",
-      "coords": {
-        "lat": 47.36355,
-        "lng": 16.57649
-      },
-      "description": "",
-      "tags": [
-        "valentin",
-        "napi",
-        "páros",
-        "dartsverseny",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "valentin_napi_paros_dartsverseny_2027-02-13.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "verseny",
-      "settlement": "Kőszegfalva",
-      "coords_precision": "settlement",
       "image_source": "image-search",
       "all_day": true,
       "time_known": false,
