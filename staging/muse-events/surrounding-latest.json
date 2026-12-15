@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:00:00+01:00",
+  "generated_at": "2026-12-15T20:00:00+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
@@ -14,18 +14,12 @@
     "onenight.irottko.hu"
   ],
   "run": {
-    "checked_at": "2026-12-15T16:00:00+01:00",
-    "new_event_ids": [
-      "horvatzsidany_es_csepreg_2027-04-24",
-      "olmod_es_borsmonostor_2027-05-01",
-      "farsangi_bortura_2027-01-30"
-    ],
-    "modified_event_ids": [
-      "winter_reset_joga_es_pilates_hetvege_2027-01-29"
-    ],
+    "checked_at": "2026-12-15T20:00:00+01:00",
+    "new_event_ids": [],
+    "modified_event_ids": [],
     "removed_event_ids": [],
-    "no_new_events": false,
-    "status": "uj esemenyek: 3 (Horvátzsidány 2, Cák 1); modosult: 1 (Winter reset zárónap 2027-01-31)"
+    "no_new_events": true,
+    "status": "nincs uj esemeny"
   },
   "events": [
     {
@@ -35,7 +29,7 @@
       "endDate": "2026-12-19",
       "end_date": "2026-12-19",
       "time": "10:00",
-      "location": "Petőfi u. 6.",
+      "location": "Golden Bird Ceramics & Art Therapy Stúdió (Velem, Petőfi u. 6.)",
       "coords": {
         "lat": 47.34705,
         "lng": 16.48829
@@ -103,7 +97,7 @@
       "endDate": "2026-12-27",
       "end_date": "2026-12-27",
       "time": "09:00",
-      "location": "Velem",
+      "location": "Velem, Hősök Kapuja",
       "coords": {
         "lat": 47.34705,
         "lng": 16.48829
@@ -138,7 +132,7 @@
       "endDate": "2026-12-29",
       "end_date": "2026-12-29",
       "time": "10:00",
-      "location": "Petőfi u. 6.",
+      "location": "Golden Bird Ceramics & Art Therapy Stúdió (Velem, Petőfi u. 6.)",
       "coords": {
         "lat": 47.34705,
         "lng": 16.48829
@@ -269,13 +263,13 @@
       "id": "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
       "name": "Kéktúra (OKT és RPDDK): Tömörd–Kőszeg, Bozsok–Írott-kő–Kőszeg",
       "date": "2027-01-30",
-      "endDate": "2027-01-30",
-      "end_date": "2027-01-30",
+      "endDate": "2027-01-31",
+      "end_date": "2027-01-31",
       "time": "10:00",
-      "location": "Kőszeg",
+      "location": "Találkozó: Tömörd, autóbusz-forduló (1. nap: Tömörd–Kőszeg; 2. nap: Bozsok–Írott-kő–Kőszeg)",
       "coords": {
-        "lat": 47.3892,
-        "lng": 16.5413
+        "lat": 47.36142,
+        "lng": 16.6794
       },
       "description": "Ez lesz az első 2 napos kéktúránk, aminek során összekötjük a \"két kéket\" az ikonikus Írott-kőn álló kilátónál és egyben elkezdjük a Rockenbauer Pál Dél-dunántúli Kéket.\nAz első nap Tömördről megyünk Kőszegig, itt alszunk. A szállást előre foglaljuk, segítünk ebben, írj, ha biztosan jönnél és szükséged van szállásra! Másnap korán indulunk busszal Bozsokra, onnan túrázunk az Írott-kőre, majd vissza Kőszegre. Természetesen 1 napra is lehet csatlakozni.\n\nTalálkozó: Tömördön, az autóbusz-fordulóban 10.12-kor.\nTömegközlekedéssel a Kelenföldről 6.28-kor Savaria IC-vel tudtok jönni. A vonat 8.49-kor ér Szombathelyre, az állomás előtt kell átszállni a 9.50-kor induló 6611-es Volánbuszra, ami 10.12-re ér Tömördre.\nElső napi táv: 15,8 km\nszint: 180 m\nszállás Kőszegen, vacsora fakultatív este közösen, vásárolni még tudunk másnapra.\n\nMásodik nap Kőszegről 6.35-kor indulunk Bozsokra busszal, 7 órakor kezdjük a gyaloglást. \nMásodik napi táv: 21 km\nszint: 885 m\nVárhatóan 14-15 óra felé érünk Kőszegre, innen több járat van még Budapestre, reális a 16.32-es vonat, szombathelyi átszállással, 19.32-re ér Kelenföldre (ha sokat kell várni, akkor még tudunk Kőszegen meleg ételt enni).\n\nHa valaki ragaszkodik az autóhoz, Kőszegen tegye le, ott tud szombaton 9-kor buszra szállni és Szombathelyen ugyanarra a buszra átszállni Tömörd felé, amin a vonatosok is lesznek. A vasárnapi túrához is Kőszegen érdemes parkolni és ugyanarra, a 6.35-kor Bozsokra induló buszra felszállni.\n\nRészvételi díj: 5000 Ft/túranap, tehát csak arra a napra kell fizetned, amikor túrázol is velem\nTúravezető: Kálmán Dóra bronzjelvényes gyalogos túravezető\nJelentkezés: erdokcsajoksatobbi@gmail.com vagy az űrlapon:\nhttps://forms.gle/31etQ6qbe6J6YSeN8",
       "tags": [
@@ -408,10 +402,10 @@
       "endDate": "2027-04-17",
       "end_date": "2027-04-17",
       "time": "08:30",
-      "location": "Peresznye",
+      "location": "Zsira, Fő utca 52. buszmegálló",
       "coords": {
-        "lat": 47.4261,
-        "lng": 16.5953
+        "lat": 47.46054,
+        "lng": 16.67275
       },
       "description": "Hetedik túránkon már áttérünk az 1923 január 1-ével Ausztriához csatolt és az 1950 február 1-ével Vas megyéhez csatolt területekre is, ugyanis Zsira, Locsmánd, Peresznye és Répcevis környékén kirándulunk. Itt már lesz némi szintemelkedés is, mivel megmásszuk a 265 méteres tengerszint feletti magasságot is elérő locsmándi szőlőhegyet, amin egy szokatlan formájú kilátó-domb is áll.\n\nRajt/Cél: Zsira, Fő utca 52. buszmegálló | Indulás: 8:30\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Szent Vid templom (Locsmánd) > Kilátó-domb (Locsmánd) > Dumovich-emlékhely (Peresznye) > Szent Egyed templom (Peresznye) > 200 éves platánfa (Peresznye) > Berchtold-kastély (Peresznye) > Rózsafüzér királynéja-kápolna (Nemesvis) > Rimanóczy-kastély (Zsira) > buszmegálló\n\nTáv: 20 km | Szintemelkedés: 200 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
       "tags": [
@@ -429,7 +423,7 @@
       "url": "https://www.facebook.com/events/1658128305196204/",
       "category": "túra",
       "settlement": "Peresznye",
-      "coords_precision": "settlement",
+      "coords_precision": "address",
       "image_source": "repo",
       "all_day": false,
       "time_known": true,
