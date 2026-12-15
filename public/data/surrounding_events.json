@@ -328,33 +328,6 @@
     "settlement": "Velem"
   },
   {
-    "id": "muse-winter_reset_joga_es_pilates_hetvege_2027-01-29",
-    "name": "Winter reset - Jóga és Pilates hétvége",
-    "date": "2027-01-29",
-    "endDate": "2027-01-31",
-    "end_date": "2027-01-31",
-    "time": "14:00",
-    "location": "Touri Apartments – Bozsok",
-    "coords": {
-      "lat": 47.321923,
-      "lng": 16.484882
-    },
-    "description": "A WINTER RESET elvonulás célja, hogy egy kicsit megállj, kiszakadj a mindennapok rohanásából, és teret adj magadnak az újratöltődésre. Hogy lelassulj, befelé figyelj, és újra kapcsolódj ahhoz, ami igazán fontos: önmagadhoz. ✨\nA tél a befelé fordulás, a csend és a megújulás időszaka. Egy lehetőség arra, hogy elengedd az elmúlt időszak fáradtságát, magad mögött hagyd a felesleges terheket, és friss energiákkal indulj tovább.\nNéha nem újabb célokra, tervekre vagy válaszokra van szükségünk, hanem egyszerűen csak egy kis időre, amit magunknak adunk. \nHárom nap, amikor nem kell megfelelned, sietned vagy bárhol máshol lenned. Csak jelen lenni. Mozogni, pihenni, feltöltődni, kapcsolódni – önmagaddal és másokkal.\nEngedd meg magadnak a megállást. Töltsd újra a tested, a lelked és az elméd. Találj vissza a saját ritmusodhoz. 🤍\nMert néha a legjobb dolog, amit tehetsz magadért, egy igazi RESET.\n⏰ Időpont: 2027. január 29-31.\n📍 Helyszín: Touri Apartments – Bozsok\n🤍 WINTER RESET – három nap önmagadért.\n\n\nJelentkezéshez töltsd ki! \nhttps://docs.google.com/forms/d/e/1FAIpQLSencR3YVSF5_Ecu-mBjGjCFOq9rPXRXyf53EKKhwlxgtqFhsA/viewform?usp=dialog",
-    "tags": [
-      "jóga",
-      "pilates",
-      "wellness",
-      "bozsok",
-      "kőszeghegyalja"
-    ],
-    "image": "muse_winter_reset_joga_es_pilates_hetvege_2027-01-29.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false,
-    "settlement": "Bozsok"
-  },
-  {
     "id": "muse-horvatzsidany_es_csepreg_2027-04-24",
     "name": "Horvátzsidány és Csepreg",
     "date": "2027-04-24",
@@ -435,5 +408,32 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Velem"
+  },
+  {
+    "id": "muse-winter_reset_joga_es_pilates_hetvege_2027-01-29",
+    "name": "Winter reset - Jóga és Pilates hétvége",
+    "date": "2027-01-29",
+    "endDate": "2027-01-31",
+    "end_date": "2027-01-31",
+    "time": "14:00",
+    "location": "Touri Apartments – Bozsok",
+    "coords": {
+      "lat": 47.321923,
+      "lng": 16.484882
+    },
+    "description": "A WINTER RESET elvonulás célja, hogy egy kicsit megállj, kiszakadj a mindennapok rohanásából, és teret adj magadnak az újratöltődésre. Hogy lelassulj, befelé figyelj, és újra kapcsolódj ahhoz, ami igazán fontos: önmagadhoz. ✨\nA tél a befelé fordulás, a csend és a megújulás időszaka. Egy lehetőség arra, hogy elengedd az elmúlt időszak fáradtságát, magad mögött hagyd a felesleges terheket, és friss energiákkal indulj tovább.\nNéha nem újabb célokra, tervekre vagy válaszokra van szükségünk, hanem egyszerűen csak egy kis időre, amit magunknak adunk. \nHárom nap, amikor nem kell megfelelned, sietned vagy bárhol máshol lenned. Csak jelen lenni. Mozogni, pihenni, feltöltődni, kapcsolódni – önmagaddal és másokkal.\nEngedd meg magadnak a megállást. Töltsd újra a tested, a lelked és az elméd. Találj vissza a saját ritmusodhoz. 🤍\nMert néha a legjobb dolog, amit tehetsz magadért, egy igazi RESET.\n⏰ Időpont: 2027. január 29-31.\n📍 Helyszín: Touri Apartments – Bozsok\n🤍 WINTER RESET – három nap önmagadért.\n\n\nJelentkezéshez töltsd ki! \nhttps://docs.google.com/forms/d/e/1FAIpQLSencR3YVSF5_Ecu-mBjGjCFOq9rPXRXyf53EKKhwlxgtqFhsA/viewform?usp=dialog",
+    "tags": [
+      "jóga",
+      "pilates",
+      "wellness",
+      "bozsok",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_winter_reset_joga_es_pilates_hetvege_2027-01-29.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Bozsok"
   }
 ]

@@ -2266,113 +2266,6 @@
     "isVarszinhaz": false
   },
   {
-    "id": "muse-dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
-    "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
-    "date": "2027-01-30",
-    "endDate": "2027-01-30",
-    "end_date": "2027-01-30",
-    "time": "19:00",
-    "location": "Dr. Nagy EGYMI",
-    "coords": {
-      "lat": 47.39129,
-      "lng": 16.5458
-    },
-    "description": "Dr. Nagy EGYMI jótékonysági bál.",
-    "tags": [
-      "nagy",
-      "jótékonysági",
-      "bál",
-      "gyógybál",
-      "tánc",
-      "kőszeg"
-    ],
-    "image": "muse_dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-iparosbal_2027-01-30",
-    "name": "Iparosbál",
-    "date": "2027-01-30",
-    "endDate": "2027-01-30",
-    "end_date": "2027-01-30",
-    "time": "19:00",
-    "location": "Jurisics-vár lovagterme",
-    "coords": {
-      "lat": 47.38986,
-      "lng": 16.53924
-    },
-    "description": "",
-    "tags": [
-      "iparosbál",
-      "bál",
-      "tánc",
-      "jurisics vár",
-      "kőszeg"
-    ],
-    "image": "muse_iparosbal_2027-01-30.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": true
-  },
-  {
-    "id": "muse-koszeg_varos_fuvoszenekar_balja_2027-02-06",
-    "name": "Kőszeg Város Fúvószenekar bálja",
-    "date": "2027-02-06",
-    "endDate": "2027-02-06",
-    "end_date": "2027-02-06",
-    "time": "19:00",
-    "location": "Jurisics-vár",
-    "coords": {
-      "lat": 47.38986,
-      "lng": 16.53924
-    },
-    "description": "",
-    "tags": [
-      "kőszeg",
-      "város",
-      "fúvószenekar",
-      "bálja",
-      "bál",
-      "tánc",
-      "jurisics vár"
-    ],
-    "image": "muse_koszeg_varos_fuvoszenekar_balja_2027-02-06.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": true
-  },
-  {
-    "id": "muse-balogh_szm_bal_2027-02-13",
-    "name": "Balogh SzM Bál",
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "end_date": "2027-02-13",
-    "time": "19:00",
-    "location": "Balog Sportcsarnok",
-    "coords": {
-      "lat": 47.38064,
-      "lng": 16.54683
-    },
-    "description": "",
-    "tags": [
-      "balogh",
-      "szm",
-      "bál",
-      "tánc",
-      "kőszeg"
-    ],
-    "image": "muse_balogh_szm_bal_2027-02-13.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-csodak_a_mikroszkop_alatt_2027-03-25",
     "name": "Csodák a mikroszkóp alatt",
     "date": "2027-03-25",
@@ -2656,6 +2549,113 @@
       "kőszeg"
     ],
     "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
+    "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "19:00",
+    "location": "Dr. Nagy EGYMI",
+    "coords": {
+      "lat": 47.39129,
+      "lng": 16.5458
+    },
+    "description": "Dr. Nagy EGYMI jótékonysági bál.",
+    "tags": [
+      "nagy",
+      "jótékonysági",
+      "bál",
+      "gyógybál",
+      "tánc",
+      "kőszeg"
+    ],
+    "image": "muse_dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-iparosbal_2027-01-30",
+    "name": "Iparosbál",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "19:00",
+    "location": "Jurisics-vár lovagterme",
+    "coords": {
+      "lat": 47.38986,
+      "lng": 16.53924
+    },
+    "description": "",
+    "tags": [
+      "iparosbál",
+      "bál",
+      "tánc",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "muse_iparosbal_2027-01-30.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": true
+  },
+  {
+    "id": "muse-koszeg_varos_fuvoszenekar_balja_2027-02-06",
+    "name": "Kőszeg Város Fúvószenekar bálja",
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "end_date": "2027-02-06",
+    "time": "19:00",
+    "location": "Jurisics-vár",
+    "coords": {
+      "lat": 47.38986,
+      "lng": 16.53924
+    },
+    "description": "",
+    "tags": [
+      "kőszeg",
+      "város",
+      "fúvószenekar",
+      "bálja",
+      "bál",
+      "tánc",
+      "jurisics vár"
+    ],
+    "image": "muse_koszeg_varos_fuvoszenekar_balja_2027-02-06.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": true
+  },
+  {
+    "id": "muse-balogh_szm_bal_2027-02-13",
+    "name": "Balogh SzM Bál",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "19:00",
+    "location": "Balog Sportcsarnok",
+    "coords": {
+      "lat": 47.38064,
+      "lng": 16.54683
+    },
+    "description": "",
+    "tags": [
+      "balogh",
+      "szm",
+      "bál",
+      "tánc",
+      "kőszeg"
+    ],
+    "image": "muse_balogh_szm_bal_2027-02-13.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
