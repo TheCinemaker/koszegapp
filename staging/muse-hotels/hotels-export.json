@@ -1,0 +1,771 @@
+{
+  "generated_at": "2026-12-15T14:10:18+01:00",
+  "source": "muse",
+  "schema": "public/data/hotels.json",
+  "new_hotels": [
+    {
+      "id": 102,
+      "name": "Kóbor Macska Fogadó",
+      "type": "panzió",
+      "tags": [
+        "panzió",
+        "fogadó",
+        "szoba"
+      ],
+      "address": "9730 Kőszeg, Várkör 100",
+      "coords": {
+        "lat": 47.38798,
+        "lng": 16.53863
+      },
+      "image": "kobor_macska_fogado.webp",
+      "gallery": [],
+      "amenities": [
+        "reggeli",
+        "wifi",
+        "saját fürdőszobás szobák",
+        "parkolás a közelben"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 20 614 9213",
+      "email": "info@kobormacska.hu",
+      "website": "https://kobormacska.hu",
+      "open_all_year": false,
+      "notes": "FB-n azonosítva (hirdetőposztok, utolsó aktivitás 2026-11-30); hivatalos FB-oldal URL-je nem került elő. Januárban és februárban zárva tart (FB-poszt). Kép pótlandó: kobor_macska_fogado.webp.",
+      "description": "Kétszáz éves, védett épületben működő fogadó a Jurisics vár mögött, hat saját fürdős szobával, közösségi terekkel és reggelivel. Korábbi neve: Fogadó a Kóbor Macskához. NTAK: MA24101321."
+    },
+    {
+      "id": 103,
+      "name": "Hermina Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "magánszálláshely"
+      ],
+      "address": null,
+      "coords": null,
+      "image": "hermina_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "kerti tó",
+        "terasz",
+        "szauna",
+        "cserépkályha",
+        "parkoló"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "FB vendégposztból azonosítva (2026-10-16). Hiányzik: cím, telefon, e-mail, weboldal, hivatalos FB-oldal, coords, kép. A balatonlellei Hermina Apartman másik szállás.",
+      "description": "Faház jellegű magánszálláshely Kőszegen, kerti tóval és híddal, terasszal, fatüzelésű cserépkályhás nappalival, konyhával és sarokkádas fürdőszobával. NTAK: MA24094312; 4 csillagos minősítő tanúsítványa 2027-ig érvényes."
+    },
+    {
+      "id": 104,
+      "name": "Hétforrás Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Szent Lénárd u. 2/C 1. em. 3.",
+      "coords": {
+        "lat": 47.3827,
+        "lng": 16.55147
+      },
+      "image": "hetforras_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "klíma",
+        "erkély",
+        "konyha",
+        "TV",
+        "gyereksarok"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 541 6657",
+      "email": "hetforrasapartman@gmail.com",
+      "website": "https://www.apartman-koszeg.com",
+      "open_all_year": null,
+      "notes": "FB-hirdetésből azonosítva (2026-06-24). Kép pótlandó.",
+      "description": "4+1 fős társasházi apartman két hálószobával, amerikai konyhás nappalival és erkéllyel. A Kőszeg Levendula Apartmanház üzemeltetőjének második helyszíne."
+    },
+    {
+      "id": 105,
+      "name": "Harmónia Apartmanház",
+      "type": "apartmanház",
+      "tags": [
+        "apartman",
+        "apartmanház"
+      ],
+      "address": "9730 Kőszeg, Temető utca 55",
+      "coords": {
+        "lat": 47.38509,
+        "lng": 16.53634
+      },
+      "image": "harmonia_apartmanhaz.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "klíma",
+        "kert",
+        "terasz",
+        "konyha",
+        "parkoló",
+        "mosógép"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 825 3795",
+      "email": "harmoniaapartmanhaz@gmail.com",
+      "website": "https://harmoniaapartman.com",
+      "open_all_year": null,
+      "notes": "FB-oldal és poszt alapján azonosítva (2026-09-01). Kép pótlandó.",
+      "description": "Két apartmanból álló apartmanház Kőszegen. Nem azonos a Sábi Harmónia Vendégházzal."
+    },
+    {
+      "id": 106,
+      "name": "Cosy Mossy",
+      "type": "vendégház",
+      "tags": [
+        "vendégház",
+        "faház",
+        "ház"
+      ],
+      "address": "9730 Kőszeg, Mohás út 70",
+      "coords": {
+        "lat": 47.37329,
+        "lng": 16.52208
+      },
+      "image": "cosy_mossy.webp",
+      "gallery": [],
+      "amenities": [
+        "jakuzzi",
+        "szauna"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 70 592 6166",
+      "email": null,
+      "website": "https://cosymossy.hu",
+      "open_all_year": null,
+      "notes": "FB-oldal alapján azonosítva (utolsó poszt 2026-12-14). Hiányzik: e-mail, kép.",
+      "description": "2026 októberében nyílt A-frame faház erdőszéli környezetben, jakuzzival és szaunával, az utca végén kezdődő turistautakkal."
+    },
+    {
+      "id": 107,
+      "name": "Korzó Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc u. 10",
+      "coords": {
+        "lat": 47.38715,
+        "lng": 16.54193
+      },
+      "image": "korzo_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "konyha",
+        "klíma",
+        "wifi",
+        "bababarát felszerelés",
+        "sóterápia"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 70 332 8339",
+      "email": "info@korzoapartman.hu",
+      "website": "http://www.korzoapartman.hu",
+      "open_all_year": null,
+      "notes": "FB-oldal azonosító alapján létezik; friss poszt nem került elő. Telefonszám-eltérés a források között: +36 70 332 8339 (korzoapartman.hu) és +36 70 332 8336 (koszegiapartman.hu) — ellenőrizendő. Kép pótlandó.",
+      "description": "Két önellátó apartman (60 és 90 m²) Kőszeg történelmi belvárosában, a Fő tér közelében; az exkluzív apartmanban fény- és sóterápiás fürdőszoba."
+    },
+    {
+      "id": 108,
+      "name": "Aurora Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Dózsa György utca 19/D. 3/19.",
+      "coords": {
+        "lat": 47.39298,
+        "lng": 16.54428
+      },
+      "image": "aurora_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "konyha",
+        "klíma",
+        "wifi",
+        "zárt parkoló",
+        "mosó-szárítógép",
+        "erkély"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 70 613 3329",
+      "email": "aurorakoszeg@gmail.com",
+      "website": "https://szallas-koszeg.hu",
+      "open_all_year": null,
+      "notes": "FB-oldal azonosító alapján létezik; friss poszt nem került elő. Kép pótlandó.",
+      "description": "Teljesen felszerelt, önellátó apartman zárt parkolóval rendelkező lakóparkban, a Gyöngyös-patak menti sétány végén, pár perc sétára a belvárostól. NTAK: MA26127910."
+    },
+    {
+      "id": 109,
+      "name": "Sábi Harmónia Vendégház",
+      "type": "vendégház",
+      "tags": [
+        "vendégház",
+        "ház"
+      ],
+      "address": "9730 Kőszeg, Panoráma körút 4",
+      "coords": {
+        "lat": 47.37656,
+        "lng": 16.53035
+      },
+      "image": "sabi_harmonia_vendeghaz.webp",
+      "gallery": [],
+      "amenities": [
+        "jakuzzi",
+        "panorámás terasz",
+        "kert",
+        "parkoló",
+        "wifi",
+        "e-bike bérlés"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 420 1887",
+      "email": "info@sabi-vendeghazak.hu",
+      "website": "https://sabi-vendeghazak.hu/harmonia-koszeg/",
+      "open_all_year": null,
+      "notes": "FB-oldal (Sábi Vendégházak) és üzemeltetői weboldal alapján. Kép pótlandó.",
+      "description": "2 fős vendégház a Szabó-hegyen, jakuzzival és panorámás terasszal; a Sábi Vendégházak Harmónia egysége."
+    },
+    {
+      "id": 110,
+      "name": "Sábi Prána Vendégház",
+      "type": "vendégház",
+      "tags": [
+        "vendégház",
+        "ház"
+      ],
+      "address": null,
+      "coords": null,
+      "image": "sabi_prana_vendeghaz.webp",
+      "gallery": [],
+      "amenities": [
+        "panorámás terasz",
+        "kert",
+        "parkoló",
+        "wifi"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 420 1887",
+      "email": "info@sabi-vendeghazak.hu",
+      "website": "https://sabi-vendeghazak.hu/prana-koszeg/",
+      "open_all_year": null,
+      "notes": "FB-oldal (Sábi Vendégházak) és üzemeltetői weboldal alapján. Hiányzik: pontos cím (üzemeltetői cím: Ciklámen tér 13), coords, kép.",
+      "description": "2 fős vendégház a Szabó-hegyen; a Sábi Vendégházak Prána egysége."
+    },
+    {
+      "id": 111,
+      "name": "St. Donát Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Várkör 58",
+      "coords": {
+        "lat": 47.39062,
+        "lng": 16.53885
+      },
+      "image": "st_donat_apartman.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 30 927 9035",
+      "email": "mohasvendeghaz@gmail.com",
+      "website": "https://www.mohas.hu",
+      "open_all_year": null,
+      "notes": "Az üzemeltető FB-oldala és weboldala igazolja; önálló FB-poszt név szerint nem említi. Hiányzik: amenities, kép. Figyelem: a Várkör 58 fsz. 3 alatt „Várfal apartman” néven is listáznak szállást — azonosság ellenőrizendő.",
+      "description": "A Mohás Vendégház belvárosi apartmanegysége a Várkör 58. alatt."
+    },
+    {
+      "id": 112,
+      "name": "Centrum Apartman 2",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Munkácsy Mihály utca 8-10.",
+      "coords": {
+        "lat": 47.38612,
+        "lng": 16.54422
+      },
+      "image": "centrum_apartman_2.webp",
+      "gallery": [],
+      "amenities": [
+        "klíma",
+        "konyha"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 20 354 9312",
+      "email": "pocza.zoltan@koszeg.hu",
+      "website": "https://centrumkoszeg.hu",
+      "open_all_year": null,
+      "notes": "FB-oldal alapján azonosítva (2026-11-22). Kép pótlandó.",
+      "description": "A Centrum Apartman második egysége (Centrum Apartmanok, NTAK: MA24089915), 4 csillagos, légkondicionált apartmanok a Fő tértől pár percre."
+    },
+    {
+      "id": 113,
+      "name": "Juhar Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Űrhajósok utcája 6/B",
+      "coords": {
+        "lat": 47.37987,
+        "lng": 16.54222
+      },
+      "image": "juhar_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "konyha",
+        "kert",
+        "erkély",
+        "parkoló",
+        "TV",
+        "mosógép",
+        "mosogatógép"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": "+36 20 423 2232",
+      "email": "hello@juharapartmankoszeg.hu",
+      "website": "https://www.juharapartmankoszeg.hu",
+      "open_all_year": true,
+      "notes": "Webes forrásból azonosítva (koszeg.hu, saját weboldal); FB-oldal nem igazolt. Kép pótlandó.",
+      "description": "Modern, önellátó apartmanok egy hálószobával és amerikai konyha-nappalival, 3-4 felnőtt és 1-2 kisgyermek számára. NTAK: MA22034830 / MA24088521."
+    },
+    {
+      "id": 114,
+      "name": "Hanna Apartman 1-2",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Kossuth Lajos utca 19",
+      "coords": {
+        "lat": 47.38743,
+        "lng": 16.54405
+      },
+      "image": "hanna_apartman_1_2.webp",
+      "gallery": [],
+      "amenities": [
+        "klíma",
+        "wifi",
+        "konyha",
+        "terasz",
+        "kert",
+        "parkoló"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázó oldalak alapján; FB-oldal és közvetlen elérhetőség nem került elő. Kép pótlandó.",
+      "description": "Két felújított apartman (36 és 67 m², 4 és 6 fő) Kőszeg központi részén, saját bejárattal, felszerelt konyhával, kerttel/terasszal. NTAK: MA24095939."
+    },
+    {
+      "id": 115,
+      "name": "Hanna 3 Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Liszt Ferenc utca 4.",
+      "coords": null,
+      "image": "hanna_3_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "parkoló",
+        "kert",
+        "konyha"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázó oldalak alapján; FB-oldal és elérhetőség nem került elő. Coords geokódolása sikertelen volt — pótlandó. Kép pótlandó.",
+      "description": "Kéthálószobás, 6 fős apartman az óváros közelében, felszerelt konyhával és saját kerttel."
+    },
+    {
+      "id": 116,
+      "name": "Boros Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Űrhajósok utcája 13/B (1. emelet)",
+      "coords": null,
+      "image": "boros_apartman.webp",
+      "gallery": [],
+      "amenities": [
+        "wifi",
+        "parkoló",
+        "családbarát"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázó oldalak alapján; FB-oldal és elérhetőség nem került elő. Coords geokódolása sikertelen volt — pótlandó. Kép pótlandó.",
+      "description": "Kéthálószobás apartman Kőszegen, ingyenes wifivel és parkolással, családbarát felszereléssel (listázó oldalak alapján)."
+    },
+    {
+      "id": 117,
+      "name": "Borostyán Vendégház",
+      "type": "vendégház",
+      "tags": [
+        "vendégház",
+        "ház"
+      ],
+      "address": "9730 Kőszeg, Borostyánkő u.",
+      "coords": {
+        "lat": 47.4,
+        "lng": 16.53682
+      },
+      "image": "borostyan_vendeghaz.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázás alapján; házszám, elérhetőség és FB-oldal nem került elő. Coords utcaszintű. Kép pótlandó.",
+      "description": "Vendégház Kőszegen a Borostyánkő utcában; listázó oldal 97 értékelést jelez."
+    },
+    {
+      "id": 118,
+      "name": "Garzon Apartman",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Győry János utca 5",
+      "coords": {
+        "lat": 47.38748,
+        "lng": 16.54059
+      },
+      "image": "garzon_apartman.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázás alapján; a működés frissessége nem igazolt, FB-oldal és elérhetőség nem került elő. A geokódoló a utcanevet „Gyűry János utca” alakban adta vissza — ellenőrizendő. Kép pótlandó.",
+      "description": "Apartman Kőszegen, a Győry János utca 5. szám alatt (térképes/turisztikai listázás alapján)."
+    },
+    {
+      "id": 119,
+      "name": "Gábriel Apartman 2",
+      "type": "apartman",
+      "tags": [
+        "apartman",
+        "szállás"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc u. 8",
+      "coords": {
+        "lat": 47.38732,
+        "lng": 16.54184
+      },
+      "image": "gabriel_apartman_2.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "open_all_year": null,
+      "notes": "Webes listázás alapján; elérhetőség és FB-oldal nem került elő. Kép pótlandó.",
+      "description": "A Gábriel Apartman második egységeként listázott apartman a Rákóczi Ferenc u. 8. alatt."
+    }
+  ],
+  "corrections": [
+    {
+      "id": 2,
+      "name": "Harangtorony Szálló",
+      "field": "email",
+      "current": "info@harangtoronyszallo.hu",
+      "proposed": "manager@harangtoronyszallo.hu",
+      "source_url": "https://www.facebook.com/harangtoronyszallokoszeg/videos/1128379295928635/"
+    },
+    {
+      "id": 2,
+      "name": "Harangtorony Szálló",
+      "field": "phone",
+      "current": "+36 94 500 400",
+      "proposed": "+36 70 264 2260",
+      "source_url": "https://www.facebook.com/harangtoronyszallokoszeg/videos/1128379295928635/"
+    },
+    {
+      "id": 5,
+      "name": "Portré Étterem és Hotel",
+      "field": "phone",
+      "current": "+36 94 363 170",
+      "proposed": "+36 94 363 170; +36 30 280 2406",
+      "source_url": "https://www.facebook.com/portrekoszeg/posts/pfbid0ryfJf4NJL2aGxfF2mxn8xnpBWgXcGE9wqZNVR8gtDwJyjeXzrs2U6ZHgeRdSuyxRl"
+    },
+    {
+      "id": 8,
+      "name": "Kuckó Pihenőház",
+      "field": "address",
+      "current": "9730 Kőszeg, Szabó-hegy",
+      "proposed": "9730 Kőszeg, Felsőerdő út 34",
+      "source_url": "https://www.facebook.com/ved.lami/posts/pfbid02nWq5L6ufd2XcVgrtF7qz8CGT8ePhg3q3DqdLMbjhKpMasm1WQRyhgWozutHSPFLil"
+    },
+    {
+      "id": 9,
+      "name": "Centrum Apartman",
+      "field": "email",
+      "current": "pocza.zoltan@koszeg.hu",
+      "proposed": "centrumkoszeg@gmail.com",
+      "source_url": "https://www.facebook.com/centrumapartman.koszeg/posts/pfbid02qsz9E6RRRS346cYkLboHVTF7Eb639x8pb3R45UKavZkve1PEewUybfPGEn4iv6u7l"
+    },
+    {
+      "id": 12,
+      "name": "Sziget Vendégház",
+      "field": "phone",
+      "current": "+36 70 622 2438",
+      "proposed": "+36 94 360 001",
+      "source_url": "https://facebook.com/879495102184011"
+    },
+    {
+      "id": 14,
+      "name": "Csikar Csárda és Panzió",
+      "field": "phone",
+      "current": "+36 94 362 444",
+      "proposed": "+36 30 927 9242",
+      "source_url": "https://www.facebook.com/csikarcsarda/posts/pfbid023xKvpJ7mRsAXWxXA4iR2Hh3C8bWPUZXYHpaMRis6cJiFTzrS8wc29j733c1bqUyyl"
+    },
+    {
+      "id": 16,
+      "name": "Arany Strucc Szálloda",
+      "field": "phone",
+      "current": "+36 94 360 323",
+      "proposed": "+36 94 563 329",
+      "source_url": "https://www.facebook.com/aranystruccetterem/posts/pfbid02HYCpvRN9R5pGckpb2SREme73F2ZkoSEEgt1iPyGPLkB3ewxTpdsYGHdo3DJTVX7vl"
+    },
+    {
+      "id": 19,
+      "name": "Alpok Tava Vendégház",
+      "field": "address",
+      "current": "9730 Kőszeg, Vasút utca 24.",
+      "proposed": "9730 Kőszeg (Kőszegfalva), Vasút u. 24",
+      "source_url": "https://facebook.com/166855143362048"
+    },
+    {
+      "id": 19,
+      "name": "Alpok Tava Vendégház",
+      "field": "phone",
+      "current": "+36 70 774 4722",
+      "proposed": "+36 30 415 0984",
+      "source_url": "https://www.glotels.com/HU/Koszeg/166855143362048/Alpok-Tava-vend%C3%A9gh%C3%A1z"
+    },
+    {
+      "id": 21,
+      "name": "Rohonci Vendégház",
+      "field": "phone",
+      "current": null,
+      "proposed": "+36 30 692 2363",
+      "source_url": "https://facebook.com/2409263762627772"
+    },
+    {
+      "id": 21,
+      "name": "Rohonci Vendégház",
+      "field": "website",
+      "current": null,
+      "proposed": "http://rohoncivendeghaz.com",
+      "source_url": "https://facebook.com/2409263762627772"
+    },
+    {
+      "id": 25,
+      "name": "Kőszeg Levendula Apartmanház",
+      "field": "website",
+      "current": "https://apartmankoszeg.hu",
+      "proposed": "https://www.apartman-koszeg.com/",
+      "source_url": "https://www.facebook.com/reel/1327352665924988/"
+    },
+    {
+      "id": 27,
+      "name": "Pékapartman",
+      "field": "address",
+      "current": "9730 Kőszeg, Pékapart utca 25",
+      "proposed": "9730 Kőszeg, Pék utca 25",
+      "source_url": "https://facebook.com/563796457118553"
+    },
+    {
+      "id": 27,
+      "name": "Pékapartman",
+      "field": "phone",
+      "current": "+36 20 357 4207",
+      "proposed": "+36 20 932 2387",
+      "source_url": "https://www.glotels.com/HU/Koszeg/563796457118553/P%C3%A9k-Apartman-K%C5%91szeg"
+    },
+    {
+      "id": 28,
+      "name": "Csücsök Pihenőház",
+      "field": "phone",
+      "current": "+36 30 012 0500",
+      "proposed": "+36 30 204 9613",
+      "source_url": "https://www.facebook.com/ved.lami/posts/pfbid02nWq5L6ufd2XcVgrtF7qz8CGT8ePhg3q3DqdLMbjhKpMasm1WQRyhgWozutHSPFLil"
+    },
+    {
+      "id": 41,
+      "name": "Komló Apartman Mátyás",
+      "field": "address",
+      "current": "9730 Kőszeg, Chernel u. 4.",
+      "proposed": "9730 Kőszeg, Chernel utca 2.",
+      "source_url": "https://www.glotels.com/HU/Koszeg/103347145446142/Koml%C3%B3-Apartmanok---K%C5%91szeg"
+    },
+    {
+      "id": 44,
+      "name": "Kasper Vendégház",
+      "field": "phone",
+      "current": "+36 30 391 1974",
+      "proposed": "+36 94 563 375",
+      "source_url": "https://facebook.com/205151472845601"
+    },
+    {
+      "id": 45,
+      "name": "Gül Baba Ház",
+      "field": "address",
+      "current": "9730 Kőszeg, Rajnis utca 6",
+      "proposed": "9730 Kőszeg, Rajnis utca 8.",
+      "source_url": "https://www.glotels.com/HU/Koszeg/101678352980014/G%C3%BCl-Baba-h%C3%A1z-K%C5%91szeg"
+    },
+    {
+      "id": 45,
+      "name": "Gül Baba Ház",
+      "field": "phone",
+      "current": "+36 30 820 5445",
+      "proposed": "+36 30 222 1576",
+      "source_url": "https://www.glotels.com/HU/Koszeg/101678352980014/G%C3%BCl-Baba-h%C3%A1z-K%C5%91szeg"
+    },
+    {
+      "id": 46,
+      "name": "Andalgó Hold Vendégház",
+      "field": "website",
+      "current": null,
+      "proposed": "https://koszegvendeghaz.hu",
+      "source_url": "https://www.glotels.com/HU/Koszeg/1618380655072892/Andalg%C3%B3-Hold-K%C5%91szeg"
+    },
+    {
+      "id": 100,
+      "name": "Kőszeg Panzió",
+      "field": "email",
+      "current": null,
+      "proposed": "koszegpanzio@gmail.com",
+      "source_url": "https://facebook.com/224796251737966"
+    }
+  ],
+  "run": {
+    "checked_at": "2026-12-15T14:10:18+01:00",
+    "new_hotel_ids": [
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+    ],
+    "correction_count": 22,
+    "status": "uj szallasok: 18, javitasok: 22"
+  }
+}
