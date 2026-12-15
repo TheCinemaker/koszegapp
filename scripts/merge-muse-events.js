@@ -70,6 +70,47 @@ const museRaw = sh('git show origin/muse-staging:staging/muse-events/latest.json
 const muse = JSON.parse(museRaw);
 console.log('Muse export:', muse.count, 'events, generated', muse.generated_at);
 
+if (muse.run) {
+  console.log('Run info:', muse.run.status, '(checked_at', muse.run.checked_at + ')');
+  if (muse.run.no_new_events) {
+    console.log('No new/modified/removed events this run. Nothing to do.');
+    process.exit(0);
+  }
+  if (muse.run.removed_event_ids && muse.run.removed_event_ids.length) {
+    console.log('\n=== Phoenix reports these as REMOVED from the source, not auto-deleted here ===');
+    muse.run.removed_event_ids.forEach(id => console.log(' !', id));
+  }
+}
+
+// If Phoenix gave us a run block, only process new/modified events (much
+// cheaper, and modified_event_ids tells us which existing muse-* entries to
+// refresh). Without a run block (older export format), fall back to
+// scanning everything -- dedup below makes that safe either way.
+const idsToProcess = muse.run
+  ? new Set([...(muse.run.new_event_ids || []), ...(muse.run.modified_event_ids || [])])
+  : null;
+const museEventsToCheck = idsToProcess
+  ? muse.events.filter(ev => idsToProcess.has(ev.id))
+  : muse.events;
+
+if (idsToProcess && museEventsToCheck.length < idsToProcess.size) {
+  console.log(`Warning: run block listed ${idsToProcess.size} ids but only found ${museEventsToCheck.length} in events[] -- processing what's findable.`);
+}
+
+// For modified events, drop any previously-imported muse-<id> entry first so
+// the refreshed version replaces it cleanly instead of sitting next to it.
+if (muse.run && muse.run.modified_event_ids && muse.run.modified_event_ids.length) {
+  const modifiedMuseIds = new Set(muse.run.modified_event_ids.map(id => `muse-${id}`));
+  for (const list of [events, sur]) {
+    for (let i = list.length - 1; i >= 0; i--) {
+      if (modifiedMuseIds.has(list[i].id)) {
+        console.log('Removing stale copy of modified event:', list[i].id);
+        list.splice(i, 1);
+      }
+    }
+  }
+}
+
 // --- load current app data ---
 const eventsPath = path.join(ROOT, 'public/data/events.json');
 const surPath = path.join(ROOT, 'public/data/surrounding_events.json');
@@ -115,7 +156,7 @@ const skippedDenylist = [];
 const flaggedForReview = [];
 const imageIssues = [];
 
-for (const ev of muse.events) {
+for (const ev of museEventsToCheck) {
   const normTitle = normalize(ev.title);
   const dateOnlyKey = (ev.start || '').slice(0, 10);
   const exactKey = normTitle + '|' + dateOnlyKey;
