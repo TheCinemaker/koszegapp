@@ -326,5 +326,114 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Velem"
+  },
+  {
+    "id": "muse-winter_reset_joga_es_pilates_hetvege_2027-01-29",
+    "name": "Winter reset - Jóga és Pilates hétvége",
+    "date": "2027-01-29",
+    "endDate": "2027-01-31",
+    "end_date": "2027-01-31",
+    "time": "14:00",
+    "location": "Touri Apartments – Bozsok",
+    "coords": {
+      "lat": 47.321923,
+      "lng": 16.484882
+    },
+    "description": "A WINTER RESET elvonulás célja, hogy egy kicsit megállj, kiszakadj a mindennapok rohanásából, és teret adj magadnak az újratöltődésre. Hogy lelassulj, befelé figyelj, és újra kapcsolódj ahhoz, ami igazán fontos: önmagadhoz. ✨\nA tél a befelé fordulás, a csend és a megújulás időszaka. Egy lehetőség arra, hogy elengedd az elmúlt időszak fáradtságát, magad mögött hagyd a felesleges terheket, és friss energiákkal indulj tovább.\nNéha nem újabb célokra, tervekre vagy válaszokra van szükségünk, hanem egyszerűen csak egy kis időre, amit magunknak adunk. \nHárom nap, amikor nem kell megfelelned, sietned vagy bárhol máshol lenned. Csak jelen lenni. Mozogni, pihenni, feltöltődni, kapcsolódni – önmagaddal és másokkal.\nEngedd meg magadnak a megállást. Töltsd újra a tested, a lelked és az elméd. Találj vissza a saját ritmusodhoz. 🤍\nMert néha a legjobb dolog, amit tehetsz magadért, egy igazi RESET.\n⏰ Időpont: 2027. január 29-31.\n📍 Helyszín: Touri Apartments – Bozsok\n🤍 WINTER RESET – három nap önmagadért.\n\n\nJelentkezéshez töltsd ki! \nhttps://docs.google.com/forms/d/e/1FAIpQLSencR3YVSF5_Ecu-mBjGjCFOq9rPXRXyf53EKKhwlxgtqFhsA/viewform?usp=dialog",
+    "tags": [
+      "jóga",
+      "pilates",
+      "wellness",
+      "bozsok",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_winter_reset_joga_es_pilates_hetvege_2027-01-29.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Bozsok"
+  },
+  {
+    "id": "muse-horvatzsidany_es_csepreg_2027-04-24",
+    "name": "Horvátzsidány és Csepreg",
+    "date": "2027-04-24",
+    "endDate": "2027-04-24",
+    "end_date": "2027-04-24",
+    "time": "08:45",
+    "location": "Horvátzsidány, autóbusz-váróterem",
+    "coords": {
+      "lat": 47.4053,
+      "lng": 16.5861
+    },
+    "description": "Nyolcadik túránkon elérjük a történelmi Sopron vármegye délnyugati határát. Az egykori járásszékhely, Csepreg szőlőhegyein kirándulunk, ahol számos forrás található, ezért a túrabögrét is érdemes lesz bekészíteni a hátizsákba.\n\nRajt/Cél: Horvátzsidány, autóbusz-váróterem | Indulás: 8:45\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Keresztelő Szent János templom > Péruska Mária-kápolna > Rothermann-kert > Bene-kút > Csali bisztró > Betyárfa > Kecske-kút > Kiszsidányi-forrás > buszmegálló\n\nTáv: 17 km | Szintemelkedés: 340 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+    "tags": [
+      "túra",
+      "kirándulás",
+      "horvátzsidány",
+      "csepreg",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_horvatzsidany_es_csepreg_2027-04-24.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Horvátzsidány"
+  },
+  {
+    "id": "muse-olmod_es_borsmonostor_2027-05-01",
+    "name": "Ólmod és Borsmonostor",
+    "date": "2027-05-01",
+    "endDate": "2027-05-01",
+    "end_date": "2027-05-01",
+    "time": "08:45",
+    "location": "Horvátzsidány, autóbusz-váróterem",
+    "coords": {
+      "lat": 47.4053,
+      "lng": 16.5861
+    },
+    "description": "Kilencedik túránkon még maradunk Sopron vármegye délnyugati határán. ismét Horvátzsidányból indulunk, de ezúttal az ellenkező irányba, Ólmod és Borsmonostor felé. Közben a szintemelkedés kicsit erősödik, helyenként egészen hegyvidéki hangulata lesz a tájnak.\n\nRajt/Cél: Horvátzsidány, autóbusz-váróterem | Indulás: 8:45\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Eszter-kút (Ólmod) > Ólmod > Szent Antal-oszlop (Borsmonostor) > Szőlőskert-kápolna (Borsmonostor) > Borsmonostor temploma > Tölgyfa-kép > még egy Tölgyfa-kép > Őz-kút > Belovich-kápolna > egykori EJR nyomvonala > buszmegálló\n\nTáv: 18 km | Szintemelkedés: 380 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+    "tags": [
+      "túra",
+      "kirándulás",
+      "horvátzsidány",
+      "ólmod",
+      "borsmonostor",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_olmod_es_borsmonostor_2027-05-01.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Horvátzsidány"
+  },
+  {
+    "id": "muse-csendseta_a_karacsonyi_zajban_2026-12-20",
+    "name": "Csendséta a karácsonyi zajban – Országos természetcoaching kezdeményezés",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "10:00",
+    "location": "Velem",
+    "coords": {
+      "lat": 47.34705,
+      "lng": 16.48829
+    },
+    "description": "Helyszín: Velem (a pontos indulási találkozópontot e-mailben küldöm a regisztrálóknak)\n\nIdőpont: 2026. december 20. (vasárnap) 10:00–11:30 (másfél órás séta, összesen legfeljebb kétórás keretben)\n\nSétavezető: Péter Pál Péter – outdoor life coach, minősített erdőfürdő-vezető (Csodálatos Erdőutak)\n\nMiért pont most, és miért pont csendben?\n\nAz év vége a legtöbbünk számára a rohanásról, az ajándékok hajszolásáról és a véget nem érő teendőkről szól. Idén télen 24 független természetcoach fogott össze az ország különböző pontjain, hogy egy teljesen más élményt kínáljanak.\n\nArra hívlak, hogy adj magadnak két órát: lassulj le, szakadj ki a hétköznapi zajból, az állandó készenlétből, a feladatokból és az elvárásokból. Kapcsolódj a természettel és a saját belső természeteddel, hogy letisztultabban hangolódhass az ünnepekre.\n\nEz a séta nem kirándulás és nem erdőfürdő – ez egy természetcoaching-alapú csendséta. Egy másfél órás csendes séta a téli erdőben, ahol a természet, a csend és néhány egyszerű kérdés kísérnek az utadon, így a lelassulás mellett aktív belső munka is vár rád.\n\n🌲 Kinek szól és hogyan tudsz csatlakozni?\n\nA program kifejezetten felnőtteknek szól, és a meghitt, zavartalan belső munka érdekében maximum 12 főt tudok fogadni.\n\nA részvétel ingyenes, csupán előzetes regisztrációhoz kötött.\n\nRegisztráció itt: https://forms.gle/G3bAz6sty494MGsN9\n\n💚 Támogasd az erdőket és a természetkapcsolatot (opcionális):\n\nHa egyetértesz a céljainkkal – gondoskodás az erdőről, a természetről és a bolygóról, aki rólunk is gondoskodik –, hálásak vagyunk, ha lehetőségedhez mérten (ajánlottan minimum 2500 Ft-tal) közvetlenül támogatod a három javasolt kezdeményezés egyikét:\n\nJustbetterworld (faültetési kupon)\n\nErdőszeretet Szövetség\n\nKoru Természetkapcsolat Egyesület (az egyesület az adományokkal az outdoor life coachok által szervezett programokat támogatja – Bankszámlaszám: MagNet Bank 16200230-10051698)\n\n🌐 Az összes országos helyszín és további részletek:\n\nhttps://csendseta.my.canva.site/2026\n\n🎥 Videós meghívó: https://youtu.be/ADZwuBjB8UQ\n\nA séta az outdoor life coaching módszertannal dolgozó 24 független természetcoach összefogásával létrejött országos program része. Minden meghirdetett séta önálló esemény, amelynek lebonyolításáért az adott sétavezető vállal felelősséget.\n",
+    "tags": [
+      "csendséta",
+      "természetcoaching",
+      "séta",
+      "velem",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_csendseta_a_karacsonyi_zajban_2026-12-20.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
   }
 ]
