@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:26:27+01:00",
+  "generated_at": "2026-12-15T12:28:55+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
@@ -30,7 +30,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/makovecz-90-templomok-es-angyalok-kiallitas-2026-11-12.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_makovecz_90_templomok_es_angyalok_4941.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "naturparki-kezmuves-kiallitas-es-vasar-2026-11-20",
@@ -48,7 +52,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/naturparki-kezmuves-kiallitas-es-vasar-2026-11-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_naturparki_advent_dec_3_20_ig_4987.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.39057,
+      "lng": 16.54031,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "aranyezustora-felvasarlas-2026-12-15",
@@ -66,7 +74,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/aranyezustora-felvasarlas-2026-12-15.webp",
       "image_url": "https://www.szallasvadasz.hu/hotel-irottko/images/hotel-irottko-303251-940x400.webp",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38838,
+      "lng": 16.54274,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "adventi-zenes-ahitat-2026-12-15",
@@ -84,7 +96,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/adventi-zenes-ahitat-2026-12-15.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/attractions/evangelikus.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.39119,
+      "lng": 16.53929,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "kozmeghallgatas-2026-12-16",
@@ -102,7 +118,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/kozmeghallgatas-2026-12-16.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/varoshaza.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "quizard-kupa-xvi-fordulo-2026-12-16",
@@ -120,7 +140,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/quizard-kupa-xvi-fordulo-2026-12-16.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/gastro/toth.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38749,
+      "lng": 16.54175,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "es-megnyilik-az-eg-mindenkinek-karacsonyvaro-musor-2026-12-17",
@@ -138,7 +162,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/es-megnyilik-az-eg-mindenkinek-karacsonyvaro-musor-2026-12-17.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_karacsonyi_musor_es_megnyilik_az_eg_mindenkinek_4667.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38869,
+      "lng": 16.5407,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18",
@@ -156,7 +184,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18.jpg",
       "image_url": "https://szalonskiccfodraszat.hu/wp-content/uploads/2019/10/s1.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.3825,
+      "lng": 16.54628,
+      "coords_precision": "address",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "karacsonyi-diafilmvetites-kezmuves-foglalkozas-2026-12-19",
@@ -174,7 +206,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/karacsonyi-diafilmvetites-kezmuves-foglalkozas-2026-12-19.webp",
       "image_url": "https://traveltype.app/poi-images/34fbd9c4-4cd7-4833-b9b0-2522304478c6.webp",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38963,
+      "lng": 16.54255,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "jatssz-az-agyaggal-kreativ-workshop-2026-12-19",
@@ -192,7 +228,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/jatssz-az-agyaggal-kreativ-workshop-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/leisure/velem.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.34705,
+      "lng": 16.48829,
+      "coords_precision": "address",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "adventi-kezmuves-foglalkozas-2026-12-19",
@@ -210,7 +250,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/adventi-kezmuves-foglalkozas-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/advent_var_2026.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "i-koszegi-adventum-2026-12-19",
@@ -228,7 +272,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/i-koszegi-adventum-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_i_koszegi_adventum_4957.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3883,
+      "lng": 16.54233,
+      "coords_precision": "street",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "karacsonyfakeszito-makrameworkshop-2026-12-19",
@@ -246,7 +294,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/karacsonyfakeszito-makrameworkshop-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/makrame_workshop_2026.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38838,
+      "lng": 16.54274,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "helyi-termekek-vasara-2026-12-19",
@@ -264,7 +316,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/helyi-termekek-vasara-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_naturparki_adventi_utca_4988.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3883,
+      "lng": 16.54233,
+      "coords_precision": "street",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "stellatus-adventi-koncert-2026-12-19",
@@ -282,7 +338,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/stellatus-adventi-koncert-2026-12-19.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_stellatus_adventi_koncert_4936.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "zenes-est-a-barban-kendik-daniel-2026-12-19",
@@ -300,7 +360,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/zenes-est-a-barban-kendik-daniel-2026-12-19.webp",
       "image_url": "https://www.akciosajanlatokbukfurdo.hu/images/hotel-irottko/hotel-irottko-303251-850x500.webp",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38838,
+      "lng": 16.54274,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "karacsonyi-pontfesto-workshop-2026-12-20",
@@ -318,7 +382,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/karacsonyi-pontfesto-workshop-2026-12-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/attractions/latogatokp_1.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3883,
+      "lng": 16.54233,
+      "coords_precision": "street",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "csendseta-a-karacsonyi-zajban-2026-12-20",
@@ -336,7 +404,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/csendseta-a-karacsonyi-zajban-2026-12-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/leisure/hetfor.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3892,
+      "lng": 16.5413,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "teli-napfordulo-unnepe-2026-12-20",
@@ -354,7 +426,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/teli-napfordulo-unnepe-2026-12-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/leisure/irottko.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3892,
+      "lng": 16.5413,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "negyedik-adventi-gyertyagyujtas-2026-12-20",
@@ -372,7 +448,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/negyedik-adventi-gyertyagyujtas-2026-12-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/jurisics_ter.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38902,
+      "lng": 16.54063,
+      "coords_precision": "street",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "legyen-karacsony-hangverseny-2026-12-20",
@@ -390,7 +470,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/legyen-karacsony-hangverseny-2026-12-20.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_legyen_karacsony_4972.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38775,
+      "lng": 16.54027,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "menjunk-mi-is-betlehembe-hajnalcsillag-2026-12-22",
@@ -408,7 +492,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/menjunk-mi-is-betlehembe-hajnalcsillag-2026-12-22.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/menjunk_mi_is_betlehembe_2026.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.39071,
+      "lng": 16.54265,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "karacsonyi-jezuskavaro-filmvetites-2026-12-24",
@@ -426,7 +514,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/karacsonyi-jezuskavaro-filmvetites-2026-12-24.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/jurisics_var.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "jezuska-varas-2026-12-24",
@@ -444,7 +536,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/jezuska-varas-2026-12-24.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/jezus_szive_templom.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38775,
+      "lng": 16.54027,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "bejgli-lejaro-tura-2026-12-27",
@@ -462,7 +558,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/bejgli-lejaro-tura-2026-12-27.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/leisure/tura.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.34705,
+      "lng": 16.48829,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "szilveszteri-bal-2026-12-31",
@@ -480,7 +580,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/szilveszteri-bal-2026-12-31.jpg",
       "image_url": "https://nck.krakow.pl/wp-content/uploads/2025/10/Sylwester_2025_850.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.3862,
+      "lng": 16.5544,
+      "coords_precision": "address",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "pedagogus-nyugdijas-klub-2027-01-04",
@@ -498,7 +602,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/pedagogus-nyugdijas-klub-2027-01-04.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/jurisics_ter.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "varosi-veradas-2027-01-06",
@@ -516,7 +624,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/varosi-veradas-2027-01-06.jpg",
       "image_url": "https://mernyeiskola.edu.hu/wp-content/uploads/2019/11/veradas.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "orszagh-laszlo-kiallitasa-2027-01-07",
@@ -534,7 +646,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/orszagh-laszlo-kiallitasa-2027-01-07.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/attractions/jurmuz.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "butorszovetgyari-nyugdijas-klub-2027-01-08",
@@ -552,7 +668,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/butorszovetgyari-nyugdijas-klub-2027-01-08.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/varoshaza.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "one-night-at-irottko-2027-01-15",
@@ -570,7 +690,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/one-night-at-irottko-2027-01-15.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/hotels/irottko.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38838,
+      "lng": 16.54274,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "svab-bal-2027-01-16",
@@ -588,7 +712,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/svab-bal-2027-01-16.jpg",
       "image_url": "https://csodalatosmagyarorszag.hu/wp-content/uploads/2020/04/koszeg-koszegi-var-jurisics-var-csodalatosmagyarorszag.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "kitelepitesi-megemlekezes-2027-01-19",
@@ -606,7 +734,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/kitelepitesi-megemlekezes-2027-01-19.jpg",
       "image_url": "https://photos.worldtravelserver.com/photo/1779/medium/26193052.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.36355,
+      "lng": 16.57649,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "magyar-kultura-napja-2027-01-21",
@@ -624,7 +756,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/magyar-kultura-napja-2027-01-21.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/hosok_tornya.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "horvat-bal-2027-01-23",
@@ -642,7 +778,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/horvat-bal-2027-01-23.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/zwinger_oregtorony.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "xxv-bersek-bal-2027-01-23",
@@ -660,7 +800,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/xxv-bersek-bal-2027-01-23.jpg",
       "image_url": "https://cultura.hu/wp-content/uploads/2017/05/cultura-koszeg-dr-nagy-laszlo-egymi-kicsi.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.39129,
+      "lng": 16.5458,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "winter-reset-joga-es-pilates-hetvege-2027-01-29",
@@ -678,7 +822,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/winter-reset-joga-es-pilates-hetvege-2027-01-29.jpg",
       "image_url": "https://polestarhungary.com/wp-content/uploads/2025/03/239709a6-a7c6-4651-90ee-f31b1f9fa38e.jpeg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.3892,
+      "lng": 16.5413,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "iparosbal-2027-01-30",
@@ -696,7 +844,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/iparosbal-2027-01-30.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/jurisics_var.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30",
@@ -714,7 +866,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30.jpg",
       "image_url": "https://cultura.hu/wp-content/uploads/2017/05/cultura-koszeg-dr-nagy-laszlo-egymi-kicsi.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.39129,
+      "lng": 16.5458,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30",
@@ -732,7 +888,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/leisure/ohaz.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3892,
+      "lng": 16.5413,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30",
@@ -750,7 +910,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/kekes_tanosveny.JPG",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3892,
+      "lng": 16.5413,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "pedagogus-nyugdijas-klub-2027-02-01",
@@ -768,7 +932,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/pedagogus-nyugdijas-klub-2027-02-01.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/tabornokhaz.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "vfsz-palinka-verseny-2027-02-01",
@@ -786,7 +954,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/vfsz-palinka-verseny-2027-02-01.jpg",
       "image_url": "https://www.agrarkapu.hu/wp-content/uploads/2022/01/Quintessence-Palinkaverseny-palinka-720x475.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "butorszovetgyari-nyugdijas-klub-2027-02-05",
@@ -804,7 +976,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/butorszovetgyari-nyugdijas-klub-2027-02-05.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/labashaz.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "koszegfalva-farsangi-hagyomanyok-2027-02-06",
@@ -822,7 +998,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/koszegfalva-farsangi-hagyomanyok-2027-02-06.jpg",
       "image_url": "https://csaladiblog.hu/wp-content/uploads/2018/12/farsang-600x600.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.36355,
+      "lng": 16.57649,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "arpad-hazi-bal-2027-02-06",
@@ -840,7 +1020,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/arpad-hazi-bal-2027-02-06.jpg",
       "image_url": "https://www.best-of-ungarn.com/assets/img/gemeinden/koeszeg/koeszeg_grundschule_gymnasium_und_internat_szent_margit_2026-08-26_005_644x483.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.39071,
+      "lng": 16.54265,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "koszeg-varos-fuvoszenekar-balja-2027-02-06",
@@ -858,7 +1042,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/koszeg-varos-fuvoszenekar-balja-2027-02-06.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/attractions/jurmuz.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "mingas-farsang-2027-02-07",
@@ -876,7 +1064,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/mingas-farsang-2027-02-07.jpg",
       "image_url": "https://enbudapestem.hu/api/file/image/3234216795482195639092546854340873081062215n-masolat.jpeg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.36355,
+      "lng": 16.57649,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "farsangfarka-2027-02-09",
@@ -894,7 +1086,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/farsangfarka-2027-02-09.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/koszeg_farsangfarka_4983.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.3883,
+      "lng": 16.54233,
+      "coords_precision": "street",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "turcsan-miklos-kiallitasa-2027-02-11",
@@ -912,7 +1108,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/turcsan-miklos-kiallitasa-2027-02-11.jpg",
       "image_url": "https://jurisicsvar.hu/pictures/hotoffer2/hotoffer2_pic1115.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "balogh-szm-bal-2027-02-13",
@@ -930,7 +1130,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/balogh-szm-bal-2027-02-13.jpg",
       "image_url": "https://old.lukacshaza.hu/index.php/galeria/image?view=image&format=raw&type=orig&id=858",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.38064,
+      "lng": 16.54683,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "valentin-napi-paros-dartsverseny-2027-02-13",
@@ -948,7 +1152,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/valentin-napi-paros-dartsverseny-2027-02-13.jpg",
       "image_url": "https://www.sportkalauz-szombathely.hu/img/3197_9627_darts-980x552.jpg",
-      "image_source": "image-search"
+      "image_source": "image-search",
+      "lat": 47.36355,
+      "lng": 16.57649,
+      "coords_precision": "settlement",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "152-lepes-auschwitz-2027-02-17",
@@ -966,7 +1174,11 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/152-lepes-auschwitz-2027-02-17.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/hosok_tornya.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     },
     {
       "id": "kommunizmus-aldozatainak-emleknapja-filmvetites-2027-02-25",
@@ -984,17 +1196,76 @@
       "timezone": "Europe/Budapest",
       "image_file": "images/kommunizmus-aldozatainak-emleknapja-filmvetites-2027-02-25.jpg",
       "image_url": "https://github.com/TheCinemaker/koszegapp/blob/main/public/images/events/kommunizmus_aldozatainak_emleknapja_2027.jpg",
-      "image_source": "repo"
+      "image_source": "repo",
+      "lat": 47.38986,
+      "lng": 16.53924,
+      "coords_precision": "venue",
+      "coords_source": "geocoded 2026-12-15"
     }
   ],
   "images_generated_at": "2026-12-15",
   "image_coverage": "54/54",
   "run": {
-    "checked_at": "2026-12-15T11:26:27+01:00",
+    "checked_at": "2026-12-15T12:28:55+01:00",
     "new_event_ids": [],
-    "modified_event_ids": [],
+    "modified_event_ids": [
+      "makovecz-90-templomok-es-angyalok-kiallitas-2026-11-12",
+      "naturparki-kezmuves-kiallitas-es-vasar-2026-11-20",
+      "aranyezustora-felvasarlas-2026-12-15",
+      "adventi-zenes-ahitat-2026-12-15",
+      "kozmeghallgatas-2026-12-16",
+      "quizard-kupa-xvi-fordulo-2026-12-16",
+      "es-megnyilik-az-eg-mindenkinek-karacsonyvaro-musor-2026-12-17",
+      "ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18",
+      "karacsonyi-diafilmvetites-kezmuves-foglalkozas-2026-12-19",
+      "jatssz-az-agyaggal-kreativ-workshop-2026-12-19",
+      "adventi-kezmuves-foglalkozas-2026-12-19",
+      "i-koszegi-adventum-2026-12-19",
+      "karacsonyfakeszito-makrameworkshop-2026-12-19",
+      "helyi-termekek-vasara-2026-12-19",
+      "stellatus-adventi-koncert-2026-12-19",
+      "zenes-est-a-barban-kendik-daniel-2026-12-19",
+      "karacsonyi-pontfesto-workshop-2026-12-20",
+      "csendseta-a-karacsonyi-zajban-2026-12-20",
+      "teli-napfordulo-unnepe-2026-12-20",
+      "negyedik-adventi-gyertyagyujtas-2026-12-20",
+      "legyen-karacsony-hangverseny-2026-12-20",
+      "menjunk-mi-is-betlehembe-hajnalcsillag-2026-12-22",
+      "karacsonyi-jezuskavaro-filmvetites-2026-12-24",
+      "jezuska-varas-2026-12-24",
+      "bejgli-lejaro-tura-2026-12-27",
+      "szilveszteri-bal-2026-12-31",
+      "pedagogus-nyugdijas-klub-2027-01-04",
+      "varosi-veradas-2027-01-06",
+      "orszagh-laszlo-kiallitasa-2027-01-07",
+      "butorszovetgyari-nyugdijas-klub-2027-01-08",
+      "one-night-at-irottko-2027-01-15",
+      "svab-bal-2027-01-16",
+      "kitelepitesi-megemlekezes-2027-01-19",
+      "magyar-kultura-napja-2027-01-21",
+      "horvat-bal-2027-01-23",
+      "xxv-bersek-bal-2027-01-23",
+      "winter-reset-joga-es-pilates-hetvege-2027-01-29",
+      "iparosbal-2027-01-30",
+      "dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30",
+      "korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30",
+      "kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30",
+      "pedagogus-nyugdijas-klub-2027-02-01",
+      "vfsz-palinka-verseny-2027-02-01",
+      "butorszovetgyari-nyugdijas-klub-2027-02-05",
+      "koszegfalva-farsangi-hagyomanyok-2027-02-06",
+      "arpad-hazi-bal-2027-02-06",
+      "koszeg-varos-fuvoszenekar-balja-2027-02-06",
+      "mingas-farsang-2027-02-07",
+      "farsangfarka-2027-02-09",
+      "turcsan-miklos-kiallitasa-2027-02-11",
+      "balogh-szm-bal-2027-02-13",
+      "valentin-napi-paros-dartsverseny-2027-02-13",
+      "152-lepes-auschwitz-2027-02-17",
+      "kommunizmus-aldozatainak-emleknapja-filmvetites-2027-02-25"
+    ],
     "removed_event_ids": [],
-    "no_new_events": true,
-    "status": "nincs uj esemeny"
+    "no_new_events": false,
+    "status": "modosult: 54 (GPS koordinatak hozzaadva)"
   }
 }
