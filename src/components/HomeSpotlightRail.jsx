@@ -180,7 +180,7 @@ export default function HomeSpotlightRail({ appData }) {
 
               <div className="relative p-3.5 flex-1 flex flex-col justify-between gap-1.5">
                 <SeasonalCornerAccent position="top-right" />
-                <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
+                <h3 className="pr-8 text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
                   {item.name}
                 </h3>
                 <p className="text-xs text-slate-600 dark:text-zinc-300 line-clamp-1">

@@ -184,7 +184,7 @@ function EventPosterCard({ evt, isFavorite, toggleFavorite, isPast, priority = f
       <div className="relative flex-1 p-4 sm:p-5 flex flex-col justify-between gap-3">
         <SeasonalCornerAccent position="top-right" />
         <div className="space-y-2 min-w-0">
-          <h2 className="text-base font-bold tracking-display text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
+          <h2 className="pr-8 text-base font-bold tracking-display text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
             {evt.name}
           </h2>
           <div className="flex items-center gap-2 text-xs text-slate-600 dark:text-zinc-300 font-medium">

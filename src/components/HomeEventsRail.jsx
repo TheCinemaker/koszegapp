@@ -192,7 +192,7 @@ export default function HomeEventsRail({ events = [], loading = false }) {
 
               <div className="relative p-4 flex-1 flex flex-col justify-between gap-2.5">
                 <SeasonalCornerAccent position="top-right" />
-                <h3 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
+                <h3 className="pr-8 text-sm sm:text-base font-bold text-slate-900 dark:text-white leading-snug line-clamp-2 group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
                   {title}
                 </h3>
 
