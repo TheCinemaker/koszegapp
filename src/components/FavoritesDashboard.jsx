@@ -39,6 +39,7 @@ function ImgWithFallback({ kind, name, alt, className }) {
       alt={alt}
       className={className}
       loading="lazy"
+      decoding="async"
       onError={() => setIdx((i) => (i + 1 < candidates.length ? i + 1 : i))}
     />
   );
@@ -63,14 +64,18 @@ function MiniTile({ kind, item, onClose, onRemove }) {
       exit={{ opacity: 0, scale: 0.9 }}
       className="group relative w-32 shrink-0 snap-start flex flex-col gap-2"
     >
-      <Link to={href} onClick={onClose} className="block relative aspect-square rounded-2xl overflow-hidden shadow-card hover:shadow-floating border border-slate-200/80 dark:border-white/10 transition-all duration-300 active:scale-95 group-hover:scale-[1.02]">
+      <Link
+        to={href}
+        onClick={onClose}
+        className="block relative aspect-square rounded-2xl overflow-hidden shadow-card hover:shadow-floating border border-slate-200/80 dark:border-white/15 transition-all duration-300 active:scale-95 group-hover:scale-[1.02]"
+      >
         <ImgWithFallback
           kind={kind}
           name={item.image}
           alt={item.name}
           className="w-full h-full object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/80 via-transparent to-transparent opacity-85" />
+        <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/85 via-transparent to-transparent opacity-90" />
 
         <div className="absolute bottom-2 left-2.5 right-2.5">
           <span className="text-[10px] font-bold text-gold-light uppercase tracking-wider drop-shadow-sm">
@@ -80,15 +85,21 @@ function MiniTile({ kind, item, onClose, onRemove }) {
       </Link>
 
       <div className="flex justify-between items-start gap-2 px-1">
-        <Link to={href} onClick={onClose} className="text-xs font-semibold text-slate-900 dark:text-white leading-tight line-clamp-2 hover:text-gold-text dark:hover:text-gold-light transition-colors">
+        <Link
+          to={href}
+          onClick={onClose}
+          className="text-xs font-semibold text-slate-900 dark:text-white leading-tight line-clamp-2 hover:text-brand dark:hover:text-gold-light transition-colors"
+        >
           {item.name}
         </Link>
         <button
+          type="button"
           onClick={(e) => { e.stopPropagation(); onRemove(String(item.id)); }}
-          className="shrink-0 w-6 h-6 rounded-full bg-surface-light dark:bg-white/10 flex items-center justify-center text-slate-400 hover:text-rose-500 transition-colors"
+          className="shrink-0 w-6 h-6 rounded-full bg-surface-light dark:bg-white/10 border border-slate-200/70 dark:border-white/10 flex items-center justify-center text-slate-600 dark:text-zinc-300 hover:text-rose-600 dark:hover:text-rose-400 transition-colors"
+          aria-label={`Eltávolítás a kedvencekből: ${item.name}`}
           title="Törlés"
         >
-          <FaTrash size={8} />
+          <FaTrash size={9} aria-hidden="true" />
         </button>
       </div>
     </motion.div>
@@ -113,6 +124,8 @@ export default function FavoritesDashboard({
   return (
     <AnimatePresence>
       <motion.div
+        role="dialog"
+        aria-label="Kedvencek"
         initial={{ opacity: 0, y: -10, scale: 0.95 }}
         animate={{ opacity: 1, y: 0, scale: 1 }}
         exit={{ opacity: 0, y: -10, scale: 0.95 }}
@@ -122,22 +135,23 @@ export default function FavoritesDashboard({
           md:absolute md:right-0 md:left-auto md:top-full md:mt-4 md:w-[480px]
         "
       >
-        <div className="bg-surface-card dark:bg-surface-card-dark rounded-3xl shadow-floating border border-slate-200/80 dark:border-white/10 overflow-hidden">
+        <div className="bg-surface-card dark:bg-surface-card-dark rounded-3xl shadow-floating border border-slate-200/80 dark:border-white/15 overflow-hidden">
           {/* Header */}
-          <div className="px-6 py-4 border-b border-slate-200/70 dark:border-white/10 flex items-center justify-between">
+          <div className="px-6 py-4 border-b border-slate-200/80 dark:border-white/15 flex items-center justify-between">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-brand text-gold-light border border-gold/30 shadow-card flex items-center justify-center text-xs">
+              <div className="w-8 h-8 rounded-lg bg-brand text-gold-light border border-gold/30 shadow-card flex items-center justify-center text-xs" aria-hidden="true">
                 <FaHeart />
               </div>
               <h2 className="text-lg font-bold text-slate-900 dark:text-white tracking-tight">Kedvencek</h2>
             </div>
 
             <button
+              type="button"
               onClick={onClose}
               aria-label="Bezárás"
-              className="w-8 h-8 rounded-full bg-surface-light dark:bg-white/10 hover:bg-gold/15 transition-colors flex items-center justify-center text-slate-600 dark:text-zinc-300"
+              className="w-8 h-8 rounded-full bg-surface-light dark:bg-white/10 border border-slate-200/70 dark:border-white/15 hover:bg-gold/15 transition-colors flex items-center justify-center text-slate-700 dark:text-zinc-200"
             >
-              <FaTimes size={12} />
+              <FaTimes size={12} aria-hidden="true" />
             </button>
           </div>
 
@@ -148,8 +162,8 @@ export default function FavoritesDashboard({
                 {events?.length > 0 && (
                   <div className="space-y-3">
                     <div className="flex items-center gap-2 px-1">
-                      <FaCalendarAlt className="text-rose-500 text-xs" />
-                      <h3 className="text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-zinc-400">Események</h3>
+                      <FaCalendarAlt className="text-rose-600 dark:text-rose-400 text-xs" aria-hidden="true" />
+                      <h3 className="text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-zinc-300">Események</h3>
                     </div>
                     <div className="flex gap-4 overflow-x-auto pb-3 -mx-2 px-2 snap-x scrollbar-hide">
                       {events.map(item => <MiniTile key={item.id} kind="events" item={item} onClose={onClose} onRemove={removeFavorite} />)}
@@ -160,8 +174,8 @@ export default function FavoritesDashboard({
                 {attractions?.length > 0 && (
                   <div className="space-y-3">
                     <div className="flex items-center gap-2 px-1">
-                      <FaMapMarkerAlt className="text-gold-text dark:text-gold-light text-xs" />
-                      <h3 className="text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-zinc-400">Látnivalók</h3>
+                      <FaMapMarkerAlt className="text-[#735e31] dark:text-gold-light text-xs" aria-hidden="true" />
+                      <h3 className="text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-zinc-300">Látnivalók</h3>
                     </div>
                     <div className="flex gap-4 overflow-x-auto pb-3 -mx-2 px-2 snap-x scrollbar-hide">
                       {attractions.map(item => <MiniTile key={item.id} kind="attractions" item={item} onClose={onClose} onRemove={removeFavorite} />)}
@@ -174,8 +188,8 @@ export default function FavoritesDashboard({
                     {leisure?.length > 0 && (
                       <div className="space-y-3">
                         <div className="flex items-center gap-2 px-1">
-                          <FaWalking className="text-emerald-600 dark:text-emerald-400 text-xs" />
-                          <h3 className="text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-zinc-400">Szabadidő</h3>
+                          <FaWalking className="text-emerald-700 dark:text-emerald-400 text-xs" aria-hidden="true" />
+                          <h3 className="text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-zinc-300">Szabadidő</h3>
                         </div>
                         <div className="flex gap-4 overflow-x-auto pb-3 -mx-2 px-2 snap-x scrollbar-hide">
                           {leisure.map(item => <MiniTile key={item.id} kind="leisure" item={item} onClose={onClose} onRemove={removeFavorite} />)}
@@ -185,8 +199,8 @@ export default function FavoritesDashboard({
                     {restaurants?.length > 0 && (
                       <div className="space-y-3">
                         <div className="flex items-center gap-2 px-1">
-                          <FaUtensils className="text-gold-text dark:text-gold-light text-xs" />
-                          <h3 className="text-xs font-bold uppercase tracking-widest text-slate-500 dark:text-zinc-400">Gasztro</h3>
+                          <FaUtensils className="text-[#735e31] dark:text-gold-light text-xs" aria-hidden="true" />
+                          <h3 className="text-xs font-bold uppercase tracking-widest text-slate-600 dark:text-zinc-300">Gasztro</h3>
                         </div>
                         <div className="flex gap-4 overflow-x-auto pb-3 -mx-2 px-2 snap-x scrollbar-hide">
                           {restaurants.map(item => <MiniTile key={item.id} kind="restaurants" item={item} onClose={onClose} onRemove={removeFavorite} />)}
@@ -198,11 +212,11 @@ export default function FavoritesDashboard({
               </>
             ) : (
               <div className="flex flex-col items-center justify-center py-10 text-center">
-                <div className="w-16 h-16 bg-brand/10 dark:bg-gold/15 border border-gold/25 rounded-full flex items-center justify-center mb-3">
-                  <FaHeart className="text-2xl text-gold-text dark:text-gold-light" />
+                <div className="w-16 h-16 bg-brand/10 dark:bg-gold/15 border border-gold/30 rounded-2xl flex items-center justify-center mb-3" aria-hidden="true">
+                  <FaHeart className="text-2xl text-[#735e31] dark:text-gold-light" />
                 </div>
                 <h3 className="font-bold text-slate-900 dark:text-white text-base mb-1">Még nincsenek kedvenceid</h3>
-                <p className="text-xs text-slate-500 dark:text-zinc-400">Jelöld meg a szív ikonnal, ami tetszik.</p>
+                <p className="text-xs text-slate-600 dark:text-zinc-300">Jelöld meg a szív ikonnal, ami tetszik.</p>
               </div>
             )}
           </div>

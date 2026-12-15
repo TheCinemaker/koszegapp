@@ -42,5 +42,19 @@ export default defineConfig({
   },
   optimizeDeps: {
     include: ['fuse.js']
+  },
+  build: {
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('commonjsHelpers')) return 'vendor-cjs';
+          if (!id.includes('node_modules')) return;
+          if (/[/\\]node_modules[/\\]leaflet[/\\]/.test(id)) return 'vendor-leaflet';
+          if (/[/\\]node_modules[/\\]@supabase[/\\]/.test(id)) return 'vendor-supabase';
+          if (/[/\\]node_modules[/\\]html2canvas[/\\]/.test(id)) return 'vendor-html2canvas';
+          if (/[/\\]node_modules[/\\]html5-qrcode[/\\]/.test(id)) return 'vendor-qrcode';
+        }
+      }
+    }
   }
 });

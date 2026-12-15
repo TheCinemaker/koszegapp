@@ -6,22 +6,23 @@ export default function EditorialPageHeader({
   title,
   subtitle,
   eyebrow = 'visitKőszeg',
-  image = '/images/jurisics_var.jpg',
+  image = '/images/jurisics_var.webp',
   backTo = '/',
   onBack,
   countLabel,
   rightSlot
 }) {
   return (
-    <div className="relative overflow-hidden rounded-2xl min-h-[164px] sm:min-h-[192px] bg-brand-deep border border-gold/25 shadow-card mb-6 flex flex-col justify-between p-5 sm:p-7">
+    <div className="relative overflow-hidden rounded-2xl min-h-[164px] sm:min-h-[192px] bg-[#121418] border border-white/15 shadow-card mb-6 flex flex-col justify-between p-5 sm:p-7">
       <img
         src={image}
         alt=""
         aria-hidden="true"
+        loading="eager"
+        decoding="async"
         className="absolute inset-0 w-full h-full object-cover"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand/70 to-brand-deep/45" />
-      <div className="absolute inset-0 bg-gradient-to-r from-brand-deep/75 via-transparent to-transparent" />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/30 to-black/15" />
 
       {/* Top Bar */}
       <div className="relative z-10 flex items-center justify-between gap-3">
@@ -31,7 +32,7 @@ export default function EditorialPageHeader({
               type="button"
               onClick={onBack}
               aria-label="Vissza"
-              className="w-10 h-10 shrink-0 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all active:scale-95"
+              className="w-10 h-10 shrink-0 rounded-xl bg-black/45 hover:bg-black/65 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all active:scale-95"
             >
               <IoArrowBack className="text-lg" />
             </button>
@@ -39,17 +40,14 @@ export default function EditorialPageHeader({
             <Link
               to={backTo}
               aria-label="Vissza"
-              className="w-10 h-10 shrink-0 rounded-xl bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all active:scale-95"
+              className="w-10 h-10 shrink-0 rounded-xl bg-black/45 hover:bg-black/65 backdrop-blur-md border border-white/20 text-white flex items-center justify-center transition-all active:scale-95"
             >
               <IoArrowBack className="text-lg" />
             </Link>
           )}
-          <div className="flex items-center gap-2 min-w-0">
-            <span className="h-px w-4 bg-gold-light/80 shrink-0" />
-            <span className="text-[10px] sm:text-xs font-bold uppercase tracking-[0.2em] text-gold-light truncate">
-              {eyebrow}
-            </span>
-          </div>
+          <span className="text-[11px] font-semibold uppercase tracking-[0.16em] text-gold-light drop-shadow-[0_1px_2px_rgba(0,0,0,0.65)] truncate">
+            {eyebrow}
+          </span>
         </div>
 
         {rightSlot && (
@@ -66,14 +64,14 @@ export default function EditorialPageHeader({
             {title}
           </h1>
           {subtitle && (
-            <p className="text-xs sm:text-sm text-white/80 font-medium mt-1 max-w-2xl leading-relaxed">
+            <p className="text-xs sm:text-sm text-white/90 font-medium mt-1 max-w-2xl leading-relaxed">
               {subtitle}
             </p>
           )}
         </div>
 
         {countLabel && (
-          <span className="self-start sm:self-end shrink-0 rounded-full bg-white/15 backdrop-blur-md border border-white/20 px-3 py-1 text-[11px] font-semibold text-gold-light">
+          <span className="self-start sm:self-end shrink-0 rounded-full bg-black/50 backdrop-blur-sm border border-white/15 px-3 py-1 text-xs font-medium text-white">
             {countLabel}
           </span>
         )}

@@ -1,25 +1,16 @@
 {
-  "name": "VisitKőszeg – A város digitális útitársa",
-  "short_name": "VisitKőszeg",
-  "description": "Kőszeg teljes digitális ökoszisztémája: jegyek, ételrendelés, élő térkép, AR játék, KőszegReels. Ingyenes, telepítés nélkül.",
+  "name": "visitKőszeg – Élmények. Élőben.",
+  "short_name": "visitKőszeg",
+  "description": "Kőszeg digitális útitársa: programok, látnivalók, gasztronómia, szállások, túrák, élő térkép és interaktív városi nyomozás.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
   "orientation": "portrait",
-  "theme_color": "#0a0a0a",
-  "background_color": "#0a0a0a",
+  "theme_color": "#0b2740",
+  "background_color": "#0d0e10",
   "lang": "hu",
   "dir": "ltr",
   "categories": ["travel", "lifestyle", "entertainment", "food"],
-  "screenshots": [
-    {
-      "src": "/assets/showcase/dashboard_darkmode.png",
-      "sizes": "390x844",
-      "type": "image/png",
-      "platform": "narrow",
-      "label": "VisitKőszeg főképernyő"
-    }
-  ],
   "icons": [
     {
       "src": "/favicon-16x16.png",
@@ -53,24 +44,24 @@
       "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     },
     {
-      "name": "Jegyvásárlás",
-      "short_name": "Jegyek",
-      "description": "Vedd meg a jegyed",
-      "url": "/tickets",
+      "name": "Programok",
+      "short_name": "Programok",
+      "description": "Közelgő kőszegi rendezvények",
+      "url": "/events",
       "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     },
     {
-      "name": "KőszegEats",
-      "short_name": "Eats",
-      "description": "Ételrendelés",
-      "url": "/eats",
+      "name": "Gasztronómia",
+      "short_name": "Gasztro",
+      "description": "Éttermek, pincészetek, kávézók",
+      "url": "/gastronomy",
       "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     },
     {
       "name": "Kőszeg Quest",
       "short_name": "Quest",
-      "description": "AR kalandjáték",
-      "url": "/game/intro",
+      "description": "Interaktív városi nyomozójáték",
+      "url": "/quest",
       "icons": [{ "src": "/android-chrome-192x192.png", "sizes": "192x192" }]
     }
   ]

@@ -26,11 +26,11 @@
     letter-spacing: -0.025em;
   }
 
-  .dark html {
+  html.dark {
     background-color: #0d0e10;
   }
 
-  .dark body {
+  html.dark body {
     /* Pure editorial dark background */
     background-color: #0d0e10;
     color: #f4f4f5;

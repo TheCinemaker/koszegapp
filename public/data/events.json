@@ -19,7 +19,7 @@
       "kiállítás",
       "kőszeg"
     ],
-    "image": "koszeg_csipkebogyo_alma_4952.jpg",
+    "image": "koszeg_csipkebogyo_alma_4952.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -43,7 +43,7 @@
       "jurisics vár",
       "kőszeg"
     ],
-    "image": "koszeg_makovecz_90_templomok_es_angyalok_4941.jpg",
+    "image": "koszeg_makovecz_90_templomok_es_angyalok_4941.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -72,10 +72,10 @@
       "ingyenes",
       "családi"
     ],
-    "image": "adventi_perdulo_hajnalcsillag_2026.png",
+    "image": "adventi_perdulo_hajnalcsillag_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "💃 ADVENTI PERDÜLŐ",
+    "highlightLabel": "ADVENTI PERDÜLŐ",
     "isVarszinhaz": false
   },
   {
@@ -101,7 +101,7 @@
       "családi",
       "ingyenes"
     ],
-    "image": "karacsonyfa_diszites_tuzoltok_20261128.jpg",
+    "image": "karacsonyfa_diszites_tuzoltok_20261128.webp",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "KÖZÖS KARÁCSONYFA",
@@ -129,7 +129,7 @@
       "kisköszi",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -164,9 +164,9 @@
     ],
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎄 ADVENT VÁR",
+    "highlightLabel": "ADVENT VÁR",
     "isVarszinhaz": true,
-    "image": "advent_var_2026.jpg"
+    "image": "advent_var_2026.webp"
   },
   {
     "id": "koszeg_koszegi_advent_4965",
@@ -194,10 +194,10 @@
       "mikulás",
       "natúrpark"
     ],
-    "image": "koszeg_koszegi_advent_4965.jpg",
+    "image": "koszeg_koszegi_advent_4965.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎄 KŐSZEGI ADVENT",
+    "highlightLabel": "KŐSZEGI ADVENT",
     "isVarszinhaz": false
   },
   {
@@ -221,10 +221,10 @@
       "evangélikus gyülekezet",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🕯️ I. ADVENTI GYERTYAGYÚJTÁS",
+    "highlightLabel": "I. ADVENTI GYERTYAGYÚJTÁS",
     "isVarszinhaz": false
   },
   {
@@ -255,7 +255,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true,
-    "image": "koszeg_pulcinella_kerteszkedik_4946.jpg"
+    "image": "koszeg_pulcinella_kerteszkedik_4946.webp"
   },
   {
     "id": "koszeg_kraft_minikonferencia_4956",
@@ -310,7 +310,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true,
-    "image": "koszeg_a_zoldszakallu_kiraly_4947.jpg"
+    "image": "koszeg_a_zoldszakallu_kiraly_4947.webp"
   },
   {
     "id": "adventi_ablakdiszites_2026",
@@ -334,7 +334,7 @@
       "ingyenes",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -359,7 +359,7 @@
       "kőszeg",
       "mikulás"
     ],
-    "image": "koszeg_sugd_meg_a_mikulasnak_4967.jpg",
+    "image": "koszeg_sugd_meg_a_mikulasnak_4967.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -391,7 +391,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszeg_boros_ferenc_magyar_zenes_filmek_4663.jpg"
+    "image": "koszeg_boros_ferenc_magyar_zenes_filmek_4663.webp"
   },
   {
     "id": "a_ter_mikulas_keszites_20261204",
@@ -415,7 +415,7 @@
       "írottkő natúrpark",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -441,7 +441,7 @@
       "kőszeg",
       "natúrpark"
     ],
-    "image": "koszeg_naturparki_advent_dec_3_20_ig_4987.jpg",
+    "image": "koszeg_naturparki_advent_dec_3_20_ig_4987.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -460,7 +460,7 @@
     "tags": [
       "verseny"
     ],
-    "image": "mikulaskupa.jpg",
+    "image": "mikulaskupa.webp",
     "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
     "highlight": false,
     "highlightLabel": "",
@@ -488,7 +488,7 @@
       "advent",
       "várszínház"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -517,7 +517,7 @@
       "könyvtár",
       "ingyenes"
     ],
-    "image": "diohej.jpg",
+    "image": "diohej.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -544,7 +544,7 @@
       "írottkő natúrpark",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -572,7 +572,7 @@
       "írottkő hotel",
       "advent"
     ],
-    "image": "koszeg_karacsonyi_kiallitas_jotekonysagi_festmenyarveres_4968.jpg",
+    "image": "koszeg_karacsonyi_kiallitas_jotekonysagi_festmenyarveres_4968.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -600,10 +600,10 @@
       "ingyenes",
       "várszínház"
     ],
-    "image": "koszeg_mindenki_mikulasa_4969.jpg",
+    "image": "koszeg_mindenki_mikulasa_4969.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎅 MINDENKI MIKULÁSA",
+    "highlightLabel": "MINDENKI MIKULÁSA",
     "isVarszinhaz": true
   },
   {
@@ -628,7 +628,7 @@
       "sport",
       "sportcsarnok"
     ],
-    "image": "boxing_show_party_curtis_20261205.jpg",
+    "image": "boxing_show_party_curtis_20261205.webp",
     "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
     "highlight": true,
     "highlightLabel": "BOXING SHOW & PARTY",
@@ -659,7 +659,7 @@
       "drink bár",
       "zene"
     ],
-    "image": "sons_left_behind_irottko_20261205.jpg",
+    "image": "sons_left_behind_irottko_20261205.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -687,7 +687,7 @@
       "írottkő natúrpark",
       "családi"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -714,10 +714,10 @@
       "református egyházközség",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🕯️ II. ADVENTI GYERTYAGYÚJTÁS",
+    "highlightLabel": "II. ADVENTI GYERTYAGYÚJTÁS",
     "isVarszinhaz": false
   },
   {
@@ -733,7 +733,7 @@
     "tags": [
       "bemutató"
     ],
-    "image": "korona.jpg",
+    "image": "korona.webp",
     "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
     "highlight": false,
     "highlightLabel": "",
@@ -758,7 +758,7 @@
       "ingyenes",
       "kőszeg"
     ],
-    "image": "koszeg_hanuka_unnepseg_4961.jpg",
+    "image": "koszeg_hanuka_unnepseg_4961.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -790,7 +790,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszegi_advent_2026.webp"
   },
   {
     "id": "bringadvent_biego_2026",
@@ -814,10 +814,10 @@
       "családi",
       "fő tér"
     ],
-    "image": "bringadvent_biego_2026.png",
+    "image": "bringadvent_biego_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🚲 BRINGADVENT BIEGONÁL",
+    "highlightLabel": "BRINGADVENT BIEGONÁL",
     "isVarszinhaz": false
   },
   {
@@ -847,7 +847,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszegi_advent_2026.jpg"
+    "image": "koszegi_advent_2026.webp"
   },
   {
     "id": "i_koszegi_adventum_karacsonyi_vasar_2026",
@@ -873,10 +873,10 @@
       "koncert",
       "gasztronómia"
     ],
-    "image": "koszeg_i_koszegi_adventum_4957.jpg",
+    "image": "koszeg_i_koszegi_adventum_4957.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎄 I. KŐSZEGI ADVENTUM – DEC. 12–13.",
+    "highlightLabel": "I. KŐSZEGI ADVENTUM – DEC. 12–13.",
     "isVarszinhaz": false
   },
   {
@@ -899,7 +899,7 @@
       "kőszeg",
       "natúrpark"
     ],
-    "image": "koszeg_naturparki_adventi_utca_4988.jpg",
+    "image": "koszeg_naturparki_adventi_utca_4988.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -926,7 +926,7 @@
       "advent",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -954,10 +954,10 @@
       "advent",
       "várszínház"
     ],
-    "image": "koszeg_unnepi_ragyogas_a_koszegi_vonosok_adventi_hangversenye_4964.jpg",
+    "image": "koszeg_unnepi_ragyogas_a_koszegi_vonosok_adventi_hangversenye_4964.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎻 KŐSZEGI VONÓSOK ADVENT",
+    "highlightLabel": "KŐSZEGI VONÓSOK ADVENT",
     "isVarszinhaz": true
   },
   {
@@ -981,10 +981,10 @@
       "mulatság",
       "várkör"
     ],
-    "image": "burger_madness_panci_20261213.png",
+    "image": "burger_madness_panci_20261213.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🍔 BURGER MADNESS – DEC. 13.",
+    "highlightLabel": "BURGER MADNESS – DEC. 13.",
     "isVarszinhaz": false
   },
   {
@@ -1008,10 +1008,10 @@
       "fúvószenekar",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🕯️ III. ADVENTI GYERTYAGYÚJTÁS",
+    "highlightLabel": "III. ADVENTI GYERTYAGYÚJTÁS",
     "isVarszinhaz": false
   },
   {
@@ -1034,7 +1034,7 @@
       "koncert",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1066,7 +1066,7 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
-    "image": "koszeg_karacsonyi_musor_es_megnyilik_az_eg_mindenkinek_4667.jpg"
+    "image": "koszeg_karacsonyi_musor_es_megnyilik_az_eg_mindenkinek_4667.webp"
   },
   {
     "id": "karacsonyi_diafilmvetites_kezmuves_20261219",
@@ -1090,7 +1090,7 @@
       "karácsony",
       "advent"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1117,7 +1117,7 @@
       "gyerekprogram",
       "várszínház"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1144,7 +1144,7 @@
       "advent",
       "kézműves"
     ],
-    "image": "makrame_workshop_2026.jpg",
+    "image": "makrame_workshop_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1170,7 +1170,7 @@
       "írottkő natúrpark",
       "vásár"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1197,7 +1197,7 @@
       "hotel írottkő",
       "kőszeg"
     ],
-    "image": "sushi_workshop_2026.jpg",
+    "image": "sushi_workshop_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1229,9 +1229,9 @@
     ],
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎶 STELLATUS ADVENT",
+    "highlightLabel": "STELLATUS ADVENT",
     "isVarszinhaz": true,
-    "image": "koszeg_stellatus_adventi_koncert_4936.jpg"
+    "image": "koszeg_stellatus_adventi_koncert_4936.webp"
   },
   {
     "id": "a_ter_pontfesto_workshop_20261220",
@@ -1254,7 +1254,7 @@
       "írottkő natúrpark",
       "advent"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1279,7 +1279,7 @@
       "jótékonyság",
       "kőszeg"
     ],
-    "image": "koszeg_jotekonysagi_etelosztas_4989.jpg",
+    "image": "koszeg_jotekonysagi_etelosztas_4989.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1306,10 +1306,10 @@
       "kőszegi tornyosok",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🕯️ IV. ADVENTI GYERTYAGYÚJTÁS",
+    "highlightLabel": "IV. ADVENTI GYERTYAGYÚJTÁS",
     "isVarszinhaz": false
   },
   {
@@ -1333,10 +1333,10 @@
       "jézus szíve templom",
       "advent"
     ],
-    "image": "koszeg_legyen_karacsony_4972.jpg",
+    "image": "koszeg_legyen_karacsony_4972.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎶 CONCORDIA KARÁCSONYI KONCERT",
+    "highlightLabel": "CONCORDIA KARÁCSONYI KONCERT",
     "isVarszinhaz": false
   },
   {
@@ -1360,7 +1360,7 @@
       "advent",
       "családi"
     ],
-    "image": "menjunk_mi_is_betlehembe_2026.jpg",
+    "image": "menjunk_mi_is_betlehembe_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1389,7 +1389,7 @@
       "ingyenes",
       "várszínház"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1416,7 +1416,7 @@
       "családi",
       "ingyenes"
     ],
-    "image": "koszegi_advent_2026.jpg",
+    "image": "koszegi_advent_2026.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1444,7 +1444,7 @@
       "kőszeg",
       "turisztikai szövetség"
     ],
-    "image": "varosnezo_seta_koszeg_2026_12_29.jpg",
+    "image": "varosnezo_seta_koszeg_2026_12_29.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1470,10 +1470,10 @@
       "sport",
       "szilveszter"
     ],
-    "image": "koszeg_szilveszteri_jelmezes_kocogas_4971.jpg",
+    "image": "koszeg_szilveszteri_jelmezes_kocogas_4971.webp",
     "createdBy": "admin",
     "highlight": true,
-    "highlightLabel": "🎉 SZILVESZTER",
+    "highlightLabel": "SZILVESZTER",
     "isVarszinhaz": false
   },
   {
@@ -1489,7 +1489,7 @@
     "tags": [
       "szilveszter"
     ],
-    "image": "irottko.jpg",
+    "image": "irottko.webp",
     "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
     "highlight": false,
     "highlightLabel": "",
@@ -1512,7 +1512,7 @@
       "zene",
       "tánc"
     ],
-    "image": "szilvesztercsikar.jpg",
+    "image": "szilvesztercsikar.webp",
     "createdBy": "62f9e01c-5b83-4ee0-af4f-5b15110a0163",
     "highlight": false,
     "highlightLabel": "",
@@ -1784,7 +1784,7 @@
       "ingyenes",
       "kőszeg"
     ],
-    "image": "koszeg_farsangfarka_4983.jpg",
+    "image": "koszeg_farsangfarka_4983.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1860,7 +1860,7 @@
       "ingyenes",
       "várszínház"
     ],
-    "image": "kommunizmus_aldozatainak_emleknapja_2027.jpg",
+    "image": "kommunizmus_aldozatainak_emleknapja_2027.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1886,7 +1886,7 @@
       "diákok",
       "ingyenes"
     ],
-    "image": "jmg_karacsonyi_hangverseny_20261216.jpg",
+    "image": "jmg_karacsonyi_hangverseny_20261216.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1911,7 +1911,7 @@
       "önkéntesség",
       "ingyenes"
     ],
-    "image": "varosi_veradas_20270106.jpg",
+    "image": "varosi_veradas_20270106.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
@@ -1938,14 +1938,14 @@
       "Hotel Írottkő",
       "Kőszeg"
     ],
-    "image": "hotel_barzene_20261219.png",
+    "image": "",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-naturparki-kezmuves-kiallitas-es-vasar-2026-11-20",
+    "id": "muse-naturparki_kezmuves_kiallitas_es_vasar_2026-11-20",
     "name": "Natúrparki kézműves kiállítás és vásár",
     "date": "2026-11-20",
     "endDate": "2026-12-23",
@@ -1953,43 +1953,53 @@
     "time": "",
     "location": "Bakos Virágudvar",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.39057,
+      "lng": 16.54031
     },
-    "description": "megnyitó: 2026-11-20 17:30; dec. 23-ig naponta 10:00–18:00\n\n📍 Helyszín: Bakos Virágudvar\n🌐 Forrás: https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/\n\nForrás: Muse/Phoenix esemény-export (csodalatosmagyarorszag.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "Advent a Natúrparkban – Ahogy mi szeretjük…\n\nA Bakos Virágudvar – Műhelygaléria ad otthont az Írottkő Natúrpark kézműveseinek termékeiből rendezett 34. kiállításnak és vásárnak.\n\nMegnyitó: 2026. november 20., 17:30.\n\nLátogatható: december 23-ig naponta 10:00–18:00 között.",
     "tags": [
-      "vásár"
+      "natúrparki",
+      "kézműves",
+      "kiállítás",
+      "vásár",
+      "piac",
+      "kőszeg"
     ],
-    "image": "muse_naturparki-kezmuves-kiallitas-es-vasar-2026-11-20.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_naturparki_kezmuves_kiallitas_es_vasar_2026-11-20.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-aranyezustora-felvasarlas-2026-12-15",
+    "id": "muse-aranyezustora_felvasarlas_2026-12-15",
     "name": "Arany–ezüst–óra felvásárlás",
     "date": "2026-12-15",
     "endDate": "2026-12-15",
     "end_date": "2026-12-15",
-    "time": "14:00-15:30",
+    "time": "14:00",
     "location": "Hotel Írottkő",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38838,
+      "lng": 16.54274
     },
-    "description": "100 érdeklődő a FB-eseménynél\n\n📍 Helyszín: Hotel Írottkő\n🌐 Forrás: https://www.facebook.com/events/1908690273622481/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "⚠️ KŐSZEG — FIGYELEM! ⚠️\n\n💰 CSAK 1 NAPIG KŐSZEG!💰\n\n📍 Helyszín:\nKŐSZEG  \nHotel Írottkő\nFő tér 4\n\n📅 Időpont:\nDecember 15 (KEDD)\n🕙 14:00-15:30\n_________________\n\nArany – Ezüst – Óra – Briliáns – Régiségek felvásárlása készpénzért\n⸻\n🎁 Különleges ajánlat!\nArany eladása esetén +50.000 Ft bónuszt adunk!\n\n🎁 Megosztók között 200.000 Ft készpénzt sorsolunk ki!\n⸻\n\n💰 AKÁR 38.500 Ft / gramm árig fizetünk:!\n\nNe hagyja, hogy aranya a fiókban heverjen váltsa készpénzre most!\n\nTörtarany 21.500Ft/G-tól (Ami Olvasztásra megy)\nFazonarany 35.000Ft/G-tól\n⸻\n✅ Ingyenes értékbecslés\n✅ Azonnali készpénzfizetés\n✅ Törtaranyat is veszünk\n✅ Diszkrét ügyintézés\n⸻\n\nFelvásárolunk továbbá:\n\n• Ezüst tárgyakat  (Akár 700Ft/G) Tört 250Ft-tól/G\n• Briliáns ékszereket  (80.000Ft/G)\n• Karórát, zsebórát, faliórát\n• Herendi és Zsolnay porcelánt\n• Papírpénzt, fémpénzt, kitüntetéseket\n_________________\n\n📞 Telefon:\n06 70 369 0527\n\n📩 Írjon üzenetet – pár percen belül válaszolunk!\n\nKérésre Házhoz is megyünk díjtalanul.\n\n⚠️ ILYEN LEHETŐSÉG RITKÁN VAN – NE MARADJON LE!",
     "tags": [
-      "egyéb"
+      "arany",
+      "ezüst",
+      "óra",
+      "felvásárlás",
+      "írottkő hotel",
+      "kőszeg"
     ],
-    "image": "muse_aranyezustora-felvasarlas-2026-12-15.webp",
-    "createdBy": "muse-import",
+    "image": "muse_aranyezustora_felvasarlas_2026-12-15.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-quizard-kupa-xvi-fordulo-2026-12-16",
+    "id": "muse-quizard_kupa_xvi_fordulo_2026-12-16",
     "name": "Quizard Kupa XVI. forduló",
     "date": "2026-12-16",
     "endDate": "2026-12-16",
@@ -1997,21 +2007,27 @@
     "time": "19:00",
     "location": "Tóth Pincészet",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38749,
+      "lng": 16.54175
     },
-    "description": "kvízest\n\n📍 Helyszín: Tóth Pincészet\n🌐 Forrás: https://www.facebook.com/events/1727456335377025/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "2026. augusztusának végén már a tizenegyedik Országos Bajnokságunk vette kezdetét.\n\nGyertek el maximum 7 fős csapatotokkal egy hamisítatlan pubkvízre, ahol nem kevesebb, mint 60 kérdés vár rátok 10 különböző játékblokkban, melyet az adott héten az ország hozzávetőlegesen 200 másik csapatával együtt játszhattok le és mérhetitek velük össze a tudásotokat, amellett, hogy minőségi időt töltötök együtt a barátaitokkal.\n\nMiközben mi a kérdéseinkkel szórakoztatunk benneteket, Ti nyugodtan meg tudtok inni néhány italt, vagy elfogyasztani a vacsorátokat.\n\nA bajnokságunkba szezon közben is nyugodtan becsatlakozhattok, akár 1-1 fordulóra is eljöhettek, ehhez semmi plusz regisztráció nem szükséges a részetekről.\n\nA részvétel továbbra is és országos hálózatként egyedüliként ingyenes, de egy nagyjából 3 000 forintos minimális fejenkénti fogyasztást a játék alatt a partnerhelyszíneinkkel együtt elvárunk.\nA győztes csapat továbbra sem távozik egy kvíz után üres kézzel, a nyereményről az adott kvízhelyszín gondoskodik 🙂\n\nJelentkezni itt az eseménynél tudtok külön posztban, csapatnév és a várható létszám megadásával. A hetedik fő felett 3 pont levonásban részesültök.\n\nGyertek el, próbáljátok ki, hiszen nálunk egyedül a szórakozás nem kérdés! 🙂",
     "tags": [
-      "egyéb"
+      "quizard",
+      "kupa",
+      "xvi",
+      "forduló",
+      "tóth pincészet",
+      "bor",
+      "kőszeg"
     ],
-    "image": "muse_quizard-kupa-xvi-fordulo-2026-12-16.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_quizard_kupa_xvi_fordulo_2026-12-16.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18",
+    "id": "muse-ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18",
     "name": "Ingyenes haj- és fejbőr-állapotfelmérés",
     "date": "2026-12-18",
     "endDate": "2026-12-18",
@@ -2019,43 +2035,50 @@
     "time": "13:00",
     "location": "Rohonci utca 21.",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3825,
+      "lng": 16.54628
     },
-    "description": "📍 Helyszín: Rohonci utca 21.\n🌐 Forrás: https://www.facebook.com/events/2428815374192237/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "🔴 Zsírosodás 🔴 Korpásodás 🔴 Hajhullás\n❗️On-line időpontfoglalás szükséges az alábbi linken:❗️\n\nhttps://servicesforpharmacies.com/hu/datepicker/?code=0447&checkup=live\n\n🌍 Helye: Szerecsen Gyógyszertár,\n9730 Kőszeg, Rohonci utca 21.\n🕑 Időpont: 2026.12.18. 13:00 és 17:30 óra között, 15 percenként\n\n🔴 Mikrokamerás állapotfelmérés a haj- és fejbőrproblémák pontos meghatározására\n🔴 Fejbőr ápolási tanácsadás személyre szabottan, a hajtípusnak megfelelően\n\nℹ️ A tanácsadásra javasolt 2-3 napja mosott hajjal érkezni.\nℹ️ A tanácsadás időtartama: 15 perc.\nℹ️ Kérjük az időpontra érkezzen pontosan!",
     "tags": [
-      "egyéb"
+      "ingyenes",
+      "haj",
+      "fejbőr",
+      "állapotfelmérés",
+      "kőszeg"
     ],
-    "image": "muse_ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-i-koszegi-adventum-2026-12-19",
+    "id": "muse-i_koszegi_adventum_2026-12-19",
     "name": "I. Kőszegi Adventum",
     "date": "2026-12-19",
     "endDate": "2026-12-19",
     "end_date": "2026-12-19",
-    "time": "14:00-20:00",
+    "time": "14:00",
     "location": "Fő tér",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3883,
+      "lng": 16.54233
     },
-    "description": "szervező: Kőszegi Turisztikai Szövetség; programok 15:30–19:00\n\n📍 Helyszín: Fő tér\n🌐 Forrás: https://www.facebook.com/events/1896397821796051/\n\nForrás: Muse/Phoenix esemény-export (Facebook + koszeg.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "🎄 KŐSZEGI ADVENTUM – December 19. ✨ \n\nHangolódjunk együtt az ünnepekre advent utolsó szombatján is!\n\nA Kőszegi Turisztikai Szövetség szervezésében karácsonyi dallamokkal, helyi szolgáltatókkal és kreatív programokkal várjuk Önöket Kőszeg főterén. (14.00-20.00 óra között) \n\n📅 2026. december 19., szombat\n\nPROGRAMOK\n\n🧶 14:00–16:00 Makramé Workshop – Írottkő Hotel\n✨ 15:30 Újvárosi Tagóvoda – karácsonyi műsor\n✨ 16:00 Napsugár Egyesület\n🎸 17:00 NotSexies\n🎤 18:15 Geiger Niki Énekstúdió\n🎶 19:00 Karácsonyi hangulatzene\n\nA Turisztikai Szövetség faházánál ezen a napon is finom ételekkel várjuk a látogatókat.\n\nTöltsük együtt az ünnepek előtti utolsó szombatot Kőszeg varázslatos belvárosában!\n\n❤️ Szeretettel várunk mindenkit!\n\nSzervező: Kőszegi Turisztikai Szövetség\n\n#KőszegiAdventum #Kőszeg #Advent #Karácsonyvárás",
     "tags": [
-      "advent"
+      "kőszegi",
+      "adventum",
+      "fő tér",
+      "kőszeg"
     ],
-    "image": "muse_i-koszegi-adventum-2026-12-19.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_i_koszegi_adventum_2026-12-19.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-csendseta-a-karacsonyi-zajban-2026-12-20",
+    "id": "muse-csendseta_a_karacsonyi_zajban_2026-12-20",
     "name": "Csendséta a karácsonyi zajban",
     "date": "2026-12-20",
     "endDate": "2026-12-20",
@@ -2063,21 +2086,24 @@
     "time": "10:00",
     "location": "Kőszeg",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3892,
+      "lng": 16.5413
     },
-    "description": "helyszín a FB-eseményben nincs kitöltve\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1513748650616491/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "Helyszín: Velem (a pontos indulási találkozópontot e-mailben küldöm a regisztrálóknak)\n\nIdőpont: 2026. december 20. (vasárnap) 10:00–11:30 (másfél órás séta, összesen legfeljebb kétórás keretben)\n\nSétavezető: Péter Pál Péter – outdoor life coach, minősített erdőfürdő-vezető (Csodálatos Erdőutak)\n\nMiért pont most, és miért pont csendben?\n\nAz év vége a legtöbbünk számára a rohanásról, az ajándékok hajszolásáról és a véget nem érő teendőkről szól. Idén télen 24 független természetcoach fogott össze az ország különböző pontjain, hogy egy teljesen más élményt kínáljanak.\n\nArra hívlak, hogy adj magadnak két órát: lassulj le, szakadj ki a hétköznapi zajból, az állandó készenlétből, a feladatokból és az elvárásokból. Kapcsolódj a természettel és a saját belső természeteddel, hogy letisztultabban hangolódhass az ünnepekre.\n\nEz a séta nem kirándulás és nem erdőfürdő – ez egy természetcoaching-alapú csendséta. Egy másfél órás csendes séta a téli erdőben, ahol a természet, a csend és néhány egyszerű kérdés kísérnek az utadon, így a lelassulás mellett aktív belső munka is vár rád.\n\n🌲 Kinek szól és hogyan tudsz csatlakozni?\n\nA program kifejezetten felnőtteknek szól, és a meghitt, zavartalan belső munka érdekében maximum 12 főt tudok fogadni.\n\nA részvétel ingyenes, csupán előzetes regisztrációhoz kötött.\n\nRegisztráció itt: https://forms.gle/G3bAz6sty494MGsN9\n\n💚 Támogasd az erdőket és a természetkapcsolatot (opcionális):\n\nHa egyetértesz a céljainkkal – gondoskodás az erdőről, a természetről és a bolygóról, aki rólunk is gondoskodik –, hálásak vagyunk, ha lehetőségedhez mérten (ajánlottan minimum 2500 Ft-tal) közvetlenül támogatod a három javasolt kezdeményezés egyikét:\n\nJustbetterworld (faültetési kupon)\n\nErdőszeretet Szövetség\n\nKoru Természetkapcsolat Egyesület (az egyesület az adományokkal az outdoor life coachok által szervezett programokat támogatja – Bankszámlaszám: MagNet Bank 16200230-10051698)\n\n🌐 Az összes országos helyszín és további részletek:\n\nhttps://csendseta.my.canva.site/2026\n\n🎥 Videós meghívó: https://youtu.be/ADZwuBjB8UQ\n\nA séta az outdoor life coaching módszertannal dolgozó 24 független természetcoach összefogásával létrejött országos program része. Minden meghirdetett séta önálló esemény, amelynek lebonyolításáért az adott sétavezető vállal felelősséget.",
     "tags": [
-      "egyéb"
+      "csendséta",
+      "karácsonyi",
+      "zajban",
+      "kőszeg"
     ],
-    "image": "muse_csendseta-a-karacsonyi-zajban-2026-12-20.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_csendseta_a_karacsonyi_zajban_2026-12-20.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-teli-napfordulo-unnepe-2026-12-20",
+    "id": "muse-teli_napfordulo_unnepe_2026-12-20",
     "name": "Téli napforduló ünnepe",
     "date": "2026-12-20",
     "endDate": "2026-12-20",
@@ -2085,21 +2111,24 @@
     "time": "14:00",
     "location": "Kőszeg",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3892,
+      "lng": 16.5413
     },
-    "description": "helyszín változhat\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1118172607678994/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "Ismét elértünk az évkör utolsó nagy ünnepéhez, a téli napfordulóhoz. Ünnepeld velünk a fény születését az év leghosszabb éjszakájának napján. Tüzet gyújtunk, dalolunk-dobolunk, vidáman várjuk a fény eljövetelét, hiszen e naptól újra és újra háttérbe szorul a sötétség, minden nappal egy kicsivel hosszabb lesz a világosság.\nGyülekező 14:00-14:30 között a kápolna előtti tűzrakóhelynél. A szert 15:00-kor kezdjük. \nAz esemény nyilvános és ingyenes. Ha úgy érzed, hozzátennél valamit az ünnephez, szívesen fogadunk némi rágcsálnivalót a közös asztalra.\nGyere, ha hívást érzel, dobbal vagy akár dobtalanul!\nFigyelem!\nElőfordulhat, hogy az időjárás kedvezőtlen alakulása miatt új helyszínt választunk. A módosítást mindenképpen jelezni fogjuk, de indulás előtt nézzetek rá az eseményre, az a biztos!",
     "tags": [
-      "egyéb"
+      "téli",
+      "napforduló",
+      "ünnepe",
+      "kőszeg"
     ],
-    "image": "muse_teli-napfordulo-unnepe-2026-12-20.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_teli_napfordulo_unnepe_2026-12-20.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-one-night-at-irottko-2027-01-15",
+    "id": "muse-one_night_at_irottko_2027-01-15",
     "name": "ONE NIGHT AT ÍROTTKŐ",
     "date": "2027-01-15",
     "endDate": "2027-01-15",
@@ -2107,43 +2136,27 @@
     "time": "19:00",
     "location": "Hotel Írottkő",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38838,
+      "lng": 16.54274
     },
-    "description": "SAJÁT ESEMÉNY — jegyértékesítés: onenight.irottko.hu/jegyek\n\n📍 Helyszín: Hotel Írottkő\n🌐 Forrás: https://onenight.irottko.hu\n\nForrás: Muse/Phoenix esemény-export (onenight.irottko.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "A patinás kőszegi Hotel Írottkő aulája kizárólag egyetlen éjszakára alakul át luxus klubtérré. Három bár, VIP Lounge és négy fellépő, 19:00-tól hajnalig.\n\n4 FELLÉPŐ • 3 BÁR • VIP LOUNGE\n\nFellépők: SAFFRON (19:00–22:00), DJ Bárány Attila (22:00–23:30), fromBOB (23:30–01:00), TISZTAFAXXA (01:00-tól).\n\nBárok: Koktélbár (Hotel Írottkő), Borbár (Jagodics Pince), Sörbár (Kőszegi Sör), VIP Pezsgőbár & Lounge.\n\nDress code: 90s Pop & MTV Vibe. Készülj egy igazi házibulira a 90-es évek videoklipjeinek világából! Várunk crop topokban, magas derekú farmerekben, farmerdzsekikben és színes, mintás felsőkben. Ha van otthon platformcipőd, nagy karika fülbevalód vagy retró napszemüveged, most ne hagyd otthon!",
     "tags": [
-      "bál"
+      "one",
+      "night",
+      "írottkő",
+      "bál",
+      "tánc",
+      "írottkő hotel",
+      "kőszeg"
     ],
-    "image": "muse_one-night-at-irottko-2027-01-15.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_one_night_at_irottko_2027-01-15.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-kitelepitesi-megemlekezes-2027-01-19",
-    "name": "Kitelepítési megemlékezés",
-    "date": "2027-01-19",
-    "endDate": "2027-01-19",
-    "end_date": "2027-01-19",
-    "time": "",
-    "location": "temető, kultúrház",
-    "coords": {
-      "lat": 47.378,
-      "lng": 16.545
-    },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: temető, kultúrház\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
-    "tags": [
-      "megemlékezés"
-    ],
-    "image": "muse_kitelepitesi-megemlekezes-2027-01-19.jpg",
-    "createdBy": "muse-import",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-winter-reset-joga-es-pilates-hetvege-2027-01-29",
+    "id": "muse-winter_reset_joga_es_pilates_hetvege_2027-01-29",
     "name": "Winter reset – jóga és pilates hétvége",
     "date": "2027-01-29",
     "endDate": "2027-01-31",
@@ -2151,21 +2164,25 @@
     "time": "",
     "location": "Kőszeg",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3892,
+      "lng": 16.5413
     },
-    "description": "jan. 29–31.\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/2081542659280828/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "A WINTER RESET elvonulás célja, hogy egy kicsit megállj, kiszakadj a mindennapok rohanásából, és teret adj magadnak az újratöltődésre. Hogy lelassulj, befelé figyelj, és újra kapcsolódj ahhoz, ami igazán fontos: önmagadhoz. ✨\nA tél a befelé fordulás, a csend és a megújulás időszaka. Egy lehetőség arra, hogy elengedd az elmúlt időszak fáradtságát, magad mögött hagyd a felesleges terheket, és friss energiákkal indulj tovább.\nNéha nem újabb célokra, tervekre vagy válaszokra van szükségünk, hanem egyszerűen csak egy kis időre, amit magunknak adunk. \nHárom nap, amikor nem kell megfelelned, sietned vagy bárhol máshol lenned. Csak jelen lenni. Mozogni, pihenni, feltöltődni, kapcsolódni – önmagaddal és másokkal.\nEngedd meg magadnak a megállást. Töltsd újra a tested, a lelked és az elméd. Találj vissza a saját ritmusodhoz. 🤍\nMert néha a legjobb dolog, amit tehetsz magadért, egy igazi RESET.\n⏰ Időpont: 2027. január 29-31.\n📍 Helyszín: Touri Apartments – Bozsok\n🤍 WINTER RESET – három nap önmagadért.\n\nJelentkezéshez töltsd ki! \nhttps://docs.google.com/forms/d/e/1FAIpQLSencR3YVSF5_Ecu-mBjGjCFOq9rPXRXyf53EKKhwlxgtqFhsA/viewform?usp=dialog",
     "tags": [
-      "egyéb"
+      "winter",
+      "reset",
+      "jóga",
+      "pilates",
+      "kőszeg"
     ],
-    "image": "muse_winter-reset-joga-es-pilates-hetvege-2027-01-29.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_winter_reset_joga_es_pilates_hetvege_2027-01-29.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-iparosbal-2027-01-30",
+    "id": "muse-iparosbal_2027-01-30",
     "name": "Iparosbál",
     "date": "2027-01-30",
     "endDate": "2027-01-30",
@@ -2173,21 +2190,25 @@
     "time": "",
     "location": "Jurisics-vár lovagterme",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38986,
+      "lng": 16.53924
     },
-    "description": "jan. 30-án három bál is van\n\n📍 Helyszín: Jurisics-vár lovagterme\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "",
     "tags": [
-      "bál"
+      "iparosbál",
+      "bál",
+      "tánc",
+      "jurisics vár",
+      "kőszeg"
     ],
-    "image": "muse_iparosbal-2027-01-30.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_iparosbal_2027-01-30.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
-    "isVarszinhaz": false
+    "isVarszinhaz": true
   },
   {
-    "id": "muse-dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30",
+    "id": "muse-dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
     "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
     "date": "2027-01-30",
     "endDate": "2027-01-30",
@@ -2195,21 +2216,26 @@
     "time": "",
     "location": "Dr. Nagy EGYMI",
     "coords": {
-      "lat": 47.3931,
-      "lng": 16.5349
+      "lat": 47.39129,
+      "lng": 16.5458
     },
-    "description": "jan. 30-án három bál is van\n\n📍 Helyszín: Dr. Nagy EGYMI\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).",
+    "description": "",
     "tags": [
-      "bál"
+      "nagy",
+      "jótékonysági",
+      "bál",
+      "gyógybál",
+      "tánc",
+      "kőszeg"
     ],
-    "image": "muse_dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30",
+    "id": "muse-korol_kore_a_koszegi_hegysegben_10_20_40_2027-01-30",
     "name": "Kőről kőre a Kőszegi-hegységben (10/20/40)",
     "date": "2027-01-30",
     "endDate": "2027-01-30",
@@ -2217,43 +2243,28 @@
     "time": "07:00",
     "location": "Kőszeg",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.3892,
+      "lng": 16.5413
     },
-    "description": "teljesítménytúra\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://programradar.hu/e/13a6f864cff544dc\n\nForrás: Muse/Phoenix esemény-export (programradar.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "A túra a Kőről kőre Kupa túrája!\n\nTeljesítménytúra a Kőszegi-hegységben 10, 20 és 40 km-es távokon. Szervező: Területi Honvédelmi Klub. Nevezési díj: 2 000 Ft.",
     "tags": [
-      "túra"
+      "kőről",
+      "kőre",
+      "kőszegi",
+      "hegységben",
+      "túra",
+      "kirándulás",
+      "természet",
+      "kőszeg"
     ],
-    "image": "muse_korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_korol_kore_a_koszegi_hegysegben_10_20_40_2027-01-30.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30",
-    "name": "Kéktúra (OKT és RPDDK): Tömörd–Kőszeg, Bozsok–Írott-kő–Kőszeg",
-    "date": "2027-01-30",
-    "endDate": "2027-01-30",
-    "end_date": "2027-01-30",
-    "time": "10:00",
-    "location": "Kőszeg",
-    "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
-    },
-    "description": "2 napos\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1463074859272743/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
-    "tags": [
-      "túra"
-    ],
-    "image": "muse_kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30.jpg",
-    "createdBy": "muse-import",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-vfsz-palinka-verseny-2027-02-01",
+    "id": "muse-vfsz_palinka_verseny_2027-02-01",
     "name": "VFSZ Pálinka verseny",
     "date": "2027-02-01",
     "endDate": "2027-02-03",
@@ -2261,43 +2272,25 @@
     "time": "",
     "location": "Jurisics-vár JUK",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38986,
+      "lng": 16.53924
     },
-    "description": "febr. 1–3.\n\n📍 Helyszín: Jurisics-vár JUK\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "",
     "tags": [
-      "verseny"
+      "vfsz",
+      "pálinka",
+      "verseny",
+      "jurisics vár",
+      "kőszeg"
     ],
-    "image": "muse_vfsz-palinka-verseny-2027-02-01.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_vfsz_palinka_verseny_2027-02-01.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
-    "isVarszinhaz": false
+    "isVarszinhaz": true
   },
   {
-    "id": "muse-koszegfalva-farsangi-hagyomanyok-2027-02-06",
-    "name": "Kőszegfalva farsangi hagyományok",
-    "date": "2027-02-06",
-    "endDate": "2027-02-06",
-    "end_date": "2027-02-06",
-    "time": "",
-    "location": "Kőszegfalva",
-    "coords": {
-      "lat": 47.378,
-      "lng": 16.545
-    },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Kőszegfalva\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
-    "tags": [
-      "farsang"
-    ],
-    "image": "muse_koszegfalva-farsangi-hagyomanyok-2027-02-06.jpg",
-    "createdBy": "muse-import",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-koszeg-varos-fuvoszenekar-balja-2027-02-06",
+    "id": "muse-koszeg_varos_fuvoszenekar_balja_2027-02-06",
     "name": "Kőszeg Város Fúvószenekar bálja",
     "date": "2027-02-06",
     "endDate": "2027-02-06",
@@ -2305,43 +2298,27 @@
     "time": "",
     "location": "Jurisics-vár",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38986,
+      "lng": 16.53924
     },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Jurisics-vár\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "",
     "tags": [
-      "bál"
+      "kőszeg",
+      "város",
+      "fúvószenekar",
+      "bálja",
+      "bál",
+      "tánc",
+      "jurisics vár"
     ],
-    "image": "muse_koszeg-varos-fuvoszenekar-balja-2027-02-06.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_koszeg_varos_fuvoszenekar_balja_2027-02-06.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
-    "isVarszinhaz": false
+    "isVarszinhaz": true
   },
   {
-    "id": "muse-mingas-farsang-2027-02-07",
-    "name": "Mingás farsang",
-    "date": "2027-02-07",
-    "endDate": "2027-02-07",
-    "end_date": "2027-02-07",
-    "time": "",
-    "location": "kultúrház",
-    "coords": {
-      "lat": 47.378,
-      "lng": 16.545
-    },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: kultúrház\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
-    "tags": [
-      "farsang"
-    ],
-    "image": "muse_mingas-farsang-2027-02-07.jpg",
-    "createdBy": "muse-import",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-balogh-szm-bal-2027-02-13",
+    "id": "muse-balogh_szm_bal_2027-02-13",
     "name": "Balogh SzM Bál",
     "date": "2027-02-13",
     "endDate": "2027-02-13",
@@ -2349,43 +2326,25 @@
     "time": "",
     "location": "Balog Sportcsarnok",
     "coords": {
-      "lat": 47.3924,
-      "lng": 16.5465
+      "lat": 47.38064,
+      "lng": 16.54683
     },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Balog Sportcsarnok\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).",
+    "description": "",
     "tags": [
-      "bál"
+      "balogh",
+      "szm",
+      "bál",
+      "tánc",
+      "kőszeg"
     ],
-    "image": "muse_balogh-szm-bal-2027-02-13.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_balogh_szm_bal_2027-02-13.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-valentin-napi-paros-dartsverseny-2027-02-13",
-    "name": "Valentin napi páros dartsverseny",
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "end_date": "2027-02-13",
-    "time": "",
-    "location": "Kőszegfalvi Klub",
-    "coords": {
-      "lat": 47.378,
-      "lng": 16.545
-    },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Kőszegfalvi Klub\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
-    "tags": [
-      "verseny"
-    ],
-    "image": "muse_valentin-napi-paros-dartsverseny-2027-02-13.jpg",
-    "createdBy": "muse-import",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-152-lepes-auschwitz-2027-02-17",
+    "id": "muse-152_lepes_auschwitz_2027-02-17",
     "name": "152 lépés Auschwitz",
     "date": "2027-02-17",
     "endDate": "2027-02-17",
@@ -2393,17 +2352,22 @@
     "time": "",
     "location": "Jurisics-vár lovagterme",
     "coords": {
-      "lat": 47.38797988039796,
-      "lng": 16.5419381127829
+      "lat": 47.38986,
+      "lng": 16.53924
     },
-    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Jurisics-vár lovagterme\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "",
     "tags": [
-      "megemlékezés"
+      "152",
+      "lépés",
+      "auschwitz",
+      "megemlékezés",
+      "jurisics vár",
+      "kőszeg"
     ],
-    "image": "muse_152-lepes-auschwitz-2027-02-17.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_152_lepes_auschwitz_2027-02-17.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
-    "isVarszinhaz": false
+    "isVarszinhaz": true
   }
 ]

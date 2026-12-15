@@ -1,15 +1,15 @@
 import React, { Suspense, useRef, useState, useCallback } from 'react';
-import { Routes, Route, useLocation, useNavigationType, Navigate } from 'react-router-dom';
-import { AnimatePresence, LayoutGroup, motion } from 'framer-motion';
-import { IoArrowUp } from 'react-icons/io5';
+import { Routes, Route, useLocation, Navigate } from 'react-router-dom';
+import { ArrowUp } from 'lucide-react';
 
 import { lazyWithRetry } from '../utils/lazyWithRetry';
 import LoadingSpinner from './LoadingSpinner';
-import KioskInnerRoutes from './Kiosk/KioskInnerRoutes';
+import Home from '../pages/Home';
+
+const KioskInnerRoutes = lazyWithRetry(() => import('./Kiosk/KioskInnerRoutes'));
 
 // Importing Pages
 const ProvidersPage = lazyWithRetry(() => import('../pages/ProvidersPage'));
-const Home = lazyWithRetry(() => import('../pages/Home'));
 const Attractions = lazyWithRetry(() => import('../pages/Attractions'));
 const AttractionDetail = lazyWithRetry(() => import('../pages/AttractionDetail'));
 const Events = lazyWithRetry(() => import('../pages/Events'));
@@ -94,55 +94,13 @@ const QuestAdmin = lazyWithRetry(() => import('../quest/pages/QuestAdmin'));
 // Footer is small and used everywhere, keep static to avoid flicker
 import Footer from './Footer';
 
-// iOS-style Slide Over Variants
-// direction: 1 = forward (push), -1 = back (pop). Mirrors iOS native push/pop.
-const DirectionContext = React.createContext(1);
-
-const pageVariants = {
-  initial: (dir) => ({
-    x: dir >= 0 ? '100%' : '-28%',   // forward: enter full from right | back: enter as parallax from left
-    scale: dir >= 0 ? 1 : 0.96,
-    zIndex: dir >= 0 ? 2 : 1,        // the full-travel page rides on top
-  }),
-  in: {
-    x: 0,
-    scale: 1,
-    zIndex: 1,
-  },
-  out: (dir) => ({
-    x: dir >= 0 ? '-28%' : '100%',   // forward: exit as parallax to left | back: exit full to right
-    scale: dir >= 0 ? 0.96 : 1,
-    zIndex: dir >= 0 ? 1 : 2,
-  }),
-};
-
-const pageTransition = {
-  type: 'spring',
-  stiffness: 300,
-  damping: 32,
-  mass: 0.9,
-};
-
 export default function AnimatedRoutes({ appData, weather }) {
   const location = useLocation();
-  const navType = useNavigationType();
-  // Direction by route depth — robust even when "back" buttons use navigate('/path') (a PUSH).
-  // Going to a shallower path (detail → list → home) reads as back, mirroring iOS pop.
-  const prevDepthRef = React.useRef(null);
-  const depth = location.pathname.replace(/\/+$/, '').split('/').filter(Boolean).length;
-  const direction =
-    prevDepthRef.current !== null && depth < prevDepthRef.current ? -1
-    : navType === 'POP' && prevDepthRef.current !== null && depth === prevDepthRef.current ? -1
-    : 1;
-  React.useEffect(() => { prevDepthRef.current = depth; }, [location.pathname]);
 
   return (
-    <DirectionContext.Provider value={direction}>
-      <Suspense fallback={<LoadingSpinner fullScreen={true} label="Betöltés..." />}>
-        <LayoutGroup>
-        <AnimatePresence custom={direction} initial={false}>
-          <Routes location={location} key={location.pathname}>
-          <Route path="/" element={<PageWrapper morph><Home appData={appData} weather={weather} /></PageWrapper>} />
+    <Suspense fallback={<LoadingSpinner fullScreen={true} label="Betöltés..." />}>
+      <Routes location={location} key={location.pathname}>
+        <Route path="/" element={<PageWrapper><Home appData={appData} weather={weather} /></PageWrapper>} />
 
           <Route path="/attractions" element={<PageWrapper><Attractions attractions={appData.attractions} loading={appData.loading} /></PageWrapper>} />
           <Route path="/attractions/:id" element={<PageWrapper><AttractionDetail /></PageWrapper>} />
@@ -294,23 +252,11 @@ export default function AnimatedRoutes({ appData, weather }) {
           <Route path="/quest/admin" element={<PageWrapper showFooter={false}><QuestAdmin /></PageWrapper>} />
 
           </Routes>
-        </AnimatePresence>
-        </LayoutGroup>
-      </Suspense>
-    </DirectionContext.Provider>
+    </Suspense>
   );
 }
 
-// Wrapper to apply animation
-// Opacity-only variants for routes that own a shared-element morph — the slide would fight the morph.
-const morphVariants = {
-  initial: { opacity: 0 },
-  in: { opacity: 1 },
-  out: { opacity: 0 },
-};
-
-const PageWrapper = ({ children, showFooter = true, morph = false }) => {
-  const direction = React.useContext(DirectionContext);
+const PageWrapper = ({ children, showFooter = true }) => {
   const location = useLocation();
   const scrollRef = useRef(null);
   const [showScrollTop, setShowScrollTop] = useState(false);
@@ -335,23 +281,17 @@ const PageWrapper = ({ children, showFooter = true, morph = false }) => {
   }, []);
 
   return (
-  <motion.div
+  <div
     ref={scrollRef}
     onScroll={handleScroll}
-    custom={direction}
-    initial="initial"
-    animate="in"
-    exit="out"
-    variants={morph ? morphVariants : pageVariants}
-    transition={morph ? { duration: 0.25 } : pageTransition}
     className="w-full bg-surface-light dark:bg-surface-dark"
     style={{
-      position: 'absolute', // Critical for preventing layout jumps (flicker)
+      position: 'absolute',
       width: '100%',
       height: '100%',
       top: 0,
       left: 0,
-      overflowY: 'auto', // Enable scrolling within the page
+      overflowY: 'auto',
       overflowX: 'hidden'
     }}
   >
@@ -362,21 +302,16 @@ const PageWrapper = ({ children, showFooter = true, morph = false }) => {
       {showFooter && <Footer />}
     </div>
 
-    <AnimatePresence>
-      {showScrollTop && (
-        <motion.button
-          initial={{ opacity: 0, scale: 0.8, y: 10 }}
-          animate={{ opacity: 1, scale: 1, y: 0 }}
-          exit={{ opacity: 0, scale: 0.8, y: 10 }}
-          transition={{ duration: 0.2 }}
-          onClick={scrollToTop}
-          aria-label="Vissza a tetejére"
-          className="fixed bottom-24 right-4 z-[60] w-11 h-11 rounded-full bg-brand text-gold-light border border-gold/30 shadow-floating flex items-center justify-center hover:opacity-90 active:scale-95 transition-all"
-        >
-          <IoArrowUp className="text-lg" />
-        </motion.button>
-      )}
-    </AnimatePresence>
-  </motion.div>
+    {showScrollTop && (
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Vissza a tetejére"
+        className="fixed bottom-24 right-4 z-[60] w-11 h-11 rounded-full bg-brand text-gold-light border border-gold/30 shadow-floating flex items-center justify-center hover:opacity-90 active:scale-95 transition-all duration-200"
+      >
+        <ArrowUp className="w-5 h-5" />
+      </button>
+    )}
+  </div>
   );
 };

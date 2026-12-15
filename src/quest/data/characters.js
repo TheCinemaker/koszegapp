@@ -3,7 +3,7 @@ export const INITIAL_CHARACTERS = [
     id: 'char-archivist',
     name: 'A Levéltáros',
     role: 'Városi főlevéltáros és az ügy megbízója',
-    portrait: '/images/quest/archivist.png',
+    portrait: '/images/quest/archivist.webp',
     trustState: 'megbízható',
     bio: 'Negyven éve gondozza a Lábasház és a kőszegi vár irattárát. Véletlenül bukkant rá egy viaszpecsétes 1532-es dossziéra, amelynek zárókódját három különböző városi nyomvonal őrzi.',
     secretMotivation:
@@ -16,7 +16,7 @@ export const INITIAL_CHARACTERS = [
     id: 'char-varga',
     name: 'Dr. Varga Gábor',
     role: 'Hadtörténész és várostrom-kutató',
-    portrait: '/images/quest/chronicler.png',
+    portrait: '/images/quest/chronicler.webp',
     trustState: 'óvatos',
     bio: 'Az 1532-es ostrom elismert szakértője, aki kívülről ismeri a Zwinger bástya és a várfal minden lőrését. Gyakran keveri azonban a korabeli forrásokat a 19. századi romantikus legendákkal.',
     secretMotivation:
@@ -29,7 +29,7 @@ export const INITIAL_CHARACTERS = [
     id: 'char-keller',
     name: 'Keller Anna',
     role: 'Kőszegi borkereskedő-dinasztia örököse',
-    portrait: '/images/quest/merchant.png',
+    portrait: '/images/quest/merchant.webp',
     trustState: 'rejtőzködő',
     bio: 'Ősei a 17. századtól kezdve szállítottak bort a városi tanácsnak és a patikának. Birtokában vannak a családi számadáskönyvek, amelyekből kiderül, hová vándorolt a titkos boradó egy része.',
     secretMotivation:

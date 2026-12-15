@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect } from "react";
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
-import { FaSearch, FaTimes } from 'react-icons/fa';
+import { Search, X } from 'lucide-react';
 
 const STATIC_SOURCES = [
   { key: "attractions", dataKey: "attractions", url: "/data/attractions.json", label: "Látnivalók", route: "/attractions" },
@@ -141,7 +141,8 @@ export default function SearchBar({ appData }) {
           onChange={e => setQ(e.target.value)}
           onFocus={() => { if (q.trim().length > 1) setShowResults(true); }}
           placeholder={t('search.placeholder')}
-          className="flex-1 h-full pl-3 pr-1 bg-transparent text-sm font-medium text-slate-900 dark:text-gray-100 placeholder-slate-400 dark:placeholder-zinc-500 focus:outline-none"
+          aria-label={t('search.placeholder') || 'Keresés'}
+          className="flex-1 h-full pl-3 pr-1 bg-transparent text-sm font-medium text-slate-900 dark:text-gray-100 placeholder-slate-500 dark:placeholder-zinc-400 focus:outline-none"
         />
         {q && (
           <button
@@ -150,7 +151,7 @@ export default function SearchBar({ appData }) {
             onClick={() => { setQ(""); setResults({}); setShowResults(false); }}
             className="w-7 h-7 rounded-full bg-slate-200/70 dark:bg-white/10 text-slate-600 dark:text-zinc-300 flex items-center justify-center shrink-0 hover:opacity-80 transition-opacity"
           >
-            <FaTimes className="text-[10px]" />
+            <X className="w-3.5 h-3.5" />
           </button>
         )}
         <button
@@ -162,7 +163,7 @@ export default function SearchBar({ appData }) {
                      transition-all duration-200 active:scale-95
                      focus:outline-none"
         >
-          <FaSearch className="text-xs" />
+          <Search className="w-4 h-4" />
         </button>
       </form>
 
@@ -171,13 +172,13 @@ export default function SearchBar({ appData }) {
                          bg-surface-card dark:bg-surface-card-dark
                          border border-slate-200/90 dark:border-white/10
                          rounded-2xl shadow-floating p-2">
-          {loading && <div className="p-4 text-xs font-medium text-slate-500 dark:text-zinc-400">Keresés…</div>}
+          {loading && <div className="p-4 text-xs font-medium text-slate-600 dark:text-zinc-300">Keresés…</div>}
           {Object.keys(results).length === 0 && !loading && q.trim().length > 1 && (
-            <div className="p-4 text-xs font-medium text-slate-500 dark:text-zinc-400">Nincs találat erre: „{q}”.</div>
+            <div className="p-4 text-xs font-medium text-slate-600 dark:text-zinc-300">Nincs találat erre: „{q}”.</div>
           )}
           {Object.entries(results).map(([cat, { label, items, route }]) => (
             <div key={cat} className="mb-1 last:mb-0">
-              <div className="px-3 pt-2.5 pb-1 text-[10px] font-bold uppercase tracking-widest text-gold-text dark:text-gold-light">
+              <div className="px-3 pt-2.5 pb-1 text-[10px] font-bold uppercase tracking-widest text-brand dark:text-gold-light">
                 {label}
               </div>
               <ul>
@@ -197,7 +198,7 @@ export default function SearchBar({ appData }) {
                       >
                         <span className="font-semibold text-sm line-clamp-1">{title}</span>
                         {subtitle && (
-                          <span className="text-[11px] text-slate-500 dark:text-zinc-400 truncate max-w-[45%] shrink-0">
+                          <span className="text-[11px] text-slate-600 dark:text-zinc-300 truncate max-w-[45%] shrink-0">
                             {subtitle}
                           </span>
                         )}

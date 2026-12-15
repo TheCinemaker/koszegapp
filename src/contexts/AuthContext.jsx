@@ -1,6 +1,28 @@
 // src/contexts/AuthContext.jsx
 import React, { createContext, useState, useEffect, useContext } from 'react';
-import { supabase } from '../lib/supabaseClient';
+
+let supabasePromise = null;
+const getSupabase = async () => {
+  if (!supabasePromise) {
+    supabasePromise = import('../lib/supabaseClient').then(m => m.supabase);
+  }
+  return supabasePromise;
+};
+
+const AUTH_ROUTE_PREFIXES = [
+  '/auth',
+  '/admin',
+  '/superadmin',
+  '/business',
+  '/eats',
+  '/pass',
+  '/koszegieknek',
+  '/provider-setup',
+  '/secret-setup',
+  '/tickets',
+  '/menu-admin',
+  '/idopontfoglalas'
+];
 
 const AuthContext = createContext(null);
 
@@ -21,40 +43,68 @@ export const AuthProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    // 1. Get initial session - INSTANTLY set user if present
-    const getSession = async () => {
-      const { data: { session } } = await supabase.auth.getSession();
-      if (session?.user) {
-        setUser(session.user); // Immediate auth state
-        setToken(session.access_token);
-        setLoading(false);     // Unblock UI immediately
-        fetchProfile(session.user); // Fetch profile in background
-      } else {
-        setLoading(false);
+    let cancelled = false;
+    let subscription = null;
+
+    const path = typeof window !== 'undefined' ? window.location.pathname : '';
+    const hash = typeof window !== 'undefined' ? window.location.hash : '';
+    const hasStoredSession = typeof window !== 'undefined' && Boolean(localStorage.getItem('visitkoszeg-admin-auth'));
+    const isAuthRoute = AUTH_ROUTE_PREFIXES.some(prefix => path.startsWith(prefix)) || hash.includes('access_token');
+
+    if (!hasStoredSession && !isAuthRoute) {
+      setLoading(false);
+      return;
+    }
+
+    const initAuth = async () => {
+      try {
+        const supabase = await getSupabase();
+        if (cancelled) return;
+
+        // 1. Get initial session - INSTANTLY set user if present
+        const { data: { session } } = await supabase.auth.getSession();
+        if (cancelled) return;
+
+        if (session?.user) {
+          setUser(session.user); // Immediate auth state
+          setToken(session.access_token);
+          setLoading(false);     // Unblock UI immediately
+          fetchProfile(session.user); // Fetch profile in background
+        } else {
+          setLoading(false);
+        }
+
+        // 2. Listen for auth changes - INSTANTLY update state
+        const { data } = supabase.auth.onAuthStateChange(async (_event, nextSession) => {
+          if (cancelled) return;
+          if (nextSession?.user) {
+            setUser(nextSession.user); // Immediate auth state
+            setToken(nextSession.access_token);
+            setLoading(false);     // Unblock UI immediately
+            fetchProfile(nextSession.user); // Fetch profile in background
+          } else {
+            setUser(null);
+            setToken(null);
+            setLoading(false);
+          }
+        });
+        subscription = data?.subscription || null;
+      } catch (err) {
+        if (!cancelled) setLoading(false);
       }
     };
 
-    getSession();
+    initAuth();
 
-    // 2. Listen for auth changes - INSTANTLY update state
-    const { data: { subscription } } = supabase.auth.onAuthStateChange(async (_event, session) => {
-      if (session?.user) {
-        setUser(session.user); // Immediate auth state
-        setToken(session.access_token);
-        setLoading(false);     // Unblock UI immediately
-        fetchProfile(session.user); // Fetch profile in background
-      } else {
-        setUser(null);
-        setToken(null);
-        setLoading(false);
-      }
-    });
-
-    return () => subscription.unsubscribe();
+    return () => {
+      cancelled = true;
+      subscription?.unsubscribe();
+    };
   }, []);
 
   const fetchProfile = async (authUser) => {
     try {
+      const supabase = await getSupabase();
       // 1. Fetch Public Profile
       const { data: profileData, error: profileError } = await supabase
         .from('profiles')
@@ -148,6 +198,7 @@ export const AuthProvider = ({ children }) => {
     // console.log(`  Gen Email: "${generatedEmail}"`);
     // console.log(`  Password Len: ${password?.length}`);
 
+    const supabase = await getSupabase();
     const { data, error } = await supabase.auth.signInWithPassword({
       email: generatedEmail,
       password
@@ -179,6 +230,7 @@ export const AuthProvider = ({ children }) => {
     // The calling code (FoodAuthPage) is responsible for manually updating the profile to 'restaurant' after registration.
     const metadataRole = role === 'restaurant' ? 'provider' : role;
 
+    const supabase = await getSupabase();
     const { data, error } = await supabase.auth.signUp({
       email: generatedEmail,
       password,
@@ -199,6 +251,7 @@ export const AuthProvider = ({ children }) => {
   };
 
   const logout = async () => {
+    const supabase = await getSupabase();
     await supabase.auth.signOut();
     setUser(null);
     setToken(null);

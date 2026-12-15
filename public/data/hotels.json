@@ -13,7 +13,7 @@
       "lat": 47.39025,
       "lng": 16.53997
     },
-    "image": "ibrahim.png",
+    "image": "ibrahim.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -36,7 +36,8 @@
     "website": "https://www.ibrahimhotel.hu",
     "open_all_year": true,
     "notes": "4 csillagos boutique hotel, 11 modern szoba, e-bike töltési lehetőség és prémium szolgáltatások 2025-ben is.",
-    "description": "Modern, design-orientált boutique hotel Kőszeg történelmi főterén, étteremmel, bárral, e-bike töltővel és ingyenes privát parkolással. Ideális kiindulópont a Jurisics vár és a Kőszegi-hegység felfedezéséhez. :contentReference[oaicite:2]{index=2}"
+    "description": "Modern, design-orientált boutique hotel Kőszeg történelmi főterén, étteremmel, bárral, e-bike töltővel és ingyenes privát parkolással. Ideális kiindulópont a Jurisics vár és a Kőszegi-hegység felfedezéséhez. :contentReference[oaicite:2]{index=2}",
+    "imageFit": "contain"
   },
   {
     "id": 2,
@@ -52,7 +53,7 @@
       "lat": 47.389,
       "lng": 16.5377
     },
-    "image": "harangtorony.png",
+    "image": "harangtorony.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -71,7 +72,8 @@
     "website": "https://harangtoronyszallo.hu",
     "open_all_year": true,
     "notes": "Hangulatos panzió csendes utcában, családbarát és kerékpárosbarát; 2025-ös értékelései szerint nagyon jó reggelit kínál.",
-    "description": "Több száz értékelés alapján ’superb’ minősítésű családi panzió, központi, mégis nyugodt helyen. Komfortos szobák, konyha használati lehetőség és ingyenes parkolás. Ideális gyalogtúrázóknak és kerékpárosoknak. :contentReference[oaicite:3]{index=3}"
+    "description": "Több száz értékelés alapján ’superb’ minősítésű családi panzió, központi, mégis nyugodt helyen. Komfortos szobák, konyha használati lehetőség és ingyenes parkolás. Ideális gyalogtúrázóknak és kerékpárosoknak. :contentReference[oaicite:3]{index=3}",
+    "imageFit": "contain"
   },
   {
     "id": 4,
@@ -86,7 +88,7 @@
       "lat": 47.38837,
       "lng": 16.54249
     },
-    "image": "irottko.jpg",
+    "image": "irottko.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -123,7 +125,7 @@
       "lat": 47.3901,
       "lng": 16.53985
     },
-    "image": "portre.png",
+    "image": "portre.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -144,7 +146,8 @@
     "website": "https://www.portre.com",
     "open_all_year": true,
     "notes": "4*-os panzió és étterem, mediterrán konyha, belső terasz, szauna, kellemes hangulatú bár 2025‑ben.",
-    "description": "A belvárosban, karnyújtásnyira a Jurisics-vártól található Portré Panzió 7 stílusos szobával, mediterrán és helyi ételeket kínáló étteremmel, terasszal és szaunával várja vendégeit. Nagy népszerűségnek örvend: 9,6-os pontszám Bookingon :contentReference[oaicite:2]{index=2}."
+    "description": "A belvárosban, karnyújtásnyira a Jurisics-vártól található Portré Panzió 7 stílusos szobával, mediterrán és helyi ételeket kínáló étteremmel, terasszal és szaunával várja vendégeit. Nagy népszerűségnek örvend: 9,6-os pontszám Bookingon :contentReference[oaicite:2]{index=2}.",
+    "imageFit": "contain"
   },
   {
     "id": 6,
@@ -159,7 +162,7 @@
       "lat": 47.39,
       "lng": 16.5399
     },
-    "image": "rapszodia.jpg",
+    "image": "rapszodia.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -193,7 +196,7 @@
       "lat": 47.398,
       "lng": 16.545
     },
-    "image": "kucko.png",
+    "image": "kucko.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -210,7 +213,8 @@
     "website": "https://panoramapihenohaz.hu/kucko-pihenohaz-koszeg/",
     "open_all_year": true,
     "notes": "Romantikus, erdőszéli kisház, teljesen önálló, 2023 őszén nyílt, 2025-ben is kiváló értékelésekkel.",
-    "description": "Teljes pihenőház a Szabó-hegy szélén, erdő közvetlen közelségében, ideális naturistáknak és romantikus kikapcsolódásra vágyóknak. One-of-a-kind hangulat, családias környezet és csend. :contentReference[oaicite:1]{index=1}"
+    "description": "Teljes pihenőház a Szabó-hegy szélén, erdő közvetlen közelségében, ideális naturistáknak és romantikus kikapcsolódásra vágyóknak. One-of-a-kind hangulat, családias környezet és csend. :contentReference[oaicite:1]{index=1}",
+    "imageFit": "contain"
   },
   {
     "id": 7,
@@ -224,7 +228,7 @@
       "lat": 47.3899,
       "lng": 16.54
     },
-    "image": "gabriel.jpg",
+    "image": "gabriel.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -257,7 +261,7 @@
       "lat": 47.3895,
       "lng": 16.5395
     },
-    "image": "centrum.jpg",
+    "image": "centrum.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -294,7 +298,7 @@
       "lat": 47.37872,
       "lng": 16.5501
     },
-    "image": "mohas.png",
+    "image": "mohas.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -312,7 +316,8 @@
     "website": "https://mohas.hu",
     "open_all_year": true,
     "notes": "Családbarát, kertkapcsolatos vendégház, kiváló ár-érték arány 2025-ben.",
-    "description": "Hangulatos vendégház, saját kerttel és grillezővel. Csendes környezetben, közel a természethez, parkolással és ingyenes Wi‑Fi-vel. Ideális kis közösségek számára. (Forrás: szallas.hu, saját honlap)"
+    "description": "Hangulatos vendégház, saját kerttel és grillezővel. Csendes környezetben, közel a természethez, parkolással és ingyenes Wi‑Fi-vel. Ideális kis közösségek számára. (Forrás: szallas.hu, saját honlap)",
+    "imageFit": "contain"
   },
   {
     "id": 11,
@@ -328,7 +333,7 @@
       "lat": 47.3893,
       "lng": 16.5388
     },
-    "image": "liszt.jpg",
+    "image": "liszt.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -362,7 +367,7 @@
       "lat": 47.3878,
       "lng": 16.5382
     },
-    "image": "sziget.jpg",
+    "image": "sziget.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -380,7 +385,8 @@
     "website": "https://szigetvendeghaz-koszeg.hu/",
     "open_all_year": true,
     "notes": "Családbarát vendégház játszótérrel, reggelivel, 2025-ben is nagyon magas értékelésekkel.",
-    "description": "Kis vendégház kerttel és játszótérrel, ideális családosoknak. Ingyenes Wi‑Fi és parkolás, reggeli bekéréssel. (Forrás: szallas.hu, saját honlap)"
+    "description": "Kis vendégház kerttel és játszótérrel, ideális családosoknak. Ingyenes Wi‑Fi és parkolás, reggeli bekéréssel. (Forrás: szallas.hu, saját honlap)",
+    "imageFit": "contain"
   },
   {
     "id": 13,
@@ -396,7 +402,7 @@
       "lat": 47.396,
       "lng": 16.54
     },
-    "image": "alpok.jpg",
+    "image": "alpok.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -431,7 +437,7 @@
       "lat": 47.3835,
       "lng": 16.543
     },
-    "image": "csikar.jpg",
+    "image": "csikar.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -466,7 +472,7 @@
       "lat": 47.4021,
       "lng": 16.5465
     },
-    "image": "tolgyes.jpg",
+    "image": "tolgyes.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -502,7 +508,7 @@
       "lat": 47.3905,
       "lng": 16.5405
     },
-    "image": "strucc.png",
+    "image": "strucc.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -539,7 +545,7 @@
       "lat": 47.3898,
       "lng": 16.541
     },
-    "image": "blues.jpg",
+    "image": "blues.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -577,7 +583,7 @@
       "lat": 47.381,
       "lng": 16.5465
     },
-    "image": "kokert.jpg",
+    "image": "kokert.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -610,7 +616,7 @@
       "lat": 47.379,
       "lng": 16.556
     },
-    "image": "alpokt.jpg",
+    "image": "alpokt.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -643,7 +649,7 @@
       "lat": 47.383,
       "lng": 16.55
     },
-    "image": "monika.jpg",
+    "image": "monika.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -676,7 +682,7 @@
       "lat": 47.3872,
       "lng": 16.547
     },
-    "image": "rohonci.jpg",
+    "image": "rohonci.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -709,7 +715,7 @@
       "lat": 47.3691353,
       "lng": 16.5243788
     },
-    "image": "akacos.png",
+    "image": "akacos.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -742,7 +748,7 @@
       "lat": 47.38161634949537,
       "lng": 16.551307411058524
     },
-    "image": "leve.jpg",
+    "image": "leve.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -805,7 +811,7 @@
       "lat": 47.3868,
       "lng": 16.5462
     },
-    "image": "pek.jpg",
+    "image": "pek.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -824,7 +830,8 @@
     "website": "https://pekapartman.hu",
     "open_all_year": true,
     "notes": "Tóparti apartman kerttel és nagy terasszal, 2025-ben is magas vendégértékelésekkel.",
-    "description": "Különlegesen elhelyezkedő apartman saját kerttel, tóparti panorámával, grillező hellyel és tágas terasszal. Ideális pihenésre, ingyenes wifi és parkoló biztosított. (Forrás: booking.com, saját honlap)"
+    "description": "Különlegesen elhelyezkedő apartman saját kerttel, tóparti panorámával, grillező hellyel és tágas terasszal. Ideális pihenésre, ingyenes wifi és parkoló biztosított. (Forrás: booking.com, saját honlap)",
+    "imageFit": "contain"
   },
   {
     "id": 28,
@@ -838,7 +845,7 @@
       "lat": 47.3842,
       "lng": 16.5458
     },
-    "image": "csucsok.png",
+    "image": "csucsok.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -856,7 +863,8 @@
     "website": "https://panoramapihenohaz.hu",
     "open_all_year": true,
     "notes": "Családias pihenőház, kerttel és grillezővel, csendes utcában.",
-    "description": "Nyugodt környezetben elhelyezkedő, saját kerttel és terasszal rendelkező pihenőház. Ideális családok és kisebb társaságok számára, ingyenes wifi és parkoló elérhető. (Forrás: szallas.hu)"
+    "description": "Nyugodt környezetben elhelyezkedő, saját kerttel és terasszal rendelkező pihenőház. Ideális családok és kisebb társaságok számára, ingyenes wifi és parkoló elérhető. (Forrás: szallas.hu)",
+    "imageFit": "contain"
   },
   {
     "id": 29,
@@ -870,7 +878,7 @@
       "lat": 47.3839,
       "lng": 16.5469
     },
-    "image": "kastelykert.jpg",
+    "image": "kastelykert.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -902,7 +910,7 @@
       "lat": 47.3855,
       "lng": 16.5473
     },
-    "image": "fortuna.png",
+    "image": "fortuna.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -920,7 +928,8 @@
     "website": "https://fortunakoszeg.hu/",
     "open_all_year": true,
     "notes": "Barátságos apartman tágas terasszal, 2025‑ös vendégértékelései: 9,6.",
-    "description": "Kényelmes, teljesen felszerelt apartman világos nappalival, konyhával, mosógéppel és terasszal. Ingyenes wifi és parkolási lehetőség. (Forrás: szallas.hu, booking.com)"
+    "description": "Kényelmes, teljesen felszerelt apartman világos nappalival, konyhával, mosógéppel és terasszal. Ingyenes wifi és parkolási lehetőség. (Forrás: szallas.hu, booking.com)",
+    "imageFit": "contain"
   },
   {
     "id": 31,
@@ -934,7 +943,7 @@
       "lat": 47.3891,
       "lng": 16.5408
     },
-    "image": "hosok.jpg",
+    "image": "hosok.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -966,7 +975,7 @@
       "lat": 47.3902,
       "lng": 16.5403
     },
-    "image": "corner.jpg",
+    "image": "corner.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -999,7 +1008,7 @@
       "lat": 47.3879,
       "lng": 16.5424
     },
-    "image": "bem.jpg",
+    "image": "bem.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1032,7 +1041,7 @@
       "lat": 47.3841,
       "lng": 16.5467
     },
-    "image": "vadv.jpg",
+    "image": "vadv.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1098,7 +1107,7 @@
       "lat": 47.3853,
       "lng": 16.5469
     },
-    "image": "korde.jpg",
+    "image": "korde.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1129,7 +1138,7 @@
       "lat": 47.3846,
       "lng": 16.5472
     },
-    "image": "csoki.jpg",
+    "image": "csoki.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1160,7 +1169,7 @@
       "lat": 47.3841,
       "lng": 16.5475
     },
-    "image": "pisztacia.jpg",
+    "image": "pisztacia.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1193,7 +1202,7 @@
       "lat": 47.386,
       "lng": 16.5459
     },
-    "image": "eitner.jpg",
+    "image": "eitner.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1258,7 +1267,7 @@
       "lat": 47.389983,
       "lng": 16.537756
     },
-    "image": "koczian.jpg",
+    "image": "koczian.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1291,7 +1300,7 @@
       "lat": 47.3837,
       "lng": 16.5479
     },
-    "image": "kasper.jpg",
+    "image": "kasper.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1324,7 +1333,7 @@
       "lat": 47.390178,
       "lng": 16.539302
     },
-    "image": "gul.jpg",
+    "image": "gul.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1356,7 +1365,7 @@
       "lat": 47.3838,
       "lng": 16.5485
     },
-    "image": "hold.jpg",
+    "image": "hold.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1373,7 +1382,8 @@
     "website": null,
     "open_all_year": true,
     "notes": "Hangulatos kert, csendes környezet – kiváló hely pihenésre.",
-    "description": "Családbarát vendégház nagy kerttel, grillezési lehetőséggel és saját parkolóval. Wifi díjmentes. (Forrás: booking.com, szallas.hu)"
+    "description": "Családbarát vendégház nagy kerttel, grillezési lehetőséggel és saját parkolóval. Wifi díjmentes. (Forrás: booking.com, szallas.hu)",
+    "imageFit": "contain"
   },
   {
     "id": 47,
@@ -1389,7 +1399,7 @@
       "lat": 47.3898,
       "lng": 16.541
     },
-    "image": "blues.jpg",
+    "image": "blues.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1428,7 +1438,7 @@
       "lat": 47.3863,
       "lng": 16.5445
     },
-    "image": "topart.png",
+    "image": "topart.webp",
     "gallery": [],
     "amenities": [
       "apartman",
@@ -1463,7 +1473,7 @@
       "lat": 47.3879,
       "lng": 16.5424
     },
-    "image": "kerkut.jpg",
+    "image": "kerkut.webp",
     "gallery": [],
     "amenities": [
       "apartman",
@@ -1497,7 +1507,7 @@
       "lat": 47.3905226,
       "lng": 16.5438848
     },
-    "image": "koszegpanzio.jpg",
+    "image": "koszegpanzio.webp",
     "gallery": [],
     "amenities": [
       "wifi",
@@ -1533,10 +1543,10 @@
       "lat": 47.3872008,
       "lng": 16.5429777
     },
-    "image": "belvarosi_apartman.jpg",
-    "logo": "belvarosi_apartman_logo.png",
+    "image": "belvarosi_apartman.webp",
+    "logo": "belvarosi_apartman_logo.webp",
     "gallery": [
-      "belvarosi_apartman_logo.png"
+      "belvarosi_apartman_logo.webp"
     ],
     "amenities": [
       "wifi",

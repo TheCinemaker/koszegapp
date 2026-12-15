@@ -213,7 +213,7 @@ export default function BusinessStationModal({
                     <div className="h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-gold/30 bg-surface-card-dark flex items-center justify-center">
                       {!envelopeImgBroken ? (
                         <img
-                          src="/images/quest/wax_envelope.png"
+                          src="/images/quest/wax_envelope.webp"
                           alt={envelopeTitleText}
                           onError={() => setEnvelopeImgBroken(true)}
                           className="h-full w-full object-cover"
@@ -339,7 +339,7 @@ export default function BusinessStationModal({
                   <div className="h-14 w-14 shrink-0 overflow-hidden rounded-xl border border-gold/30 bg-surface-dark flex items-center justify-center">
                     {!envelopeImgBroken ? (
                       <img
-                        src="/images/quest/wax_envelope.png"
+                        src="/images/quest/wax_envelope.webp"
                         alt="Felnyitott pecsétes boríték"
                         onError={() => setEnvelopeImgBroken(true)}
                         className="h-full w-full object-cover"

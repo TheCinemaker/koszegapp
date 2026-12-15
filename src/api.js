@@ -32,12 +32,19 @@ export async function fetchHotels() {
   return fetchData('/data/hotels.json', 'A szállások betöltése sikertelen.');
 }
 
-import { supabase } from './lib/supabaseClient';
-
 export async function fetchRestaurants() {
   const local = await fetchData('/data/restaurants.json', 'A vendéglátóhelyek betöltése sikertelen.');
 
+  const isFoodRoute = typeof window !== 'undefined' && (
+    window.location.pathname.startsWith('/gastronomy') ||
+    window.location.pathname.startsWith('/eats')
+  );
+  if (!isFoodRoute) {
+    return local;
+  }
+
   try {
+    const { supabase } = await import('./lib/supabaseClient');
     const { data: dbData } = await supabase.from('restaurants').select('*');
 
     if (dbData && local) {

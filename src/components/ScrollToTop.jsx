@@ -22,17 +22,18 @@ export default function ScrollToTop() {
     <>
       {visible && (
         <button
+          type="button"
           onClick={scrollToTop}
           className="w-10 h-10 sm:w-12 sm:h-12
-                     bg-gradient-to-br from-indigo-500/50 to-purple-600/50
-                     hover:from-indigo-600 hover:to-purple-700
-                     text-white rounded-xl
+                     bg-brand/90 dark:bg-brand-deep/90
+                     hover:bg-brand dark:hover:bg-brand
+                     text-gold-light rounded-xl
                      flex items-center justify-center
                      shadow-lg hover:shadow-xl
                      transition-all duration-300
                      hover:scale-105 active:scale-95
-                     backdrop-blur-sm
-                     border border-white/20
+                     backdrop-blur-md
+                     border border-gold/40
                      z-50"
           aria-label="Vissza a tetejére"
         >

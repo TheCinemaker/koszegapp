@@ -6,35 +6,25 @@ import { Toaster } from 'react-hot-toast';
 import { DarkModeContext } from './contexts/DarkModeContext';
 import { useFavorites } from './contexts/FavoritesContext.jsx';
 import { fetchAttractions, fetchEvents, fetchSurroundingEvents, fetchLeisure, fetchRestaurants, fetchHotels, fetchParking } from './api';
-import { AuthProvider } from './contexts/AuthContext';
-import { parseISO, endOfDay } from 'date-fns';
-import {
-  IoMapOutline,
-  IoHeartOutline,
-  IoHeart,
-  IoMoonOutline,
-  IoSunnyOutline,
-  IoHomeOutline
-} from 'react-icons/io5';
+import { AuthProvider, useAuth } from './contexts/AuthContext';
+import { parseLocalDate } from './utils/dateLite';
+import { Map, Heart, Home } from 'lucide-react';
 import { triggerHaptic, HapticType } from './utils/haptics';
-import AIFab from './components/AIFab';
 import { AIOrchestratorProvider } from './contexts/AIOrchestratorContext.jsx';
-import AIDebugPanel from './components/AIDebugPanel.jsx';
 
-import FavoritesDashboard from './components/FavoritesDashboard.jsx';
 import FloatingNavbar from './components/FloatingNavbar';
-import SmartSpotlight from './components/SmartSpotlight';
-import LiveCityMap from './components/LiveCityMap';
-import ResidentCheckModal from './components/ResidentCheckModal';
-
 import AmbientBackground from './components/AmbientBackground';
 import AnimatedRoutes from './components/AnimatedRoutes';
 import SettingsMenu from './components/SettingsMenu';
-import UserMessageRibbon from './components/UserMessageRibbon';
-import VisitKoszegLogo from './components/VisitKoszegLogo';
-
 
 import { lazyWithRetry } from './utils/lazyWithRetry';
+
+const UserMessageRibbon = lazyWithRetry(() => import('./components/UserMessageRibbon'));
+
+const FavoritesDashboard = lazyWithRetry(() => import('./components/FavoritesDashboard.jsx'));
+const SmartSpotlight = lazyWithRetry(() => import('./components/SmartSpotlight'));
+const ResidentCheckModal = lazyWithRetry(() => import('./components/ResidentCheckModal'));
+const AIDebugPanel = lazyWithRetry(() => import('./components/AIDebugPanel.jsx'));
 
 const Admin = lazyWithRetry(() => import('./pages/Admin.jsx'));
 const MaintenancePage = lazyWithRetry(() => import('./pages/Maintenance.jsx'));
@@ -65,6 +55,7 @@ function MainAppContent() {
   const location = useLocation();
   const { dark, toggleDark } = useContext(DarkModeContext);
   const { favorites, isFavorite, pruneFavorites } = useFavorites();
+  const { user } = useAuth();
   const isKioskMode = localStorage.getItem('kiosk_mode') === 'true';
 
   // 🧠 Page Tracking for Behavior Engine & Google Analytics
@@ -126,6 +117,25 @@ function MainAppContent() {
   });
   const [showFavorites, setShowFavorites] = useState(false);
   const [showResidentModal, setShowResidentModal] = useState(false);
+  const [spotlightReady, setSpotlightReady] = useState(false);
+
+  useEffect(() => {
+    if (appData.loading) return;
+    let shown = false;
+    const trigger = () => {
+      if (shown) return;
+      shown = true;
+      setSpotlightReady(true);
+    };
+    const timer = setTimeout(trigger, 3500);
+    window.addEventListener('pointerdown', trigger, { once: true, passive: true });
+    window.addEventListener('scroll', trigger, { once: true, passive: true });
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener('pointerdown', trigger);
+      window.removeEventListener('scroll', trigger);
+    };
+  }, [appData.loading]);
   const isHome = location.pathname === '/';
   // Treat food-auth + QR Platform + Kőszeg Quest as "game mode" to hide the global header/UI
   const isInGameMode = location.pathname.startsWith('/game/') ||
@@ -217,33 +227,6 @@ function MainAppContent() {
 
       // console.log('[AppInit] Starting data fetch sequence...');
       
-      const endpoints = [
-        { name: 'attractions', fetch: fetchAttractions },
-        { name: 'events', fetch: fetchEvents },
-        { name: 'surroundingEvents', fetch: fetchSurroundingEvents },
-        { name: 'leisure', fetch: fetchLeisure },
-        { name: 'restaurants', fetch: fetchRestaurants },
-        { name: 'hotels', fetch: fetchHotels },
-        { name: 'parking', fetch: fetchParking }
-      ];
-
-      const results = await Promise.allSettled(endpoints.map(e => e.fetch()));
-      
-      if (!isMounted) return;
-      clearTimeout(safetyTimer);
-
-      const data = {};
-      results.forEach((res, i) => {
-        const key = endpoints[i].name;
-        if (res.status === 'fulfilled') {
-          data[key] = res.value;
-        } else {
-          console.error(`[AppInit] Failed to load ${key}:`, res.reason);
-          data[key] = []; // Fallback to empty array
-        }
-      });
-
-      // Normalize events function
       const normalizeEvent = (evt) => {
         if (!evt) return null;
         let s, e;
@@ -252,7 +235,7 @@ function MainAppContent() {
           let base = dateStr;
           if (base.length === 10) base += 'T00:00:00';
           base = base.replace(' ', 'T');
-          try { return parseISO(base); } catch { return null; }
+          return parseLocalDate(base);
         };
 
         let isMultiDay = false;
@@ -280,9 +263,6 @@ function MainAppContent() {
           }
         }
 
-        // Többnapos esemény az utolsó napja végéig tart, ne tűnjön el reggel.
-        // Egynapos, időponttal rendelkező esemény egy ésszerű (3 órás) ablakot kap,
-        // hogy a "most zajlik" állapot is tudjon érvényesülni.
         if (e) {
           if (isMultiDay) {
             e.setHours(23, 59, 59, 999);
@@ -296,6 +276,58 @@ function MainAppContent() {
 
         return { ...evt, _s: s, _e: e };
       };
+
+      const fetchList = async (endpoints) => {
+        const results = await Promise.allSettled(endpoints.map(e => e.fetch()));
+        const out = {};
+        results.forEach((res, i) => {
+          const key = endpoints[i].name;
+          if (res.status === 'fulfilled') {
+            out[key] = res.value;
+          } else {
+            console.error(`[AppInit] Failed to load ${key}:`, res.reason);
+            out[key] = [];
+          }
+        });
+        return out;
+      };
+
+      const homeCriticalEndpoints = [
+        { name: 'events', fetch: fetchEvents },
+        { name: 'attractions', fetch: fetchAttractions },
+        { name: 'parking', fetch: fetchParking }
+      ];
+      const secondaryEndpoints = [
+        { name: 'surroundingEvents', fetch: fetchSurroundingEvents },
+        { name: 'leisure', fetch: fetchLeisure },
+        { name: 'restaurants', fetch: fetchRestaurants },
+        { name: 'hotels', fetch: fetchHotels }
+      ];
+
+      let data = {};
+      if (window.location.pathname === '/') {
+        const primary = await fetchList(homeCriticalEndpoints);
+        if (!isMounted) return;
+        clearTimeout(safetyTimer);
+        const normEvents = (primary.events || []).map(normalizeEvent).filter(Boolean);
+        setAppData(prev => ({
+          ...prev,
+          events: normEvents,
+          attractions: primary.attractions || [],
+          parking: primary.parking || [],
+          loading: false
+        }));
+
+        await new Promise(r => setTimeout(r, 100));
+        if (!isMounted) return;
+        const secondary = await fetchList(secondaryEndpoints);
+        if (!isMounted) return;
+        data = { ...primary, ...secondary };
+      } else {
+        data = await fetchList([...homeCriticalEndpoints, ...secondaryEndpoints]);
+        if (!isMounted) return;
+        clearTimeout(safetyTimer);
+      }
 
       const normalizedEvents = (data.events || []).map(normalizeEvent).filter(Boolean);
       const normalizedSurroundingEvents = (data.surroundingEvents || []).map(normalizeEvent).filter(Boolean);
@@ -425,8 +457,8 @@ function MainAppContent() {
                 w-full max-w-5xl
                 h-full
                 flex items-center justify-between px-3 sm:px-6
-                bg-surface-card/85 dark:bg-[#12141a]/85
-                backdrop-blur-2xl backdrop-saturate-150 transform-gpu
+                bg-surface-card/95 dark:bg-[#12141a]/95
+                sm:backdrop-blur-md
                 rounded-2xl
                 border border-slate-200/80 dark:border-white/10
                 shadow-[0_8px_32px_rgba(11,39,64,0.08)] dark:shadow-[0_12px_36px_rgba(0,0,0,0.45)]
@@ -455,15 +487,15 @@ function MainAppContent() {
                     <button
                       onClick={() => { setShowResidentModal(true); triggerHaptic(); }}
                       className="flex items-center gap-1.5 h-8 px-2.5 sm:h-10 sm:px-4 rounded-full
-                                bg-white/20 dark:bg-black/20
-                                backdrop-blur-md
+                                bg-white/80 dark:bg-black/35
+                                sm:backdrop-blur-md
                                 text-gray-700 dark:text-gray-200
                                 border border-white/20
-                                hover:bg-white/40 dark:hover:bg-black/40
+                                hover:bg-white/95 dark:hover:bg-black/50
                                 transition-all duration-300 hover:scale-105 active:scale-95"
-                      aria-label="Lakossági infók"
+                      aria-label="Helyi lakossági infók"
                     >
-                      <IoHomeOutline className="text-base sm:text-lg text-gold-text dark:text-gold-light" />
+                      <Home className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-gold-text dark:text-gold-light" />
                       <span className="text-[10px] sm:text-xs font-bold hidden md:inline">Helyi</span>
                     </button>
 
@@ -474,15 +506,15 @@ function MainAppContent() {
                       to="/live-map"
                       onClick={() => triggerHaptic()}
                       className="w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center rounded-full
-                                bg-white/20 dark:bg-black/20
-                                backdrop-blur-md
+                                bg-white/80 dark:bg-black/35
+                                sm:backdrop-blur-md
                                 text-gray-700 dark:text-gray-200
                                 border border-white/20
-                                hover:bg-white/40 dark:hover:bg-black/40
+                                hover:bg-white/95 dark:hover:bg-black/50
                                 transition-all duration-300 hover:scale-105 active:scale-95"
                       aria-label="Térkép"
                     >
-                      <IoMapOutline className="text-lg sm:text-xl text-gold-text dark:text-gold-light" />
+                      <Map className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-gold-text dark:text-gold-light" />
                     </Link>
 
                     {/* Favorites Button */}
@@ -490,18 +522,18 @@ function MainAppContent() {
                       <button
                         onClick={() => { setShowFavorites(!showFavorites); triggerHaptic(HapticType.MEDIUM); }}
                         className="relative w-8 h-8 sm:w-10 sm:h-10 flex items-center justify-center rounded-full
-                                bg-white/20 dark:bg-black/20
-                                backdrop-blur-md
+                                bg-white/80 dark:bg-black/35
+                                sm:backdrop-blur-md
                                 text-gray-700 dark:text-gray-200
                                 border border-white/20
-                                hover:bg-white/40 dark:hover:bg-black/40
+                                hover:bg-white/95 dark:hover:bg-black/50
                                 transition-all duration-300 hover:scale-105 active:scale-95 group"
                         aria-label="Kedvencek megnyitása"
                       >
                         {favoritesCount > 0 ? (
-                          <IoHeart className="text-lg sm:text-xl text-rose-500 drop-shadow-sm" />
+                          <Heart fill="currentColor" className="w-4 h-4 sm:w-[18px] sm:h-[18px] text-rose-500 drop-shadow-sm" />
                         ) : (
-                          <IoHeartOutline className="text-lg sm:text-xl group-hover:text-gold-text dark:group-hover:text-gold-light transition-colors" />
+                          <Heart className="w-4 h-4 sm:w-[18px] sm:h-[18px] group-hover:text-gold-text dark:group-hover:text-gold-light transition-colors" />
                         )}
 
                         {favoritesCount > 0 && (
@@ -512,13 +544,15 @@ function MainAppContent() {
                       </button>
 
                       {showFavorites && (
-                        <FavoritesDashboard
-                          attractions={favoriteAttractions}
-                          events={favoriteEvents}
-                          leisure={favoriteLeisure}
-                          restaurants={favoriteRestaurants}
-                          onClose={() => setShowFavorites(false)}
-                        />
+                        <Suspense fallback={null}>
+                          <FavoritesDashboard
+                            attractions={favoriteAttractions}
+                            events={favoriteEvents}
+                            leisure={favoriteLeisure}
+                            restaurants={favoriteRestaurants}
+                            onClose={() => setShowFavorites(false)}
+                          />
+                        </Suspense>
                       )}
                     </div>
 
@@ -538,14 +572,20 @@ function MainAppContent() {
           {!isInGameMode && (
             <>
               <Toaster position="bottom-center" />
-              {showResidentModal && <ResidentCheckModal onClose={() => setShowResidentModal(false)} />}
-              <UserMessageRibbon />
-
-              {/* Footer moved to PageWrapper in AnimatedRoutes to support Transitions */}
+              {showResidentModal && (
+                <Suspense fallback={null}>
+                  <ResidentCheckModal onClose={() => setShowResidentModal(false)} />
+                </Suspense>
+              )}
+              {user && (
+                <Suspense fallback={null}>
+                  <UserMessageRibbon />
+                </Suspense>
+              )}
 
               {!isKioskMode && !location.pathname.startsWith('/eats') && !location.pathname.startsWith('/scanner') && !location.pathname.startsWith('/buy-pass') && !location.pathname.startsWith('/adatbekero') && !location.pathname.startsWith('/admin') && <FloatingNavbar />}
-              {/* Hide SmartSpotlight on Dashboards, Auth & Pass Pages */}
-              {!isKioskMode &&
+              {spotlightReady &&
+                !isKioskMode &&
                 !location.pathname.startsWith('/koszegieknek') &&
                 !location.pathname.startsWith('/business') &&
                 !location.pathname.startsWith('/auth') &&
@@ -555,15 +595,18 @@ function MainAppContent() {
                 !location.pathname.startsWith('/buy-pass') &&
                 !location.pathname.startsWith('/adatbekero') &&
                 !location.pathname.startsWith('/admin') && (
-                  <SmartSpotlight appData={appData} />
+                  <Suspense fallback={null}>
+                    <SmartSpotlight appData={appData} />
+                  </Suspense>
                 )}
             </>
           )}
 
-          {/* Removed old AI Core System (AIAssistant) and AIFab Chatbot per user request */}
-          {/* <AIFab /> */}
-          {/* AI Debug Panel (STILL DEV ONLY) */}
-          {devMode && <AIDebugPanel />}
+          {devMode && (
+            <Suspense fallback={null}>
+              <AIDebugPanel />
+            </Suspense>
+          )}
         </AIOrchestratorProvider>
       </div>
     </>

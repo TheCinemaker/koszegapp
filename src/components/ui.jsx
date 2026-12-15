@@ -5,20 +5,20 @@ import React from 'react';
  * Helye: src/components/ui.jsx
  *
  * Cél: a kézzel újraépített mintákat egy helyre húzni.
- * Egy stílusdöntés = egy fájl módosítás.
+ * Egy stílusdöntés = egy fájl módítás.
  */
 
 // ---------------------------------------------------------------------------
-// Card — az alap fehér/sötét kártya.
+// Card — az alap Pergamen/Obsidian kártya.
 // ---------------------------------------------------------------------------
 export function Card({ variant = 'default', className = '', children, ...rest }) {
   const base = {
     default:
-      'bg-white dark:bg-zinc-900 rounded-card border border-slate-200/80 dark:border-white/10 shadow-card',
+      'bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/15 shadow-card',
     featured:
-      'bg-brand border border-brand/30 text-white shadow-card',
+      'bg-brand rounded-2xl border border-gold/30 text-white shadow-card',
     surface:
-      'bg-white dark:bg-zinc-900 rounded-surface border border-slate-200/80 dark:border-white/10 shadow-card',
+      'bg-surface-card dark:bg-surface-card-dark rounded-3xl border border-slate-200/80 dark:border-white/15 shadow-card',
   }[variant];
 
   return (
@@ -34,9 +34,9 @@ export function Card({ variant = 'default', className = '', children, ...rest })
 export function IconButton({ variant = 'default', className = '', children, ...rest }) {
   const base = {
     default:
-      'bg-white dark:bg-zinc-900 border border-slate-200/80 dark:border-white/10 text-slate-800 dark:text-white shadow-card hover:opacity-90',
+      'bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/15 text-slate-800 dark:text-white shadow-card hover:opacity-90',
     glass:
-      'bg-black/30 backdrop-blur-xl border border-white/20 text-white hover:bg-black/40',
+      'bg-black/35 backdrop-blur-xl border border-white/20 text-white hover:bg-black/45',
   }[variant];
 
   return (
@@ -55,22 +55,22 @@ export function IconButton({ variant = 'default', className = '', children, ...r
 export function Badge({ tone = 'neutral', className = '', children, ...rest }) {
   const base = {
     brand:
-      'bg-brand/10 text-brand dark:text-brand-light border border-brand/20',
+      'bg-brand/10 dark:bg-brand/40 text-brand dark:text-brand-light border border-brand/25 dark:border-brand-light/25',
     neutral:
-      'bg-gray-900/[0.06] dark:bg-white/10 text-gray-600 dark:text-gray-300 border border-gray-900/[0.06] dark:border-white/10',
+      'bg-slate-900/[0.06] dark:bg-white/10 text-slate-700 dark:text-zinc-200 border border-slate-900/[0.08] dark:border-white/15',
     live:
-      'bg-emerald-500/15 text-emerald-600 dark:text-emerald-400 border border-emerald-500/25',
+      'bg-emerald-500/15 text-emerald-700 dark:text-emerald-300 border border-emerald-500/30',
     gold:
-      'bg-gold/20 text-gold-light border border-gold/40',
+      'bg-gold/15 dark:bg-gold/20 text-[#735e31] dark:text-gold-light border border-gold/35',
   }[tone];
 
   return (
     <span
-      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-semibold uppercase tracking-widest ${base} ${className}`}
+      className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold uppercase tracking-widest ${base} ${className}`}
       {...rest}
     >
       {tone === 'live' && (
-        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" aria-hidden="true" />
+        <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" aria-hidden="true" />
       )}
       {children}
     </span>
@@ -83,7 +83,7 @@ export function Badge({ tone = 'neutral', className = '', children, ...rest }) {
 export function SectionLabel({ className = '', children, ...rest }) {
   return (
     <p
-      className={`text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-zinc-500 ${className}`}
+      className={`text-[11px] font-bold uppercase tracking-[0.2em] text-slate-600 dark:text-zinc-400 ${className}`}
       {...rest}
     >
       {children}
@@ -97,7 +97,7 @@ export function SectionLabel({ className = '', children, ...rest }) {
 export function PrimaryButton({ className = '', children, ...rest }) {
   return (
     <button
-      className={`h-11 px-6 rounded-control bg-brand hover:opacity-90 text-white font-bold text-sm flex items-center justify-center gap-2 transition-opacity ${className}`}
+      className={`h-11 px-6 rounded-xl bg-brand hover:opacity-90 text-gold-light border border-gold/30 font-bold text-sm flex items-center justify-center gap-2 transition-opacity shadow-card ${className}`}
       {...rest}
     >
       {children}
@@ -108,7 +108,7 @@ export function PrimaryButton({ className = '', children, ...rest }) {
 export function SecondaryButton({ className = '', children, ...rest }) {
   return (
     <button
-      className={`h-11 px-6 rounded-control bg-slate-100 dark:bg-zinc-800 text-slate-700 dark:text-white hover:bg-slate-200 dark:hover:bg-zinc-700 font-semibold text-sm flex items-center justify-center gap-2 transition-colors ${className}`}
+      className={`h-11 px-6 rounded-xl bg-surface-light dark:bg-white/10 text-slate-800 dark:text-white border border-slate-200/80 dark:border-white/15 hover:bg-gold/10 dark:hover:bg-white/15 font-semibold text-sm flex items-center justify-center gap-2 transition-colors ${className}`}
       {...rest}
     >
       {children}

@@ -6,6 +6,7 @@ import { format, parseISO, isValid, addHours } from 'date-fns';
 import { hu } from 'date-fns/locale';
 import {
   IoArrowBack,
+  IoArrowForward,
   IoTimeOutline,
   IoLocationOutline,
   IoGlobeOutline,
@@ -42,13 +43,13 @@ const NOTCH_BG = 'bg-surface-light dark:bg-surface-dark';
 // ---------------------------------------------------------------------------
 // Platform detektálás
 // ---------------------------------------------------------------------------
-const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
-const IS_TOUCH = typeof window !== 'undefined' && ('ontouchstart' in window || navigator.maxTouchPoints > 0);
+const IS_TOUCH =
+  typeof window !== 'undefined' && ('ontouchstart' in window || navigator.maxTouchPoints > 0);
 
 // ---------------------------------------------------------------------------
 // Zoomable Image Modal — touch pinch + drag, wheel, dupla koppintás, Escape
 // ---------------------------------------------------------------------------
-function ImageModal({ src, onClose }) {
+function ImageModal({ src, alt, onClose }) {
   const [zoom, setZoom] = useState(1);
   const [position, setPosition] = useState({ x: 0, y: 0 });
   const [isDragging, setIsDragging] = useState(false);
@@ -158,8 +159,9 @@ function ImageModal({ src, onClose }) {
       aria-label="Esemény plakát nagyítva"
     >
       <button
+        type="button"
         onClick={onClose}
-        className="absolute top-6 right-6 z-[10000] w-11 h-11 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-xl border border-white/10 text-white hover:bg-white/20 active:scale-95 transition-all"
+        className="absolute top-6 right-6 z-[10000] w-11 h-11 flex items-center justify-center rounded-full bg-white/10 backdrop-blur-xl border border-white/20 text-white hover:bg-white/20 active:scale-95 transition-all"
         aria-label="Bezárás"
       >
         <IoCloseOutline className="text-2xl" />
@@ -179,7 +181,7 @@ function ImageModal({ src, onClose }) {
       >
         <img
           src={src}
-          alt="Esemény plakát"
+          alt={alt || 'Esemény plakát'}
           onLoad={() => setImgLoaded(true)}
           className={`max-w-full max-h-full object-contain transition-opacity duration-300 ${
             imgLoaded ? 'opacity-100' : 'opacity-0'
@@ -193,7 +195,7 @@ function ImageModal({ src, onClose }) {
         />
       </div>
 
-      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-white/10 backdrop-blur-xl px-5 py-2 rounded-full border border-white/10 text-white/80 text-xs font-semibold pointer-events-none">
+      <div className="absolute bottom-6 left-1/2 -translate-x-1/2 bg-black/70 backdrop-blur-xl px-5 py-2 rounded-full border border-white/20 text-white text-xs font-semibold pointer-events-none">
         {zoom === 1
           ? IS_TOUCH
             ? 'Csippentsd vagy koppints duplán a nagyításhoz'
@@ -260,12 +262,16 @@ function toICS(evt, s, e) {
   if (!s || !e) return '';
   const dt = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
   return [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT',
+    'BEGIN:VCALENDAR',
+    'VERSION:2.0',
+    'BEGIN:VEVENT',
     `SUMMARY:${evt.name || 'Esemény'}`,
-    `DTSTART:${dt(s)}`, `DTEND:${dt(e)}`,
+    `DTSTART:${dt(s)}`,
+    `DTEND:${dt(e)}`,
     `LOCATION:${evt.location || ''}`,
     `DESCRIPTION:${(evt.description || '').replace(/\r?\n/g, ' ')}`,
-    'END:VEVENT', 'END:VCALENDAR'
+    'END:VEVENT',
+    'END:VCALENDAR',
   ].join('\n');
 }
 
@@ -276,7 +282,7 @@ function Perforation() {
   return (
     <div className="relative flex items-center h-0 my-1" aria-hidden="true">
       <div className={`absolute -left-3 w-6 h-6 rounded-full ${NOTCH_BG}`} />
-      <div className="flex-1 mx-5 border-t-2 border-dashed border-slate-400 dark:border-white/30" />
+      <div className="flex-1 mx-5 border-t-2 border-dashed border-slate-300 dark:border-white/25" />
       <div className={`absolute -right-3 w-6 h-6 rounded-full ${NOTCH_BG}`} />
     </div>
   );
@@ -299,9 +305,12 @@ export default function EventDetail() {
   const [showBubble, setShowBubble] = useState(false);
   const [ticketEvent, setTicketEvent] = useState(null);
   const [heroLoaded, setHeroLoaded] = useState(false);
+  const [heroError, setHeroError] = useState(false);
 
   useEffect(() => {
     setLoading(true);
+    setHeroLoaded(false);
+    setHeroError(false);
     fetchEventById(id)
       .then((data) => {
         if (!data) throw new Error('A keresett esemény nem található.');
@@ -395,7 +404,8 @@ export default function EventDetail() {
   const { s, e } = useMemo(() => parseDateRange(evt || {}), [evt]);
   const isMultiDay = !!(evt?.end_date && evt.end_date !== evt.date);
 
-  const monthName = s && isValid(s) ? format(s, 'MMM', { locale: hu }).toUpperCase().replace('.', '') : '';
+  const monthName =
+    s && isValid(s) ? format(s, 'MMM', { locale: hu }).toUpperCase().replace('.', '') : '';
   const dayNumber = s && isValid(s) ? format(s, 'd') : '';
   const weekday = s && isValid(s) ? format(s, 'EEEE', { locale: hu }) : '';
 
@@ -412,10 +422,13 @@ export default function EventDetail() {
   if (error || !evt) {
     return (
       <div className={`min-h-screen flex flex-col items-center justify-center p-6 text-center ${PAGE_BG}`}>
-        <p className="text-red-500 mb-6 text-lg font-bold">Hiba: {error || 'Az esemény nem található.'}</p>
+        <p className="text-rose-600 dark:text-rose-400 mb-6 text-lg font-bold">
+          Hiba: {error || 'Az esemény nem található.'}
+        </p>
         <button
+          type="button"
           onClick={() => navigate('/events')}
-          className="px-6 py-3 bg-brand hover:opacity-90 text-gold-light rounded-xl font-bold shadow-sm transition-opacity"
+          className="px-6 py-3 bg-brand hover:opacity-90 text-gold-light border border-gold/40 rounded-xl font-bold shadow-card transition-opacity"
         >
           Vissza az eseményekhez
         </button>
@@ -424,19 +437,26 @@ export default function EventDetail() {
   }
 
   const favorited = isFavorite(evt.id);
-  const hasImage = Boolean(evt.image && evt.image !== 'balkep_default.jpg');
-  const imgSrc = evt.image ? (evt.image.startsWith('/') ? evt.image : `/images/events/${evt.image}`) : '';
+  const rawImg = typeof evt.image === 'string' ? evt.image.trim() : '';
+  const hasImage = Boolean(rawImg && rawImg !== 'balkep_default.jpg' && !heroError);
+  const imgSrc = rawImg
+    ? rawImg.startsWith('/') || rawImg.startsWith('http://') || rawImg.startsWith('https://')
+      ? rawImg
+      : `/images/events/${rawImg}`
+    : '';
 
   return (
     <div className={`min-h-screen pb-24 ${PAGE_BG} selection:bg-brand selection:text-gold-light`}>
       <Toaster position="top-right" />
 
-      {showImageModal && hasImage && <ImageModal src={imgSrc} onClose={() => setShowImageModal(false)} />}
+      {showImageModal && hasImage && (
+        <ImageModal src={imgSrc} alt={evt.name} onClose={() => setShowImageModal(false)} />
+      )}
 
       {/* ================================================================ */}
       {/* IMMERZÍV PLAKÁT-HERO                                             */}
       {/* ================================================================ */}
-      <div className="relative h-[34vh] min-h-[260px] max-h-[380px] overflow-hidden">
+      <div className="relative h-[34vh] min-h-[260px] max-h-[380px] overflow-hidden bg-brand-deep">
         {hasImage ? (
           <>
             {/* Elmosott háttér a plakátból */}
@@ -444,27 +464,37 @@ export default function EventDetail() {
               src={imgSrc}
               alt=""
               aria-hidden="true"
-              className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 dark:opacity-40"
+              decoding="async"
+              className="absolute inset-0 w-full h-full object-cover blur-2xl scale-110 opacity-60 dark:opacity-45"
             />
-            <div className="absolute inset-0 bg-gradient-to-b from-black/30 via-transparent to-surface-light dark:to-surface-dark" />
+            <div className="absolute inset-0 bg-gradient-to-b from-black/40 via-transparent to-surface-light dark:to-surface-dark" />
 
             {/* Maga a plakát */}
             <div className="absolute inset-0 flex items-center justify-center p-4 pt-14 pb-8">
-              <motion.img
-                initial={{ opacity: 0, y: 12 }}
-                animate={heroLoaded ? { opacity: 1, y: 0 } : {}}
-                transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
-                src={imgSrc}
-                alt={evt.name}
-                onLoad={() => setHeroLoaded(true)}
+              <button
+                type="button"
                 onClick={() => setShowImageModal(true)}
-                className="max-h-full max-w-[80%] object-contain rounded-xl shadow-2xl shadow-black/30 cursor-zoom-in"
-                draggable={false}
-              />
+                aria-label={`${evt.name} plakát nagyítása`}
+                className="h-full max-w-[85%] flex items-center justify-center cursor-zoom-in focus:outline-none focus:ring-2 focus:ring-gold rounded-xl"
+              >
+                <motion.img
+                  initial={{ opacity: 0, y: 12 }}
+                  animate={heroLoaded ? { opacity: 1, y: 0 } : { opacity: 0 }}
+                  transition={{ duration: 0.6, ease: [0.25, 0.1, 0.25, 1] }}
+                  src={imgSrc}
+                  alt={evt.name}
+                  decoding="async"
+                  fetchPriority="high"
+                  onLoad={() => setHeroLoaded(true)}
+                  onError={() => setHeroError(true)}
+                  className="max-h-full max-w-full object-contain rounded-xl shadow-floating"
+                  draggable={false}
+                />
+              </button>
             </div>
           </>
         ) : (
-          <div className="absolute inset-0 flex items-center justify-center p-6">
+          <div className="absolute inset-0 flex items-center justify-center p-6 bg-gradient-to-br from-brand-deep via-[#0e1622] to-surface-dark">
             <GhostImage className="w-full h-full max-w-md rounded-xl opacity-60" />
             <div className="absolute inset-0 bg-gradient-to-b from-transparent to-surface-light dark:to-surface-dark" />
           </div>
@@ -473,19 +503,26 @@ export default function EventDetail() {
         {/* Lebegő navigáció a plakát fölött */}
         <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-20">
           <button
+            type="button"
             onClick={handleBack}
-            className="w-11 h-11 rounded-full bg-black/30 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white hover:bg-black/40 active:scale-95 transition-all"
+            className="w-11 h-11 rounded-full bg-black/45 backdrop-blur-xl border border-white/25 flex items-center justify-center text-white hover:bg-black/65 active:scale-95 transition-all"
             aria-label="Vissza"
           >
-            <IoArrowBack className="text-xl" />
+            <IoArrowBack className="text-xl text-gold-light" />
           </button>
 
           <button
+            type="button"
             onClick={() => (favorited ? removeFavorite(evt.id) : addFavorite(evt.id))}
-            className="w-11 h-11 rounded-full bg-black/30 backdrop-blur-xl border border-white/20 flex items-center justify-center text-white hover:bg-black/40 active:scale-95 transition-all"
+            className="w-11 h-11 rounded-full bg-black/45 backdrop-blur-xl border border-white/25 flex items-center justify-center text-white hover:bg-black/65 active:scale-95 transition-all"
+            aria-pressed={favorited}
             aria-label={favorited ? 'Eltávolítás a kedvencekből' : 'Hozzáadás a kedvencekhez'}
           >
-            {favorited ? <FaHeart className="text-rose-400 text-lg" /> : <FaRegHeart className="text-lg" />}
+            {favorited ? (
+              <FaHeart className="text-rose-400 text-lg" />
+            ) : (
+              <FaRegHeart className="text-lg text-white" />
+            )}
           </button>
         </div>
       </div>
@@ -496,25 +533,31 @@ export default function EventDetail() {
       <div className="relative z-10 -mt-16 sm:-mt-20 px-4 max-w-2xl mx-auto">
         <FadeUp>
           <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl border border-slate-200/80 dark:border-white/10 shadow-card overflow-hidden">
-
             {/* --- Jegy fő része --- */}
             <div className="p-6 sm:p-8">
               <div className="flex items-start gap-5">
-
                 {/* Tartalom */}
                 <div className="flex-1 min-w-0">
                   {/* Eyebrow */}
-                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-3 text-[11px] font-semibold uppercase tracking-widest text-slate-400 dark:text-zinc-500">
-                    {evt.settlement && <span className="text-gold-text dark:text-gold-light">{evt.settlement}</span>}
+                  <div className="flex flex-wrap items-center gap-x-3 gap-y-1 mb-3 text-[11px] font-semibold uppercase tracking-widest text-slate-600 dark:text-zinc-300">
+                    {evt.settlement && (
+                      <span className="text-gold-text dark:text-gold-light font-bold">
+                        {evt.settlement}
+                      </span>
+                    )}
                     {evt.settlement && (isMultiDay || weekday) && <span aria-hidden="true">·</span>}
-                    {isMultiDay ? <span>Többnapos program</span> : weekday && <span>{weekday}</span>}
+                    {isMultiDay ? (
+                      <span>Többnapos program</span>
+                    ) : (
+                      weekday && <span>{weekday}</span>
+                    )}
                   </div>
 
                   <h1 className="text-2xl sm:text-[28px] font-bold text-slate-900 dark:text-white leading-[1.15] tracking-tight mb-4">
                     {evt.name}
                   </h1>
 
-                  <div className="space-y-1.5 text-sm font-medium text-slate-600 dark:text-zinc-400">
+                  <div className="space-y-1.5 text-sm font-medium text-slate-700 dark:text-zinc-300">
                     {evt.location && (
                       <div className="flex items-center gap-2">
                         <IoLocationOutline className="text-base text-gold-text dark:text-gold-light flex-shrink-0" />
@@ -535,7 +578,7 @@ export default function EventDetail() {
 
                 {/* Tipográfiai dátum */}
                 {dayNumber && (
-                  <div className="flex-shrink-0 text-right border-l border-slate-100 dark:border-white/5 pl-5">
+                  <div className="flex-shrink-0 text-right border-l border-slate-200/80 dark:border-white/10 pl-5">
                     <div className="text-[11px] font-semibold uppercase tracking-[0.2em] text-gold-text dark:text-gold-light leading-none mb-1">
                       {monthName}
                     </div>
@@ -555,62 +598,74 @@ export default function EventDetail() {
               {/* Fő CTA - Local ticket system */}
               {ticketEvent && (
                 <button
+                  type="button"
                   onClick={() => navigate('/tickets', { state: { directEventId: ticketEvent.id } })}
-                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/40 hover:opacity-90 transition-opacity"
                 >
                   <IoTicketOutline className="text-lg" />
-                  Jegyvásárlás · {ticketEvent.price} Ft
+                  <span>Jegyvásárlás · {ticketEvent.price} Ft</span>
                 </button>
               )}
 
-              {/* Fő CTA - External ticket link (In-App WebView) */}
+              {/* Fő CTA - External ticket link */}
               {!ticketEvent && evt.ticketUrl && (
-                <button
-                  onClick={() => setShowTicketModal(true)}
-                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/30 hover:opacity-90 transition-opacity"
+                <a
+                  href={evt.ticketUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3.5 mb-3 bg-brand text-gold-light rounded-xl font-semibold text-sm flex items-center justify-center gap-2 shadow-card border border-gold/40 hover:opacity-90 transition-opacity"
                 >
                   <IoTicketOutline className="text-lg" />
-                  Jegyvásárlás helyben
-                </button>
+                  <span>Jegyvásárlás</span>
+                </a>
               )}
 
               {/* Gyorsműveletek: naptárba mentés és megosztás */}
               <div className="grid grid-cols-2 gap-3">
                 <a
-                  href={`data:text/calendar;charset=utf8,${encodeURIComponent(evt ? toICS(evt, s, e) : '')}`}
+                  href={`data:text/calendar;charset=utf8,${encodeURIComponent(
+                    evt ? toICS(evt, s, e) : ''
+                  )}`}
                   download={`${(evt?.name || 'esemeny').replace(/\s+/g, '_')}.ics`}
-                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-surface-light dark:bg-white/5 text-slate-800 dark:text-zinc-100 hover:bg-gold/10 dark:hover:bg-white/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/80 dark:border-white/15"
                 >
-                  <IoCalendarClearOutline className="text-base text-gold-text dark:text-gold-light" /> Naptárba
+                  <IoCalendarClearOutline className="text-base text-gold-text dark:text-gold-light" />
+                  <span>Naptárba</span>
                 </a>
 
                 <button
+                  type="button"
                   onClick={handleShare}
-                  className="h-11 rounded-xl bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-white hover:bg-gold/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/60 dark:border-white/5"
+                  className="h-11 rounded-xl bg-surface-light dark:bg-white/5 text-slate-800 dark:text-zinc-100 hover:bg-gold/10 dark:hover:bg-white/10 font-semibold text-xs flex items-center justify-center gap-1.5 transition-colors border border-slate-200/80 dark:border-white/15"
                 >
-                  <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" /> Megosztás
+                  <IoShareSocialOutline className="text-base text-gold-text dark:text-gold-light" />
+                  <span>Megosztás</span>
                 </button>
               </div>
 
               {/* Másodlagos linkek */}
-              {(evt.link || (location && getDistanceKm(location.lat, location.lng, 47.389, 16.54) > 100)) && (
+              {(evt.link ||
+                (location && getDistanceKm(location.lat, location.lng, 47.389, 16.54) > 100)) && (
                 <div className="flex flex-wrap gap-2.5 mt-2.5">
                   {evt.link && (
                     <a
                       href={evt.link}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
+                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/35"
                     >
-                      <IoGlobeOutline className="text-base" /> Hivatalos weboldal
+                      <IoGlobeOutline className="text-base" />
+                      <span>Hivatalos weboldal</span>
                     </a>
                   )}
                   {location && getDistanceKm(location.lat, location.lng, 47.389, 16.54) > 100 && (
                     <button
+                      type="button"
                       onClick={handleBookingClick}
-                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/30"
+                      className="flex-1 h-11 rounded-xl text-gold-text dark:text-gold-light font-semibold text-xs flex items-center justify-center gap-1.5 hover:bg-gold/10 transition-colors border border-gold/35"
                     >
-                      <IoBedOutline className="text-base" /> Szállásfoglalás
+                      <IoBedOutline className="text-base" />
+                      <span>Szállásfoglalás</span>
                     </button>
                   )}
                 </div>
@@ -625,14 +680,14 @@ export default function EventDetail() {
       {/* ================================================================ */}
       {evt.description && (
         <FadeUp delay={0.1}>
-          <div className="max-w-2xl mx-auto px-6 sm:px-8 mt-10">
-            <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-zinc-500 mb-4">
+          <section className="max-w-2xl mx-auto px-6 sm:px-8 mt-10">
+            <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-text dark:text-gold-light mb-4">
               A programról
-            </p>
+            </h2>
             <p className="text-slate-700 dark:text-zinc-300 leading-[1.75] text-[15px] sm:text-base whitespace-pre-wrap">
               {evt.description}
             </p>
-          </div>
+          </section>
         </FadeUp>
       )}
 
@@ -641,11 +696,12 @@ export default function EventDetail() {
       {/* ================================================================ */}
       {(evt.coords || evt.mapEmbedUrl) && (
         <FadeUp delay={0.15}>
-          <div className="max-w-2xl mx-auto px-4 mt-10">
+          <section className="max-w-2xl mx-auto px-4 mt-10">
             <div className="flex items-center justify-between mb-3 px-2">
-              <p className="text-[11px] font-bold uppercase tracking-[0.2em] text-slate-400 dark:text-zinc-500 flex items-center gap-2">
-                <IoCompassOutline className="text-gold-text dark:text-gold-light text-sm" /> Helyszín & Térkép
-              </p>
+              <h2 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-text dark:text-gold-light flex items-center gap-2">
+                <IoCompassOutline className="text-sm" />
+                <span>Helyszín &amp; Térkép</span>
+              </h2>
               <a
                 href={
                   evt.mapUrl ||
@@ -655,14 +711,15 @@ export default function EventDetail() {
                 }
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-xs font-bold text-gold-text dark:text-gold-light hover:opacity-80 transition-opacity"
+                className="inline-flex items-center gap-1 text-xs font-bold text-gold-text dark:text-gold-light hover:underline"
               >
-                {evt.mapUrl ? 'Google Maps megnyitása →' : 'Útvonalterv →'}
+                <span>{evt.mapUrl ? 'Google Maps megnyitása' : 'Útvonalterv'}</span>
+                <IoArrowForward className="text-xs" />
               </a>
             </div>
-            <div className="h-72 sm:h-96 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-sm">
+            <div className="h-72 sm:h-96 rounded-2xl overflow-hidden border border-slate-200/80 dark:border-white/10 shadow-card">
               <iframe
-                title="Térkép"
+                title={`${evt.name} térkép`}
                 src={
                   evt.mapEmbedUrl ||
                   `https://www.google.com/maps?q=${evt.coords?.lat},${evt.coords?.lng}&z=16&output=embed`
@@ -672,7 +729,7 @@ export default function EventDetail() {
                 allowFullScreen
               />
             </div>
-          </div>
+          </section>
         </FadeUp>
       )}
 
@@ -681,12 +738,13 @@ export default function EventDetail() {
       {/* ================================================================ */}
       {evt.pois && evt.pois.length > 0 && (
         <FadeUp delay={0.2}>
-          <div className="max-w-2xl mx-auto px-4 mt-8">
+          <section className="max-w-2xl mx-auto px-4 mt-8">
             <div className="px-2 mb-4">
-              <h3 className="text-xs font-bold text-slate-900 dark:text-white uppercase tracking-wider flex items-center gap-2">
-                <IoLocationOutline className="text-gold-text dark:text-gold-light text-base" /> Csatlakozó Helyszínek & Porták ({evt.pois.length} helyszín)
-              </h3>
-              <p className="text-xs text-slate-500 dark:text-zinc-400 mt-1">
+              <h2 className="text-xs font-bold text-gold-text dark:text-gold-light uppercase tracking-[0.18em] flex items-center gap-2">
+                <IoLocationOutline className="text-base" />
+                <span>Csatlakozó Helyszínek &amp; Porták ({evt.pois.length} helyszín)</span>
+              </h2>
+              <p className="text-xs text-slate-600 dark:text-zinc-300 mt-1">
                 Kattints bármelyik helyszínre az azonnali Google Maps navigációhoz!
               </p>
             </div>
@@ -702,26 +760,27 @@ export default function EventDetail() {
                 >
                   <div>
                     <div className="flex items-center gap-2 mb-1">
-                      <span className="w-5 h-5 rounded-full bg-gold/15 dark:bg-gold/20 text-gold-text dark:text-gold-light text-[11px] font-bold flex items-center justify-center shrink-0">
+                      <span className="w-5 h-5 rounded-full bg-gold/20 text-gold-text dark:text-gold-light text-[11px] font-bold flex items-center justify-center shrink-0">
                         {idx + 1}
                       </span>
-                      <h4 className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-gold-text dark:group-hover:text-gold-light transition-colors line-clamp-1">
+                      <h3 className="text-xs font-bold text-slate-900 dark:text-white group-hover:text-gold-text dark:group-hover:text-gold-light transition-colors line-clamp-1">
                         {poi.name}
-                      </h4>
+                      </h3>
                     </div>
-                    <p className="text-[11px] text-slate-500 dark:text-zinc-400 pl-7 line-clamp-2">
+                    <p className="text-[11px] text-slate-600 dark:text-zinc-300 pl-7 line-clamp-2">
                       {poi.address}
                     </p>
                   </div>
                   <div className="mt-2.5 pl-7 flex items-center justify-between">
-                    <span className="text-[10px] font-bold text-gold-text dark:text-gold-light flex items-center gap-1">
-                      Útvonalterv <span className="group-hover:translate-x-0.5 transition-transform">→</span>
+                    <span className="text-[11px] font-bold text-gold-text dark:text-gold-light inline-flex items-center gap-1">
+                      <span>Útvonalterv</span>
+                      <IoArrowForward className="text-xs group-hover:translate-x-0.5 transition-transform" />
                     </span>
                   </div>
                 </a>
               ))}
             </div>
-          </div>
+          </section>
         </FadeUp>
       )}
 
@@ -737,28 +796,31 @@ export default function EventDetail() {
             className="fixed bottom-24 left-4 right-4 z-[100] sm:left-auto sm:right-6 sm:w-80"
           >
             <div className="bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 p-5 rounded-2xl shadow-floating flex items-center gap-4 relative overflow-hidden">
-              <div className="w-12 h-12 bg-brand text-gold-light border border-gold/30 rounded-xl flex items-center justify-center shrink-0 shadow-sm">
+              <div className="w-12 h-12 bg-brand text-gold-light border border-gold/40 rounded-xl flex items-center justify-center shrink-0 shadow-card">
                 <IoBedOutline className="text-2xl" />
               </div>
 
               <div className="flex-1 min-w-0">
-                <h4 className="text-sm font-bold text-slate-900 dark:text-white leading-tight mb-0.5">
+                <p className="text-sm font-bold text-slate-900 dark:text-white leading-tight mb-0.5">
                   {t('bubbleTitle')}
-                </h4>
-                <p className="text-[10px] text-slate-500 dark:text-zinc-400 font-semibold uppercase tracking-widest">
+                </p>
+                <p className="text-[11px] text-slate-600 dark:text-zinc-300 font-semibold uppercase tracking-widest">
                   {t('bubbleSubtitle')}
                 </p>
                 <button
+                  type="button"
                   onClick={handleBookingClick}
-                  className="mt-2 text-xs font-bold text-gold-text dark:text-gold-light flex items-center gap-1 hover:opacity-90 transition-opacity"
+                  className="mt-2 text-xs font-bold text-gold-text dark:text-gold-light inline-flex items-center gap-1 hover:underline"
                 >
-                  {t('bubbleBtn')} <span>→</span>
+                  <span>{t('bubbleBtn')}</span>
+                  <IoArrowForward className="text-xs" />
                 </button>
               </div>
 
               <button
+                type="button"
                 onClick={handleDismissBubble}
-                className="absolute top-3 right-3 w-6 h-6 flex items-center justify-center rounded-full bg-slate-100 dark:bg-white/5 text-slate-400 hover:text-slate-600 dark:hover:text-white transition-colors"
+                className="absolute top-3 right-3 w-7 h-7 flex items-center justify-center rounded-full bg-surface-light dark:bg-white/10 text-slate-600 dark:text-zinc-300 hover:text-slate-900 dark:hover:text-white transition-colors"
                 aria-label="Bezárás"
               >
                 <IoCloseOutline className="text-lg" />

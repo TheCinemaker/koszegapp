@@ -49,10 +49,12 @@ export default function AttractionsMap({ items, onMarkerClick, onLocateMe, userP
 
       {/* A "Saját Helyzetem" gomb */}
       <button
+        type="button"
         onClick={onLocateMe}
         disabled={isLocating}
-        className="absolute bottom-4 right-4 z-20 bg-white p-3 rounded-full shadow-lg text-indigo-600 hover:bg-indigo-50 disabled:bg-gray-200 disabled:text-gray-400 disabled:cursor-not-allowed transition"
+        aria-label="Saját pozícióm"
         title="Saját pozícióm"
+        className="absolute bottom-4 right-4 z-20 bg-surface-card dark:bg-surface-card-dark p-3 rounded-full shadow-lg border border-brand/15 dark:border-gold/30 text-brand dark:text-gold-light hover:bg-brand hover:text-white dark:hover:bg-brand dark:hover:text-gold-light disabled:bg-zinc-200 dark:disabled:bg-zinc-800 disabled:text-zinc-500 dark:disabled:text-zinc-400 disabled:cursor-not-allowed transition-colors"
       >
         {isLocating ? (
           <svg className="animate-spin h-5 w-5" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">

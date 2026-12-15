@@ -5,18 +5,12 @@
  * If ignored > 2 times, it flags the category as "ignored".
  */
 
-import { supabase } from '../lib/supabaseClient';
-
-/**
- * 🧠 Behavior Engine - Learns from User Actions
- * Syncs with Supabase 'user_interests' table.
- */
-
 // Cache locally to avoid UI lag
 let localProfile = {};
 
 export async function initBehaviorEngine(userId) {
     if (!userId) return;
+    const { supabase } = await import('../lib/supabaseClient');
 
     // 1. Load from Supabase
     const { data } = await supabase
@@ -87,6 +81,7 @@ export async function updateInterest(category, delta, userId) {
 
     // Sync Remote
     if (userId) {
+        const { supabase } = await import('../lib/supabaseClient');
         await supabase
             .from('user_interests')
             .upsert({

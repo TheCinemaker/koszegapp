@@ -6,17 +6,17 @@ import { motion, useScroll, useTransform, useInView } from 'framer-motion';
 /**
  * Slow, cinematic fade up effect for sections/cards
  */
-export const FadeUp = ({ children, delay = 0, duration = 0.7, className = "" }) => {
+export const FadeUp = ({ children, delay = 0, duration = 0.35, className = "" }) => {
     const ref = useRef(null);
-    const isInView = useInView(ref, { once: true, margin: "-10% 0px -10% 0px" });
+    const isInView = useInView(ref, { once: true, margin: "-5% 0px -5% 0px" });
 
     return (
         <motion.div
             ref={ref}
             className={className}
-            initial={{ opacity: 0, y: 60, filter: 'blur(10px)' }}
-            animate={isInView ? { opacity: 1, y: 0, filter: 'blur(0px)' } : {}}
-            transition={{ duration: duration, ease: [0.16, 1, 0.3, 1], delay: delay }}
+            initial={{ opacity: 0, y: 10 }}
+            animate={isInView ? { opacity: 1, y: 0 } : {}}
+            transition={{ duration, ease: [0.16, 1, 0.3, 1], delay }}
         >
             {children}
         </motion.div>

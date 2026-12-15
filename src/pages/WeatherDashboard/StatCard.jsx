@@ -32,7 +32,7 @@ export const STAT_CARDS_CONFIG = [
   { key: 'HUMIDEX',    label: 'Humidex',          icon: <Droplet className="w-4 h-4 sm:w-5 sm:h-5 text-[#0a97be]" />, unit: '',   color: '#0a97be', fmt: v => v.toFixed(1) },
   { key: 'U',          label: 'Páratartalom',    icon: <Droplets className="w-4 h-4 sm:w-5 sm:h-5 text-[#0bc9f8]" />, unit: '%',  color: '#0bc9f8', fmt: v => v.toFixed(0) },
   { key: 'DP',         label: 'Harmatpont',      icon: <CloudFog className="w-4 h-4 sm:w-5 sm:h-5 text-[#3385a2]" />, unit: '°C', color: '#3385a2', fmt: v => v.toFixed(1) },
-  { key: 'SLP',        label: 'Légnyomás',       icon: <Gauge className="w-4 h-4 sm:w-5 sm:h-5 text-[#123a57]" />, unit: 'hPa',color: '#123a57', fmt: v => v.toFixed(1) },
+  { key: 'SLP',        label: 'Légnyomás',       icon: <Gauge className="w-4 h-4 sm:w-5 sm:h-5 text-brand dark:text-brand-light" />, unit: 'hPa',color: '#0b2740', fmt: v => v.toFixed(1) },
   { key: 'FF',         label: 'Szélsebesség',    icon: <Wind className="w-4 h-4 sm:w-5 sm:h-5 text-[#0a97be]" />, unit: 'km/h',color: '#0a97be', fmt: v => v.toFixed(1) },
   { key: 'FXY',        label: 'Széllökés',       icon: <Wind className="w-4 h-4 sm:w-5 sm:h-5 text-[#3385a2]" />, unit: 'km/h',color: '#3385a2', fmt: v => v.toFixed(1) },
   { key: 'DD',         label: 'Szélirány',       icon: <Compass className="w-4 h-4 sm:w-5 sm:h-5 text-[#0a97be]" />, unit: '°',  color: '#0a97be', fmt: v => v.toFixed(0), isWind: true },
@@ -64,16 +64,16 @@ export default function StatCard({ config, val, loading, onClick }) {
   // Determine sub label contents
   let subContent = null;
   if (!hasValue) {
-    subContent = <span className="text-[10px] text-gray-400 dark:text-gray-500 font-semibold italic">Nincs adat</span>;
+    subContent = <span className="text-[11px] text-slate-600 dark:text-zinc-300 font-semibold italic">Nincs adat</span>;
   } else if (isWind && isNum) {
     subContent = (
       <div className="flex items-center gap-2 mt-1">
-        <span className="px-1.5 py-0.5 rounded bg-teal-500/10 text-teal-600 dark:text-teal-400 border border-teal-500/20 text-[9px] font-bold uppercase tracking-wider">
+        <span className="px-1.5 py-0.5 rounded-full bg-brand-soft dark:bg-brand-light/15 text-brand dark:text-brand-light border border-brand/20 dark:border-brand-light/25 text-[10px] font-bold uppercase tracking-wider">
           {ddToText(val)} ({val}°)
         </span>
-        <div className="w-5 h-5 rounded-full bg-gray-950/5 dark:bg-white/10 flex items-center justify-center border border-gray-200 dark:border-white/10 relative shrink-0">
+        <div className="w-5 h-5 rounded-full bg-brand/5 dark:bg-white/10 flex items-center justify-center border border-brand/15 dark:border-white/15 relative shrink-0">
           <div
-            className="w-0.5 h-3 bg-gradient-to-t from-[#b36022] to-[#0bc9f8] rounded-full origin-center"
+            className="w-0.5 h-3 bg-gradient-to-t from-gold to-brand-light rounded-full origin-center"
             style={{ transform: `rotate(${val}deg)` }}
           />
         </div>
@@ -83,10 +83,14 @@ export default function StatCard({ config, val, loading, onClick }) {
     if (isNum) {
       const isUp = val > 0.05;
       const isDown = val < -0.05;
-      const cls = isUp ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20' : isDown ? 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20' : 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20';
+      const cls = isUp
+        ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25'
+        : isDown
+          ? 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/25'
+          : 'bg-brand-soft dark:bg-brand-light/15 text-brand dark:text-brand-light border-brand/20 dark:border-brand-light/25';
       const arrow = isUp ? '↑' : isDown ? '↓' : '→';
       subContent = (
-        <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${cls}`}>
+        <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold border ${cls}`}>
           {arrow} {displayVal}
         </span>
       );
@@ -94,12 +98,16 @@ export default function StatCard({ config, val, loading, onClick }) {
       const strVal = String(val).toLowerCase();
       const isUp = strVal === 'up';
       const isDown = strVal === 'down';
-      const cls = isUp ? 'bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 border-emerald-500/20' : isDown ? 'bg-rose-500/10 text-rose-600 dark:text-rose-400 border-rose-500/20' : 'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20';
+      const cls = isUp
+        ? 'bg-emerald-500/10 text-emerald-700 dark:text-emerald-300 border-emerald-500/25'
+        : isDown
+          ? 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/25'
+          : 'bg-brand-soft dark:bg-brand-light/15 text-brand dark:text-brand-light border-brand/20 dark:border-brand-light/25';
       const arrow = isUp ? '↑' : isDown ? '↓' : '→';
       const trendLabel = isUp ? 'emelkedő' : isDown ? 'csökkenő' : 'stabil';
       displayVal = arrow;
       subContent = (
-        <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold border ${cls}`}>
+        <span className={`px-1.5 py-0.5 rounded-full text-[10px] font-bold border ${cls}`}>
           {trendLabel}
         </span>
       );
@@ -110,30 +118,38 @@ export default function StatCard({ config, val, loading, onClick }) {
     <motion.div
       layoutId={clickable ? `metric-${config.key}` : undefined}
       onClick={onClick}
+      role={clickable ? 'button' : undefined}
+      tabIndex={clickable ? 0 : undefined}
+      onKeyDown={clickable ? (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          onClick();
+        }
+      } : undefined}
       transition={{ type: 'spring', stiffness: 30, damping: 9 }}
-      className={`bg-beige-50/70 dark:bg-white/5 border rounded-2xl p-3.5 sm:p-4 shadow-sm flex flex-col justify-between h-[115px] sm:h-[135px] relative overflow-hidden transition-shadow ${clickable ? 'cursor-pointer group border-[#e9d8c9]/60 hover:border-[#0a97be]/50 hover:shadow-lg hover:shadow-[#123a57]/10 dark:border-white/10' : 'border-[#e9d8c9]/60 dark:border-white/10 hover:shadow-md'}`}
+      className={`bg-surface-card dark:bg-surface-card-dark border rounded-2xl p-3.5 sm:p-4 shadow-sm flex flex-col justify-between h-[115px] sm:h-[135px] relative overflow-hidden transition-all ${clickable ? 'cursor-pointer group border-brand/10 dark:border-white/10 hover:border-gold/60 dark:hover:border-gold/50 hover:shadow-lg hover:shadow-brand/10' : 'border-brand/10 dark:border-white/10 hover:shadow-md'}`}
     >
       {/* Dynamic top line accent matching config color */}
       <div className="absolute top-0 left-0 right-0 h-[3px]" style={{ backgroundColor: color }} />
 
       {/* Kattinthatóság jelzése */}
       {clickable && (
-        <Maximize2 className="absolute top-3 right-3 w-3.5 h-3.5 text-[#0a97be]/40 group-hover:text-[#0a97be] transition-colors" />
+        <Maximize2 className="absolute top-3 right-3 w-3.5 h-3.5 text-gold-text/60 dark:text-gold-light/60 group-hover:text-brand dark:group-hover:text-gold-light transition-colors" />
       )}
 
       <div className="flex items-center gap-2">
-        <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#123a57]/5 dark:bg-white/10 flex items-center justify-center">
+        <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand/5 dark:bg-white/10 flex items-center justify-center">
           {icon}
         </div>
-        <div className="text-[9px] sm:text-[10px] font-bold text-[#0a97be] dark:text-gray-400 uppercase tracking-wider leading-none">
+        <div className="text-[10px] font-bold text-slate-700 dark:text-zinc-300 uppercase tracking-wider leading-none">
           {label}
         </div>
       </div>
 
       <div className="mt-1 flex flex-col">
-        <div className="text-xl sm:text-2xl font-black text-[#123a57] dark:text-white flex items-baseline tracking-tight">
+        <div className="text-xl sm:text-2xl font-black text-brand dark:text-white flex items-baseline tracking-tight">
           {displayVal}
-          {hasValue && unit && <span className="text-xs font-semibold text-gray-500 dark:text-gray-400 ml-0.5">{unit}</span>}
+          {hasValue && unit && <span className="text-xs font-semibold text-slate-600 dark:text-zinc-300 ml-0.5">{unit}</span>}
         </div>
         <div className="mt-0.5">
           {subContent}

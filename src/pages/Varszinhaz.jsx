@@ -1,8 +1,20 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { useTranslation } from 'react-i18next'; // Added import
-import { motion } from 'framer-motion';
-import { Link, useNavigate } from 'react-router-dom';
-import { fetchEvents } from '../api';
+import { useTranslation } from 'react-i18next';
+import { Link } from 'react-router-dom';
+import {
+  Calendar,
+  Clock,
+  CloudSun,
+  Heart,
+  Info,
+  Landmark,
+  Mail,
+  MapPin,
+  Phone,
+  Theater,
+  Ticket,
+  X,
+} from 'lucide-react';
 import {
   format,
   parseISO,
@@ -11,41 +23,20 @@ import {
   endOfWeek,
   startOfMonth,
   endOfMonth,
-  endOfDay,
-  addHours
+  addHours,
 } from 'date-fns';
 import { hu } from 'date-fns/locale';
-import { useFavorites } from '../contexts/FavoritesContext.jsx';
-import {
-  FaArrowLeft,
-  FaHeart,
-  FaRegHeart,
-  FaCalendarPlus,
-  FaCalendarAlt,
-  FaCalendarWeek,
-  FaList,
-  FaMapMarkerAlt,
-  FaSearch,
-  FaFilter,
-  FaTimes,
-  FaInfoCircle,
-  FaPhoneAlt,
-  FaEnvelope,
-  FaUniversity,
-  FaClock,
-  FaTicketAlt,
-  FaCloudSun
-} from 'react-icons/fa';
 import { Toaster, toast } from 'react-hot-toast';
-import EventImageCard from '../components/EventImageCard'; // Using logic, but custom render? Or adapting? Let's use custom for max control.
-
-const MONTH_NAMES = ['Január', 'Február', 'Március', 'Április', 'Május', 'Június', 'Július', 'Augusztus', 'Szeptember', 'Október', 'November', 'December'];
-const MONTH_SHORT = ['Jan', 'Feb', 'Már', 'Ápr', 'Máj', 'Jún', 'Júl', 'Aug', 'Szep', 'Okt', 'Nov', 'Dec'];
-import GhostImage from '../components/GhostImage'; // ADDED IMPORT
+import { fetchEvents } from '../api';
+import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import { FadeUp } from '../components/AppleMotion';
+import EditorialPageHeader from '../components/EditorialPageHeader';
+import EditorialSearchFilter from '../components/EditorialSearchFilter';
+import LoadingSpinner from '../components/LoadingSpinner';
 import SEO from '../components/SEO';
 
-// --- Helper Logic (Same as before) ---
+const MONTH_SHORT = ['Jan', 'Feb', 'Már', 'Ápr', 'Máj', 'Jún', 'Júl', 'Aug', 'Szep', 'Okt', 'Nov', 'Dec'];
+
 function computeRange(evt) {
   if (evt?.date) {
     const sBase = parseISO(evt.date);
@@ -59,24 +50,30 @@ function computeRange(evt) {
         const [ts, te] = t.split('-');
         const [hs, ms] = ts.split(':').map(Number);
         const [he, me] = te.split(':').map(Number);
-        const s = new Date(sBase); s.setHours(hs, ms ?? 0, 0, 0);
-        const e = new Date(eBase); e.setHours(he, me ?? 0, 0, 0);
+        const s = new Date(sBase);
+        s.setHours(hs, ms ?? 0, 0, 0);
+        const e = new Date(eBase);
+        e.setHours(he, me ?? 0, 0, 0);
         return { _s: s, _e: e };
       }
       if (/^\d{2}:\d{2}$/.test(t)) {
         const [h, m] = t.split(':').map(Number);
-        const s = new Date(sBase); s.setHours(h, m ?? 0, 0, 0);
+        const s = new Date(sBase);
+        s.setHours(h, m ?? 0, 0, 0);
         const e = addHours(s, 2);
         return { _s: s, _e: e };
       }
     }
 
-    // Többnapos esemény: a kezdő nap kapja a megadott időpontot, a vég az utolsó nap végéig tart.
     const s = new Date(sBase);
-    const timeMatch = evt.time && typeof evt.time === 'string' ? evt.time.replace(/\s/g, '').match(/^(\d{2}):(\d{2})/) : null;
+    const timeMatch =
+      evt.time && typeof evt.time === 'string'
+        ? evt.time.replace(/\s/g, '').match(/^(\d{2}):(\d{2})/)
+        : null;
     if (timeMatch) s.setHours(parseInt(timeMatch[1], 10), parseInt(timeMatch[2], 10), 0, 0);
     else s.setHours(0, 0, 0, 0);
-    const e = new Date(eBase); e.setHours(23, 59, 59, 999);
+    const e = new Date(eBase);
+    e.setHours(23, 59, 59, 999);
     return { _s: s, _e: e };
   }
   if (evt?.date && evt.date.includes('/')) {
@@ -86,161 +83,204 @@ function computeRange(evt) {
   return { _s: null, _e: null };
 }
 
-function toICS(evt) {
-  if (!evt._s || !evt._e) return '';
-  const dt = (d) => d.toISOString().replace(/[-:]/g, '').split('.')[0] + 'Z';
-  return [
-    'BEGIN:VCALENDAR', 'VERSION:2.0', 'BEGIN:VEVENT',
-    `SUMMARY:${evt.name}`,
-    `DTSTART:${dt(evt._s)}`, `DTEND:${dt(evt._e)}`,
-    `LOCATION:${evt.location || ''}`,
-    `DESCRIPTION:${(evt.description || '').replace(/\r?\n/g, ' ')}`,
-    'END:VEVENT', 'END:VCALENDAR'
-  ].join('\n');
-}
-
-// --- GIGATRENDY COMPONENTS ---
-
-// 1. Apple-style Event Card
-const GigatrendyCard = ({ evt, isFavorite, toggleFavorite, isPast, onGeneratePass }) => {
-  const { t } = useTranslation('events');
-  const navigate = useNavigate(); // For redirect
-  const isMultiDay = evt.end_date && evt.end_date !== evt.date;
+function VarszinhazCard({
+  evt,
+  isFavorite,
+  toggleFavorite,
+  isPast,
+  onGeneratePass,
+  priority = false,
+}) {
+  const [imgFailed, setImgFailed] = useState(false);
 
   const monthStr = evt._s ? format(evt._s, 'MMM', { locale: hu }).replace('.', '') : '';
   const dayStr = evt._s ? format(evt._s, 'd') : '';
   const timeStr = evt.time ? evt.time : evt._s ? format(evt._s, 'HH:mm') : '';
 
-  // Extract price from description if possible
-  const priceMatch = evt.description?.match(/Jegyár:\s*([\d\.,-]+)/i);
+  const priceMatch = evt.description?.match(/Jegyár:\s*([\d.,-]+)/i);
   const displayPrice = priceMatch ? priceMatch[1] : 'Helyszínen';
 
+  const hasImage = Boolean(evt.image && evt.image !== 'balkep_default.jpg' && !imgFailed);
+  const eventImg = evt.image
+    ? evt.image.startsWith('/')
+      ? evt.image
+      : `/images/events/${evt.image}`
+    : '';
+
   return (
-    <div className={`group relative w-full bg-white dark:bg-gray-800 rounded-[32px] overflow-hidden shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-[0_8px_30px_rgb(0,0,0,0.2)] hover:shadow-[0_20px_50px_rgba(0,0,0,0.1)] transition-all duration-700 hover:-translate-y-2 border border-gray-100 dark:border-gray-700/50 ${isPast ? 'grayscale opacity-70' : ''}`}>
-        <SEO
-            title="Kőszegi Várszínház – Jegyek és műsor"
-            description="A Kőszegi Várszínház aktuális műsora és online jegyvásárlás. Foglalj helyet percek alatt, a jegy azonnal az Apple Walletedbe kerül."
-            url="/varszinhaz"
-            keywords="Kőszegi Várszínház, Kőszeg színház jegy, Kőszeg nyári színház"
-        />
+    <div
+      className={`group relative flex flex-col h-full rounded-2xl overflow-hidden bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 hover:border-gold/40 shadow-card hover:shadow-floating transition-all duration-300 hover:-translate-y-0.5 ${
+        isPast ? 'grayscale opacity-75 hover:opacity-100' : ''
+      }`}
+    >
+      {/* Poster Container */}
+      <div className="p-3 pb-0">
+        <div className="relative aspect-[4/5] overflow-hidden rounded-xl isolate bg-brand-deep flex items-center justify-center">
+          {hasImage ? (
+            <>
+              <img
+                src={eventImg}
+                alt=""
+                aria-hidden="true"
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 w-full h-full object-cover blur-xl opacity-35 scale-110 pointer-events-none"
+              />
+              <div className="absolute inset-0 bg-brand-deep/40 pointer-events-none" />
+              <img
+                src={eventImg}
+                alt={evt.name}
+                loading={priority ? 'eager' : 'lazy'}
+                decoding="async"
+                fetchPriority={priority ? 'high' : 'auto'}
+                onError={() => setImgFailed(true)}
+                className="relative max-w-full max-h-full object-contain z-10 transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            </>
+          ) : (
+            <div className="w-full h-full bg-gradient-to-br from-brand-deep via-[#0e1622] to-surface-dark flex flex-col items-center justify-center p-5 text-center select-none">
+              <div className="w-12 h-12 rounded-xl bg-gold/15 border border-gold/30 flex items-center justify-center text-gold-light mb-2.5">
+                <Theater className="w-6 h-6" />
+              </div>
+              <span className="text-xs font-semibold text-white/80 line-clamp-2 max-w-[78%]">
+                {evt.name}
+              </span>
+            </div>
+          )}
 
-      {/* Image Container */}
-      <div className="relative aspect-[4/5] overflow-hidden bg-gray-100 dark:bg-gray-900 flex items-center justify-center">
-        {evt.image && evt.image !== 'balkep_default.jpg' ? (
-          <>
-            <img
-              src={`/images/events/${evt.image}`}
-              alt=""
-              className="absolute inset-0 w-full h-full object-cover blur-xl opacity-40 scale-110 pointer-events-none"
-              loading="lazy"
-            />
-            <img
-              src={`/images/events/${evt.image}`}
-              alt={evt.name}
-              className="relative max-w-full max-h-full object-contain z-10 transition-transform duration-1000 group-hover:scale-105"
-              loading="lazy"
-              onError={(e) => { e.currentTarget.style.display = 'none'; e.currentTarget.previousSibling.style.display = 'none'; e.currentTarget.parentNode.querySelector('.fallback-ghost').style.display = 'block'; }}
-            />
-          </>
-        ) : (
-          <GhostImage className="w-full h-full" />
-        )}
-        <div className="fallback-ghost hidden w-full h-full absolute inset-0">
-          <GhostImage className="w-full h-full" />
-        </div>
-
-        {/* Floating Date Badge (iOS Style) */}
-        <div className="absolute top-5 left-5 bg-white/80 dark:bg-black/40 backdrop-blur-xl rounded-2xl p-2.5 min-w-[55px] text-center shadow-sm border border-white/20 z-20">
-          <div className="text-[10px] font-black uppercase text-gold-text dark:text-gold-light tracking-tighter leading-none mb-0.5">{monthStr}</div>
-          <div className="text-xl font-black text-gray-900 dark:text-white leading-none">{dayStr}</div>
-        </div>
-
-        {/* Favorite Button */}
-        {!isPast && (
-          <button
-            onClick={(e) => { e.preventDefault(); toggleFavorite(evt.id); }}
-            className="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/80 dark:bg-black/40 backdrop-blur-xl flex items-center justify-center text-gray-900 dark:text-white hover:bg-white dark:hover:bg-white/20 transition-all active:scale-90 z-20"
-          >
-            {isFavorite ? <FaHeart className="text-rose-500 scale-110" /> : <FaRegHeart />}
-          </button>
-        )}
-
-        {/* Bottom Gradient Overlay */}
-        <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/60 to-transparent z-20 pointer-events-none" />
-
-        {/* Location Info (Overlayed on image for cleaner look) */}
-        <div className="absolute bottom-5 left-5 right-5 text-white z-20 pointer-events-none">
-          <div className="flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest opacity-90 mb-1">
-            <FaMapMarkerAlt className="text-gold-light" />
-            <span className="truncate">{evt.location}</span>
+          {/* Date Badge */}
+          <div className="absolute top-3 left-3 bg-brand-deep/90 backdrop-blur-md rounded-xl px-2.5 py-1.5 min-w-[48px] text-center shadow-card border border-gold/30 z-20">
+            <div className="text-[10px] font-bold uppercase text-gold-light tracking-wider leading-tight">
+              {monthStr}
+            </div>
+            <div className="text-lg font-bold text-white leading-none">{dayStr}</div>
           </div>
-          <h3 className="text-xl font-black leading-tight drop-shadow-md line-clamp-2">
-            {evt.name}
-          </h3>
+
+          {/* Favorite Button */}
+          {!isPast && (
+            <button
+              type="button"
+              onClick={(e) => {
+                e.preventDefault();
+                toggleFavorite(evt.id);
+              }}
+              aria-label={isFavorite ? 'Eltávolítás a kedvencekből' : 'Hozzáadás a kedvencekhez'}
+              className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/45 hover:bg-black/65 backdrop-blur-md border border-white/20 flex items-center justify-center transition-transform active:scale-90 z-20"
+            >
+              <Heart
+                className={`w-4 h-4 ${isFavorite ? 'fill-rose-500 text-rose-500' : 'text-white/90'}`}
+              />
+            </button>
+          )}
         </div>
       </div>
 
-      {/* Content / Actions */}
-      <div className="p-6 space-y-5">
-        <div className="flex justify-between items-center text-sm">
-          <div className="flex flex-col">
-            <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest leading-none mb-1">Kezdés</span>
-            <span className="font-black text-gray-900 dark:text-white">{timeStr}</span>
-          </div>
-          <div className="flex flex-col items-end">
-             <span className="text-[10px] font-bold text-gray-400 uppercase tracking-widest leading-none mb-1">Jegyár</span>
-             <span className="font-black text-gold-text dark:text-gold-light">{displayPrice}{displayPrice !== 'Helyszínen' ? ' Ft' : ''}</span>
-          </div>
+      {/* Content & Actions */}
+      <div className="flex-1 p-4 sm:p-5 flex flex-col justify-between gap-4">
+        <div className="space-y-2 min-w-0">
+          {evt.location && (
+            <div className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-gold-text dark:text-gold-light">
+              <MapPin className="w-3.5 h-3.5 shrink-0" />
+              <span className="truncate">{evt.location}</span>
+            </div>
+          )}
+          <h2 className="text-base sm:text-lg font-bold tracking-display text-slate-900 dark:text-white leading-snug line-clamp-2">
+            {evt.name}
+          </h2>
         </div>
 
-        {/* Compact Pass Buttons */}
-        <div className="flex gap-2">
-          <button
-            onClick={(e) => { e.preventDefault(); onGeneratePass(evt); }}
-            className="flex-1 h-10 flex items-center justify-center rounded-xl bg-gray-50 dark:bg-white/5 border border-gray-100 dark:border-white/10 hover:bg-gray-100 transition-colors"
-          >
-            <img src="/images/apple_badges/addtoapplewallet.png" alt="Wallet" className="h-4 w-auto opacity-80" />
-          </button>
-          <button
-             onClick={(e) => { e.preventDefault(); /* Google logic */ }}
-             className="flex-1 h-10 flex items-center justify-center rounded-xl bg-gray-50 dark:bg-white/5 border border-gray-100 dark:border-white/10 hover:bg-gray-100 transition-colors"
-          >
-            <img src="/images/google_badges/hu_add_to_google_wallet_add-wallet-badge.svg" alt="Google" className="h-4 w-auto opacity-80" />
-          </button>
-        </div>
+        <div className="space-y-3">
+          <div className="flex justify-between items-center text-xs pt-2.5 border-t border-slate-200/70 dark:border-white/10">
+            <div className="flex flex-col">
+              <span className="text-[10px] font-bold text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-0.5">
+                Kezdés
+              </span>
+              <span className="font-bold text-slate-900 dark:text-white">{timeStr || '—'}</span>
+            </div>
+            <div className="flex flex-col items-end">
+              <span className="text-[10px] font-bold text-slate-500 dark:text-zinc-400 uppercase tracking-wider mb-0.5">
+                Jegyár
+              </span>
+              <span className="font-bold text-gold-text dark:text-gold-light">
+                {displayPrice}
+                {displayPrice !== 'Helyszínen' ? ' Ft' : ''}
+              </span>
+            </div>
+          </div>
 
-        {/* CTA Actions */}
-        <div className="grid grid-cols-2 gap-3">
-          <Link
-            to={`/events/${evt.id}`}
-            state={{ fromVarszinhaz: true }}
-            className="py-3.5 rounded-2xl bg-gray-100 dark:bg-white/5 text-gray-900 dark:text-white font-black text-center text-xs uppercase tracking-widest hover:bg-gray-200 dark:hover:bg-white/10 transition-all active:scale-[0.98]"
-          >
-            Infó
-          </Link>
-          <button
-            onClick={() => toast('Hamarosan elérhető a digitális foglalás!', { icon: <FaTicketAlt className="text-gold-text" /> })}
-            className="py-3.5 rounded-2xl bg-brand text-gold-light font-black text-center text-xs uppercase tracking-widest shadow-lg shadow-gold/20 hover:opacity-90 transition-all active:scale-[0.98]"
-          >
-            Foglalás
-          </button>
+          {!isPast && onGeneratePass && (
+            <div className="flex gap-2">
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.preventDefault();
+                  onGeneratePass(evt);
+                }}
+                aria-label="Hozzáadás az Apple Wallethez"
+                className="flex-1 h-9 flex items-center justify-center rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 hover:border-gold/40 transition-colors"
+              >
+                <img
+                  src="/images/apple_badges/addtoapplewallet.png"
+                  alt="Apple Wallet"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-4 w-auto opacity-90"
+                />
+              </button>
+              <button
+                type="button"
+                onClick={(e) => {
+                  e.preventDefault();
+                  toast('Google Wallet támogatás hamarosan elérhető.');
+                }}
+                aria-label="Hozzáadás a Google Wallethez"
+                className="flex-1 h-9 flex items-center justify-center rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 hover:border-gold/40 transition-colors"
+              >
+                <img
+                  src="/images/google_badges/hu_add_to_google_wallet_add-wallet-badge.svg"
+                  alt="Google Wallet"
+                  loading="lazy"
+                  decoding="async"
+                  className="h-4 w-auto opacity-90"
+                />
+              </button>
+            </div>
+          )}
+
+          <div className="grid grid-cols-2 gap-2.5">
+            <Link
+              to={`/events/${evt.id}`}
+              state={{ fromVarszinhaz: true }}
+              className="py-2.5 rounded-xl bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 text-slate-800 dark:text-zinc-100 font-bold text-center text-xs uppercase tracking-wider hover:border-gold/40 transition-all active:scale-[0.98]"
+            >
+              Infó
+            </Link>
+            <button
+              type="button"
+              onClick={() =>
+                toast('Hamarosan elérhető a digitális foglalás!', {
+                  icon: <Ticket className="w-4 h-4 text-gold-light" />,
+                })
+              }
+              className="py-2.5 rounded-xl bg-brand text-gold-light border border-gold/35 font-bold text-center text-xs uppercase tracking-wider shadow-card hover:opacity-90 transition-all active:scale-[0.98]"
+            >
+              Foglalás
+            </button>
+          </div>
         </div>
       </div>
     </div>
   );
-};
+}
 
 export default function Varszinhaz() {
-  const { t } = useTranslation('events'); // Load namespace
+  const { t } = useTranslation('events');
   const [events, setEvents] = useState([]);
   const [filter, setFilter] = useState('all');
   const [selectedMonth, setSelectedMonth] = useState(new Date().getMonth() + 1);
   const [openPicker, setOpenPicker] = useState(false);
   const [error, setError] = useState(null);
   const [loading, setLoading] = useState(true);
-
-  const [tags, setTags] = useState([]);
-  const [selectedTag, setSelectedTag] = useState(null);
   const [searchQuery, setSearchQuery] = useState('');
 
   const { favorites, addFavorite, removeFavorite, isFavorite } = useFavorites();
@@ -276,26 +316,22 @@ export default function Varszinhaz() {
     }
   };
 
-  // --- Initial Fetch ---
   useEffect(() => {
     setLoading(true);
     fetchEvents()
-      .then(data => {
-        const norm = data.map(e => ({
+      .then((data) => {
+        const norm = data.map((e) => ({
           ...e,
           end_date: e.end_date || e.date,
-          tags: (e.tags || []).map(t => String(t).toLowerCase())
+          tags: (e.tags || []).map((tag) => String(tag).toLowerCase()),
         }));
-        const sorted = norm.slice().sort((a, b) => a.date.localeCompare(b.date));
-        const varszinhazEvents = sorted.filter(e => e.isVarszinhaz === true || (e.tags && e.tags.includes('várszínház')));
+        const sorted = norm.slice().sort((a, b) => (a.date || '').localeCompare(b.date || ''));
+        const varszinhazEvents = sorted.filter(
+          (e) => e.isVarszinhaz === true || (e.tags && e.tags.includes('várszínház'))
+        );
         setEvents(varszinhazEvents);
-
-        const allTags = varszinhazEvents.flatMap(event => event.tags || []);
-        const tagCounts = allTags.reduce((acc, tag) => { acc[tag] = (acc[tag] || 0) + 1; return acc; }, {});
-        const topTags = Object.keys(tagCounts).sort((a, b) => tagCounts[b] - tagCounts[a]).slice(0, 10);
-        setTags(topTags);
       })
-      .catch(err => setError(err.message))
+      .catch((err) => setError(err.message))
       .finally(() => setLoading(false));
   }, []);
 
@@ -306,7 +342,7 @@ export default function Varszinhaz() {
   const moEnd = endOfMonth(now);
 
   const normalized = useMemo(() => {
-    return events.map(evt => {
+    return events.map((evt) => {
       const { _s, _e } = computeRange(evt);
       return { ...evt, _s, _e };
     });
@@ -314,262 +350,279 @@ export default function Varszinhaz() {
 
   const filtered = useMemo(() => {
     return normalized
-      .filter(evt => {
+      .filter((evt) => {
         if (filter === 'favorites') return isFavorite(evt.id) && evt._e && evt._e >= now;
-        if (filter === 'week') return areIntervalsOverlapping({ start: evt._s, end: evt._e }, { start: wkStart, end: wkEnd });
-        if (filter === 'month') return areIntervalsOverlapping({ start: evt._s, end: evt._e }, { start: moStart, end: moEnd });
-        if (filter === 'byMonth') return evt._s && (evt._s.getMonth() + 1 === selectedMonth);
+        if (filter === 'week')
+          return (
+            evt._s &&
+            evt._e &&
+            areIntervalsOverlapping({ start: evt._s, end: evt._e }, { start: wkStart, end: wkEnd })
+          );
+        if (filter === 'month')
+          return (
+            evt._s &&
+            evt._e &&
+            areIntervalsOverlapping({ start: evt._s, end: evt._e }, { start: moStart, end: moEnd })
+          );
+        if (filter === 'byMonth') return evt._s && evt._s.getMonth() + 1 === selectedMonth;
         return true;
       })
-      .filter(evt => !selectedTag || (evt.tags && evt.tags.includes(selectedTag)))
-      .filter(evt => {
+      .filter((evt) => {
         const q = searchQuery.toLowerCase().trim();
         if (!q) return true;
-        return (evt.name?.toLowerCase() || '').includes(q) ||
+        return (
+          (evt.name?.toLowerCase() || '').includes(q) ||
           (evt.description?.toLowerCase() || '').includes(q) ||
-          (evt.location?.toLowerCase() || '').includes(q);
+          (evt.location?.toLowerCase() || '').includes(q)
+        );
       });
-  }, [normalized, filter, wkStart, wkEnd, moStart, moEnd, selectedMonth, selectedTag, searchQuery, isFavorite]);
+  }, [normalized, filter, wkStart, wkEnd, moStart, moEnd, selectedMonth, searchQuery, isFavorite]);
 
-  const upcoming = filtered.filter(evt => evt._e && evt._e >= now);
-  const past = filtered.filter(evt => evt._e && evt._e < now);
+  const upcoming = filtered.filter((evt) => evt._e && evt._e >= now);
+  const past = filtered.filter((evt) => evt._e && evt._e < now);
 
-  // --- Render ---
-  if (loading) return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-900">
-      <div className="w-12 h-12 border-4 border-white border-t-transparent rounded-2xl animate-spin"></div>
-    </div>
-  );
-  if (error) return <p className="text-red-500 p-8 text-center bg-red-50 m-4 rounded-xl">Hiba: {error}</p>;
+  const filterOptions = useMemo(() => {
+    const base = [
+      { id: 'all', label: t('filters.all') },
+      { id: 'week', label: t('filters.week') },
+      { id: 'month', label: t('filters.month') },
+      {
+        id: 'byMonth',
+        label:
+          filter === 'byMonth' ? `${t('monthsShort.' + (selectedMonth - 1))}.` : t('filters.date'),
+      },
+    ];
+    if (favorites.length > 0) {
+      base.push({ id: 'favorites', label: 'Kedvenceim' });
+    }
+    return base;
+  }, [t, filter, selectedMonth, favorites.length]);
 
-  // CLEAN MINIMAL BACKGROUND (DASHBOARD STYLE)
+  if (loading) {
+    return <LoadingSpinner fullScreen={true} label="Várszínház betöltése..." />;
+  }
+  if (error) {
+    return (
+      <p className="text-rose-500 p-8 text-center bg-surface-card dark:bg-surface-card-dark border border-rose-500/30 m-4 rounded-2xl">
+        Hiba: {error}
+      </p>
+    );
+  }
+
   return (
-    <div className="min-h-screen pb-32 pt-4 px-4 relative text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <div className="min-h-screen pb-32 pt-4 px-4 relative text-slate-900 dark:text-zinc-100 transition-colors duration-300">
+      <SEO
+        title="Kőszegi Várszínház – Jegyek és műsor"
+        description="A Kőszegi Várszínház aktuális műsora és online jegyvásárlás. Foglalj helyet percek alatt, a jegy azonnal az Apple Walletedbe kerül."
+        url="/varszinhaz"
+        keywords="Kőszegi Várszínház, Kőszeg színház jegy, Kőszeg nyári színház"
+      />
       <Toaster position="top-right" />
 
-      <div className="max-w-4xl mx-auto mb-6">
-        <div className="flex items-center gap-4">
-          <Link to="/" className="w-10 h-10 flex-shrink-0 flex items-center justify-center rounded-xl bg-white/70 dark:bg-white/5 backdrop-blur-[30px] border border-white/60 dark:border-white/10 hover:opacity-90 transition-opacity">
-            <FaArrowLeft className="text-sm text-brand dark:text-white" />
-          </Link>
-          <h1 className="text-2xl font-bold tracking-tight text-gray-900 dark:text-white">
-            Várszínház
-          </h1>
-        </div>
-      </div>
+      <div className="max-w-5xl mx-auto">
+        <EditorialPageHeader
+          title="Várszínház"
+          eyebrow="Jurisics-vár • Nyári Színház"
+          image="/images/jurisics_var.webp"
+          backTo="/"
+          countLabel={`${filtered.length} előadás`}
+        />
 
-      <div className="max-w-4xl mx-auto">
+        <EditorialSearchFilter
+          searchValue={searchQuery}
+          onSearchChange={setSearchQuery}
+          searchPlaceholder={t('searchPlaceholder')}
+          filters={filterOptions}
+          activeFilter={filter}
+          onFilterChange={(id) => {
+            if (id === 'byMonth') setOpenPicker(true);
+            else setFilter(id);
+          }}
+        />
 
-        {/* 2. SEARCH (Compact & Native-like) */}
-        <div className="mb-4">
-          <div className="flex gap-3 h-8">
-            <input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder={t('searchPlaceholder')}
-              className="flex-1 h-full px-4 rounded-lg
-                         bg-white/60 dark:bg-gray-800/60
-                         backdrop-blur-md
-                         border border-white/40 dark:border-gray-700/50
-                         text-xs font-medium text-gray-900 dark:text-gray-100
-                         placeholder-gray-500 dark:placeholder-gray-400
-                         focus:outline-none focus:ring-2 focus:ring-brand/30
-                         shadow-sm transition-all duration-300
-                         hover:bg-white/80 dark:hover:bg-gray-800/80"
-            />
-            <button
-              className="w-8 h-8 rounded-lg flex items-center justify-center
-                         bg-brand text-gold-light shadow-sm border border-gold/30
-                         hover:opacity-90 hover:scale-105
-                         transition-all duration-300
-                         active:scale-95"
-            >
-              <FaSearch className="text-xs" />
-            </button>
-          </div>
-        </div>
-
-        {/* 3. FILTERS (Compact Pills - Native iOS Feel) */}
-        {/* 3. FILTERS (iOS Segmented Control Style) */}
-        <div className="mb-8 overflow-x-auto pb-2 scrollbar-hide">
-          <div className="flex p-1 bg-gray-200/50 dark:bg-white/10 backdrop-blur-xl rounded-full relative w-full sm:w-auto sm:inline-flex min-w-min">
-            {[
-              { id: 'week', label: t('filters.week'), icon: FaCalendarWeek },
-              { id: 'month', label: t('filters.month'), icon: FaCalendarPlus },
-              // Special case for Picker is handled in logic below, but we can treat it as a tab ID 'byMonth'
-              { id: 'byMonth', label: filter === 'byMonth' ? t('monthsShort.' + (selectedMonth - 1)) + '.' : t('filters.date'), icon: FaCalendarAlt, onClick: () => setOpenPicker(true) },
-              { id: 'all', label: t('filters.all'), icon: FaList }
-            ].map((tab) => {
-              const isActive = filter === tab.id;
-              return (
-                <button
-                  key={tab.id}
-                  onClick={() => {
-                    if (tab.onClick) tab.onClick();
-                    else setFilter(tab.id);
-                  }}
-                  className={`
-                    relative z-10 flex items-center justify-center gap-1.5 px-4 py-2 sm:px-6 sm:py-2.5 rounded-full text-xs sm:text-sm font-bold tracking-wide transition-colors duration-200 flex-1 sm:flex-none whitespace-nowrap
-                    ${isActive ? 'text-gray-900 dark:text-gray-900' : 'text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200'}
-                  `}
-                >
-                  {isActive && (
-                    <motion.div
-                      layoutId="activeFilter"
-                      className="absolute inset-0 bg-white shadow-sm rounded-full pointer-events-none"
-                      initial={false}
-                      transition={{ type: "spring", stiffness: 500, damping: 30 }}
-                    />
-                  )}
-                  {/* Icon & Text relative z-index higher than background */}
-                  <span className="relative z-10 text-[10px] sm:text-xs"><tab.icon /></span>
-                  <span className="relative z-10">{tab.label}</span>
-                </button>
-              );
-            })}
-          </div>
-        </div>
-
-        {/* 4. EVENT GRID */}
         {upcoming.length > 0 ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
             {upcoming.map((evt, idx) => (
-              <FadeUp key={evt.id} delay={idx * 0.15} duration={1.6}>
-                <GigatrendyCard
+              <FadeUp key={evt.id} delay={Math.min(idx * 0.03, 0.25)} duration={0.4}>
+                <VarszinhazCard
                   evt={evt}
                   isFavorite={isFavorite(evt.id)}
                   toggleFavorite={isFavorite(evt.id) ? removeFavorite : addFavorite}
                   onGeneratePass={handleGeneratePass}
+                  priority={idx < 3}
                 />
               </FadeUp>
             ))}
           </div>
         ) : (
-          <div className="text-center py-20">
-            <FaCalendarAlt className="text-5xl mx-auto mb-4 text-slate-300 dark:text-zinc-600" />
-            <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('noResults.title')}</h3>
-            <p className="text-gray-500 dark:text-gray-400">{t('noResults.desc')}</p>
-            <button onClick={() => { setFilter('all'); setSelectedTag(null); setSearchQuery('') }} className="mt-4 px-6 py-2 bg-gold/15 text-gold-text dark:bg-gold/20 dark:text-gold-light rounded-xl font-bold hover:bg-gold/25 transition">
+          <div className="rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 py-16 px-6 text-center shadow-card">
+            <div className="w-12 h-12 rounded-xl bg-brand/10 dark:bg-gold/15 border border-gold/25 flex items-center justify-center text-brand dark:text-gold-light mx-auto mb-3">
+              <Calendar className="w-5 h-5" />
+            </div>
+            <h2 className="text-lg font-bold text-slate-900 dark:text-white">{t('noResults.title')}</h2>
+            <p className="text-sm text-slate-600 dark:text-zinc-300 mt-1">{t('noResults.desc')}</p>
+            <button
+              type="button"
+              onClick={() => {
+                setFilter('all');
+                setSearchQuery('');
+              }}
+              className="mt-4 px-5 py-2.5 bg-brand text-gold-light rounded-xl text-xs font-bold border border-gold/30 hover:opacity-90 transition-opacity shadow-card"
+            >
               {t('noResults.clearFilters')}
             </button>
           </div>
         )}
 
-        {/* Past Events */}
         {past.length > 0 && filter !== 'favorites' && (
-          <div className="mt-12 pt-8 border-t border-gray-200 dark:border-gray-800">
-            <h3 className="text-sm font-bold mb-6 text-gray-400 uppercase tracking-widest text-center">{t('pastEvents')}</h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 opacity-60 hover:opacity-100 transition-opacity duration-500">
-              {past.map(evt => (
-                <GigatrendyCard
+          <div className="mt-10 pt-8 border-t border-slate-200/70 dark:border-white/10">
+            <h2 className="text-xs font-bold mb-5 text-slate-600 dark:text-zinc-300 uppercase tracking-widest text-center">
+              {t('pastEvents')}
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5">
+              {past.map((evt) => (
+                <VarszinhazCard
                   key={evt.id}
                   evt={evt}
                   isFavorite={false}
-                  toggleFavorite={() => { }}
+                  toggleFavorite={() => {}}
                   isPast={true}
                 />
               ))}
             </div>
           </div>
         )}
-      </div>
 
-      {/* 5. TICKET INFO SECTION (Apple Card Style) */}
-      <div className="max-w-4xl mx-auto mt-20 mb-12">
-        <FadeUp>
-          <div className="bg-white dark:bg-gray-800/50 backdrop-blur-xl rounded-[40px] p-8 sm:p-12 border border-gray-100 dark:border-gray-700/50 shadow-[0_20px_50px_rgba(0,0,0,0.05)]">
-            <div className="max-w-3xl mx-auto space-y-10">
-              <div className="text-center space-y-2">
-                <div className="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-gold/15 dark:bg-gold/20 text-gold-text dark:text-gold-light mb-4">
-                  <FaTicketAlt className="text-xl" />
+        {/* Ticket Info Section */}
+        <div className="mt-12">
+          <FadeUp>
+            <div className="bg-surface-card dark:bg-surface-card-dark rounded-2xl p-6 sm:p-10 border border-slate-200/80 dark:border-white/10 shadow-card">
+              <div className="max-w-3xl mx-auto space-y-8">
+                <div className="text-center space-y-2">
+                  <div className="inline-flex items-center justify-center w-11 h-11 rounded-xl bg-brand/10 dark:bg-gold/15 border border-gold/30 text-brand dark:text-gold-light mb-2">
+                    <Ticket className="w-5 h-5" />
+                  </div>
+                  <h2 className="text-2xl sm:text-3xl font-bold text-slate-900 dark:text-white tracking-display">
+                    Információ és jegyrendelés
+                  </h2>
+                  <p className="text-sm text-slate-600 dark:text-zinc-300 font-medium">
+                    Jurisics-vár Művelődési Központ és Várszínház
+                  </p>
                 </div>
-                <h2 className="text-3xl font-black text-gray-900 dark:text-white tracking-tight">Információ és jegyrendelés</h2>
-                <p className="text-gray-500 dark:text-gray-400 font-medium">Jurisics-vár Művelődési Központ és Várszínház</p>
-              </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-                {/* Contact Info */}
-                <div className="space-y-6">
-                  <h4 className="text-xs font-black uppercase tracking-[0.2em] text-gold-text dark:text-gold-light">Elérhetőség</h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="space-y-4">
-                    <div className="flex items-center gap-4 group">
-                      <div className="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center group-hover:bg-gold/15 dark:group-hover:bg-gold/20 transition-colors">
-                        <FaMapMarkerAlt className="text-gray-400 group-hover:text-gold-text dark:group-hover:text-gold-light" />
+                    <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-text dark:text-gold-light">
+                      Elérhetőség
+                    </h3>
+                    <div className="space-y-3">
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 flex items-center justify-center text-gold-text dark:text-gold-light shrink-0">
+                          <MapPin className="w-4 h-4" />
+                        </div>
+                        <span className="text-sm font-semibold text-slate-800 dark:text-zinc-200">
+                          9730 Kőszeg, Rajnis utca 9.
+                        </span>
                       </div>
-                      <span className="text-sm font-bold text-gray-700 dark:text-gray-300">9730 Kőszeg, Rajnis utca 9.</span>
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 flex items-center justify-center text-gold-text dark:text-gold-light shrink-0">
+                          <Phone className="w-4 h-4" />
+                        </div>
+                        <span className="text-sm font-semibold text-slate-800 dark:text-zinc-200">
+                          94/360-113
+                        </span>
+                      </div>
+                      <div className="flex items-center gap-3">
+                        <div className="w-9 h-9 rounded-lg bg-slate-100 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 flex items-center justify-center text-gold-text dark:text-gold-light shrink-0">
+                          <Mail className="w-4 h-4" />
+                        </div>
+                        <span className="text-sm font-semibold text-slate-800 dark:text-zinc-200">
+                          info@koszegivarszinhaz.hu
+                        </span>
+                      </div>
                     </div>
-                    <div className="flex items-center gap-4 group">
-                      <div className="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center group-hover:bg-gold/15 dark:group-hover:bg-gold/20 transition-colors">
-                        <FaPhoneAlt className="text-gray-400 group-hover:text-gold-text dark:group-hover:text-gold-light" />
+                  </div>
+
+                  <div className="space-y-4">
+                    <h3 className="text-xs font-bold uppercase tracking-[0.2em] text-gold-text dark:text-gold-light">
+                      Átutalási adatok
+                    </h3>
+                    <div className="p-5 rounded-2xl bg-slate-100/80 dark:bg-white/5 border border-slate-200/80 dark:border-white/10 space-y-3">
+                      <div className="flex items-start gap-3">
+                        <Landmark className="w-4 h-4 mt-1 text-gold-text dark:text-gold-light shrink-0" />
+                        <div>
+                          <div className="text-[10px] font-bold text-slate-600 dark:text-zinc-300 uppercase mb-1">
+                            Bankszámlaszám (OTP)
+                          </div>
+                          <div className="text-sm font-bold text-slate-900 dark:text-white break-all">
+                            11747051-15574493-10050006
+                          </div>
+                        </div>
                       </div>
-                      <span className="text-sm font-bold text-gray-700 dark:text-gray-300">94/360-113</span>
-                    </div>
-                    <div className="flex items-center gap-4 group">
-                      <div className="w-10 h-10 rounded-full bg-gray-50 dark:bg-white/5 flex items-center justify-center group-hover:bg-gold/15 dark:group-hover:bg-gold/20 transition-colors">
-                        <FaEnvelope className="text-gray-400 group-hover:text-gold-text dark:group-hover:text-gold-light" />
-                      </div>
-                      <span className="text-sm font-bold text-gray-700 dark:text-gray-300">info@koszegivarszinhaz.hu</span>
+                      <p className="text-xs text-slate-600 dark:text-zinc-300 leading-relaxed">
+                        Megjegyzésbe: Név, Cím, Előadás dátuma, Jegyek száma
+                      </p>
                     </div>
                   </div>
                 </div>
 
-                {/* Bank Info */}
-                <div className="space-y-6">
-                  <h4 className="text-xs font-black uppercase tracking-[0.2em] text-gold-text dark:text-gold-light">Átutalási adatok</h4>
-                  <div className="p-5 rounded-3xl bg-gray-50 dark:bg-white/5 border border-gray-100 dark:border-white/10 space-y-3">
-                    <div className="flex items-start gap-3">
-                      <FaUniversity className="mt-1 text-gray-400" />
-                      <div>
-                        <div className="text-[10px] font-bold text-gray-400 uppercase mb-1">Bankszámlaszám (OTP)</div>
-                        <div className="text-sm font-black text-gray-900 dark:text-white break-all">11747051-15574493-10050006</div>
+                <div className="pt-6 border-t border-slate-200/70 dark:border-white/10 grid grid-cols-1 md:grid-cols-3 gap-5">
+                  <div className="flex items-start gap-3">
+                    <Clock className="w-4 h-4 text-gold-text dark:text-gold-light mt-0.5 shrink-0" />
+                    <div>
+                      <div className="text-[10px] font-bold text-slate-600 dark:text-zinc-300 uppercase mb-0.5">
+                        Nyitvatartás
+                      </div>
+                      <div className="text-xs font-semibold text-slate-800 dark:text-zinc-200">
+                        H-P: 08:00 - 16:00
                       </div>
                     </div>
-                    <div className="text-[11px] text-gray-500 dark:text-gray-400 leading-relaxed italic">
-                      * Megjegyzésbe: Név, Cím, Előadás dátuma, Jegyek száma
+                  </div>
+                  <div className="flex items-start gap-3">
+                    <CloudSun className="w-4 h-4 text-gold-text dark:text-gold-light mt-0.5 shrink-0" />
+                    <div>
+                      <div className="text-[10px] font-bold text-slate-600 dark:text-zinc-300 uppercase mb-0.5">
+                        Esőnap
+                      </div>
+                      <div className="text-xs font-semibold text-slate-800 dark:text-zinc-200">
+                        20:30-kor döntés a kezdésről
+                      </div>
                     </div>
                   </div>
-                </div>
-              </div>
-
-              {/* Opening Hours & Rules */}
-              <div className="pt-10 border-t border-gray-100 dark:border-gray-700 grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="flex items-start gap-3">
-                  <FaClock className="text-gold-text dark:text-gold-light mt-1" />
-                  <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase mb-1">Nyitvatartás</div>
-                    <div className="text-xs font-bold text-gray-700 dark:text-gray-300">H-P: 08:00 - 16:00</div>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <FaCloudSun className="text-amber-500 mt-1" />
-                  <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase mb-1">Esőnap</div>
-                    <div className="text-xs font-bold text-gray-700 dark:text-gray-300">20:30-kor döntés a kezdésről</div>
-                  </div>
-                </div>
-                <div className="flex items-start gap-3">
-                  <FaInfoCircle className="text-gray-400 mt-1" />
-                  <div>
-                    <div className="text-[10px] font-bold text-gray-400 uppercase mb-1">Fontos</div>
-                    <div className="text-xs font-bold text-gray-700 dark:text-gray-300">Fizetés SZÉP kártyával is</div>
+                  <div className="flex items-start gap-3">
+                    <Info className="w-4 h-4 text-gold-text dark:text-gold-light mt-0.5 shrink-0" />
+                    <div>
+                      <div className="text-[10px] font-bold text-slate-600 dark:text-zinc-300 uppercase mb-0.5">
+                        Fontos
+                      </div>
+                      <div className="text-xs font-semibold text-slate-800 dark:text-zinc-200">
+                        Fizetés SZÉP kártyával is
+                      </div>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-          </div>
-        </FadeUp>
+          </FadeUp>
+        </div>
       </div>
 
-      {/* MONTH PICKER MODAL (Clean Design) */}
       {openPicker && (
         <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4">
-          <div className="absolute inset-0 bg-black/40 backdrop-blur-sm" onClick={() => setOpenPicker(false)} />
-          <div className="relative bg-white dark:bg-gray-800 rounded-2xl p-6 w-full max-w-sm shadow-xl animate-scale-in">
+          <div
+            className="absolute inset-0 bg-black/50 backdrop-blur-sm"
+            onClick={() => setOpenPicker(false)}
+          />
+          <div className="relative bg-surface-card dark:bg-surface-card-dark rounded-3xl p-6 w-full max-w-sm shadow-floating border border-slate-200/80 dark:border-white/10">
             <div className="flex justify-between items-center mb-6">
-              <h3 className="text-lg font-bold text-gray-900 dark:text-white">{t('selectMonth')}</h3>
-              <button onClick={() => setOpenPicker(false)} className="p-2 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-full transition-colors">
-                <FaTimes className="text-gray-500" />
+              <h2 className="text-lg font-bold text-slate-900 dark:text-white">{t('selectMonth')}</h2>
+              <button
+                type="button"
+                onClick={() => setOpenPicker(false)}
+                aria-label="Bezárás"
+                className="w-8 h-8 flex items-center justify-center hover:bg-black/5 dark:hover:bg-white/10 rounded-full transition-colors text-slate-600 dark:text-zinc-300"
+              >
+                <X className="w-4 h-4" />
               </button>
             </div>
 
@@ -577,11 +630,17 @@ export default function Varszinhaz() {
               {MONTH_SHORT.map((short, idx) => (
                 <button
                   key={short}
-                  onClick={() => { setSelectedMonth(idx + 1); setFilter('byMonth'); setOpenPicker(false); }}
-                  className={`py-3 rounded-xl text-sm font-bold transition-all ${selectedMonth === idx + 1
-                    ? 'bg-brand text-gold-light shadow-md'
-                    : 'bg-gray-50 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gold/10 dark:hover:bg-gray-600 hover:text-gold-text'
-                    }`}
+                  type="button"
+                  onClick={() => {
+                    setSelectedMonth(idx + 1);
+                    setFilter('byMonth');
+                    setOpenPicker(false);
+                  }}
+                  className={`py-3 rounded-xl text-sm font-bold transition-all ${
+                    selectedMonth === idx + 1
+                      ? 'bg-brand text-gold-light border border-gold/40 shadow-card'
+                      : 'bg-slate-100 dark:bg-white/5 text-slate-700 dark:text-zinc-200 hover:bg-gold/10 hover:text-gold-text dark:hover:text-gold-light'
+                  }`}
                 >
                   {t('monthsShort.' + idx)}
                 </button>

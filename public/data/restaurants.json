@@ -18,11 +18,8 @@
       "lat": 47.388451231945666,
       "lng": 16.542002964713447
     },
-    "image": "portre_logo.jpg",
-    "gallery": [
-      "portre_g1.jpg",
-      "portre_g2.jpg"
-    ],
+    "image": "portre_logo.webp",
+    "gallery": [],
     "amenities": [
       "wifi",
       "bankkártya",
@@ -61,7 +58,8 @@
     "rainSafe": true,
     "childFriendly": true,
     "duration": "medium",
-    "romantic": 8
+    "romantic": 8,
+    "imageFit": "contain"
   },
   {
     "id": "gastro-2",
@@ -81,10 +79,8 @@
       "lat": 47.388605544166026,
       "lng": 16.542428363691183
     },
-    "image": "ibrahim.jpg",
-    "gallery": [
-      "ibrahim_boutique_g1.jpg"
-    ],
+    "image": "ibrahim.webp",
+    "gallery": [],
     "amenities": [
       "wifi",
       "bankkártya",
@@ -111,7 +107,8 @@
     "rainSafe": true,
     "childFriendly": true,
     "duration": "medium",
-    "romantic": 9
+    "romantic": 9,
+    "imageFit": "contain"
   },
   {
     "id": "gastro-3",
@@ -126,9 +123,9 @@
       "lat": 47.388690123280526,
       "lng": 16.542694938644026
     },
-    "image": "kekfeny.jpg",
+    "image": "kekfeny.webp",
     "gallery": [
-      "kekfeny.jpg"
+      "kekfeny.webp"
     ],
     "amenities": [
       "bankkártya",
@@ -175,7 +172,7 @@
       "lat": 47.388195973089225,
       "lng": 16.542517792555874
     },
-    "image": "irottko.jpg",
+    "image": "irottko.webp",
     "gallery": [],
     "amenities": [
       "szállás",
@@ -222,10 +219,8 @@
       "lat": 47.38821470219326,
       "lng": 16.541714907729826
     },
-    "image": "strucc.jpg",
-    "gallery": [
-      "aranystrucc_c1.jpg"
-    ],
+    "image": "strucc.webp",
+    "gallery": [],
     "amenities": [
       "bankkártya",
       "SZÉP kártya",
@@ -269,7 +264,7 @@
       "lat": 47.389614917036354,
       "lng": 16.53998275221983
     },
-    "image": "becsikapu.jpg",
+    "image": "becsikapu.webp",
     "gallery": [],
     "amenities": [
       "bankkártya",
@@ -309,7 +304,7 @@
       "lat": 47.3873370839942,
       "lng": 16.54216739003931
     },
-    "image": "horvatfagyizo.jpg",
+    "image": "horvatfagyizo.webp",
     "gallery": [],
     "amenities": [
       "kézműves fagylalt",
@@ -346,10 +341,8 @@
       "lat": 47.38831738072191,
       "lng": 16.541788059870225
     },
-    "image": "stellafagyizo.jpg",
-    "gallery": [
-      "stella.jpg"
-    ],
+    "image": "stellafagyizo.webp",
+    "gallery": [],
     "amenities": [
       "kézműves fagylalt",
       "olasz recept",
@@ -388,7 +381,7 @@
       "lat": 47.388920603961104,
       "lng": 16.543191741275376
     },
-    "image": "varkor.jpeg",
+    "image": "varkor.webp",
     "gallery": [],
     "amenities": [
       "terasz",
@@ -425,7 +418,7 @@
       "lat": 47.38730961292117,
       "lng": 16.541962978325973
     },
-    "image": "toth.jpg",
+    "image": "toth.webp",
     "gallery": [],
     "amenities": [
       "terasz",
@@ -464,7 +457,7 @@
       "lat": 47.384315175909144,
       "lng": 16.545902225420523
     },
-    "image": "stefa.jpg",
+    "image": "stefa.webp",
     "gallery": [],
     "amenities": [
       "terasz",
@@ -504,7 +497,7 @@
       "lat": 47.38122423595082,
       "lng": 16.543786616705912
     },
-    "image": "lapos.jpg",
+    "image": "lapos.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -544,7 +537,7 @@
       "lat": 47.386035045516415,
       "lng": 16.543986099989326
     },
-    "image": "bleona.jpg",
+    "image": "bleona.webp",
     "gallery": [],
     "amenities": [
       "friss kenyér",
@@ -582,7 +575,7 @@
       "lat": 47.38749374606945,
       "lng": 16.54184563903927
     },
-    "image": "sutode.png",
+    "image": "sutode.webp",
     "gallery": [],
     "amenities": [
       "friss pékáru",
@@ -601,7 +594,8 @@
     "delivery": false,
     "open_all_year": true,
     "description": "Klasszikus kisvárosi pékség, ahol minden reggel friss kenyér, zsemle és édes péksütemény várja a vásárlókat.",
-    "details": "A Soproni Sütöde hét minden napján korán reggeltől kínál hagyományos magyar kenyereket, kifliket, zsemléket és édes péksüteményeket. Kedvező árak, gyors kiszolgálás, a termékek elvitelre kaphatók. Nyitva tartás: H–V 05:00–16:00."
+    "details": "A Soproni Sütöde hét minden napján korán reggeltől kínál hagyományos magyar kenyereket, kifliket, zsemléket és édes péksüteményeket. Kedvező árak, gyors kiszolgálás, a termékek elvitelre kaphatók. Nyitva tartás: H–V 05:00–16:00.",
+    "imageFit": "contain"
   },
   {
     "id": "gastro-15",
@@ -619,7 +613,7 @@
       "lat": 47.38797988039796,
       "lng": 16.5419381127829
     },
-    "image": "tejivo.jpg",
+    "image": "tejivo.webp",
     "gallery": [],
     "amenities": [
       "bankkártya",
@@ -661,7 +655,7 @@
       "lat": 47.387800406834735,
       "lng": 16.541914426316534
     },
-    "image": "suleyman.jpg",
+    "image": "suleyman.webp",
     "gallery": [],
     "amenities": [
       "terasz",
@@ -683,7 +677,8 @@
     "delivery": true,
     "open_all_year": true,
     "description": "Kebabjaink autentikus recept alapján készülnek, a mi álmainkkal kiegészülve.Többféle húsból egészen egyedi kreációkat kínálunk. Pizzáink és burgereink, chicken nuggets és falafel kínálatunk széles választéka lehetőséget ad a család minden tagjának, 'ragadozóknak' és vegetáriánusoknak, hogy megtalálják a kedvükre valót a 'hazai' mediterrán ízeinkben… Jó étvágyat!",
-    "details": "Saját készítésű pitáinkat egyedi módon töltjük, autentikus és mindig friss alapanyagokkal. Burgereink a környék legkedveltebbjei (a Foodora nem reprezentatív felmérése alapján). Ajánljuk hosszú kelesztésű -New york típusú- pizzáinkat, melyek a török ízvilág fúziójával megteremtik a saját, hazai, mediterrán világunkat."
+    "details": "Saját készítésű pitáinkat egyedi módon töltjük, autentikus és mindig friss alapanyagokkal. Burgereink a környék legkedveltebbjei (a Foodora nem reprezentatív felmérése alapján). Ajánljuk hosszú kelesztésű -New york típusú- pizzáinkat, melyek a török ízvilág fúziójával megteremtik a saját, hazai, mediterrán világunkat.",
+    "imageFit": "contain"
   },
   {
     "id": "gastro-17",
@@ -703,7 +698,7 @@
       "lat": 47.38836354730071,
       "lng": 16.541796086795927
     },
-    "image": "biego.jpg",
+    "image": "biego.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -745,7 +740,7 @@
       "lat": 47.390040705225566,
       "lng": 16.54240277468425
     },
-    "image": "stefi.jpg",
+    "image": "stefi.webp",
     "gallery": [],
     "amenities": [
       "terasz",
@@ -785,7 +780,7 @@
       "lat": 47.38722433853953,
       "lng": 16.544128114213486
     },
-    "image": "corner.jpg",
+    "image": "corner.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -825,7 +820,7 @@
       "lat": 47.38165659572,
       "lng": 16.543827867896194
     },
-    "image": "langos.jpg",
+    "image": "langos.webp",
     "gallery": [],
     "amenities": [
       "gyors kiszolgálás",
@@ -901,7 +896,7 @@
       "lat": 47.390608628572295,
       "lng": 16.539174672150505
     },
-    "image": "panci.jpeg",
+    "image": "panci.webp",
     "gallery": [],
     "amenities": [
       "fedett kerthelyiség",
@@ -939,7 +934,7 @@
       "lat": 47.397480803690286,
       "lng": 16.537661086555225
     },
-    "image": "hattyu.jpg",
+    "image": "hattyu.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -977,7 +972,7 @@
       "lat": 47.40217686474291,
       "lng": 16.538695157639776
     },
-    "image": "gyongy.jpg",
+    "image": "gyongy.webp",
     "gallery": [],
     "amenities": [
       "espresso",
@@ -1017,7 +1012,7 @@
       "lat": 47.37683211980549,
       "lng": 16.522646582112152
     },
-    "image": "nyirfa.jpg",
+    "image": "nyirfa.webp",
     "gallery": [],
     "amenities": [
       "asztalfoglalás",
@@ -1057,7 +1052,7 @@
       "lat": 47.38966336059311,
       "lng": 16.530158522988337
     },
-    "image": "kirvolgy.jpg",
+    "image": "kirvolgy.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -1102,7 +1097,7 @@
       "lat": 47.38777647629054,
       "lng": 16.539571419833052
     },
-    "image": "dominik.jpg",
+    "image": "dominik.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -1126,7 +1121,8 @@
     "delivery": true,
     "open_all_year": true,
     "description": "Egy igazi olasz pizzéria Kőszeg szívében – eredeti nápolyi pizzák, tészták, gourmet ízek, olasz életérzéssel.",
-    "details": "A Dominik Napoletana Pizzéria Nápoly stílusú pizzákkal, klasszikus és gourmet változatokkal, előételekkel, levesekkel, házi tésztákkal, salátákkal és desszertekkel várja vendégeit. Modern, letisztult belső tér, különterem 20 főig, terasz, elvitel és kiszállítás is elérhető. Fizetés kézpénzzel, bankkártyával és SZÉP kártyával is lehetséges. Nyitva: Szerda–Csütörtök: 12:00–21:00, Péntek–Szombat: 12:00–22:00, Vasárnap: 12:00–21:00. Élvezd az olasz ízeket és hangulatot Kőszeg belvárosában!"
+    "details": "A Dominik Napoletana Pizzéria Nápoly stílusú pizzákkal, klasszikus és gourmet változatokkal, előételekkel, levesekkel, házi tésztákkal, salátákkal és desszertekkel várja vendégeit. Modern, letisztult belső tér, különterem 20 főig, terasz, elvitel és kiszállítás is elérhető. Fizetés kézpénzzel, bankkártyával és SZÉP kártyával is lehetséges. Nyitva: Szerda–Csütörtök: 12:00–21:00, Péntek–Szombat: 12:00–22:00, Vasárnap: 12:00–21:00. Élvezd az olasz ízeket és hangulatot Kőszeg belvárosában!",
+    "imageFit": "contain"
   },
   {
     "id": "gastro-29",
@@ -1146,7 +1142,7 @@
       "lat": 47.377351363424026,
       "lng": 16.55824591553288
     },
-    "image": "alpok.jpg",
+    "image": "alpok.webp",
     "gallery": [],
     "amenities": [
       "szállás",
@@ -1188,7 +1184,7 @@
       "lat": 47.38868845063471,
       "lng": 16.54322483104328
     },
-    "image": "zombies_logo.jpg",
+    "image": "zombies_logo.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -1209,7 +1205,8 @@
     "delivery": false,
     "open_all_year": true,
     "description": "Kőszeg első mexikói street food étterme – igazi tacos, burritos, quesadilla és friss, fűszeres ízek a belvárosban.",
-    "details": "A Zombies en los Tacos autentikus mexikói ételekkel várja vendégeit: friss alapanyagokból készült tacos, burritos, quesadilla, saláták, házi szószok és vegán opciók is elérhetők. Modern, laza hangulat, kültéri ülőhely, gyors kiszolgálás, bankkártyás fizetés. Ideális választás egy gyors ebédre vagy vacsorára, elvitelre is rendelhető. Nyitva egész évben, hétvégén is."
+    "details": "A Zombies en los Tacos autentikus mexikói ételekkel várja vendégeit: friss alapanyagokból készült tacos, burritos, quesadilla, saláták, házi szószok és vegán opciók is elérhetők. Modern, laza hangulat, kültéri ülőhely, gyors kiszolgálás, bankkártyás fizetés. Ideális választás egy gyors ebédre vagy vacsorára, elvitelre is rendelhető. Nyitva egész évben, hétvégén is.",
+    "imageFit": "contain"
   },
   {
     "id": "gastro-31",
@@ -1228,7 +1225,7 @@
       "lat": 47.39038121451537,
       "lng": 16.538315499831366
     },
-    "image": "langolo.jpg",
+    "image": "langolo.webp",
     "gallery": [],
     "amenities": [
       "kültéri ülőhely",
@@ -1346,7 +1343,7 @@
       "lat": 47.38648499711119,
       "lng": 16.542339895231503
     },
-    "image": "cukratzda.png",
+    "image": "cukratzda.webp",
     "gallery": [],
     "amenities": [
       "gluténmentes",
@@ -1367,7 +1364,8 @@
     "delivery": false,
     "open_all_year": true,
     "description": "Speciális, gluténmentes, paleo és vegán sütemények, torták és kávé – elvitelre is.",
-    "details": "A Cukrátzda egyedülálló a városban: minden süteményük gluténmentes, sok a paleo, vegán opció, tortarendelés elérhető, a hely pici, de családias. Friss, házi sütemények, kávé, üdítő, barátságos kiszolgálás. Helyben fogyasztás is, de főleg elvitel. Időnként szezonális kínálat, előrendelés telefonon lehetséges, de elérhető telefonszám publikus helyen nem szerepel."
+    "details": "A Cukrátzda egyedülálló a városban: minden süteményük gluténmentes, sok a paleo, vegán opció, tortarendelés elérhető, a hely pici, de családias. Friss, házi sütemények, kávé, üdítő, barátságos kiszolgálás. Helyben fogyasztás is, de főleg elvitel. Időnként szezonális kínálat, előrendelés telefonon lehetséges, de elérhető telefonszám publikus helyen nem szerepel.",
+    "imageFit": "contain"
   },
   {
     "id": "gastro-35",
@@ -1423,7 +1421,7 @@
       "lat": 47.38936999295969,
       "lng": 16.540986740544945
     },
-    "image": "boszi.jpg",
+    "image": "boszi.webp",
     "gallery": [],
     "amenities": [
       "elvitel",
@@ -1464,7 +1462,7 @@
       "lat": 47.39029114458915,
       "lng": 16.538178713080704
     },
-    "image": "huszar.jpeg",
+    "image": "huszar.webp",
     "gallery": [],
     "amenities": [
       "terasz",

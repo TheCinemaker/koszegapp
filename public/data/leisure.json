@@ -4,7 +4,7 @@
     "name": "P (Írott-kő – Kőszeg – Kőszegfalva – Csepreg, Hanga-kapu)",
     "shortDescription": "14,2 km, közepes nehézség, panorámás alpannonia® szakasz",
     "description": "Az alpannonia® piros (P) jelzésű útvonal legszebb része, amely az Írott-kő 883 m-es kilátójától indul, majd erdőkön, gesztenyések és források mellett vezet Velem, Cáki erdő és Pogányok érintésével Kőszeg irányába. A Hanga-kapu környékén vadregényes tavak, régi vadászházak és szép ligetek teszik változatossá. A túra közepes nehézségű, de csodálatos panorámákat kínál Burgenland és a Fertő-tó felé.",
-    "image": "irottko.jpg",
+    "image": "irottko.webp",
     "coords": {
       "lat": 47.352897,
       "lng": 16.433974
@@ -21,7 +21,7 @@
     "name": "Alpannonia (Írott-kő – Kőszeg szakasz)",
     "shortDescription": "Kb. 17 km, közepes nehézség, a híres határon átnyúló alpannonia® útvonal része",
     "description": "Az alpannonia® nemzetközi túraútvonal Kőszeg környéki szakasza az Írott-kő csúcsról indul, és áthalad a Hétvezér-forrásnál, Pogányoknál, a Kálvária templom alatt, majd Kőszeg történelmi belvárosában zárul. Változatos erdei és szántóföldi tájak, kilátással a Fertő tó és Burgenland irányába. A teljes alpannonia® út több mint 120 km, de ez a 17 km-es rész a Kőszegi-hegység leglátványosabb gerincét mutatja be.",
-    "image": "alpa.jpg",
+    "image": "alpa.webp",
     "coords": {
       "lat": 47.3882411,
       "lng": 16.5418944
@@ -38,7 +38,7 @@
     "name": "S+ (Vöröskereszt – Pogányok)",
     "shortDescription": "Kb. 2,5 km, könnyű, erdei összekötő séta",
     "description": "Ez a rövid, körülbelül 2,5 km-es szakasz a Vöröskereszt emlékműtől indul, majd egy erdei úton halad egészen a Pogányokig, ahol szép kilátás nyílik a Szabó-hegy és Kőszeg irányába. Ideális rövid sétához, családdal is kényelmesen bejárható. Innen több hosszabb túraútvonalba is becsatlakozhatunk.",
-    "image": "vorosk.jpg",
+    "image": "vorosk.webp",
     "coords": {
       "lat": 47.373708,
       "lng": 16.490981
@@ -55,7 +55,7 @@
     "name": "S↺ (Kőszeg – Velem – Kőszegfalva kör)",
     "shortDescription": "Kb. 8 km, könnyű körút erdei szakaszokkal és panorámával",
     "description": "Ez a könnyű, körülbelül 8 km-es sétaútvonal Kőszeg belvárosából indul, majd Velem hangulatos utcáin és a környező erdőkön keresztül jut Kőszegfalvára, ahonnan visszatér a történelmi városba. Különlegessége a szelídgesztenyés erdők, a Pogányok közeli kilátások és a kanyargó erdei ösvények, amelyeket kis fatáblák jelölnek. Családi túrának is kiváló.",
-    "image": "velem.jpg",
+    "image": "velem.webp",
     "coords": {
       "lat": 47.3354788,
       "lng": 16.5767625
@@ -72,7 +72,7 @@
     "name": "Mária-út, M01-06B (Rattersdorf – Hétvezér-forrás – Kőszeg)",
     "shortDescription": "Kb. 6 km, könnyű zarándokszakasz határon át, Kőszegig",
     "description": "A Mária-út (Máriazellerweg) egyik legszebb szakasza, amely Rattersdorf (Rőtfalva) településről indulva a magyar–osztrák határon át érkezik a festői Hétvezér-forráshoz, majd a Kőszegi-hegység alján végig Kőszeg történelmi belvárosáig vezet. Könnyű, többnyire erdei és réti útszakaszok jellemzik, ideális rövidebb zarándoklatokhoz, lelki feltöltődéshez is.",
-    "image": "hetfor.jpg",
+    "image": "hetfor.webp",
     "coords": {
       "lat": 47.4088589,
       "lng": 16.4986229
@@ -89,7 +89,7 @@
     "name": "K+ (Kőszeg, városi összekötő)",
     "shortDescription": "Kb. 2 km, nagyon könnyű városi séta, parkok és lakóövezetek között",
     "description": "A Kőszegi-hegység egyik legkönnyebb turistajelzésű szakasza, a K+ (kék plusz) egy rövid városi összekötő útvonal, amely a belvárost (Fő tér, Jurisics-vár) köti össze a Szabó-hegy és Pogányok irányával. Kiváló rövid sétára vagy a hosszabb túrák indulópontjaként.",
-    "image": "varos.jpg",
+    "image": "varos.webp",
     "coords": {
       "lat": 47.3814643,
       "lng": 16.5555801
@@ -106,7 +106,7 @@
     "name": "Tornapálya (Kőszeg, Szabó-hegy)",
     "shortDescription": "Kb. 700 m-es erdei kondipálya pihenőhelyekkel",
     "description": "A Szabó-hegy oldalában, a Gyöngyös-patak fölött található Kőszeg népszerű tornapályája, ahol fából készült fitnesz állomások, egyensúlyozók, mászók és padok teszik élvezetesebbé a szabadtéri mozgást. Családok és sportolók egyaránt kedvelik. A pálya kb. 700 m hosszú, erdei környezetben, friss levegővel és madárcsicsergéssel.",
-    "image": "torna.jpg",
+    "image": "torna.webp",
     "coords": {
       "lat": 47.378366,
       "lng": 16.5194065
@@ -123,7 +123,7 @@
     "name": "Várárok (Kőszeg vára körül)",
     "shortDescription": "Parkosított várárok sétány, padokkal és szobrokkal",
     "description": "A Jurisics-vár körüli egykori védelmi vizesárok ma hangulatos parkosított zöldterület, sétányokkal, padokkal, virágágyásokkal és történelmi emlékművekkel. A városi rendezvények kiemelt helyszíne is: a Kőszegi Ostromnapok felvonulásai, kulturális programjai gyakran érintik ezt a területet. Családok, párok és kutyások is szívesen választják egy könnyed délutáni sétára.",
-    "image": "vararok.jpeg",
+    "image": "vararok.webp",
     "coords": {
       "lat": 47.3880202,
       "lng": 16.5390162
@@ -157,7 +157,7 @@
     "name": "Chernel-kert Arborétum",
     "shortDescription": "2,5 ha arborétum, 700 m tanösvénnyel és madármentő központtal",
     "description": "A Chernel-kert Arborétum Kőszeg szívében található 2,5 hektáros botanikus kert, melyet 1896-ban Chernel István ornitológus hozott létre. Több mint 300 fa- és cserjefaj található itt, köztük ritka fajok is. Tanösvények, vadvirágos rétek és a Bechtold István Látogatóközpont interaktív kiállításai mutatják be a Kőszegi-hegység élővilágát. Az arborétum madárvédelmi központként is működik, ahol évente sok sérült madarat ápolnak és engednek vissza a természetbe.",
-    "image": "chernel.jpg",
+    "image": "chernel.webp",
     "coords": {
       "lat": 47.3863513,
       "lng": 16.5308423
@@ -174,7 +174,7 @@
     "name": "Játszótér (Gyöngyös-patak mellett, Táncsics utca)",
     "shortDescription": "Új játszótér a Gyöngyös-patak partján, Táncsics Mihály utcánál",
     "description": "Ez a modern, felújított játszótér közvetlenül a Gyöngyös-patak partján található, a Táncsics Mihály utcánál (kb. 300 m-re a Fő térről), egy lakótelepi zöldövezetben. Játékszerekkel, hintákkal, homokozóval és biztonságos padokkal, hulladékgyűjtőkkel felszerelt, ideális kicsiknek és családos sétáknak.",
-    "image": "jatszi.jpg",
+    "image": "jatszi.webp",
     "coords": {
       "lat": 47.387271,
       "lng": 16.5495056
@@ -191,7 +191,7 @@
     "name": "Szent Korona emlékpark",
     "shortDescription": "Emlékpark a Koronaőrző bunker fölött, történelmi helyszín",
     "description": "A Szent Korona emlékpark a Kálvária-hegy lábánál, a Koronaőrző bunker felett található. 1945 márciusa és márciusa között itt őrizték a magyar Szent Koronát – mára emlékparkká alakították, ahol emléktáblák, sétányok és információs táblák idézik fel ezt az eseményt. A terület része a Jeruzsálem-hegy – Korona-körút túraútvonalnak, és a bunker meglátogatható útba ejthető. Belépés ingyenes, állandóan nyitva.",
-    "image": "korona.jpg",
+    "image": "korona.webp",
     "coords": {
       "lat": 47.39656,
       "lng": 16.53568
@@ -208,7 +208,7 @@
     "name": "Várárok Játszótér",
     "shortDescription": "Kisebb játszótér a Jurisics-vár vizesárok melletti parkjában",
     "description": "A várárok játszótér a Jurisics-vár védelmi árok részénél, a vár tövében található, ideális gyerekeknek. Játszóeszközökkel, padokkal, biztonságos burkolattal felszerelt helyszín, amelyet a Kőszegi Ostromnapok programjai is gyakran használanak gyermekostrom és interaktív bemutatók színhelyeként :contentReference[oaicite:1]{index=1}.",
-    "image": "jatszi.jpg",
+    "image": "jatszi.webp",
     "coords": {
       "lat": 47.3883341,
       "lng": 16.5388965
@@ -225,7 +225,7 @@
     "name": "Halismereti tanösvény (Csónakázó-tó körül)",
     "shortDescription": "800 m tanösvény a tó halfaunájáról, kb. ½ óra",
     "description": "A Kőszegi Csónakázó-tó körül futó tanösvény 20 információs táblával mutatja be a tó legjellegzetesebb halfajait (pl. ponty, amur, süllő, csuka, keszeg) képekkel és leírásokkal. A séta mintegy 800 méter hosszú, átlagosan fél órát vesz igénybe, ideális családi program vízparti környezetben. A tó 1978 óta működik, és a Kőszegi Sporthorgász Egyesület kezeli, amely 2008-ban építette ki a tanösvényt és 2009-ben a hozzá kapcsolódó bemutatóházat",
-    "image": "hal.jpg",
+    "image": "hal.webp",
     "coords": {
       "lat": 47.3984967,
       "lng": 16.537518
@@ -242,7 +242,7 @@
     "name": "Öreg platánfa",
     "shortDescription": "Több mint 200 éves platánfa, 6 m törzskerülettel",
     "description": "Kőszeg egyik legimpozánsabb természeti öröksége, egy több mint 200 éves, 30 m magas platánfa a Chernel-kert közelében. Törzsének kerülete eléri a 6 métert, a korona átmérője pedig meghaladja a 20 métert. A fa körül padok, információs tábla, valamint gondozott környezet várja a látogatókat, ideális hely egy rövid pihenőre a városnézés közben.",
-    "image": "platan.jpg",
+    "image": "platan.webp",
     "coords": {
       "lat": 47.384522,
       "lng": 16.529582
@@ -259,7 +259,7 @@
     "name": "Királyvölgyi öreg gesztenyefa emlékhely",
     "shortDescription": "500–600 éves óriás gesztenyefa maradványa, 10 m törzskerülettel",
     "description": "A Királyvölgyi öreg gesztenyefa maradványa Kőszeg legendás természeti emléke: eredetileg a 15. században ültetett gesztenyefa törzse elérte a 10 m körüli kerületet, és több mint 500 éven át állt. Sajnos 1963-ban elhalt, és 1981-ben el kellett távolítani, de a megmaradt csonk köré emlékhely épült: fatetős korlát, információs és audiovizuális táblák. A GesztenyeKék Egyesület 2020-ban felújította: padokkal, lépcsősorral, parkolóval és interaktív rendszerrel (versek, mesék hangszórón keresztül). Ingyenes, állandóan látogatható emlékhely.",
-    "image": "geszi.jpg",
+    "image": "geszi.webp",
     "coords": {
       "lat": 47.3904818,
       "lng": 16.5212472
@@ -293,7 +293,7 @@
     "name": "Ciklámen tanösvény (Kálvária – Óház-tető – Hétforrás)",
     "shortDescription": "Kb. 5 km, könnyű séta panorámával a Kőszegi-hegységben",
     "description": "Ez a könnyű, kb. 5 km hosszú tanösvény Kálvária templomtól indul, érinti az Óház-tetőt és a bővizű Hétforrást, változatos erdei ösvényeken vezet át. Különleges élmény a ciklámen virágzás idején. Ideális családi sétának vagy rövidebb túrának, kevés szintemelkedéssel, de gyönyörű panorámákkal.",
-    "image": "ohaz.jpg",
+    "image": "ohaz.webp",
     "coords": {
       "lat": 47.3966,
       "lng": 16.5357
@@ -310,7 +310,7 @@
     "name": "Gerinctúra a Kőszegi‑hegységben",
     "shortDescription": "Kb. 12 km, közepes nehézség, panorámaút a hegygerincen",
     "description": "Ez a gerinctúra végigvezet a Kőszegi‑hegység főgerincén: erdőkön, sziklás kilátókon és bővizű források mellett. Közepes nehézségű, autóik is megközelíthetőek a kiindulásnál. Az út során kihagyhatatlan panorámák és természet közeli élmény vár.",
-    "image": "tura.jpg",
+    "image": "tura.webp",
     "coords": {
       "lat": 47.36,
       "lng": 16.48
@@ -327,7 +327,7 @@
     "name": "Szent Vid‑hegyi kápolna (Velem)",
     "shortDescription": "Kb. 3 km, könnyű séta a Szent Vid‑hegyre, kápolnával",
     "description": "A Velem melletti Szent Vid‑hegy könnyű és látványos sétaútvonala a városból indul. A 589 méteres hegy tetején egy fehérre meszelt kis kápolna áll, ahonnan szép kilátás nyílik a Kőszegi‑hegységre. Ideális rövid családi kirándulás vagy spontán délutáni séta.",
-    "image": "vid.jpg",
+    "image": "vid.webp",
     "coords": {
       "lat": 47.3458,
       "lng": 16.4765
@@ -362,13 +362,14 @@
     "name": "1. Kőszegi esszencia",
     "shortDescription": "Kb. 8 km, 2-3 óra. Könnyű körtúra Kőszeg természeti értékei mentén.",
     "description": "Ember és természet kézen fogva: Kőszeg, a természeti értékekben gazdag, „zöld” kisváros, feledhetetlen helyszínekkel.\n\nÚtvonal: Kőszeg, Természetvédelmi Látogatóközpont (Aradi vértanúk parkja) - Kálvária templom - Csónakázó-tó – Gyöngyös part EGYMI – Piac, natúrparki faóriások tanösvény – Belváros, Diáksétány várfal - Látogatóközpont.",
-    "image": "Terkep_1._light_koertura (1).jpg",
+    "image": "Terkep_1._light_koertura.webp",
     "coords": {
       "lat": 47.3842,
       "lng": 16.5491
     },
     "lengthKm": 8,
-    "type": "hike"
+    "type": "hike",
+    "imageFit": "contain"
   },
   {
     "id": "light-2",
@@ -376,7 +377,7 @@
     "name": "2. Óriásplatán a tükörben (Peresznye)",
     "shortDescription": "Kb. 5 km, 1,5 óra. Peresznye rejtett gyöngyszemei, tóval és óriás fákkal.",
     "description": "Peresznye horvát natúrparki település egy rejtett gyöngyszem, tóval, natúrparki óriás fákkal (a natúrpark legnagyobb platánja és feketefenyője is itt lakik!), hangulatos horvát múzeummal.\n\nÚtvonal: Peresznye, tó park előtt - Peresznye Hunyadi u., Dózsa u., Radnóti u. - szántók Horvátzsidány felé – Szociális otthon – „hegyi kertek” Kiszsidány felé – tó park.",
-    "image": "Terkep_2._light_koertura.jpg",
+    "image": "Terkep_2._light_koertura.webp",
     "coords": {
       "lat": 47.4125,
       "lng": 16.6384
@@ -390,7 +391,7 @@
     "name": "3. Határokon át térben és időben... (Kőszeg - Rattersdorf)",
     "shortDescription": "Kb. 15 km, 5 óra. Határtalan természet, vízélmény, erdő és források.",
     "description": "Határtalan természet… vízélmény, erdő, forrás, elmélyülés… Felszabadító érzés úgy sétálni a természetben, mintha nem is léteznének országhatárok…\n\nÚtvonal: Kőszeg, Kálvária utcai túracsomópont - Andalgó – Rattersdorf (Ausztria) – egykori erdei határátkelő – erdei aszfaltos út - Hétforrás - Saint Germain kereszt (Ausztria) - Trianoni kereszt – Kálvária templom – Kálvária utca.",
-    "image": "Terkep_3._light_koertura.jpg",
+    "image": "Terkep_3._light_koertura.webp",
     "coords": {
       "lat": 47.3892,
       "lng": 16.5401
@@ -404,7 +405,7 @@
     "name": "4. Évmilliók nyomában… (Bozsok)",
     "shortDescription": "Kb. 7 km, 2,5 óra. Vadregényes sziklák és barlangok Bozsok környékén.",
     "description": "A bozsoki Széles-kő és a Kalapos-kövek környéke a Kőszegi-hegység legvadregényesebb része. A Széles-kő alá lesétálva érezzük a hatalmas sziklák és az évmilliók erejét.\n\nÚtvonal: Bozsok, Sibrik kastély - kéktúra, Malomporta mögött - Széles-kő - Kalapos-kövek - Holler barlang – Határmenti Vigadó étterem - aszfaltos út – kerékpár út - Bozsok.",
-    "image": "Terkep_4._light_koertura.jpg",
+    "image": "Terkep_4._light_koertura.webp",
     "coords": {
       "lat": 47.3333,
       "lng": 16.4833
@@ -418,7 +419,7 @@
     "name": "5. Forrásvidék… (Kiszsidány – Horvátzsidány)",
     "shortDescription": "10-14 km, 3-4 óra. Tiszta források és vágtázó lovak a natúrparkban.",
     "description": "Forrásvidék a természetben: a kiszsidányi forrás igazi natúrparki leg…: legegészségesebb vizű, legtisztább forrásunk. Forrásvidék a kultúrában: a horvátzsidányi Marton-szálláson a szabad lovak látványa a honfoglalás idejébe repít vissza.\n\nÚtvonal: Kiszsidány, forrás - Horvátzsidány közötti erdő – mező – Marton-szállás – Peruska Mária kápolna – csepregi erdő – kiszsidányi erdő – Kecske-forrás – Kiszsidány.",
-    "image": "Terkep_5._light_koertura.jpg",
+    "image": "Terkep_5._light_koertura.webp",
     "coords": {
       "lat": 47.4167,
       "lng": 16.6167
@@ -432,7 +433,7 @@
     "name": "6. Betyárok és lovagok (Csepreg)",
     "shortDescription": "Kb. 6,5 km, 2-2,5 óra. Erdei tavak, betyárfa és finom csepregi borok.",
     "description": "A csepregi erdők és tavak igazi natúrparki gyöngyszemek. Rejtett kincsek, mint az egykori Rumi ház, a lovagfenyő, a betyárfa és a Bene-tó vízélménye.\n\nÚtvonal: Csepreg, Bene-tó - Bene-tó körüli kertek – Betyár fa – kiszsidányi kereszteződés - erdei kunyhó – Rumi-ház – Hanga kapu – Bene-tó.",
-    "image": "Terkep_6._light_koertura.jpg",
+    "image": "Terkep_6._light_koertura.webp",
     "coords": {
       "lat": 47.4,
       "lng": 16.7
@@ -446,7 +447,7 @@
     "name": "7. Őzzé vált fiú… (Ólmod)",
     "shortDescription": "Kb. 6 km, 2 óra. Csendes horvát zsákfalu, kulturális kincsek és az Őz-kút.",
     "description": "Ólmod egy natúrparki, határmenti horvát zsákfalu, utánozhatatlan hangulattal. Kulturális kincsek a múzeumban és természetközeli értékek az Őz-kútnál.\n\nÚtvonal: Ólmod, helytörténeti gyűjtemény - Ólmod Fenyő u. Mária szobor - Belovich-kápolna – kőszegi Őz-kút – Ólmod volt határőrs – Ólmod.",
-    "image": "Terkep_7._light_koertura.jpg",
+    "image": "Terkep_7._light_koertura.webp",
     "coords": {
       "lat": 47.4158,
       "lng": 16.5914
@@ -460,7 +461,7 @@
     "name": "8. Évezredek útja… (Velem)",
     "shortDescription": "Kb. 5 km, 2 óra. Harmónia és életigenlés a Szent Vid hegyen és forrásoknál.",
     "description": "A velemi Szent Vid hegyre felkapaszkodva önkéntelenül is hatással van ránk az egykori emberek és a természet harmóniája, majd a forrásoknál megpihenve újabb lehetőséget kapunk az elmélyülésre.\n\nÚtvonal: Velem, Petőfi utca - Szent-Vid hegy, Szent Vid kápolna, kéktúra emlékmű - Gyertyán-forrás - Jávor-kút – Borha forrás - Terv út – erdei pihenő - Velem.",
-    "image": "Terkep_8._light_koertura.jpg",
+    "image": "Terkep_8._light_koertura.webp",
     "coords": {
       "lat": 47.3461,
       "lng": 16.4889
@@ -474,7 +475,7 @@
     "name": "9. Kalandos pápaszem…(Kőszegdoroszló - Lukácsháza - Gyöngyösfalu)",
     "shortDescription": "Kb. 10,5 km, 4,5 óra. Vízélmény, kilátás és kalandpark az útvonal mentén.",
     "description": "Kőszegdoroszló patakjának „vízélménye”, a lukácsházi szőlőhegy kemencéiben sült finomságok illata keveredik a gyöngyösfalui kalandpark izgalmaival.\n\nÚtvonal: Kőszegdoroszló faluház - kőszegdoroszlói erdő – Lukácsháza Csömötei-kilátó - Gyöngyösfalu 200 éves körtefa – Holdfényliget – Lukácsháza kilátó – aszfaltos út – lukácsházi erdő - Kőszegdoroszló.",
-    "image": "Terkep_9._light_koertura.jpg",
+    "image": "Terkep_9._light_koertura.webp",
     "coords": {
       "lat": 47.3333,
       "lng": 16.5833
@@ -488,7 +489,7 @@
     "name": "10. Elvarázsolt pincék… (Cák)",
     "shortDescription": "Kb. 6,5 km, 2 óra. Természetesség, atlaszcédrus és elvarázsolt boronafalas pincék.",
     "description": "A Gerebincs-forrás természetessége, a natúrparki védett atlaszcédrus, a boronafalas öreg pincék – elvarázsolt hangulatot adnak ajándékba az erre járónak.\n\nÚtvonal: Cák, játszótér - cáki erdő – Terv út - Gerebincs forrás – kőszegszerdahelyi atlaszcédrus – cáki műemlék pincesor - Cák.",
-    "image": "Terkep_10._light_koertura.jpg",
+    "image": "Terkep_10._light_koertura.webp",
     "coords": {
       "lat": 47.35,
       "lng": 16.5167
@@ -502,7 +503,7 @@
     "name": "11. Gesztenye… (Kőszegszerdahely - Velem)",
     "shortDescription": "Kb. 7 km, 2,5 óra. Hatalmas gesztenyefák különleges hangulata a hegyoldalban.",
     "description": "A velemi és kőszegszerdahelyi erdőben élő hatalmas gesztenyefák különleges hangulatot árasztanak, csak át kell adni magunkat az élménynek.\n\nÚtvonal: Kőszegszerdahely, templom - Kőszegszerdahely, Hegyi utca – Velem, Cáki utca – Velem, Hősök kapuja – Velem, Kút u. – velemi erdő piros jelzésen – Kőszegszerdahely, Zsáper-hegy – Kőszegszerdahely.",
-    "image": "Terkep_11._light_koertura.jpg",
+    "image": "Terkep_11._light_koertura.webp",
     "coords": {
       "lat": 47.35,
       "lng": 16.5
@@ -516,7 +517,7 @@
     "name": "12. Természet, művészet, bor, panoráma … (Kőszeg)",
     "shortDescription": "Kb 3,5 km, 1,5 óra. Vadregényes szurdok, borterasz és határtalan panoráma.",
     "description": "A városból csak néhány lépés a vadregényes szűk Ördögárok szurdok, majd kitágul a világ: Érezzük és élvezzük a natúrparki határtalan természetet a kilátópontokból.\n\nÚtvonal: Kőszeg, Kálvária utcai túracsomópont - Kálvária utca Hidegvölgy felé – Erdő utca – Ördögárok geológiai tanösvény – Szulejmán kilátó – Napostető borterasz – Trianoni kereszt – Kálvária templom - Koronaőrző bunker - Kálvária utca.",
-    "image": "Terkep_12._light_koertura.jpg",
+    "image": "Terkep_12._light_koertura.webp",
     "coords": {
       "lat": 47.3892,
       "lng": 16.5401
@@ -530,7 +531,7 @@
     "name": "1. alpannonia® hard - Kőszeg panorámakör",
     "shortDescription": "Kb. 17 km. 10 pazar panoráma pont Kőszeg körül.",
     "description": "Egy csokorba szedtük a városra pazar kilátást biztosító körülbelül 10 panoráma pontot a Kőszegi-hegység legszebb dűlőin keresztül.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 17,
     "type": "hike",
     "external": true,
@@ -547,7 +548,7 @@
     "name": "2. alpannonia® hard - Muflonok nyomában",
     "shortDescription": "Kb. 29 km. Komoly túra a hegység Ausztria felé néző részén.",
     "description": "A túra hossza és tematikája okán a komolyabb túrázók választása. Osztrák településeket érintve jutunk el a „Muflon-völgybe”, majd az Óház-kilátóhoz.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 29,
     "type": "hike",
     "external": true,
@@ -564,7 +565,7 @@
     "name": "3. alpannonia® hard - Boldogasszony bora",
     "shortDescription": "Kb. 14 km. Csepregi borospincék, horgásztavak és erdei betyárok.",
     "description": "A túra során megismerkedünk a csepregi borokkal, a horgásztavak világával, az erdőben pedig boszorkányok és betyárok nyomait kutathatjuk.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 14,
     "type": "hike",
     "external": true,
@@ -581,7 +582,7 @@
     "name": "4. alpannonia® hard - Népek kohója",
     "shortDescription": "Kb. 22 km. Kulturális utazás határmenti településeken át.",
     "description": "Horvát, német, osztrák települések meglátogatása. Átéljük a szabad határátkelés élményét és a takaros falvak vendégszeretetét.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 22,
     "type": "hike",
     "external": true,
@@ -598,7 +599,7 @@
     "name": "5. alpannonia® hard - Mezők, szántók, erdők",
     "shortDescription": "Kb. 22 km. Kiadós túra Kőszeghegyalja mezőgazdasági területein.",
     "description": "Zömében „napbarnítós”, kiadós túra. Pincék és gazdáik hívogatnak kóstolásra a Pogány-völgyben és a Csömöte-hegyen.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 22,
     "type": "hike",
     "external": true,
@@ -615,7 +616,7 @@
     "name": "6. alpannonia® hard - Hegymenet",
     "shortDescription": "Kb. 12 km. Masszív szintemelkedés az Írottkő-kilátóig.",
     "description": "Masszív igénybevétel: 500 m szintemelkedés 6 km alatt. Fáradozásainkért az Írottkő-kilátó (884m) pazar panorámája kárpótol.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 12,
     "type": "hike",
     "external": true,
@@ -632,7 +633,7 @@
     "name": "7. alpannonia® hard - Csúcs ez az érzés…",
     "shortDescription": "Kb. 28 km. Bozsoktól az Írott-kőig, majd a rohonci tóig.",
     "description": "Rejtélyes barlang, komoly mászás az Írott-kőig, majd lejtmenet Rohoncra a fürdőtóhoz és vissza Bozsokra.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 28,
     "type": "hike",
     "external": true,
@@ -649,7 +650,7 @@
     "name": "8. alpannonia® hard - Túra az elhagyott laktanyákhoz",
     "shortDescription": "Kb. 27 km. 7 egykori katonai támaszpont és történelmi bunker.",
     "description": "Komoly túra sok szintemelkedéssel. Érintjük a Keresztkúti őrsöt, Kendiget, Hétforrást és a Szálasi-bunkert is.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 27,
     "type": "hike",
     "external": true,
@@ -666,7 +667,7 @@
     "name": "9. alpannonia® hard - Írottkő Natúrpark vándorlás",
     "shortDescription": "Kb. 55 km. Embert próbáló, 10-13 órás vándorlás a Natúrparkban.",
     "description": "Az igazán nagy kihívás: legalább 10-13 órás fárasztó túrázás az „hátizsákos apó” jelzést követve a Natúrpark falvain át.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 55,
     "type": "hike",
     "external": true,
@@ -683,7 +684,7 @@
     "name": "10. alpannonia® hard - Szarvasűzés Mátyás királlyal",
     "shortDescription": "Kb. 28 km. Városszalónaki vártól a hegyekbe és vissza.",
     "description": "Kiadós túra nagy szintkülönbségekkel. A városszalónaki (Stadtschlaining) várból Mátyás királyunk szarvasai nyomába eredünk.\n\nFigyelem: Ez a túra külső oldalon nyílik meg!",
-    "image": "nagylightterkep.jpg",
+    "image": "nagylightterkep.webp",
     "lengthKm": 28,
     "type": "hike",
     "external": true,

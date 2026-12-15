@@ -27,8 +27,8 @@
     "location": "9730 Kőszeg, Rajnis utca 9.",
     "phone": "+36 94 561-667",
     "website": "https://jurisicsvar.hu",
-    "image": "/images/attractions/attraction-1/jurisics_var_sunset.jpg",
-    "imageDark": "/images/attractions/dark/var_dark.jpg",
+    "image": "/images/attractions/attraction-1/jurisics_var_sunset.webp",
+    "imageDark": "/images/attractions/dark/var_dark.webp",
     "history_full": "A várat a 13. században kezdték építeni, átvéve a nehezen védhető Felsővár szerepét. Leghíresebb ostroma 1532-ben zajlott, amikor Szulejmán szultán 80-120 ezres serege ellen Jurisics Miklós maroknyi védője (kb. 700 fő) 25 napon át tartotta az erődítményt. A törökök megállításával Kőszeg megmentette Bécs városát és Nyugat-Európát. A vár 1695-től 1931-ig az Esterházy család birtoka volt. Ma a Jurisics-vár Művelődési Központ és Várszínház üzemeltetésében modern, látványos múzeumként és rendezvényhelyszínként működik.",
     "tips": "Válts jegyet a 15 perces 3D-s vártörténeti filmre, kérd a díjmentes játékos feladatsort a kasszánál, és ne hagyd ki a Nyugati torony lélegzetelállító panorámáját!",
     "fun_fact": "Kőszegen 1532 óta minden nap 11 órakor is megszólalnak a harangok, emlékezve arra a pillanatra, amikor a török sereg feladta a vár ostromát és elvonult.",
@@ -44,24 +44,24 @@
       "sunday": "10:00 - 17:00"
     },
     "gallery": [
-      "/images/attractions/attraction-1/jurisics_var_sunset.jpg",
-      "/images/attractions/attraction-1/jurisics_var_elmeny.jpg",
-      "/images/attractions/attraction-1/jurisics_var_kaland.jpg",
-      "/images/attractions/attraction-1/jurisics_var_exterior.jpg",
-      "/images/attractions/attraction-1/DSC06573.JPG",
-      "/images/attractions/attraction-1/DSC06593.JPG",
-      "/images/attractions/attraction-1/DSC06633 (1).JPG",
-      "/images/attractions/attraction-1/DSC07088.JPG",
-      "/images/attractions/attraction-1/DSC07091.JPG",
-      "/images/attractions/attraction-1/DSC07092.JPG",
-      "/images/attractions/attraction-1/DSC07094.JPG",
-      "/images/attractions/attraction-1/DSC07099.JPG",
-      "/images/attractions/attraction-1/DSC07100.JPG",
-      "/images/attractions/attraction-1/DSC07102.JPG",
-      "/images/attractions/attraction-1/DSC07112.JPG",
-      "/images/attractions/attraction-1/DSC07123(1).jpg",
-      "/images/attractions/attraction-1/DSC07135.JPG",
-      "/images/attractions/attraction-1/DSC07147.JPG"
+      "/images/attractions/attraction-1/jurisics_var_sunset.webp",
+      "/images/attractions/attraction-1/jurisics_var_elmeny.webp",
+      "/images/attractions/attraction-1/jurisics_var_kaland.webp",
+      "/images/attractions/attraction-1/jurisics_var_exterior.webp",
+      "/images/attractions/attraction-1/DSC06573.webp",
+      "/images/attractions/attraction-1/DSC06593.webp",
+      "/images/attractions/attraction-1/DSC06633 (1).webp",
+      "/images/attractions/attraction-1/DSC07088.webp",
+      "/images/attractions/attraction-1/DSC07091.webp",
+      "/images/attractions/attraction-1/DSC07092.webp",
+      "/images/attractions/attraction-1/DSC07094.webp",
+      "/images/attractions/attraction-1/DSC07099.webp",
+      "/images/attractions/attraction-1/DSC07100.webp",
+      "/images/attractions/attraction-1/DSC07102.webp",
+      "/images/attractions/attraction-1/DSC07112.webp",
+      "/images/attractions/attraction-1/DSC07123(1).webp",
+      "/images/attractions/attraction-1/DSC07135.webp",
+      "/images/attractions/attraction-1/DSC07147.webp"
     ],
     "accessibility": "A várudvar és a földszinti kiállítóterek akadálymentesen megközelíthetők.",
     "priority": 10,
@@ -98,7 +98,7 @@
       "lat": 47.3881338,
       "lng": 16.5395646
     },
-    "image": "/images/zwinger_oregtorony.jpg",
+    "image": "/images/zwinger_oregtorony.webp",
     "priority": 8,
     "rainSafe": true,
     "childFriendly": true,
@@ -110,7 +110,7 @@
       "all"
     ],
     "gallery": [
-      "/images/attractions/attraction-2/DSC07177.JPG"
+      "/images/attractions/attraction-2/DSC07177.webp"
     ]
   },
   {
@@ -130,13 +130,13 @@
       "lat": 47.3886545,
       "lng": 16.5411174
     },
-    "image": "/images/hosok_tornya.jpg",
+    "image": "/images/hosok_tornya.webp",
     "history_full": "Az eklektikus stílusú torony 1932-ben épült a török ostrom 400. évfordulójára, az 1880-ban lebontott középkori Alsó-kaputorony helyén. A torony 27 méter magas, ma a Városi Múzeum kiállításainak és egy egyedülálló panorámafolyosónak ad otthont.",
     "tips": "A torony erkélyéről készítheted a legszebb fotót a Jurisics térről és a Városházáról.",
     "fun_fact": "Az épületet Horthy Miklós kormányzó avatta fel, és nagyobb ünnepeken ma is megszólal innen a toronyzene.",
     "gallery": [
-      "/images/attractions/attraction-3/DSC03696-2.jpg",
-      "/images/attractions/attraction-3/DSC06632.JPG"
+      "/images/attractions/attraction-3/DSC03696-2.webp",
+      "/images/attractions/attraction-3/DSC06632.webp"
     ],
     "accessibility": "A toronyba vezető szűk lépcsők miatt nem akadálymentesített.",
     "priority": 9,
@@ -167,14 +167,14 @@
       "lat": 47.3888005,
       "lng": 16.5407038
     },
-    "image": "/images/varoshaza.jpg",
+    "image": "/images/varoshaza.webp",
     "priority": 7,
     "rainSafe": true,
     "childFriendly": false,
     "duration": "short",
     "romantic": 4,
     "gallery": [
-      "/images/attractions/attraction-4/DSC07068.JPG"
+      "/images/attractions/attraction-4/DSC07068.webp"
     ],
     "hours": "Kívülről egész évben megtekinthető • Ügyfélfogadás: hivatali időben"
   },
@@ -195,7 +195,7 @@
       "lat": 47.388606,
       "lng": 16.5409641
     },
-    "image": "/images/tabornokhaz.jpg",
+    "image": "/images/tabornokhaz.webp",
     "hours": "K–V 10:00–17:00 (szezonálisan és felújítások idején eltérhet – infó: kvmkl.hu)"
   },
   {
@@ -214,7 +214,7 @@
       "lat": 47.388719,
       "lng": 16.5412358
     },
-    "image": "/images/labashaz.jpg",
+    "image": "/images/labashaz.webp",
     "hours": "Kívülről egész évben megtekinthető • Ügyfélfogadás: hivatali időben"
   },
   {
@@ -238,13 +238,12 @@
       "lat": 47.3890864,
       "lng": 16.5411947
     },
-    "image": "/images/sgraffito_haz.jpg",
+    "image": "/images/sgraffito_haz.webp",
     "history_full": "A Jurisics tér 7. szám alatt álló ház az 1560-as években nyerte el mai, emeletes formáját. Nevét az itáliai eredetű sgraffito díszítésről kapta (visszakapart vakolat). Homlokzatán 1668-as latin Szentírás-idézet látható, mely Ottlik Géza 'Iskola a határon' című regényében is fontos szerepet kap. A restauráláskor benti 17. századi falfestményeket is feltártak (Lázár és a gazdag ember).",
     "tips": "Állj meg egy pillanatra az épület előtt, és olvasd el a falon látható 1668-as latin nyelvű idézetet, mely az irgalmas Istenről szól.",
     "fun_fact": "Az emeleti kutatóközpont könyvtára az egyik legszebb Kőszegen, ahol egykor sebész családok is laktak.",
     "gallery": [
-      "/images/sgraffito_haz.jpg",
-      "/images/attractions/sgraffito_interior.jpg"
+      "/images/sgraffito_haz.webp"
     ],
     "accessibility": "A homlokzat az utcáról jól látható, a belső terek korlátozottan, irodaidőben látogathatók."
   },
@@ -265,12 +264,11 @@
       "lat": 47.3893146,
       "lng": 16.5410987
     },
-    "image": "/images/attractions/patikamuz.jpg",
+    "image": "/images/attractions/patikamuz.webp",
     "tips": "Ne hagyd ki a belső udvaron található barokk patikakert megtekintését sem, ahol 80 féle gyógynövényt ismerhetsz meg!",
     "fun_fact": "Ebben az épületben 1665 és 1983 között, több mint 300 éven át folyamatosan gyógyítottak a patikusok.",
     "gallery": [
-      "/images/attractions/patikamuz.jpg",
-      "/images/attractions/patika_belso.jpg"
+      "/images/attractions/patikamuz.webp"
     ],
     "accessibility": "A földszinti kiállítótér akadálymentesen látogatható.",
     "hours": "K–V 9:00–17:00 (Hétfőn zárva)"
@@ -291,7 +289,7 @@
       "lat": 47.3895355,
       "lng": 16.5399001
     },
-    "image": "/images/attractions/postamuz.jpg",
+    "image": "/images/attractions/postamuz.webp",
     "hours": "Előzetes bejelentkezéssel látogatható (Tel: +36 94 360 240)"
   },
   {
@@ -310,13 +308,12 @@
       "lat": 47.3877617,
       "lng": 16.5407471
     },
-    "image": "/images/jezus_szive_templom.jpg",
+    "image": "/images/jezus_szive_templom.webp",
     "history_full": "A Jézus Szíve-templom 1892 és 1894 között épült Ludwig Schöne bécsi építész tervei alapján. A tornya 57 méter magas, belső terét pedig Otto Kott gazdag festése díszíti. Színes üvegablakai Árpád-házi szenteket és helyi mecénás családokat ábrázolnak. Vas vármegye második legnagyobb templomaként Kőszeg egyik legmeghatározóbb városképi eleme.",
     "tips": "Érdemes megfigyelned a színes üvegablakokat, melyeket a város tehetős családjai adományoztak a templom építésekor.",
     "fun_fact": "A templom tornya pontosan ugyanolyan magas, mint a város észak-déli kiterjedésének egy bizonyos aránya (a helyiek szerint ez a 'város őre').",
     "gallery": [
-      "/images/jezus_szive_templom.jpg",
-      "/images/attractions/jezus_szive_interior.jpg"
+      "/images/jezus_szive_templom.webp"
     ],
     "accessibility": "A templom bejárata és belső tere teljesen akadálymentesített.",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
@@ -338,13 +335,12 @@
       "lat": 47.3894462,
       "lng": 16.5405413
     },
-    "image": "/images/attractions/Jakab2.jpg",
+    "image": "/images/attractions/Jakab2.webp",
     "history_full": "A Szent Jakab-templom eredetileg a 14. században épült gótikus stílusban, majd a 18. században barokkosítottak a külsején. Az 1937-es falkutatás során találták meg világhírű freskóit (Palástos Mária, Szent Kristóf). Falai között temették el Jurisics Miklós kapitány két gyermekét. A reformáció idején évtizedekig a protestánsok használták, ekkor az oltárait szétszedték.",
     "tips": "Keresd a falakon a Garai család címerével ellátott gótikus záróköveket, melyek a templom kegyúri múltjáról tanúskodnak.",
     "fun_fact": "A templom építéséhez az 1200-as évek végén elpusztult régi városi kolostor köveit is felhasználták.",
     "gallery": [
-      "/images/attractions/Jakab2.jpg",
-      "/images/attractions/jakab_fresko.jpg"
+      "/images/attractions/Jakab2.webp"
     ],
     "accessibility": "A gótikus küszöbök miatt korlátozottan akadálymentes.",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
@@ -365,7 +361,7 @@
       "lat": 47.3892183,
       "lng": 16.5406828
     },
-    "image": "/images/attractions/imretemplom.jpg",
+    "image": "/images/attractions/imretemplom.webp",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
@@ -384,7 +380,7 @@
       "lat": 47.3918111,
       "lng": 16.5404791
     },
-    "image": "/images/attractions/evangelikus.jpg",
+    "image": "/images/attractions/evangelikus.webp",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
@@ -403,7 +399,7 @@
       "lat": 47.39045,
       "lng": 16.544199
     },
-    "image": "/images/attractions/reformatus.jpg",
+    "image": "/images/attractions/reformatus.webp",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
@@ -448,11 +444,11 @@
       "lat": 47.3910882,
       "lng": 16.5417318
     },
-    "image": "/images/attractions/zsinagoga.jpg",
+    "image": "/images/attractions/zsinagoga.webp",
     "rainSafe": true,
     "indoor": true,
     "gallery": [
-      "/images/attractions/attraction-16/DSC07213.JPG"
+      "/images/attractions/attraction-16/DSC07213.webp"
     ]
   },
   {
@@ -472,7 +468,7 @@
       "lat": 47.3982929,
       "lng": 16.5296732
     },
-    "image": "/images/attractions/kalvaria.jpg",
+    "image": "/images/attractions/kalvaria.webp",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
@@ -491,7 +487,7 @@
       "lat": 47.3890546,
       "lng": 16.5407924
     },
-    "image": "/images/attractions/varoskut.jpg",
+    "image": "/images/attractions/varoskut.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -510,7 +506,7 @@
       "lat": 47.3880254,
       "lng": 16.5415153
     },
-    "image": "/images/attractions/jurisics_ter.jpg",
+    "image": "/images/attractions/jurisics_ter.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -530,7 +526,7 @@
       "lat": 47.3881106,
       "lng": 16.5416179
     },
-    "image": "/images/attractions/11harang.jpeg",
+    "image": "/images/attractions/11harang.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -550,7 +546,7 @@
       "lat": 47.3883538,
       "lng": 16.5421414
     },
-    "image": "/images/fo_ter.jpg",
+    "image": "/images/attractions/fo_ter_card.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -570,12 +566,12 @@
       "lat": 47.3874,
       "lng": 16.5418
     },
-    "image": "/images/attractions/varkor.jpeg",
+    "image": "/images/attractions/varkor.webp",
     "gallery": [
-      "/images/attractions/attraction-22/DSC06253-2.jpg",
-      "/images/attractions/attraction-22/DSC06261.JPG",
-      "/images/attractions/attraction-22/DSC06277.JPG",
-      "/images/attractions/attraction-22/DSC07166.JPG"
+      "/images/attractions/attraction-22/DSC06253-2.webp",
+      "/images/attractions/attraction-22/DSC06261.webp",
+      "/images/attractions/attraction-22/DSC06277.webp",
+      "/images/attractions/attraction-22/DSC07166.webp"
     ],
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
@@ -599,7 +595,7 @@
       "lat": 47.3556863,
       "lng": 16.5114414
     },
-    "image": "/images/attractions/cak.jpg",
+    "image": "/images/attractions/cak.webp",
     "hours": "Szabadtéren egész évben látogatható • Múzeumi pincesor: szezonálisan K–V 10:00–17:00"
   },
   {
@@ -619,7 +615,7 @@
       "lat": 47.31976,
       "lng": 16.48628
     },
-    "image": "/images/attractions/sibrik.jpg",
+    "image": "/images/attractions/sibrik.webp",
     "hours": "Kívülről és a parkból megtekinthető (kastélyszállóként/magántulajdonként működik)"
   },
   {
@@ -639,7 +635,7 @@
       "lat": 47.3507656,
       "lng": 16.4785146
     },
-    "image": "/images/attractions/vid.jpg",
+    "image": "/images/attractions/vid.webp",
     "hours": "Miserend / istentisztelet idején, illetve napközben látogatható"
   },
   {
@@ -658,7 +654,7 @@
       "lat": 47.3862784,
       "lng": 16.5318467
     },
-    "image": "/images/attractions/kert.jpg",
+    "image": "/images/attractions/kert.webp",
     "hours": "Ápr. 1. – Szept. 30.: K–Szo 10:00–16:00 | Okt. 1. – Márc. 31.: H–P 10:00–14:00"
   },
   {
@@ -678,7 +674,7 @@
       "lat": 47.3859145,
       "lng": 16.5305044
     },
-    "image": "/images/attractions/latogatokp_1.jpg",
+    "image": "/images/attractions/latogatokp_1.webp",
     "hours": "Ápr. 1. – Szept. 30.: K–Szo 10:00–16:00 | Okt. 1. – Márc. 31.: H–P 10:00–14:00"
   },
   {
@@ -697,9 +693,9 @@
       "lat": 47.3873834,
       "lng": 16.500261
     },
-    "image": "/images/attractions/hetforr.jpg",
+    "image": "/images/attractions/hetforr.webp",
     "gallery": [
-      "/images/attractions/attraction-29/DSC05785-2.jpg"
+      "/images/attractions/attraction-29/DSC05785-2.webp"
     ],
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
@@ -719,7 +715,7 @@
       "lat": 47.3586462,
       "lng": 16.459957
     },
-    "image": "/images/attractions/hormann.jpg",
+    "image": "/images/attractions/hormann.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -739,7 +735,7 @@
       "lat": 47.3816805,
       "lng": 16.5032043
     },
-    "image": "/images/attractions/ohaz.jpg",
+    "image": "/images/attractions/ohaz.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -759,7 +755,7 @@
       "lat": 47.352762,
       "lng": 16.4333524
     },
-    "image": "/images/attractions/irottko.jpg",
+    "image": "/images/attractions/irottko.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -778,7 +774,7 @@
       "lat": 47.3925459,
       "lng": 16.5319567
     },
-    "image": "/images/attractions/szul.jpg",
+    "image": "/images/attractions/szul.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -797,7 +793,7 @@
       "lat": 47.370709,
       "lng": 16.467458
     },
-    "image": "/images/attractions/staj.jpg",
+    "image": "/images/attractions/staj.webp",
     "hours": "Környéke szabadon látogatható • Erdészeti Múzeum: ápr.–okt. hétvégén vagy bejelentkezéssel"
   },
   {
@@ -816,7 +812,7 @@
       "lat": 47.3984757,
       "lng": 16.5374214
     },
-    "image": "/images/attractions/csoto.jpg",
+    "image": "/images/attractions/csoto.webp",
     "hours": "Egész évben szabadon látogatható (0–24)"
   },
   {
@@ -841,9 +837,10 @@
       "lat": 47.3884,
       "lng": 16.5405
     },
-    "image": "/images/koeszeg_logo_nobg.png",
+    "image": "/images/koeszeg_logo_nobg.webp",
     "rainSafe": true,
-    "indoor": true
+    "indoor": true,
+    "imageFit": "contain"
   },
   {
     "id": "attraction-verbita-rendhaz",
@@ -868,7 +865,7 @@
       "lat": 47.38542750378914,
       "lng": 16.530744382828473
     },
-    "image": "/images/verbita_rendhaz.png",
+    "image": "/images/verbita_rendhaz.webp",
     "rainSafe": true,
     "indoor": true
   }

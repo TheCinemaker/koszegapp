@@ -520,7 +520,7 @@ function QuestHubInner() {
                 <section className="rounded-2xl bg-gradient-to-br from-brand-deep via-brand to-surface-card-dark border border-gold/30 overflow-hidden shadow-card">
                   <div className="relative h-44 w-full overflow-hidden">
                     <img
-                      src="/images/quest/secret_codex.png"
+                      src="/images/quest/secret_codex.webp"
                       alt="Az elveszett kód – A Jurisics-titok"
                       className="w-full h-full object-cover opacity-75"
                     />
@@ -539,7 +539,7 @@ function QuestHubInner() {
                   <div className="p-4 space-y-3">
                     <div className="flex items-start gap-3 rounded-xl bg-surface-dark/70 border border-white/10 p-3">
                       <img
-                        src={archivistCharacter?.portrait || '/images/quest/archivist.png'}
+                        src={archivistCharacter?.portrait || '/images/quest/archivist.webp'}
                         alt={archivistCharacter?.name || 'A Levéltáros'}
                         className="w-12 h-12 rounded-full object-cover border border-gold/50 shrink-0"
                       />

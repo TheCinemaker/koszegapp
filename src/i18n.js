@@ -1,7 +1,7 @@
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
 
-// HU
+// HU (critical initial bundle)
 import huCommon from './locales/hu/common.json';
 import huHome from './locales/hu/home.json';
 import huPass from './locales/hu/pass.json';
@@ -17,37 +17,46 @@ import huAuth from './locales/hu/auth.json';
 import huPrivacy from './locales/hu/privacy.json';
 import huBooking from './locales/hu/booking.json';
 
-// EN
-import enCommon from './locales/en/common.json';
-import enHome from './locales/en/home.json';
-import enPass from './locales/en/pass.json';
-import enScanner from './locales/en/scanner.json';
-import enEvents from './locales/en/events.json';
-import enAttractions from './locales/en/attractions.json';
-import enGastronomy from './locales/en/gastronomy.json';
-import enInfo from './locales/en/info.json';
-import enHotels from './locales/en/hotels.json';
-import enLeisure from './locales/en/leisure.json';
-import enParking from './locales/en/parking.json';
-import enAuth from './locales/en/auth.json';
-import enPrivacy from './locales/en/privacy.json';
-import enBooking from './locales/en/booking.json';
+const NS_LIST = [
+  'common', 'home', 'pass', 'scanner', 'events', 'attractions',
+  'gastronomy', 'info', 'hotels', 'leisure', 'parking', 'auth',
+  'privacy', 'booking'
+];
 
-// DE
-import deCommon from './locales/de/common.json';
-import deHome from './locales/de/home.json';
-import dePass from './locales/de/pass.json';
-import deScanner from './locales/de/scanner.json';
-import deEvents from './locales/de/events.json';
-import deAttractions from './locales/de/attractions.json';
-import deGastronomy from './locales/de/gastronomy.json';
-import deInfo from './locales/de/info.json';
-import deHotels from './locales/de/hotels.json';
-import deLeisure from './locales/de/leisure.json';
-import deParking from './locales/de/parking.json';
-import deAuth from './locales/de/auth.json';
-import dePrivacy from './locales/de/privacy.json';
-import deBooking from './locales/de/booking.json';
+const localeLoaders = {
+  en: () => Promise.all([
+    import('./locales/en/common.json'),
+    import('./locales/en/home.json'),
+    import('./locales/en/pass.json'),
+    import('./locales/en/scanner.json'),
+    import('./locales/en/events.json'),
+    import('./locales/en/attractions.json'),
+    import('./locales/en/gastronomy.json'),
+    import('./locales/en/info.json'),
+    import('./locales/en/hotels.json'),
+    import('./locales/en/leisure.json'),
+    import('./locales/en/parking.json'),
+    import('./locales/en/auth.json'),
+    import('./locales/en/privacy.json'),
+    import('./locales/en/booking.json'),
+  ]),
+  de: () => Promise.all([
+    import('./locales/de/common.json'),
+    import('./locales/de/home.json'),
+    import('./locales/de/pass.json'),
+    import('./locales/de/scanner.json'),
+    import('./locales/de/events.json'),
+    import('./locales/de/attractions.json'),
+    import('./locales/de/gastronomy.json'),
+    import('./locales/de/info.json'),
+    import('./locales/de/hotels.json'),
+    import('./locales/de/leisure.json'),
+    import('./locales/de/parking.json'),
+    import('./locales/de/auth.json'),
+    import('./locales/de/privacy.json'),
+    import('./locales/de/booking.json'),
+  ]),
+};
 
 const resources = {
   hu: {
@@ -65,38 +74,6 @@ const resources = {
     auth: huAuth,
     privacy: huPrivacy,
     booking: huBooking
-  },
-  en: {
-    common: enCommon,
-    home: enHome,
-    pass: enPass,
-    scanner: enScanner,
-    events: enEvents,
-    attractions: enAttractions,
-    gastronomy: enGastronomy,
-    info: enInfo,
-    hotels: enHotels,
-    leisure: enLeisure,
-    parking: enParking,
-    auth: enAuth,
-    privacy: enPrivacy,
-    booking: enBooking
-  },
-  de: {
-    common: deCommon,
-    home: deHome,
-    pass: dePass,
-    scanner: deScanner,
-    events: deEvents,
-    attractions: deAttractions,
-    gastronomy: deGastronomy,
-    info: deInfo,
-    hotels: deHotels,
-    leisure: deLeisure,
-    parking: deParking,
-    auth: deAuth,
-    privacy: dePrivacy,
-    booking: deBooking
   }
 };
 
@@ -109,5 +86,22 @@ i18n
     defaultNS: 'common',
     interpolation: { escapeValue: false }
   });
+
+const loadedLangs = new Set(['hu']);
+const originalChangeLanguage = i18n.changeLanguage.bind(i18n);
+
+export async function ensureLanguageLoaded(lng) {
+  if (!lng || loadedLangs.has(lng) || !localeLoaders[lng]) return;
+  const mods = await localeLoaders[lng]();
+  mods.forEach((mod, idx) => {
+    i18n.addResourceBundle(lng, NS_LIST[idx], mod.default || mod, true, true);
+  });
+  loadedLangs.add(lng);
+}
+
+i18n.changeLanguage = async (lng, callback) => {
+  await ensureLanguageLoaded(lng);
+  return originalChangeLanguage(lng, callback);
+};
 
 export default i18n;

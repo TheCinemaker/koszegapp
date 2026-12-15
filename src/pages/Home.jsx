@@ -1,25 +1,18 @@
-import React, { useMemo, useRef, useLayoutEffect, useState } from 'react';
+import React, { useMemo, useState, Suspense } from 'react';
 import { Link } from 'react-router-dom';
-import { format } from 'date-fns';
+import { toIsoDate } from '../utils/dateLite';
 import SearchBar from '../components/SearchBar';
 import { isParkingPaidNow } from '../utils/parkingUtils';
 import {
-  IoCalendarOutline,
-  IoMapOutline,
-  IoRestaurantOutline,
-  IoWalkOutline,
-  IoBedOutline,
-  IoCarSportOutline,
-  IoInformationCircleOutline,
-  IoChevronForward
-} from 'react-icons/io5';
-import {
-  motion,
-  useScroll,
-  useTransform,
-  useReducedMotion
-} from 'framer-motion';
-import { FadeUp, SpringUp } from '../components/AppleMotion';
+  Calendar,
+  Map,
+  Utensils,
+  Footprints,
+  Bed,
+  Car,
+  Info,
+  ChevronRight
+} from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 
 import LiveHero from '../components/LiveHero';
@@ -27,7 +20,10 @@ import NearbyDiscoveryCard from '../components/NearbyDiscoveryCard';
 import HomeEventsRail from '../components/HomeEventsRail';
 import HomeSpotlightRail from '../components/HomeSpotlightRail';
 import SEO from '../components/SEO';
-import ZahiraVideoModal from '../components/ZahiraVideoModal';
+import SeasonalCornerAccent from '../components/SeasonalCornerAccent';
+import { lazyWithRetry } from '../utils/lazyWithRetry';
+
+const ZahiraVideoModal = lazyWithRetry(() => import('../components/ZahiraVideoModal'));
 
 function getLiveBadges(appData) {
   const badges = {};
@@ -43,7 +39,7 @@ function getLiveBadges(appData) {
 
   const events = appData?.events;
   if (Array.isArray(events)) {
-    const todayStr = format(new Date(), 'yyyy-MM-dd');
+    const todayStr = toIsoDate(new Date());
     const todayCount = events.filter((e) => e?.date === todayStr).length;
     if (todayCount > 0) {
       badges['/events'] = { type: 'live', text: `Ma ${todayCount} program` };
@@ -79,12 +75,12 @@ function LiveBadge({ badge, featured }) {
     <span
       className={`
         absolute top-3.5 right-3.5 z-20 flex items-center gap-1.5 px-2.5 py-1 rounded-full
-        text-[10px] font-bold uppercase tracking-wider shadow-card border
+        text-[10px] font-semibold uppercase tracking-wider border
         ${isLive
-          ? 'bg-emerald-600 text-white border-emerald-400/40'
+          ? 'bg-emerald-700 text-white border-emerald-500/40'
           : featured
-            ? 'bg-black/40 backdrop-blur-md text-gold-light border-gold/40'
-            : 'bg-surface-light dark:bg-white/10 text-gold-text dark:text-gold-light border-slate-200/80 dark:border-white/10'}
+            ? 'bg-white/10 text-gold-light border-gold/35'
+            : 'bg-slate-100 dark:bg-white/[0.06] text-slate-700 dark:text-zinc-300 border-slate-200/80 dark:border-white/[0.08]'}
       `}
     >
       {isLive && <span className="w-1.5 h-1.5 rounded-full bg-white shrink-0" />}
@@ -95,30 +91,7 @@ function LiveBadge({ badge, featured }) {
 
 export default function Home({ appData, weather }) {
   const { t } = useTranslation('home');
-  const prefersReducedMotion = useReducedMotion();
   const [showZahiraVideo, setShowZahiraVideo] = useState(false);
-
-  const rootRef = useRef(null);
-  const scrollContainerRef = useRef(null);
-
-  useLayoutEffect(() => {
-    let el = rootRef.current?.parentElement;
-    while (el) {
-      const oy = getComputedStyle(el).overflowY;
-      if (oy === 'auto' || oy === 'scroll') break;
-      el = el.parentElement;
-    }
-    scrollContainerRef.current = el || null;
-  }, []);
-
-  const { scrollY } = useScroll({ container: scrollContainerRef });
-  const heroScale = useTransform(scrollY, [0, 260], [1, 0.94]);
-  const heroOpacity = useTransform(scrollY, [0, 260], [1, 0.5]);
-  const heroY = useTransform(scrollY, [0, 260], [0, -24]);
-
-  const heroStyle = prefersReducedMotion
-    ? {}
-    : { scale: heroScale, opacity: heroOpacity, y: heroY };
 
   const liveBadges = useMemo(() => getLiveBadges(appData), [appData]);
 
@@ -127,9 +100,8 @@ export default function Home({ appData, weather }) {
       to: '/events',
       label: t('sections.events.label'),
       desc: t('sections.events.desc'),
-      icon: IoCalendarOutline,
+      icon: Calendar,
       featured: true,
-      bgPhoto: '/images/events/koszegi_advent_2026.jpg',
       span: 'col-span-2 sm:col-span-2',
       delay: 0.05
     },
@@ -137,7 +109,7 @@ export default function Home({ appData, weather }) {
       to: '/surrounding-events',
       label: t('sections.surroundingEvents.label') || 'Hegyaljai programok',
       desc: t('sections.surroundingEvents.desc') || 'Közeli települések rendezvényei',
-      icon: IoCalendarOutline,
+      icon: Calendar,
       span: 'col-span-1 sm:col-span-1',
       delay: 0.07
     },
@@ -145,9 +117,7 @@ export default function Home({ appData, weather }) {
       to: '/attractions',
       label: t('sections.attractions.label'),
       desc: t('sections.attractions.desc'),
-      icon: IoMapOutline,
-      featured: true,
-      bgPhoto: '/images/hosok_tornya.jpg',
+      icon: Map,
       span: 'col-span-1 sm:col-span-1',
       delay: 0.09
     },
@@ -155,9 +125,7 @@ export default function Home({ appData, weather }) {
       to: '/gastronomy',
       label: t('sections.food.label'),
       desc: t('sections.food.desc'),
-      icon: IoRestaurantOutline,
-      featured: true,
-      bgPhoto: '/images/gastro/ibrahim.jpg',
+      icon: Utensils,
       span: 'col-span-2 sm:col-span-2',
       delay: 0.11
     },
@@ -165,7 +133,7 @@ export default function Home({ appData, weather }) {
       to: '/hotels',
       label: t('sections.hotels.label'),
       desc: t('sections.hotels.desc'),
-      icon: IoBedOutline,
+      icon: Bed,
       span: 'col-span-1 sm:col-span-1',
       delay: 0.13
     },
@@ -173,7 +141,7 @@ export default function Home({ appData, weather }) {
       to: '/leisure',
       label: t('sections.leisure.label'),
       desc: t('sections.leisure.desc'),
-      icon: IoWalkOutline,
+      icon: Footprints,
       span: 'col-span-1 sm:col-span-1',
       delay: 0.15
     },
@@ -181,7 +149,7 @@ export default function Home({ appData, weather }) {
       to: '/parking',
       label: t('sections.parking.label'),
       desc: t('sections.parking.desc'),
-      icon: IoCarSportOutline,
+      icon: Car,
       span: 'col-span-2 sm:col-span-1',
       delay: 0.17
     },
@@ -189,14 +157,14 @@ export default function Home({ appData, weather }) {
       to: '/info',
       label: t('sections.info.label'),
       desc: t('sections.info.desc'),
-      icon: IoInformationCircleOutline,
+      icon: Info,
       span: 'col-span-2 sm:col-span-3',
       delay: 0.19
     }
   ];
 
   return (
-    <div ref={rootRef} className="min-h-screen pb-32 pt-2 sm:pt-4 px-4 overflow-x-hidden selection:bg-brand selection:text-gold-light relative">
+    <div className="min-h-screen pb-32 pt-2 sm:pt-4 px-4 overflow-x-hidden selection:bg-brand selection:text-gold-light relative">
       <SEO
         title=""
         description="visitKőszeg – Élmények. Élőben. Kőszeg digitális útitársa: élő térkép, rendezvények, látnivalók, vendéglátás és szállások egy helyen."
@@ -204,125 +172,99 @@ export default function Home({ appData, weather }) {
         keywords="visitKőszeg, Élmények. Élőben., Kőszeg, Kőszeg app, Kőszeg program, Kőszeg látnivalók"
       />
 
-      {/* GLOBAL BACKGROUND NOISE (Subtle) */}
-      <div className="fixed inset-0 opacity-[0.03] bg-[url('/noise.svg')] mix-blend-overlay pointer-events-none z-0" />
-
-      <div className="max-w-5xl mx-auto relative z-10 space-y-6">
+      <div className="max-w-5xl mx-auto relative z-10 space-y-7">
 
         {/* 1. CINEMATIC EDITORIAL HERO */}
-        <motion.div style={heroStyle} className="origin-top">
+        <div className="origin-top">
           <LiveHero appData={appData} weather={weather} />
-        </motion.div>
+        </div>
 
         {/* 2. INSTANT UNIVERSAL SEARCH */}
         <div className="relative z-40">
-          <FadeUp delay={0.1}>
-            <SearchBar appData={appData} />
-          </FadeUp>
+          <SearchBar appData={appData} />
         </div>
 
         {/* 3. UPCOMING EVENTS MAGAZINE RAIL */}
-        <FadeUp delay={0.14}>
-          <HomeEventsRail events={appData?.events} />
-        </FadeUp>
+        <HomeEventsRail events={appData?.events} loading={Boolean(appData?.loading)} />
 
         {/* 4. SMART LOCAL VS. NATIONAL TRIP PLANNER */}
-        <FadeUp delay={0.18}>
-          <NearbyDiscoveryCard appData={appData} />
-        </FadeUp>
+        <NearbyDiscoveryCard appData={appData} />
 
         {/* 5. INTERACTIVE PHOTO SHOWCASE RAIL */}
-        <FadeUp delay={0.22}>
+        <div>
           <HomeSpotlightRail appData={appData} />
-        </FadeUp>
+        </div>
 
         {/* 5B. KŐSZEG QUEST – INTERAKTÍV VÁROSI NYOMOZÁS (szándékosan rejtett, amíg a sztori nincs kész) */}
 
         {/* 6. EDITORIAL BENTO DIRECTORY */}
         <section aria-label="Fedezd fel Kőszeget">
-          <div className="mb-4">
-            <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-gold-text dark:text-gold-light mb-0.5">
-              Városi kalauz
-            </p>
-            <h2 className="text-xl sm:text-2xl font-bold tracking-display text-slate-900 dark:text-white leading-tight">
-              Fedezd fel Kőszeget
-            </h2>
-          </div>
+          <h2 className="text-xl sm:text-2xl font-bold tracking-display text-slate-900 dark:text-white leading-tight mb-4">
+            Fedezd fel Kőszeget
+          </h2>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 gap-3">
             {sections.map((sec) => (
-              <SpringUp key={sec.to} delay={sec.delay} className={sec.span}>
+              <div key={sec.to} className={sec.span}>
                 <Link to={sec.to} className="block h-full cursor-pointer">
-                  <motion.div
-                    whileHover={prefersReducedMotion ? {} : { scale: 1.015, y: -2 }}
-                    whileTap={prefersReducedMotion ? {} : { scale: 0.985 }}
-                    transition={{ duration: 0.25, ease: [0.16, 1, 0.3, 1] }}
+                  <div
                     className={`
-                      relative h-full min-h-[145px] sm:min-h-[168px] rounded-2xl p-4 sm:p-6 overflow-hidden
-                      flex flex-col justify-between group transition-shadow duration-300
+                      relative h-full min-h-[136px] sm:min-h-[156px] rounded-2xl p-4 sm:p-5 overflow-hidden
+                      flex flex-col justify-between group transition-all duration-200 hover:-translate-y-0.5 active:scale-[0.99]
                       hover:shadow-floating
                       ${sec.featured
-                        ? 'bg-brand dark:bg-brand-deep border border-gold/30 text-white shadow-card'
-                        : 'bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card'}
+                        ? 'bg-brand text-white border border-gold/30 hover:border-gold/55 shadow-card'
+                        : 'bg-surface-card dark:bg-surface-card-dark border border-slate-200/90 dark:border-white/[0.08] hover:border-gold/45 shadow-card'}
                     `}
                   >
-                    {/* Subtle Photographic Backdrop for Featured Editorial Tiles */}
-                    {sec.bgPhoto && (
-                      <>
-                        <img
-                          src={sec.bgPhoto}
-                          alt=""
-                          aria-hidden="true"
-                          loading="lazy"
-                          className="absolute inset-0 w-full h-full object-cover opacity-35 group-hover:scale-105 transition-transform duration-700"
-                        />
-                        <div className="absolute inset-0 bg-gradient-to-t from-brand-deep/95 via-brand/75 to-brand/55" />
-                      </>
-                    )}
-
                     {/* LIVE BADGE */}
                     <LiveBadge badge={liveBadges[sec.to]} featured={sec.featured} />
+                    <SeasonalCornerAccent position="bottom-right" />
 
-                    {/* ICON */}
+                        {/* ICON */}
                     <div
                       className={`
-                        relative z-10 w-10 h-10 rounded-lg flex items-center justify-center text-xl mb-3
-                        transition-transform duration-300 group-hover:scale-105
+                        w-10 h-10 rounded-lg flex items-center justify-center mb-3
+                        transition-colors duration-200
                         ${sec.featured
-                          ? 'bg-gold/25 text-gold-light border border-gold/30 backdrop-blur-md'
-                          : 'bg-brand/10 dark:bg-white/10 text-brand dark:text-gold-light group-hover:bg-brand group-hover:text-gold-light'}
+                          ? 'bg-white/10 text-gold-light border border-gold/30'
+                          : 'bg-slate-100 dark:bg-white/[0.06] text-brand dark:text-gold-light border border-slate-200/70 dark:border-white/[0.08] group-hover:border-gold/40'}
                       `}
                     >
-                      <sec.icon />
+                      <sec.icon className="w-5 h-5" />
                     </div>
 
                     {/* CONTENT */}
-                    <div className="relative z-10">
+                    <div>
                       <div className="flex items-center justify-between gap-2 mb-0.5">
                         <h3 className={`text-base sm:text-lg font-bold tracking-display leading-snug ${sec.featured ? 'text-white' : 'text-slate-900 dark:text-white'}`}>
                           {sec.label}
                         </h3>
-                        <IoChevronForward
+                        <ChevronRight
                           className={`
-                            text-sm shrink-0 transition-all duration-300
-                            opacity-50 sm:opacity-0 sm:group-hover:opacity-100 sm:-translate-x-1 sm:group-hover:translate-x-0
-                            ${sec.featured ? 'text-gold-light' : 'text-brand dark:text-gold-light'}
+                            w-4 h-4 shrink-0 transition-all duration-200
+                            opacity-45 sm:opacity-0 sm:group-hover:opacity-100 sm:-translate-x-1 sm:group-hover:translate-x-0
+                            ${sec.featured ? 'text-gold-light' : 'text-slate-500 dark:text-gold-light'}
                           `}
                         />
                       </div>
-                      <p className={`text-xs font-medium leading-snug ${sec.featured ? 'text-white/85' : 'text-slate-500 dark:text-zinc-400'}`}>
+                      <p className={`text-xs font-medium leading-snug line-clamp-1 ${sec.featured ? 'text-white/85' : 'text-slate-600 dark:text-zinc-300'}`}>
                         {sec.desc}
                       </p>
                     </div>
-                  </motion.div>
+                  </div>
                 </Link>
-              </SpringUp>
+              </div>
             ))}
           </div>
         </section>
       </div>
 
-      {showZahiraVideo && <ZahiraVideoModal onClose={() => setShowZahiraVideo(false)} />}
+      {showZahiraVideo && (
+        <Suspense fallback={null}>
+          <ZahiraVideoModal onClose={() => setShowZahiraVideo(false)} />
+        </Suspense>
+      )}
     </div>
   );
 }

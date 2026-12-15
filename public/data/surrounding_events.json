@@ -25,7 +25,7 @@
       "ingyenes",
       "hegyalja"
     ],
-    "image": "coca_cola_magangyujtemeny_bozsok_20261206.jpg",
+    "image": "coca_cola_magangyujtemeny_bozsok_20261206.webp",
     "createdBy": "admin",
     "highlight": true,
     "highlightLabel": "🚚 COCA-COLA GYŰJTEMÉNY – BOZSOK",
@@ -52,14 +52,41 @@
       "hegyalja",
       "ingyenes belépő"
     ],
-    "image": "evzaro_borongolo_poganyok_20261228.jpg",
+    "image": "evzaro_borongolo_poganyok_20261228.webp",
     "createdBy": "admin",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
   },
   {
-    "id": "muse-jatssz-az-agyaggal-kreativ-workshop-2026-12-19",
+    "id": "muse-zsira_locsmand_peresznye_2027-04-17",
+    "name": "Zsira, Locsmánd, Peresznye",
+    "date": "2027-04-17",
+    "endDate": "2027-04-17",
+    "end_date": "2027-04-17",
+    "time": "08:30",
+    "location": "Peresznye",
+    "coords": {
+      "lat": 47.4261,
+      "lng": 16.5953
+    },
+    "description": "Hetedik túránkon már áttérünk az 1923 január 1-ével Ausztriához csatolt és az 1950 február 1-ével Vas megyéhez csatolt területekre is, ugyanis Zsira, Locsmánd, Peresznye és Répcevis környékén kirándulunk. Itt már lesz némi szintemelkedés is, mivel megmásszuk a 265 méteres tengerszint feletti magasságot is elérő locsmándi szőlőhegyet, amin egy szokatlan formájú kilátó-domb is áll.\n\nRajt/Cél: Zsira, Fő utca 52. buszmegálló | Indulás: 8:30\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Szent Vid templom (Locsmánd) > Kilátó-domb (Locsmánd) > Dumovich-emlékhely (Peresznye) > Szent Egyed templom (Peresznye) > 200 éves platánfa (Peresznye) > Berchtold-kastély (Peresznye) > Rózsafüzér királynéja-kápolna (Nemesvis) > Rimanóczy-kastély (Zsira) > buszmegálló\n\nTáv: 20 km | Szintemelkedés: 200 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+    "tags": [
+      "túra",
+      "kirándulás",
+      "peresznye",
+      "zsira",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_zsira_locsmand_peresznye_2027-04-17.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Peresznye"
+  },
+  {
+    "id": "muse-jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
     "name": "„Játssz az agyaggal!” kreatív workshop",
     "date": "2026-12-19",
     "endDate": "2026-12-19",
@@ -67,22 +94,53 @@
     "time": "10:00",
     "location": "Petőfi u. 6.",
     "coords": {
-      "lat": 47.3658,
-      "lng": 16.4858
+      "lat": 47.34705,
+      "lng": 16.48829
     },
-    "description": "📍 Helyszín: Petőfi u. 6.\n🌐 Forrás: https://www.facebook.com/events/1647209879633562/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": " 🧡 Énidő, meditáció, élmény, „földelés”, lassulás, terápia, játék, teremtő erő… alkotás és különleges, egyedi alkotások.\n\n🧡 Ha saját készítésű, egyedi tárgyakkal szereted körülvenni magadat, ilyenekből szeretnél teázni, kávézni vagy ilyen különleges ajándékkal lepnéd meg szeretteidet – itt a helyed!\n\n🧡 Több ezer éves technika a \"primitív fazekasság\" és van ahol ma is élő hagyomány! A wokshopon elsajátított technikákkal most Te is megtapasztalhatod a belefeledkezés élményét, az alkotás izgalmát, örömét.\n\n🧡 „Marokedények” készítése, agyaghurkákból való építkezés, felületdíszítések, kézikorongok használata...\n\n🧡 A foglalkozáson az un. \"primitív fazekasság\" az agyag megmunkálásának a módja, viszont PROFESSZIONÁLIS alapanyaggal, MAGASTŰZŰ fehérre kiégő samottos masszából alkothattok, és a mázak is ehhez illeszkednek. Alkotásaitok 1200 fokon (vagy fölötte) kerülnek kiégetésre, a mai használati igényeket teljes mértékben kielégítik. Készülhetnek csészék, bögrék, tálkák, kaspó, kincses dobozok...\n\n🧡 Az utómunkálatokat elvégzem (retusálás, mázazás, 2 db égetés) és január végén vehetitek át a remekműveiteket!\n\n🧡 A foglalkozás díja 32.000 Ft/fő (mely magában foglalja az alapanyagokat, a tanítást, utómunkálatokat, égetési költséget) és nagyságtól függően 2-3-4 db tárgyat készíthettek, ha többet szeretnétek arra is van lehetőség a helyszínen való plusz díj fizetésével!\n\n🧡 Jelentkezzetek az arttherapy.hu@gmail.com email címen, amit visszaigazolok, majd a megadott számlaszámra 16.000 Ft befizetésével tudtok helyet foglalni. A maradékot a foglalkozás megkezdése előtt a helyszínen kp. szükséges rendezni.\nLemondás esetén, ha legalább 48 órával előbb jelzitek a foglaló 1 alkalommal díjmentesen áthelyezhető másik meghirdetett alkalomra (a szabad helyek függvényében). További módosítások költsége 5.000 Ft/fő/alkalom. A foglaló visszatérítésére sajnos nincs lehetőség, de szabadon átadhatjátok a lehetőséget másik résztvevőnek.\n\n🧡 Kiscsoportos a foglalkozás felnőtteknek, alkalmanként 2-7 fő jöhet.\n\n🧡 Ha egyéni vagy családi, baráti programként más időpontban szeretnétek jönni, arra is van lehetőség. Megszervezitek, időpontot egyeztetünk és szeretettel várlak Benneteket.\n\n🧡 🅿️ Parkolni a busz végállomás előtti parkolóban lehet, a stúdió onnan 150 m!\n\n🧡 Regisztráljatok, szeretettel várlak Benneteket a Golden Bird Ceramics & Art Therapy Stúdióban!\n🏡 9726 Velem, Petőfi u. 6.\nKiss Katalin művészetterapeuta, rajztanár, keramikus\narttherapy.hu@gmail.com",
     "tags": [
-      "workshop"
+      "játssz",
+      "agyaggal",
+      "kreatív",
+      "workshop",
+      "kőszeg"
     ],
-    "image": "muse_jatssz-az-agyaggal-kreativ-workshop-2026-12-19.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_jatssz_az_agyaggal_kreativ_workshop_2026-12-19.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Velem"
   },
   {
-    "id": "muse-bejgli-lejaro-tura-2026-12-27",
+    "id": "muse-csendseta_a_karacsonyi_zajban_2026-12-20",
+    "name": "Csendséta a karácsonyi zajban – Országos természetcoaching kezdeményezés",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "10:00",
+    "location": "Velem",
+    "coords": {
+      "lat": 47.34705,
+      "lng": 16.48829
+    },
+    "description": "Helyszín: Velem (a pontos indulási találkozópontot e-mailben küldöm a regisztrálóknak)\n\nIdőpont: 2026. december 20. (vasárnap) 10:00–11:30 (másfél órás séta, összesen legfeljebb kétórás keretben)\n\nSétavezető: Péter Pál Péter – outdoor life coach, minősített erdőfürdő-vezető (Csodálatos Erdőutak)\n\nMiért pont most, és miért pont csendben?\n\nAz év vége a legtöbbünk számára a rohanásról, az ajándékok hajszolásáról és a véget nem érő teendőkről szól. Idén télen 24 független természetcoach fogott össze az ország különböző pontjain, hogy egy teljesen más élményt kínáljanak.\n\nArra hívlak, hogy adj magadnak két órát: lassulj le, szakadj ki a hétköznapi zajból, az állandó készenlétből, a feladatokból és az elvárásokból. Kapcsolódj a természettel és a saját belső természeteddel, hogy letisztultabban hangolódhass az ünnepekre.\n\nEz a séta nem kirándulás és nem erdőfürdő – ez egy természetcoaching-alapú csendséta. Egy másfél órás csendes séta a téli erdőben, ahol a természet, a csend és néhány egyszerű kérdés kísérnek az utadon, így a lelassulás mellett aktív belső munka is vár rád.\n\n🌲 Kinek szól és hogyan tudsz csatlakozni?\n\nA program kifejezetten felnőtteknek szól, és a meghitt, zavartalan belső munka érdekében maximum 12 főt tudok fogadni.\n\nA részvétel ingyenes, csupán előzetes regisztrációhoz kötött.\n\nRegisztráció itt: https://forms.gle/G3bAz6sty494MGsN9\n\n💚 Támogasd az erdőket és a természetkapcsolatot (opcionális):\n\nHa egyetértesz a céljainkkal – gondoskodás az erdőről, a természetről és a bolygóról, aki rólunk is gondoskodik –, hálásak vagyunk, ha lehetőségedhez mérten (ajánlottan minimum 2500 Ft-tal) közvetlenül támogatod a három javasolt kezdeményezés egyikét:\n\nJustbetterworld (faültetési kupon)\n\nErdőszeretet Szövetség\n\nKoru Természetkapcsolat Egyesület (az egyesület az adományokkal az outdoor life coachok által szervezett programokat támogatja – Bankszámlaszám: MagNet Bank 16200230-10051698)\n\n🌐 Az összes országos helyszín és további részletek:\n\nhttps://csendseta.my.canva.site/2026\n\n🎥 Videós meghívó: https://youtu.be/ADZwuBjB8UQ\n\nA séta az outdoor life coaching módszertannal dolgozó 24 független természetcoach összefogásával létrejött országos program része. Minden meghirdetett séta önálló esemény, amelynek lebonyolításáért az adott sétavezető vállal felelősséget.\n",
+    "tags": [
+      "csendséta",
+      "természetcoaching",
+      "séta",
+      "velem",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_csendseta_a_karacsonyi_zajban_2026-12-20.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
+  },
+  {
+    "id": "muse-bejgli_lejaro_tura_2026-12-27",
     "name": "Bejgli Lejáró Túra",
     "date": "2026-12-27",
     "endDate": "2026-12-27",
@@ -90,15 +148,180 @@
     "time": "09:00",
     "location": "Velem",
     "coords": {
-      "lat": 47.3658,
-      "lng": 16.4858
+      "lat": 47.34705,
+      "lng": 16.48829
     },
-    "description": "183 érdeklődő\n\n📍 Helyszín: Velem\n🌐 Forrás: https://www.facebook.com/events/2190647488515113/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "description": "Rajt: Hősök Kapuja\nTáv: kb. 7km\nÚtvonal: Szt.Vid, források, erdő",
     "tags": [
-      "túra"
+      "bejgli",
+      "lejáró",
+      "túra",
+      "kirándulás",
+      "természet",
+      "kőszeg"
     ],
-    "image": "muse_bejgli-lejaro-tura-2026-12-27.jpg",
-    "createdBy": "muse-import",
+    "image": "muse_bejgli_lejaro_tura_2026-12-27.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
+  },
+  {
+    "id": "muse-kitelepitesi_megemlekezes_2027-01-19",
+    "name": "Kitelepítési megemlékezés",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "end_date": "2027-01-19",
+    "time": "",
+    "location": "temető, kultúrház",
+    "coords": {
+      "lat": 47.36355,
+      "lng": 16.57649
+    },
+    "description": "",
+    "tags": [
+      "kitelepítési",
+      "megemlékezés",
+      "kőszeg"
+    ],
+    "image": "muse_kitelepitesi_megemlekezes_2027-01-19.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegfalva"
+  },
+  {
+    "id": "muse-kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
+    "name": "Kéktúra (OKT és RPDDK): Tömörd–Kőszeg, Bozsok–Írott-kő–Kőszeg",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "10:00",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.3892,
+      "lng": 16.5413
+    },
+    "description": "Ez lesz az első 2 napos kéktúránk, aminek során összekötjük a \"két kéket\" az ikonikus Írott-kőn álló kilátónál és egyben elkezdjük a Rockenbauer Pál Dél-dunántúli Kéket.\nAz első nap Tömördről megyünk Kőszegig, itt alszunk. A szállást előre foglaljuk, segítünk ebben, írj, ha biztosan jönnél és szükséged van szállásra! Másnap korán indulunk busszal Bozsokra, onnan túrázunk az Írott-kőre, majd vissza Kőszegre. Természetesen 1 napra is lehet csatlakozni.\n\nTalálkozó: Tömördön, az autóbusz-fordulóban 10.12-kor.\nTömegközlekedéssel a Kelenföldről 6.28-kor Savaria IC-vel tudtok jönni. A vonat 8.49-kor ér Szombathelyre, az állomás előtt kell átszállni a 9.50-kor induló 6611-es Volánbuszra, ami 10.12-re ér Tömördre.\nElső napi táv: 15,8 km\nszint: 180 m\nszállás Kőszegen, vacsora fakultatív este közösen, vásárolni még tudunk másnapra.\n\nMásodik nap Kőszegről 6.35-kor indulunk Bozsokra busszal, 7 órakor kezdjük a gyaloglást. \nMásodik napi táv: 21 km\nszint: 885 m\nVárhatóan 14-15 óra felé érünk Kőszegre, innen több járat van még Budapestre, reális a 16.32-es vonat, szombathelyi átszállással, 19.32-re ér Kelenföldre (ha sokat kell várni, akkor még tudunk Kőszegen meleg ételt enni).\n\nHa valaki ragaszkodik az autóhoz, Kőszegen tegye le, ott tud szombaton 9-kor buszra szállni és Szombathelyen ugyanarra a buszra átszállni Tömörd felé, amin a vonatosok is lesznek. A vasárnapi túrához is Kőszegen érdemes parkolni és ugyanarra, a 6.35-kor Bozsokra induló buszra felszállni.\n\nRészvételi díj: 5000 Ft/túranap, tehát csak arra a napra kell fizetned, amikor túrázol is velem\nTúravezető: Kálmán Dóra bronzjelvényes gyalogos túravezető\nJelentkezés: erdokcsajoksatobbi@gmail.com vagy az űrlapon:\nhttps://forms.gle/31etQ6qbe6J6YSeN8",
+    "tags": [
+      "kéktúra",
+      "okt",
+      "rpddk",
+      "tömörd",
+      "túra",
+      "kirándulás",
+      "természet",
+      "kőszeg"
+    ],
+    "image": "muse_kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Bozsok"
+  },
+  {
+    "id": "muse-koszegfalva_farsangi_hagyomanyok_2027-02-06",
+    "name": "Kőszegfalva farsangi hagyományok",
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "end_date": "2027-02-06",
+    "time": "",
+    "location": "Kőszegfalva",
+    "coords": {
+      "lat": 47.36355,
+      "lng": 16.57649
+    },
+    "description": "",
+    "tags": [
+      "kőszegfalva",
+      "farsangi",
+      "hagyományok",
+      "kőszeg"
+    ],
+    "image": "muse_koszegfalva_farsangi_hagyomanyok_2027-02-06.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegfalva"
+  },
+  {
+    "id": "muse-mingas_farsang_2027-02-07",
+    "name": "Mingás farsang",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "end_date": "2027-02-07",
+    "time": "",
+    "location": "kultúrház",
+    "coords": {
+      "lat": 47.36355,
+      "lng": 16.57649
+    },
+    "description": "",
+    "tags": [
+      "mingás",
+      "farsang",
+      "kőszeg"
+    ],
+    "image": "muse_mingas_farsang_2027-02-07.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegfalva"
+  },
+  {
+    "id": "muse-valentin_napi_paros_dartsverseny_2027-02-13",
+    "name": "Valentin napi páros dartsverseny",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "",
+    "location": "Kőszegfalvi Klub",
+    "coords": {
+      "lat": 47.36355,
+      "lng": 16.57649
+    },
+    "description": "",
+    "tags": [
+      "valentin",
+      "napi",
+      "páros",
+      "dartsverseny",
+      "kőszeg"
+    ],
+    "image": "muse_valentin_napi_paros_dartsverseny_2027-02-13.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegfalva"
+  },
+  {
+    "id": "muse-jatssz_az_agyaggal_kreativ_workshop_2026-12-29",
+    "name": "„Játssz az agyaggal!” kreatív workshop",
+    "date": "2026-12-29",
+    "endDate": "2026-12-29",
+    "end_date": "2026-12-29",
+    "time": "10:00",
+    "location": "Petőfi u. 6.",
+    "coords": {
+      "lat": 47.34705,
+      "lng": 16.48829
+    },
+    "description": " 🧡 Énidő, meditáció, élmény, „földelés”, lassulás, terápia, játék, teremtő erő… alkotás és különleges, egyedi alkotások.\n\n🧡 Ha saját készítésű, egyedi tárgyakkal szereted körülvenni magadat, ilyenekből szeretnél teázni, kávézni vagy ilyen különleges ajándékkal lepnéd meg szeretteidet – itt a helyed!\n\n🧡 Több ezer éves technika a \"primitív fazekasság\" és van ahol ma is élő hagyomány! A wokshopon elsajátított technikákkal most Te is megtapasztalhatod a belefeledkezés élményét, az alkotás izgalmát, örömét.\n\n🧡 „Marokedények” készítése, agyaghurkákból való építkezés, felületdíszítések, kézikorongok használata...\n\n🧡 A foglalkozáson az un. \"primitív fazekasság\" az agyag megmunkálásának a módja, viszont PROFESSZIONÁLIS alapanyaggal, MAGASTŰZŰ fehérre kiégő samottos masszából alkothattok, és a mázak is ehhez illeszkednek. Alkotásaitok 1200 fokon (vagy fölötte) kerülnek kiégetésre, a mai használati igényeket teljes mértékben kielégítik. Készülhetnek csészék, bögrék, tálkák, kaspó, kincses dobozok...\n\n🧡 Az utómunkálatokat elvégzem (retusálás, mázazás, 2 db égetés) és január végén vehetitek át a remekműveiteket!\n\n🧡 A foglalkozás díja 32.000 Ft/fő (mely magában foglalja az alapanyagokat, a tanítást, utómunkálatokat, égetési költséget) és nagyságtól függően 2-3-4 db tárgyat készíthettek, ha többet szeretnétek arra is van lehetőség a helyszínen való plusz díj fizetésével!\n\n🧡 Jelentkezzetek az arttherapy.hu@gmail.com email címen, amit visszaigazolok, majd a megadott számlaszámra 16.000 Ft befizetésével tudtok helyet foglalni. A maradékot a foglalkozás megkezdése előtt a helyszínen kp. szükséges rendezni.\nLemondás esetén, ha legalább 48 órával előbb jelzitek a foglaló 1 alkalommal díjmentesen áthelyezhető másik meghirdetett alkalomra (a szabad helyek függvényében). További módosítások költsége 5.000 Ft/fő/alkalom. A foglaló visszatérítésére sajnos nincs lehetőség, de szabadon átadhatjátok a lehetőséget másik résztvevőnek.\n\n🧡 Kiscsoportos a foglalkozás felnőtteknek, alkalmanként 2-7 fő jöhet.\n\n🧡 Ha egyéni vagy családi, baráti programként más időpontban szeretnétek jönni, arra is van lehetőség. Megszervezitek, időpontot egyeztetünk és szeretettel várlak Benneteket.\n\n🧡 🅿️ Parkolni a busz végállomás előtti parkolóban lehet, a stúdió onnan 150 m!\n\n🧡 Regisztráljatok, szeretettel várlak Benneteket a Golden Bird Ceramics & Art Therapy Stúdióban!\n🏡 9726 Velem, Petőfi u. 6.\nKiss Katalin művészetterapeuta, rajztanár, keramikus\narttherapy.hu@gmail.com",
+    "tags": [
+      "játssz",
+      "agyaggal",
+      "kreatív",
+      "workshop",
+      "kőszeg"
+    ],
+    "image": "muse_jatssz_az_agyaggal_kreativ_workshop_2026-12-29.webp",
+    "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false,

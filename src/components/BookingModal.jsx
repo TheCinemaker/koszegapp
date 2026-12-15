@@ -259,47 +259,57 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                 animate={{ y: 0 }}
                 exit={{ y: "100%" }}
                 transition={{ type: "spring", damping: 25, stiffness: 300 }}
+                role="dialog"
+                aria-modal="true"
+                aria-labelledby="booking-modal-title"
                 className="
                     relative w-full max-w-lg 
-                    bg-[#f2f2f7] dark:bg-zinc-900 
-                    rounded-t-[2rem] sm:rounded-[2rem] 
+                    bg-surface-light dark:bg-surface-dark 
+                    rounded-t-3xl sm:rounded-3xl 
+                    border border-brand/10 dark:border-white/10
                     shadow-2xl overflow-hidden 
                     pointer-events-auto
                     h-[93vh] max-h-[93vh] flex flex-col
                 "
             >
                 {/* Header with Provider Info */}
-                <div className="relative p-5 bg-white dark:bg-zinc-800 z-10 shadow-sm shrink-0 flex items-center justify-between">
+                <div className="relative p-5 bg-surface-card dark:bg-surface-card-dark border-b border-brand/10 dark:border-white/10 z-10 shadow-sm shrink-0 flex items-center justify-between">
                     <div className="flex items-center gap-3">
-                        <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-xl shadow-lg shadow-indigo-500/20 text-white font-black">
+                        <div className="w-12 h-12 rounded-xl bg-brand dark:bg-brand-deep border border-gold/40 flex items-center justify-center text-xl shadow-lg shadow-brand/20 text-gold-light font-black">
                             {provider.business_name.charAt(0)}
                         </div>
                         <div>
                             <div className="flex items-center gap-1.5 mb-0.5">
-                                <span className="px-1.5 py-0.5 rounded bg-zinc-100 dark:bg-zinc-700 text-[8px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-300">
+                                <span className="px-2 py-0.5 rounded-full bg-brand-soft dark:bg-white/10 text-[10px] font-black uppercase tracking-widest text-brand dark:text-gold-light">
                                     {provider.category}
                                 </span>
                             </div>
-                            <h2 className="text-xl font-black text-zinc-900 dark:text-white leading-none tracking-tight">{provider.business_name}</h2>
+                            <h2 id="booking-modal-title" className="text-xl font-black text-slate-900 dark:text-white leading-none tracking-tight">{provider.business_name}</h2>
                         </div>
                     </div>
                     
-                    <button onClick={onClose} className="w-8 h-8 flex items-center justify-center bg-zinc-100 dark:bg-zinc-700/50 rounded-full hover:bg-zinc-200 transition-colors">
-                        <IoClose className="text-lg text-zinc-500" />
+                    <button
+                        type="button"
+                        onClick={onClose}
+                        aria-label="Bezárás"
+                        className="w-9 h-9 flex items-center justify-center bg-brand-soft dark:bg-white/10 rounded-full hover:bg-brand/15 dark:hover:bg-white/20 transition-colors"
+                    >
+                        <IoClose className="text-lg text-slate-700 dark:text-zinc-200" />
                     </button>
                 </div>
 
                 {/* Date Selection Strip */}
-                <div className="relative p-3 bg-white/40 dark:bg-zinc-800/40 backdrop-blur-md shrink-0 border-b border-zinc-200/50 dark:border-white/5">
+                <div className="relative p-3 bg-surface-card/70 dark:bg-surface-card-dark/70 backdrop-blur-md shrink-0 border-b border-brand/10 dark:border-white/10">
                     <div className="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-hide px-1 relative">
                         
                         {/* Fix Naptár választó ikon */}
                         <div className="sticky left-0 z-10 shrink-0">
-                            <label className="flex flex-col items-center justify-center min-w-[3.5rem] py-2 bg-indigo-50 dark:bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 rounded-xl cursor-pointer shadow-sm border border-indigo-200 dark:border-indigo-500/30 hover:scale-105 active:scale-95 transition-all">
+                            <label className="flex flex-col items-center justify-center min-w-[3.5rem] py-2 bg-gold-soft dark:bg-brand-deep text-brand dark:text-gold-light rounded-xl cursor-pointer shadow-sm border border-gold/40 dark:border-gold/30 hover:scale-105 active:scale-95 transition-all">
                                 <IoCalendar className="text-xl mb-1" />
-                                <span className="text-[9px] font-black uppercase tracking-tighter">Választ</span>
+                                <span className="text-[10px] font-black uppercase tracking-tighter">Választ</span>
                                 <input 
                                     type="date" 
+                                    aria-label="Dátum kiválasztása"
                                     className="absolute inset-0 w-full h-full opacity-0 cursor-pointer" 
                                     value={format(selectedDate, 'yyyy-MM-dd')}
                                     min={format(startOfToday(), 'yyyy-MM-dd')}
@@ -313,7 +323,7 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                                 />
                             </label>
                             {/* Fade Edge */}
-                            <div className="absolute top-0 -right-4 w-4 h-full bg-gradient-to-r from-white/90 dark:from-zinc-900/90 to-transparent pointer-events-none" />
+                            <div className="absolute top-0 -right-4 w-4 h-full bg-gradient-to-r from-surface-card/90 dark:from-surface-card-dark/90 to-transparent pointer-events-none" />
                         </div>
 
                         {(()=>{
@@ -332,20 +342,21 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                                 return (
                                     <motion.button
                                         key={i}
+                                        type="button"
                                         whileTap={{ scale: 0.95 }}
                                         onClick={() => { setSelectedDate(date); setSelectedSlot(null); }}
                                         className={`
                                             flex-shrink-0 flex-1 min-w-[3.5rem] py-2 rounded-xl flex flex-col items-center justify-center transition-all duration-300
                                             ${isSelected
-                                                ? 'bg-zinc-900 dark:bg-white text-white dark:text-black shadow-lg shadow-black/10 scale-105'
-                                                : 'bg-white dark:bg-zinc-800/40 text-zinc-500 border border-zinc-200/50 dark:border-white/5 hover:bg-zinc-50 dark:hover:bg-zinc-700/50'}
+                                                ? 'bg-brand dark:bg-gold text-white dark:text-surface-dark border border-gold/40 shadow-lg shadow-brand/20 scale-105'
+                                                : 'bg-surface-card dark:bg-surface-card-dark text-slate-700 dark:text-zinc-200 border border-brand/10 dark:border-white/10 hover:border-gold/40'}
                                         `}
                                     >
-                                        <span className={`text-[8px] font-black uppercase tracking-tighter mb-0.5 ${isSelected ? 'opacity-70' : 'text-zinc-400'}`}>
+                                        <span className={`text-[10px] font-black uppercase tracking-tighter mb-0.5 ${isSelected ? 'opacity-90' : 'text-slate-600 dark:text-zinc-300'}`}>
                                             {format(date, 'MMM', { locale: hu })}
                                         </span>
                                         <span className="text-base font-black tracking-tight leading-none">{format(date, 'd')}</span>
-                                        <span className={`text-[8px] font-bold mt-0.5 ${isSelected ? 'opacity-70' : 'text-zinc-400'}`}>
+                                        <span className={`text-[10px] font-bold mt-0.5 ${isSelected ? 'opacity-90' : 'text-slate-600 dark:text-zinc-300'}`}>
                                             {isToday ? 'Ma' : format(date, 'EEE', { locale: hu })}
                                         </span>
                                     </motion.button>
@@ -358,14 +369,14 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                 {/* Slots Grid */}
                 <div className="flex-1 overflow-y-auto p-6 scrollbar-hide">
                     <div className="mb-4 flex items-center justify-between px-1">
-                        <h3 className="text-xs font-black uppercase tracking-widest text-zinc-400">Szabad időpontok</h3>
-                        {availableSlots.length > 0 && <span className="text-[10px] font-bold text-zinc-400 bg-zinc-100 dark:bg-white/5 px-2 py-0.5 rounded-full">{availableSlots.length} elérhető</span>}
+                        <h3 className="text-xs font-black uppercase tracking-widest text-slate-700 dark:text-zinc-300">Szabad időpontok</h3>
+                        {availableSlots.length > 0 && <span className="text-[11px] font-bold text-brand dark:text-gold-light bg-brand-soft dark:bg-white/10 px-2.5 py-0.5 rounded-full">{availableSlots.length} elérhető</span>}
                     </div>
 
                     {loading ? (
                         <div className="flex flex-col items-center justify-center py-12 gap-3">
-                            <div className="animate-spin w-8 h-8 border-2 border-zinc-300 border-t-zinc-900 dark:border-zinc-700 dark:border-t-white rounded-full" />
-                            <p className="text-[10px] font-bold uppercase tracking-widest text-zinc-400">Időpontok keresése...</p>
+                            <div className="w-10 h-10 border-4 border-brand dark:border-gold-light border-t-transparent rounded-2xl animate-spin" />
+                            <p className="text-xs font-medium text-slate-600 dark:text-zinc-300 tracking-wide">Időpontok keresése...</p>
                         </div>
                     ) : availableSlots.length > 0 ? (
                         <div className="grid grid-cols-3 gap-3">
@@ -374,19 +385,20 @@ export default function BookingModal({ isOpen, onClose, provider }) {
 
                                 let statusClasses = '';
                                 if (slot.status === 'own') {
-                                    statusClasses = 'bg-amber-500/10 text-amber-600 border border-amber-500/20 cursor-default';
+                                    statusClasses = 'bg-gold/15 text-gold-text dark:text-gold-light border-gold/40 cursor-default';
                                 } else if (slot.status === 'booked') {
-                                    statusClasses = 'bg-red-50 dark:bg-red-500/5 text-red-400 dark:text-red-500/50 border border-red-200 dark:border-red-500/20 opacity-60 cursor-not-allowed';
+                                    statusClasses = 'bg-rose-500/10 text-rose-700 dark:text-rose-300 border-rose-500/25 opacity-65 cursor-not-allowed';
                                 } else {
                                     // Available
                                     statusClasses = isSelected
-                                        ? 'bg-zinc-900 dark:bg-white border-transparent text-white dark:text-black shadow-lg shadow-black/10 ring-4 ring-zinc-900/10 dark:ring-white/10'
-                                        : 'bg-green-50/50 dark:bg-green-500/5 border border-green-300/50 dark:border-green-500/30 text-green-700 dark:text-green-400 hover:bg-green-100 dark:hover:bg-green-500/10';
+                                        ? 'bg-brand dark:bg-brand-deep border-gold text-white shadow-lg shadow-brand/20 ring-2 ring-gold/40'
+                                        : 'bg-emerald-500/10 border-emerald-600/30 dark:border-emerald-400/30 text-emerald-800 dark:text-emerald-300 hover:bg-emerald-500/20';
                                 }
 
                                 return (
                                     <motion.button
                                         key={i}
+                                        type="button"
                                         whileHover={slot.status === 'available' ? { scale: 1.02, y: -2 } : {}}
                                         whileTap={slot.status === 'available' ? { scale: 0.98 } : {}}
                                         onClick={() => {
@@ -395,83 +407,86 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                                         }}
                                         disabled={slot.status === 'booked'}
                                         className={`
-                                            relative py-4 rounded-2xl text-xs font-black border transition-all duration-200
+                                            relative py-4 rounded-xl text-xs font-black border transition-all duration-200
                                             ${statusClasses}
                                             flex flex-col items-center justify-center gap-0.5
                                         `}
                                     >
                                         {format(slot.date, 'HH:mm')}
-                                        {slot.status === 'own' && <span className="text-[8px] uppercase tracking-tighter">Sajátod</span>}
-                                        {isSelected && <motion.div layoutId="slot-check" className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-green-500 rounded-full flex items-center justify-center text-[10px] text-white shadow-sm border-2 border-white dark:border-zinc-900"><IoCheckmark /></motion.div>}
+                                        {slot.status === 'own' && <span className="text-[10px] uppercase tracking-tighter">Sajátod</span>}
+                                        {isSelected && <motion.div layoutId="slot-check" className="absolute -top-1.5 -right-1.5 w-4 h-4 bg-gold rounded-full flex items-center justify-center text-[10px] text-surface-dark shadow-sm border-2 border-surface-card dark:border-surface-dark"><IoCheckmark /></motion.div>}
                                     </motion.button>
                                 );
                             })}
                         </div>
                     ) : (
                         <div className="flex flex-col items-center justify-center py-16 text-center px-8">
-                            <IoCalendar className="text-4xl mb-4 text-slate-300 dark:text-zinc-600" />
-                            <h4 className="text-sm font-bold text-zinc-900 dark:text-white mb-1">Nincs szabad időpont</h4>
-                            <p className="text-[11px] text-zinc-500 leading-relaxed">Sajnos erre a napra minden hely elkelt, vagy a szolgáltató nem fogad vendégeket.</p>
+                            <IoCalendar className="text-4xl mb-4 text-slate-400 dark:text-zinc-400" />
+                            <h4 className="text-sm font-bold text-slate-900 dark:text-white mb-1">Nincs szabad időpont</h4>
+                            <p className="text-xs text-slate-600 dark:text-zinc-300 leading-relaxed">Sajnos erre a napra minden hely elkelt, vagy a szolgáltató nem fogad vendégeket.</p>
                         </div>
                     )}
                 </div>
                 {/* Notes Input */}
                 <div className="px-5 py-2 shrink-0">
-                    <label className="text-[10px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-400 ml-2 mb-1 block">
+                    <label htmlFor="booking-notes" className="text-[10px] font-black uppercase tracking-widest text-slate-700 dark:text-zinc-300 ml-2 mb-1 block">
                         Megjegyzés
                     </label>
                     <input
+                        id="booking-notes"
                         type="text"
                         value={notes}
                         onChange={(e) => setNotes(e.target.value)}
                         placeholder="Pl. Hosszú hajam van..."
                         className="
                             w-full h-11 px-4 resize-none
-                            bg-[#f2f2f7] dark:bg-black/30 
-                            border-0 rounded-2xl
-                            text-sm font-medium text-zinc-900 dark:text-white 
-                            placeholder-zinc-400 
-                            focus:outline-none focus:ring-2 focus:ring-indigo-500/30
+                            bg-surface-card dark:bg-surface-card-dark 
+                            border border-brand/15 dark:border-white/10 rounded-xl
+                            text-sm font-medium text-slate-900 dark:text-white 
+                            placeholder-slate-500 dark:placeholder-zinc-400 
+                            focus:outline-none focus:ring-2 focus:ring-gold/50
                             shadow-inner
                         "
                     />
                 </div>
 
                 {/* Footer Action */}
-                <div className="p-5 bg-white dark:bg-zinc-800 border-t border-zinc-100 dark:border-white/5 shrink-0 safe-area-bottom">
+                <div className="p-5 bg-surface-card dark:bg-surface-card-dark border-t border-brand/10 dark:border-white/10 shrink-0 safe-area-bottom">
                     {user ? (
                         <button
+                            type="button"
                             onClick={handleBook}
                             disabled={!selectedSlot || loading}
                             className="
-                                w-full h-12 rounded-full 
-                                bg-zinc-900 dark:bg-white 
-                                text-white dark:text-black font-black text-xs uppercase tracking-widest
-                                shadow-lg shadow-black/10 
+                                w-full h-12 rounded-xl 
+                                bg-brand text-white border border-gold/30
+                                font-black text-xs uppercase tracking-widest
+                                shadow-lg shadow-brand/20 
                                 flex items-center justify-center gap-2
                                 disabled:opacity-50 disabled:grayscale transition-all
-                                active:scale-95 hover:scale-[1.02]
+                                active:scale-95 hover:opacity-90
                             "
                         >
                             {loading ? 'Folyamatban...' : 'Foglalás Véglegesítése'}
                         </button>
                     ) : (
                         <div className="flex flex-col items-center gap-2">
-                            <span className="text-[10px] uppercase font-black tracking-widest text-zinc-400">Foglaláshoz bejelentkezés szükséges</span>
+                            <span className="text-[11px] uppercase font-black tracking-widest text-slate-600 dark:text-zinc-300">Foglaláshoz bejelentkezés szükséges</span>
                             <button
+                                type="button"
                                 onClick={() => {
                                     const redirectUri = encodeURIComponent(`/idopontfoglalas?openProvider=${provider.id}`);
                                     navigate(`/pass/register?redirectTo=${redirectUri}`);
                                 }}
                                 className="
-                                    w-full h-12 rounded-full 
-                                    bg-indigo-600 text-white 
+                                    w-full h-12 rounded-xl 
+                                    bg-brand text-white border border-gold/30
                                     font-black text-xs uppercase tracking-widest
                                     shadow-lg flex items-center justify-center gap-2
-                                    active:scale-95 hover:scale-[1.02] transition-transform
+                                    active:scale-95 hover:opacity-90 transition-all
                                 "
                             >
-                                Belépés ITT <IoArrowForward className="text-lg" />
+                                Belépés ITT <IoArrowForward className="text-lg text-gold-light" />
                             </button>
                         </div>
                     )}
@@ -484,34 +499,35 @@ export default function BookingModal({ isOpen, onClose, provider }) {
                             initial={{ opacity: 0, scale: 0.95 }}
                             animate={{ opacity: 1, scale: 1 }}
                             exit={{ opacity: 0, scale: 0.95 }}
-                            className="absolute inset-0 z-50 bg-[#f2f2f7]/95 dark:bg-zinc-900/95 backdrop-blur-xl flex flex-col items-center justify-center p-6"
+                            className="absolute inset-0 z-50 bg-surface-light/95 dark:bg-surface-dark/95 backdrop-blur-xl flex flex-col items-center justify-center p-6"
                         >
-                            <div className="bg-white dark:bg-zinc-800/80 p-6 rounded-[2rem] shadow-2xl w-full max-w-sm border border-zinc-200/50 dark:border-white/10 text-center relative overflow-hidden">
-                                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-red-500 to-rose-400"></div>
-                                <div className="w-16 h-16 bg-red-50 dark:bg-red-500/10 text-red-500 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4 border border-red-100 dark:border-red-500/20">
+                            <div className="bg-surface-card dark:bg-surface-card-dark p-6 rounded-3xl shadow-2xl w-full max-w-sm border border-brand/10 dark:border-white/10 text-center relative overflow-hidden">
+                                <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-rose-600 to-rose-400"></div>
+                                <div className="w-16 h-16 bg-rose-500/10 text-rose-600 dark:text-rose-400 rounded-2xl flex items-center justify-center text-3xl mx-auto mb-4 border border-rose-500/20">
                                     <IoClose />
                                 </div>
-                                <h3 className="text-xl font-black text-zinc-900 dark:text-white mb-2 tracking-tight">Lemondod az időpontot?</h3>
-                                <p className="text-sm font-bold text-zinc-500 mb-6 bg-zinc-50 dark:bg-black/20 py-2 rounded-xl border border-zinc-100 dark:border-white/5">
+                                <h3 className="text-xl font-black text-slate-900 dark:text-white mb-2 tracking-tight">Lemondod az időpontot?</h3>
+                                <p className="text-sm font-bold text-slate-700 dark:text-zinc-200 mb-6 bg-surface-light dark:bg-surface-dark py-2 rounded-xl border border-brand/10 dark:border-white/10">
                                     {format(cancellingSlot.date, 'yyyy. MMM d., HH:mm', { locale: hu })}
                                 </p>
                                 
                                 <div className="text-left mb-6">
-                                    <label className="text-[10px] font-black uppercase tracking-widest text-zinc-500 dark:text-zinc-400 ml-2 mb-1 block">
+                                    <label htmlFor="booking-cancel-notes" className="text-[10px] font-black uppercase tracking-widest text-slate-700 dark:text-zinc-300 ml-2 mb-1 block">
                                         Megjegyzés (Opcionális)
                                     </label>
                                     <input
+                                        id="booking-cancel-notes"
                                         type="text"
                                         value={cancelNotes}
                                         onChange={(e) => setCancelNotes(e.target.value)}
                                         placeholder="Pl. Közbejött valami..."
                                         className="
                                             w-full h-11 px-4 
-                                            bg-[#f2f2f7] dark:bg-black/30 
-                                            border-0 rounded-2xl
-                                            text-sm font-medium text-zinc-900 dark:text-white 
-                                            placeholder-zinc-400 
-                                            focus:outline-none focus:ring-2 focus:ring-red-500/30
+                                            bg-surface-light dark:bg-surface-dark 
+                                            border border-brand/15 dark:border-white/10 rounded-xl
+                                            text-sm font-medium text-slate-900 dark:text-white 
+                                            placeholder-slate-500 dark:placeholder-zinc-400 
+                                            focus:outline-none focus:ring-2 focus:ring-rose-500/40
                                             shadow-inner transition-shadow
                                         "
                                     />
@@ -519,16 +535,18 @@ export default function BookingModal({ isOpen, onClose, provider }) {
 
                                 <div className="flex flex-col gap-2">
                                     <button
+                                        type="button"
                                         onClick={handleCancelBooking}
                                         disabled={loading}
-                                        className="w-full h-12 rounded-[1.25rem] bg-red-500 text-white font-black text-xs uppercase tracking-widest shadow-lg shadow-red-500/20 flex items-center justify-center gap-2 active:scale-95 hover:scale-[1.02] transition-all disabled:opacity-50 disabled:grayscale"
+                                        className="w-full h-12 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-black text-xs uppercase tracking-widest shadow-lg shadow-rose-600/20 flex items-center justify-center gap-2 active:scale-95 transition-all disabled:opacity-50 disabled:grayscale"
                                     >
                                         {loading ? 'Folyamatban...' : 'Igen, Lemondom'}
                                     </button>
                                     <button
+                                        type="button"
                                         onClick={() => { setCancellingSlot(null); setCancelNotes(''); }}
                                         disabled={loading}
-                                        className="w-full h-12 rounded-[1.25rem] bg-zinc-100 dark:bg-zinc-700/50 text-zinc-900 dark:text-white font-black text-xs uppercase tracking-widest active:scale-95 hover:bg-zinc-200 dark:hover:bg-zinc-700 transition-all disabled:opacity-50"
+                                        className="w-full h-12 rounded-xl bg-brand-soft dark:bg-white/10 text-slate-900 dark:text-white font-black text-xs uppercase tracking-widest active:scale-95 hover:bg-brand/15 dark:hover:bg-white/20 transition-all disabled:opacity-50"
                                     >
                                         Mégsem
                                     </button>

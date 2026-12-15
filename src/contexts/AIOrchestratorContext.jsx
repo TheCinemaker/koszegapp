@@ -48,44 +48,38 @@ export function AIOrchestratorProvider({ children, appData, weather }) {
     // ==========================================
     useEffect(() => {
         if (!("geolocation" in navigator)) return;
+        let watchId = null;
+        let cancelled = false;
 
-        const watchId = navigator.geolocation.watchPosition(
-            (position) => {
-                const { latitude, longitude, speed } = position.coords;
+        const startSilentWatchIfGranted = async () => {
+            try {
+                if (!navigator.permissions?.query) return;
+                const perm = await navigator.permissions.query({ name: 'geolocation' });
+                if (cancelled || perm.state !== 'granted') return;
 
-                const dist = getDistance(
-                    latitude,
-                    longitude,
-                    MAIN_SQUARE.lat,
-                    MAIN_SQUARE.lng
+                watchId = navigator.geolocation.watchPosition(
+                    (position) => {
+                        const { latitude, longitude, speed } = position.coords;
+                        const dist = getDistance(latitude, longitude, MAIN_SQUARE.lat, MAIN_SQUARE.lng);
+                        setUserLocation({
+                            lat: latitude,
+                            lng: longitude,
+                            distanceToMainSquare: dist,
+                            speed: speed || 0
+                        });
+                        updateLocation({ latitude, longitude, speed: speed || 0 });
+                    },
+                    (err) => console.warn("Location error:", err),
+                    { enableHighAccuracy: false, maximumAge: 30000, timeout: 15000 }
                 );
+            } catch {}
+        };
 
-                const locationPayload = {
-                    lat: latitude,
-                    lng: longitude,
-                    distanceToMainSquare: dist,
-                    speed: speed || 0
-                };
-
-                setUserLocation(locationPayload);
-
-                updateLocation({
-                    latitude,
-                    longitude,
-                    speed: speed || 0
-                });
-
-                // console.log("📍 LIVE:", locationPayload);
-            },
-            (err) => console.warn("Location error:", err),
-            {
-                enableHighAccuracy: true,
-                maximumAge: 10000,
-                timeout: 15000
-            }
-        );
-
-        return () => navigator.geolocation.clearWatch(watchId);
+        startSilentWatchIfGranted();
+        return () => {
+            cancelled = true;
+            if (watchId !== null) navigator.geolocation.clearWatch(watchId);
+        };
     }, []);
 
     // ==========================================

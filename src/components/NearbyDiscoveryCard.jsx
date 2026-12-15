@@ -107,13 +107,20 @@ const NearbyDiscoveryCard = ({ appData }) => {
     const { location, requestLocation, startWatching, stopWatching } = useContext(LocationContext);
     const [greetingIndex, setGreetingIndex] = useState(0);
     const [mode, setMode] = useState('contextual');
+    const [thumbFailed, setThumbFailed] = useState(false);
 
     useEffect(() => {
-        startWatching();
+        let active = true;
+        if (navigator.permissions?.query) {
+            navigator.permissions.query({ name: 'geolocation' }).then((res) => {
+                if (active && res.state === 'granted') startWatching();
+            }).catch(() => {});
+        }
         const interval = setInterval(() => {
             setGreetingIndex(prev => (prev + 1) % 3);
         }, 15000);
         return () => {
+            active = false;
             stopWatching();
             clearInterval(interval);
         };
@@ -176,57 +183,64 @@ const NearbyDiscoveryCard = ({ appData }) => {
     if (isInTown && closestItem) {
         const Icon = closestItem.settingsIcon || Landmark;
         return (
-            <div className="relative group">
-                <div className="relative overflow-hidden rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-gold/25 dark:border-gold/30 shadow-card hover:shadow-floating transition-all duration-300">
-                    <button
-                        onClick={(e) => {
-                            e.preventDefault();
-                            e.stopPropagation();
-                            setMode(mode === 'contextual' ? 'walking' : 'contextual');
-                        }}
-                        className="absolute bottom-3 right-3 z-20 flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-light dark:bg-white/10 text-[10px] font-bold uppercase tracking-wider text-gold-text dark:text-gold-light border border-gold/30 hover:bg-brand hover:text-gold-light transition-colors active:scale-95"
-                    >
-                        {mode === 'contextual' ? (
-                            <><Footprints className="w-3 h-3" /> Séta mód</>
-                        ) : (
-                            <><RotateCcw className="w-3 h-3" /> Most ajánlott</>
-                        )}
-                    </button>
+            <div className="rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/90 dark:border-white/[0.08] hover:border-gold/45 shadow-card hover:shadow-floating transition-all duration-300 p-4 sm:p-5">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3.5">
+                    <Link to={closestItem.to} className="group flex items-center gap-3.5 sm:gap-4 flex-1 min-w-0">
+                        <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl overflow-hidden shrink-0 bg-slate-100 dark:bg-white/[0.06] text-brand dark:text-gold-light flex items-center justify-center border border-slate-200/80 dark:border-white/[0.08]">
+                            {closestItem.thumbSrc && !thumbFailed ? (
+                                <img
+                                    src={closestItem.thumbSrc}
+                                    alt={closestItem.name}
+                                    loading="lazy"
+                                    decoding="async"
+                                    onError={() => setThumbFailed(true)}
+                                    className="w-full h-full object-cover"
+                                />
+                            ) : (
+                                <Icon className="w-6 h-6" />
+                            )}
+                        </div>
 
-                    <Link to={closestItem.to} className="block p-4 sm:p-5 pb-11 sm:pb-5">
-                        <div className="flex items-center gap-4 sm:gap-5">
-                            <div className="w-14 h-14 sm:w-16 sm:h-16 rounded-xl overflow-hidden shrink-0 bg-brand text-gold-light flex items-center justify-center border border-slate-200/80 dark:border-white/10 shadow-card">
-                                {closestItem.thumbSrc ? (
-                                    <img
-                                        src={closestItem.thumbSrc}
-                                        alt={closestItem.name}
-                                        className="w-full h-full object-cover"
-                                    />
-                                ) : (
-                                    <Icon className="w-6 h-6" />
-                                )}
-                            </div>
-
-                            <div className="flex-1 min-w-0">
-                                <p className="text-[11px] font-bold uppercase tracking-wider text-gold-text dark:text-gold-light mb-0.5 truncate">
-                                    {closestItem.greeting}
-                                </p>
-                                <h3 className="text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-tight mb-1 truncate">
-                                    {closestItem.name}
-                                </h3>
-                                <div className="flex items-center gap-1.5 text-slate-500 dark:text-zinc-400">
-                                    <MapPin className="w-3.5 h-3.5 text-gold-text dark:text-gold-light shrink-0" />
-                                    <span className="text-xs font-semibold">
-                                        {closestItem.humanDist}
-                                    </span>
-                                </div>
-                            </div>
-
-                            <div className="hidden md:flex w-10 h-10 rounded-xl bg-brand text-gold-light border border-gold/30 items-center justify-center group-hover:opacity-90 transition-opacity shrink-0">
-                                <ArrowRight className="w-5 h-5" />
+                        <div className="flex-1 min-w-0">
+                            <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold-text dark:text-gold-light mb-0.5 truncate">
+                                {closestItem.greeting}
+                            </p>
+                            <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug mb-1 truncate group-hover:text-brand dark:group-hover:text-gold-light transition-colors">
+                                {closestItem.name}
+                            </h2>
+                            <div className="flex items-center gap-1.5 text-slate-600 dark:text-zinc-300">
+                                <MapPin className="w-3.5 h-3.5 text-gold-text dark:text-gold-light shrink-0" />
+                                <span className="text-xs font-medium">
+                                    {closestItem.humanDist}
+                                </span>
                             </div>
                         </div>
                     </Link>
+
+                    <div className="flex items-center justify-between sm:justify-end gap-2 shrink-0">
+                        <button
+                            type="button"
+                            onClick={() => {
+                                setThumbFailed(false);
+                                setMode(mode === 'contextual' ? 'walking' : 'contextual');
+                            }}
+                            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-slate-100 dark:bg-white/[0.06] text-[11px] font-semibold text-slate-700 dark:text-zinc-200 border border-slate-200/80 dark:border-white/[0.08] hover:border-gold/45 transition-colors active:scale-95"
+                        >
+                            {mode === 'contextual' ? (
+                                <><Footprints className="w-3.5 h-3.5 text-gold-text dark:text-gold-light" /> Séta mód</>
+                            ) : (
+                                <><RotateCcw className="w-3.5 h-3.5 text-gold-text dark:text-gold-light" /> Most ajánlott</>
+                            )}
+                        </button>
+
+                        <Link
+                            to={closestItem.to}
+                            aria-label={`${closestItem.name} megnyitása`}
+                            className="hidden md:flex w-9 h-9 rounded-xl bg-brand text-gold-light border border-gold/30 items-center justify-center hover:opacity-90 transition-opacity shrink-0"
+                        >
+                            <ArrowRight className="w-4 h-4" />
+                        </Link>
+                    </div>
                 </div>
             </div>
         );
@@ -236,21 +250,21 @@ const NearbyDiscoveryCard = ({ appData }) => {
     const roadKm = distFromKoszeg !== null ? Math.max(25, Math.round(distFromKoszeg * 1.18)) : null;
 
     return (
-        <div className="rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/80 dark:border-white/10 shadow-card p-5 sm:p-6">
+        <div className="rounded-2xl bg-surface-card dark:bg-surface-card-dark border border-slate-200/90 dark:border-white/[0.08] shadow-card p-4 sm:p-5">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
                 <div className="flex items-start gap-3.5 min-w-0">
-                    <div className="w-11 h-11 rounded-xl bg-brand text-gold-light border border-gold/30 flex items-center justify-center shrink-0 shadow-card">
+                    <div className="w-11 h-11 rounded-xl bg-slate-100 dark:bg-white/[0.06] text-brand dark:text-gold-light border border-slate-200/80 dark:border-white/[0.08] flex items-center justify-center shrink-0">
                         <Compass className="w-5 h-5" />
                     </div>
                     <div className="min-w-0">
-                        <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-gold-text dark:text-gold-light mb-0.5">
+                        <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-gold-text dark:text-gold-light mb-0.5">
                             {roadKm ? `Kőszegtől ~${roadKm} km-re jársz` : 'Tervezd meg a kőszegi utad'}
                         </p>
-                        <h3 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
+                        <h2 className="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-snug">
                             {roadKm
                                 ? `Kb. ${formatDriveTime(roadKm)} autóval az Alpokalja ékszerdobozáig`
                                 : 'Hétvégi kiruccanás, borozók és történelmi séták egy helyen'}
-                        </h3>
+                        </h2>
                     </div>
                 </div>
 

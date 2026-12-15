@@ -2,24 +2,12 @@ import React, { useEffect, useState } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { MapContainer, TileLayer, Polyline, Popup, Marker } from 'react-leaflet';
 import 'leaflet/dist/leaflet.css';
+import '../utils/leafletSetup';
 import { isParkingPaidNow } from '../utils/parkingUtils';
 import UserLocationMarker from '../components/UserLocationMarker';
 import { fetchParkingMachines, fetchParkingZones } from '../api';
 import { IoArrowBack, IoLocate, IoInformationCircle } from 'react-icons/io5';
 import SEO from '../components/SEO';
-
-// Fix Leaflet Icons
-import L from 'leaflet';
-import markerIcon2x from 'leaflet/dist/images/marker-icon-2x.png';
-import markerIcon from 'leaflet/dist/images/marker-icon.png';
-import markerShadow from 'leaflet/dist/images/marker-shadow.png';
-
-delete L.Icon.Default.prototype._getIconUrl;
-L.Icon.Default.mergeOptions({
-  iconRetinaUrl: markerIcon2x,
-  iconUrl: markerIcon,
-  shadowUrl: markerShadow
-});
 
 export default function ParkingMap() {
   const [zones, setZones] = useState([]);
