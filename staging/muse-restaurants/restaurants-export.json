@@ -1,0 +1,2628 @@
+{
+  "run": {
+    "checked_at": "2026-12-15T14:55:00+01:00",
+    "source_db": "TheCinemaker/koszegapp main public/data/restaurants.json (SHA 45e04bba3a8db19cfdf923f553dc70399b462f0a)",
+    "existing_records": 36,
+    "new_restaurants_count": 14,
+    "new_surrounding_count": 14,
+    "corrections_count": 132,
+    "notes": [
+      "Az opening_hours mező új a sémában (a meglévő adatbázisban nem szerepelt); formátuma: {mon..sun: \"HH:MM-HH:MM\" | \"zárva\" | null}. A null ismeretlen/nem igazolható napot jelöl.",
+      "A tier, priority, rainSafe, childFriendly, duration, romantic, mystery_box mezők szándékosan hiányoznak az új rekordokból (Claude tölti).",
+      "Belső feldolgozási jegyzet csak _muse_notes mezőben, illetve a javítások note kulcsában szerepel; a description/details kizárólag publikus szöveget tartalmaz.",
+      "price_from csak igazolt esetben szerepel (kornyek-10); a többi rekordnál null.",
+      "Kép nélküli rekordoknál image=null; a hiányzó képek listája a vendeglatas-osszevetes.md jelentésben szerepel.",
+      "Lipóti Pékség (Tesco) és Relax Café & Pub zárásjelzés miatt nem került be új rekordként."
+    ]
+  },
+  "new_restaurants": [
+    {
+      "id": "gastro-38",
+      "name": "Garabonciás Pizzéria és Étterem",
+      "type": "pizzéria",
+      "tags": [
+        "pizzéria",
+        "étterem",
+        "terasz",
+        "szicíliai pizza",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Jurisics tér 7.",
+      "coords": {
+        "lat": 47.389089,
+        "lng": 16.541119
+      },
+      "image": "garaboncias.webp",
+      "gallery": [
+        "garaboncias-2.webp"
+      ],
+      "amenities": [
+        "terasz",
+        "bankkártya",
+        "kiszállítás"
+      ],
+      "rating": 3.9,
+      "reviews_count": 781,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 360 050",
+      "email": "info@becsikapu.hu",
+      "website": "https://garaboncias-pizzeria.hu",
+      "facebook": "https://www.facebook.com/garabonciaspizzeriakoszeg",
+      "delivery": true,
+      "open_all_year": true,
+      "description": "Pizzéria és étterem a Jurisics téren, a Sgraffitós-házban. Szicíliai jellegű pizzák, olasz és magyar fogások, teraszos ülőhelyekkel.",
+      "details": "Mintegy 50 férőhelyes étterem terasszal a történelmi belvárosban. A Bécsikapu Étterem üzemeltetésében működik; ételei házhozszállítással is rendelhetők.",
+      "opening_hours": {
+        "mon": "10:00-22:00",
+        "tue": "10:00-22:00",
+        "wed": "10:00-22:00",
+        "thu": "10:00-22:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-22:00"
+      },
+      "_muse_notes": "Nyitvatartás: saját oldal (garaboncias-pizzeria.hu). A Places/Google-adat időszakos zárást és P–V 11–21 órát mutatott — ütközés, helyszíni ellenőrzés javasolt. foodora rendelési ablak: 11:00–21:00. Kép: Places-galéria. price_from nem igazolt."
+    },
+    {
+      "id": "gastro-39",
+      "name": "AACS Panzió és Pizzéria",
+      "type": "pizzéria",
+      "tags": [
+        "pizzéria",
+        "panzió",
+        "terasz",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Várkör 30.",
+      "coords": {
+        "lat": 47.390248,
+        "lng": 16.542649
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "szállás"
+      ],
+      "rating": 4.2,
+      "reviews_count": 12,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 563 190",
+      "email": "info@aacspanzio.hu",
+      "website": "https://aacspanzio.hu",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Panzió és pizzéria a Várkörön, pincében kialakított étteremmel és terasszal.",
+      "details": "A pizzéria különlegességei Bechtold István karikatúrái. A panzió elérhetősége: +36 94 563 191.",
+      "opening_hours": {
+        "mon": "10:00-22:00",
+        "tue": "10:00-22:00",
+        "wed": "10:00-22:00",
+        "thu": "10:00-22:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-22:00"
+      },
+      "_muse_notes": "Nyitvatartás régebbi portáladat (iranyimagyarorszag.hu: I.01.–XII.31. 10–22) — bizonytalan, ellenőrzendő. Kép nem szerezhető be (saját oldal nem elérhető az ellenőrzéskor). A szállás-adatbázisból is hiányzó hely (hotels-kör)."
+    },
+    {
+      "id": "gastro-40",
+      "name": "Hétvezér Borozó",
+      "type": "borozó",
+      "tags": [
+        "borozó",
+        "söröző",
+        "terasz",
+        "zene"
+      ],
+      "address": "9730 Kőszeg, Rohonci utca 33.",
+      "coords": {
+        "lat": 47.382199,
+        "lng": 16.545328
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "dohányzó rész"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 267 4672",
+      "email": "hetvezerborozo@gmail.com",
+      "website": "https://hetvezer-borozo.eatbu.com",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Borozó a Rohonci utcában, széles italválasztékkal, zenével és kerthelyiséggel.",
+      "details": "Borok, sörök, kávék és üdítők; rendezvényekre catering is kérhető. Fizetés készpénzzel.",
+      "opening_hours": {
+        "mon": "09:00-24:00",
+        "tue": "09:00-24:00",
+        "wed": "09:00-24:00",
+        "thu": "09:00-24:00",
+        "fri": "09:00-24:00",
+        "sat": "09:00-24:00",
+        "sun": "zárva"
+      },
+      "_muse_notes": "Forrás: saját eatbu-oldal (telefon, e-mail, szolgáltatások) + Places (nyitvatartás, koordináta). Kép nem szerezhető be."
+    },
+    {
+      "id": "gastro-41",
+      "name": "Csokiszeg",
+      "type": "kávézó",
+      "tags": [
+        "csokoládébolt",
+        "kávézó",
+        "forró csokoládé",
+        "kézműves sör",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Várkör 69.",
+      "coords": {
+        "lat": 47.388161,
+        "lng": 16.541542
+      },
+      "image": "csokiszeg.webp",
+      "gallery": [],
+      "amenities": [
+        "bankkártya"
+      ],
+      "rating": 4.9,
+      "reviews_count": 140,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 20 458 9842",
+      "email": "csokiszeg@gmail.com",
+      "website": "https://csokiszeg.hu",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Csokoládébolt és kávézó a Várkörön, egykori vaskereskedés épületében. Mottója: „Ne fald! Élvezd a csokoládét!”",
+      "details": "Minőségi csokoládék mellett forró csokoládé, kávék, teák és helyi kézműves sörök is kaphatók. Szombati nyitvatartása évszakonként változik: március végétől október végéig 08:30–12:30 és 14:00–18:00, október végétől március végéig 08:30–16:00.",
+      "opening_hours": {
+        "mon": "08:30-12:00, 13:00-17:00",
+        "tue": "08:30-12:00, 13:00-17:00",
+        "wed": "08:30-12:00, 13:00-17:00",
+        "thu": "08:30-12:00, 13:00-17:00",
+        "fri": "08:30-12:00, 13:00-17:00",
+        "sat": "08:30-16:00",
+        "sun": "zárva"
+      },
+      "_muse_notes": "Forrás: saját oldal (csokiszeg.hu). A koszeg.hu a cukrászdák és büfék között listázza. Kép: saját oldal."
+    },
+    {
+      "id": "gastro-42",
+      "name": "Havanna Fagyizó",
+      "type": "fagyizó",
+      "tags": [
+        "fagyizó",
+        "lakótelep"
+      ],
+      "address": "9730 Kőszeg, Rohonci utca 40.",
+      "coords": {
+        "lat": 47.381237,
+        "lng": 16.543855
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": false,
+      "description": "Fagyizó a Rohonci úti lakótelepen.",
+      "details": "Szezonális működésű fagylaltozó a lakótelep üzletsorán.",
+      "opening_hours": {
+        "mon": "12:00-20:00",
+        "tue": "12:00-20:00",
+        "wed": "12:00-20:00",
+        "thu": "12:00-20:00",
+        "fri": "12:00-20:00",
+        "sat": "12:00-20:00",
+        "sun": "12:00-20:00"
+      },
+      "_muse_notes": "Forrás: foodyas/FB-adat (2026-os FB-posztok igazolják a működést). Telefon és kép nem szerezhető be. Szezonális — téli működés nem igazolt."
+    },
+    {
+      "id": "gastro-43",
+      "name": "Zalaco Látványpékség",
+      "type": "pékség",
+      "tags": [
+        "pékség",
+        "látványpékség",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc utca 1.",
+      "coords": {
+        "lat": 47.388018,
+        "lng": 16.542081
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "bankkártya"
+      ],
+      "rating": 4.4,
+      "reviews_count": 99,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 20 329 7861",
+      "email": null,
+      "website": "https://zalaco.hu",
+      "facebook": "https://www.facebook.com/270366277003584",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Látványpékség a Fő tér sarkán, helyben sütött pékáruval és cukrászati termékekkel.",
+      "details": "A Zalaco Sütőipari Zrt. kőszegi szaküzlete a Rákóczi Ferenc utca 1. szám alatt (Fő tér 2. sarok).",
+      "opening_hours": {
+        "mon": "06:00-18:00",
+        "tue": "06:00-18:00",
+        "wed": "06:00-18:00",
+        "thu": "06:00-18:00",
+        "fri": "06:00-18:00",
+        "sat": "06:00-12:00",
+        "sun": "zárva"
+      },
+      "_muse_notes": "Címütközés: Rákóczi Ferenc u. 1 / Fő tér 2 — azonos saroképület. Más forrás szombatra 06:00–13:00-t, vasárnapra 07:00–12:00-t ír. Kép nem szerezhető be."
+    },
+    {
+      "id": "gastro-44",
+      "name": "Csikar Csárda és Panzió",
+      "type": "vendéglő",
+      "tags": [
+        "csárda",
+        "étterem",
+        "panzió",
+        "terasz",
+        "rendezvényhelyszín",
+        "magyaros"
+      ],
+      "address": "9730 Kőszeg, Alsó körút 12.",
+      "coords": {
+        "lat": 47.386279,
+        "lng": 16.554214
+      },
+      "image": "csikar.webp",
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "bankkártya",
+        "szállás",
+        "rendezvényhelyszín",
+        "parkoló"
+      ],
+      "rating": 4.3,
+      "reviews_count": 711,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 362 444",
+      "email": "info@csikarpanzio.hu",
+      "website": "https://csikarpanzio.hu",
+      "facebook": "https://www.facebook.com/csikarcsarda",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Csárda és panzió Kőszeg szélén, magyaros és nemzetközi konyhával, street food és halételekkel.",
+      "details": "120 férőhelyes étterem, 100 férőhelyes terasz és 200 fős rendezvényterem; a panzió 21 szobával várja a vendégeket. 1995 óta működik, 2020-ban felújították. További telefon: +36 94 363 959.",
+      "opening_hours": {
+        "mon": "08:00-21:00",
+        "tue": "08:00-21:00",
+        "wed": "08:00-21:00",
+        "thu": "08:00-21:00",
+        "fri": "08:00-21:00",
+        "sat": "08:00-21:00",
+        "sun": "08:00-21:00"
+      },
+      "_muse_notes": "Nyitvatartás: saját oldal. Portálok 08:00–20:00-t, illetve 10:00–22:00-t is írnak. Működését a 2026-12-31-i szilveszteri bál FB-eseménye is igazolja. Kép: Places-galéria."
+    },
+    {
+      "id": "gastro-45",
+      "name": "Csabi-Hami Ételbár",
+      "type": "ételbár",
+      "tags": [
+        "ételbár",
+        "hidegkonyha",
+        "büfé"
+      ],
+      "address": "9730 Kőszeg, Gyöngyös utca",
+      "coords": {
+        "lat": 47.39199,
+        "lng": 16.54163
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Ételbár a Gyöngyös utcában, hidegkonyhai készítményekkel.",
+      "details": "2003 óta működő hidegkonyhai ételbár.",
+      "opening_hours": {
+        "mon": "08:00-17:00",
+        "tue": "08:00-17:00",
+        "wed": "08:00-17:00",
+        "thu": "08:00-17:00",
+        "fri": "08:00-17:00",
+        "sat": "08:00-12:00",
+        "sun": "zárva"
+      },
+      "_muse_notes": "Forrás: outdooractive + címtár. Házszám nem igazolható; a koordináta utcaszintű (Gyöngyös utca). Telefon és kép nem szerezhető be — helyszíni ellenőrzés javasolt."
+    },
+    {
+      "id": "gastro-46",
+      "name": "Katica Presszó",
+      "type": "presszó",
+      "tags": [
+        "presszó",
+        "kávézó"
+      ],
+      "address": "9730 Kőszeg, Posztó utca 2.",
+      "coords": {
+        "lat": 47.38304,
+        "lng": 16.54155
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": null,
+      "email": null,
+      "website": "https://katica-presszo.eatbu.com",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Presszó a Posztó utcában.",
+      "details": "Kávézó-presszó Kőszeg déli városrészén.",
+      "opening_hours": {
+        "mon": "07:00-21:00",
+        "tue": "07:00-21:00",
+        "wed": "07:00-21:00",
+        "thu": "07:00-21:00",
+        "fri": "07:00-21:00",
+        "sat": "07:00-21:00",
+        "sun": "07:00-21:00"
+      },
+      "_muse_notes": "Forrás: cylex + eatbu-oldal. Közepes bizonyosság — telefon és kép nem szerezhető be, helyszíni ellenőrzés javasolt."
+    },
+    {
+      "id": "gastro-47",
+      "name": "T.Király Csemege",
+      "type": "ételbár",
+      "tags": [
+        "csemege",
+        "bisztró",
+        "állóétterem",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Rákóczi Ferenc utca 18.",
+      "coords": {
+        "lat": 47.38637,
+        "lng": 16.54244
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": 4.1,
+      "reviews_count": 7,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 557 7622",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Csemege és álló bisztró a Rákóczi utcában, minőségi húsokkal, tejtermékekkel és pékáruval.",
+      "details": "A volt Király Bisztró helyén működő csemege; hurka, kolbász és legendás kakaó is kapható.",
+      "opening_hours": {
+        "mon": "07:00-15:00",
+        "tue": "05:30-17:00",
+        "wed": "05:30-17:00",
+        "thu": "05:30-17:00",
+        "fri": "05:30-17:00",
+        "sat": "06:30-11:30",
+        "sun": "zárva"
+      },
+      "_muse_notes": "Nyitvatartás-ütközés: cylex (fent) vs. magyarvelemeny (H zárva, K 7–14, Sze–P 7–15, Szo 7–11). FB-aktivitás 2023-as — közepes-alacsony bizonyosság, helyszíni ellenőrzés javasolt. Kép nem szerezhető be."
+    },
+    {
+      "id": "gastro-48",
+      "name": "Londra Pizzéria",
+      "type": "pizzéria",
+      "tags": [
+        "pizzéria",
+        "fatüzelésű kemence",
+        "belváros"
+      ],
+      "address": "9730 Kőszeg, Munkácsy Mihály utca 2.",
+      "coords": {
+        "lat": 47.38697,
+        "lng": 16.54395
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "bankkártya",
+        "asztalfoglalás"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 891 2044",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Pizzéria Kőszeg belvárosában, közel tíz éve működik. Pizzái a városban egyedülálló módon fatüzelésű kemencében készülnek.",
+      "details": "Ugyanezen a címen korábban az Alpesi Vendéglő működött.",
+      "opening_hours": {
+        "mon": "11:00-24:00",
+        "tue": "11:00-24:00",
+        "wed": "11:00-24:00",
+        "thu": "11:00-24:00",
+        "fri": "11:00-24:00",
+        "sat": "11:00-24:00",
+        "sun": "11:00-24:00"
+      },
+      "_muse_notes": "Forrás: foodyas + guestro (frissítve 2026-08-18). Kép és FB-link nem szerezhető be."
+    },
+    {
+      "id": "gastro-49",
+      "name": "Sarki Róka Büfé",
+      "type": "büfé",
+      "tags": [
+        "büfé",
+        "lakótelep"
+      ],
+      "address": "9730 Kőszeg, Rohonci utca 40.",
+      "coords": {
+        "lat": 47.381199,
+        "lng": 16.543865
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 645 9878",
+      "email": null,
+      "website": null,
+      "facebook": "https://www.facebook.com/152673114585852",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Büfé a Rohonci úti üzletsoron.",
+      "details": "A lakótelepi üzletsor büféje, a Kapufa Söröző és a pékség szomszédságában.",
+      "opening_hours": {
+        "mon": "07:00-21:00",
+        "tue": "09:00-21:00",
+        "wed": "09:00-21:00",
+        "thu": "07:00-21:00",
+        "fri": "07:00-21:00",
+        "sat": "07:00-14:00",
+        "sun": null
+      },
+      "_muse_notes": "Forrás: foodyas/FB-helyadat. Vasárnapi nyitvatartás nem ismert (null). A Rohonci u. 40 több egység címe — a koordináta az üzletsoré. Kép nem szerezhető be."
+    },
+    {
+      "id": "gastro-50",
+      "name": "Kapufa Söröző",
+      "type": "söröző",
+      "tags": [
+        "söröző",
+        "borozó",
+        "kávézó",
+        "darts",
+        "lakótelep"
+      ],
+      "address": "9730 Kőszeg, Rohonci utca 40.",
+      "coords": {
+        "lat": 47.381199,
+        "lng": 16.543865
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "darts"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 655 372",
+      "email": null,
+      "website": null,
+      "facebook": "https://www.facebook.com/124150701485092",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Söröző a Rohonci úti lakótelepen, hideg csapolt és üveges sörökkel, kőszegi borokkal.",
+      "details": "A kínálatban Oro olasz kávé is szerepel; a vendégek dartsot is játszhatnak.",
+      "opening_hours": {
+        "mon": "09:00-24:00",
+        "tue": "09:00-24:00",
+        "wed": "09:00-24:00",
+        "thu": "09:00-24:00",
+        "fri": "09:00-24:00",
+        "sat": "09:00-24:00",
+        "sun": "09:00-24:00"
+      },
+      "_muse_notes": "Nyitvatartás: Places + cylex (frissítve 2026-10-21); a foodyas H–Cs+V 10–23, P–Szo 10–24 órát ír. A Places-galéria képei vendégfotók (személyekkel), ezért kép nem került be. Megjegyzés: a Lapos-Bisztró (gastro-12) ettől függetlenül, a Kiss János Lakótelepen továbbra is működik (FB-poszt 2026-12-10)."
+    },
+    {
+      "id": "gastro-51",
+      "name": "Pausetta",
+      "type": "kávézó",
+      "tags": [
+        "kávézó",
+        "belváros",
+        "szállodai kávézó"
+      ],
+      "address": "9730 Kőszeg, Rajnis utca 2.",
+      "coords": {
+        "lat": 47.38964,
+        "lng": 16.54022
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 21 251 1300",
+      "email": null,
+      "website": "https://benedict.accenthotels.com/hu/pausetta",
+      "facebook": "https://www.facebook.com/832382179966234",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Kávézó a Rajnis utcában, a Hotel Benedict épületében.",
+      "details": "A Hotel Benedict kávézója a belvárosban, a Jurisics-vár közelében.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "10:00-17:00",
+        "wed": "10:00-17:00",
+        "thu": "10:00-17:00",
+        "fri": "10:00-17:00",
+        "sat": "10:00-17:00",
+        "sun": "10:00-17:00"
+      },
+      "_muse_notes": "Forrás: FB-helyadat + Instagram-helyadat (2026-12-15). A Hotel Benedict 2026-09-30-i bezárása bejelentett (Hunguest) — a kávézó sorsa bizonytalan, élesítés előtt ellenőrzendő. A szálloda Pausetta-oldala az ellenőrzéskor az Accent Hotels főoldalára irányított. Kép nem szerezhető be."
+    }
+  ],
+  "new_restaurants_surrounding": [
+    {
+      "id": "kornyek-1",
+      "name": "Patak Falatozó",
+      "type": "étterem",
+      "tags": [
+        "falatozó",
+        "étterem",
+        "családias",
+        "rétes"
+      ],
+      "address": "9726 Velem, Rákóczi utca 21.",
+      "coords": {
+        "lat": 47.343164,
+        "lng": 16.49637
+      },
+      "image": "patak-falatozo.webp",
+      "gallery": [],
+      "amenities": [
+        "terasz"
+      ],
+      "rating": 4.3,
+      "reviews_count": 264,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 361 271",
+      "email": "patak.velem@gmail.com",
+      "website": null,
+      "facebook": "https://www.facebook.com/292090014879241",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Családi falatozó Velemben, 2004 óta. Egytálételek, frissen sült ételek és rétesek.",
+      "details": "Házias ízek a Kőszegi-hegység lábánál; a túrázók és kerékpárosok kedvelt megállója.",
+      "opening_hours": {
+        "mon": "11:00-18:30",
+        "tue": "11:00-18:30",
+        "wed": "11:00-18:30",
+        "thu": "15:00-18:30",
+        "fri": "11:00-18:30",
+        "sat": "10:30-18:30",
+        "sun": "10:30-18:00"
+      },
+      "_muse_notes": "Nyitvatartás: Google-alapú adat (2026-11-24). Más portálok eltérő időket adnak (H–P 11–19, Szo 10–19, V 10–18; Places naponta 8–22) — szezonalitás valószínű. Telefonütközés: +36 94 393 224 is szerepel listákban. Kép: Places-galéria (gyenge minőségű vendégfotó).",
+      "settlement": "Velem"
+    },
+    {
+      "id": "kornyek-2",
+      "name": "Csűr Vendéglő (Novákfalva Üdülőfalu)",
+      "type": "vendéglő",
+      "tags": [
+        "vendéglő",
+        "üdülőfalu",
+        "rendezvényhelyszín"
+      ],
+      "address": "9726 Velem, Rákóczi utca 2/B.",
+      "coords": {
+        "lat": 47.342927,
+        "lng": 16.498769
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "rendezvényhelyszín"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 360 035",
+      "email": null,
+      "website": "https://www.novakfalva.hu",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "A Novákfalva Üdülőfalu vendéglője Velem kapujában.",
+      "details": "Az üdülőfalu étterme (Kiskukta Vendéglő néven is szerepel listákban) egyéni, családi és csoportos programok vendégeit is fogadja.",
+      "opening_hours": {
+        "mon": "12:00-21:00",
+        "tue": "12:00-21:00",
+        "wed": "12:00-21:00",
+        "thu": "12:00-21:00",
+        "fri": "12:00-21:00",
+        "sat": "12:00-21:00",
+        "sun": "12:00-21:00"
+      },
+      "_muse_notes": "Nyitvatartás: eatbu-oldal. További telefonok: +36 20 432 9667 (Places), +36 30 341 0508 (velem.hu). Kép nem szerezhető be.",
+      "settlement": "Velem"
+    },
+    {
+      "id": "kornyek-3",
+      "name": "Pittyes Kocsma",
+      "type": "vendéglő",
+      "tags": [
+        "kocsma",
+        "étterem"
+      ],
+      "address": "9726 Velem, Rákóczi Ferenc utca 34.",
+      "coords": {
+        "lat": 47.34397,
+        "lng": 16.49577
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 360 990",
+      "email": "anita.remenyi@gmail.com",
+      "website": "https://www.pittyeskocsma.hu",
+      "facebook": "https://www.facebook.com/Pittyes-kocsma-274057992665030",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Kocsma és étterem Velem főutcáján.",
+      "details": "Házias vendéglátóhely Velem központjában.",
+      "opening_hours": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "08:00-22:00"
+      },
+      "_muse_notes": "Nyitvatartás: etterem.hu. További telefonok: +36 20 355 1997, +36 20 522 8323. A saját oldal az ellenőrzéskor nem volt elérhető; kép nem szerezhető be.",
+      "settlement": "Velem"
+    },
+    {
+      "id": "kornyek-4",
+      "name": "Cáki Csikó Csárda",
+      "type": "vendéglő",
+      "tags": [
+        "csárda",
+        "magyaros",
+        "terasz"
+      ],
+      "address": "9725 Cák, Fő utca 55.",
+      "coords": {
+        "lat": 47.35242,
+        "lng": 16.5167
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "terasz"
+      ],
+      "rating": 4.3,
+      "reviews_count": 980,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 70 516 5995",
+      "email": "csiko.csarda@freemail.hu",
+      "website": "https://csikocsarda.hu",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Csárda Cákon, a Kőszegi-hegység lábánál, magyaros konyhával.",
+      "details": "Hagyományos csárdahangulat a cáki pincesor közelében.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "zárva",
+        "wed": "zárva",
+        "thu": "11:00-20:00",
+        "fri": "11:00-20:00",
+        "sat": "11:00-20:00",
+        "sun": "11:00-20:00"
+      },
+      "_muse_notes": "Nyitvatartás-ütközés: restaurantguru (frissítve 2025-12-07, fent) vs. cylex (H–K zárva, Sze–V 11–20) vs. etlap.menu (naponta 11–21). Szezonalitás valószínű. Házszám: Fő u. 55 (koszeg.hu 56-ot ír). A saját oldal az ellenőrzéskor nem volt elérhető; kép nem szerezhető be.",
+      "settlement": "Cák"
+    },
+    {
+      "id": "kornyek-5",
+      "name": "Bozsoki Imperial Pub Étterem & Pizzéria",
+      "type": "étterem",
+      "tags": [
+        "étterem",
+        "pizzéria",
+        "ír pub",
+        "vendégház",
+        "terasz"
+      ],
+      "address": "9727 Bozsok, Rákóczi út 101/6.",
+      "coords": {
+        "lat": 47.319853,
+        "lng": 16.48655
+      },
+      "image": "imperial-pub.webp",
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "szállás"
+      ],
+      "rating": 4.5,
+      "reviews_count": 413,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 362 694",
+      "email": "info@bozsokiimperialpub.hu",
+      "website": "https://bozsokiimperialpub.hu",
+      "facebook": "https://www.facebook.com/349252691822316",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Ír pub jellegű étterem és pizzéria a Bozsoki Vendégházban, az Írottkő Natúrparkban, 1 km-re az osztrák határtól.",
+      "details": "A túra- és kerékpárútvonalak csomópontjában található vendégház étterme, fedett terasszal.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "11:00-21:00",
+        "wed": "11:00-21:00",
+        "thu": "11:00-21:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-18:00"
+      },
+      "_muse_notes": "Nyitvatartás: saját oldal. A Places/Google-adat rövidebb órákat mutat (K–Cs+V 11–16, P–Szo 11–19). Kép: Places-galéria promóciós képének részlete (kis felbontás).",
+      "settlement": "Bozsok"
+    },
+    {
+      "id": "kornyek-6",
+      "name": "Határmenti Vigadó",
+      "type": "vendéglő",
+      "tags": [
+        "csárda",
+        "étterem",
+        "magyaros",
+        "szőlőhegy"
+      ],
+      "address": "9727 Bozsok, Szőlőhegy",
+      "coords": {
+        "lat": 47.320874,
+        "lng": 16.475003
+      },
+      "image": "hatarmenti-vigado.webp",
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "parkoló"
+      ],
+      "rating": 4.7,
+      "reviews_count": 850,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 637 6518",
+      "email": "info@hatarmentivigado.hu",
+      "website": "https://hatarmentivigado.hu",
+      "facebook": "https://www.facebook.com/hatarmentivigado",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Magyaros csárda a bozsoki szőlőhegyen, az osztrák határtól 300 méterre, közvetlenül az erdő szomszédságában.",
+      "details": "Patinás, népies berendezésű étterem hagyományos magyar fogásokkal, a Kőszegi-hegység túraútvonalai közelében.",
+      "opening_hours": {
+        "mon": "11:00-22:00",
+        "tue": "11:00-22:00",
+        "wed": "11:00-22:00",
+        "thu": "11:00-22:00",
+        "fri": "11:00-22:00",
+        "sat": "11:00-22:00",
+        "sun": "11:00-22:00"
+      },
+      "_muse_notes": "Forrás: saját oldal + Places. Kép: Places-galéria.",
+      "settlement": "Bozsok"
+    },
+    {
+      "id": "kornyek-7",
+      "name": "Aranypatak Vendéglő",
+      "type": "étterem",
+      "tags": [
+        "étterem",
+        "szezonális konyha",
+        "konyhakert",
+        "rendezvényhelyszín"
+      ],
+      "address": "9727 Bozsok, Rákóczi utca 29.",
+      "coords": {
+        "lat": 47.324734,
+        "lng": 16.490791
+      },
+      "image": "aranypatak.webp",
+      "gallery": [
+        "aranypatak-2.webp"
+      ],
+      "amenities": [
+        "terasz",
+        "rendezvényhelyszín",
+        "parkoló"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 350 686",
+      "email": "info@aranypatak.hu",
+      "website": "https://www.aranypatak.hu",
+      "facebook": "https://www.facebook.com/487830244406817",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Vendéglő Bozsok központjában, a patak partján. Konyhája a környék alapanyagaira és az évszakok ritmusára épít.",
+      "details": "Az alapanyagok egy része a kétpercnyi sétára lévő konyhakertből és majorságból érkezik. Különterme családi és üzleti rendezvényekre is bérelhető. Parkolás Kőszeg irányában, a kertnél.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "zárva",
+        "wed": "zárva",
+        "thu": "12:00-21:00",
+        "fri": "12:00-21:00",
+        "sat": "12:00-21:00",
+        "sun": "12:00-15:00"
+      },
+      "_muse_notes": "Forrás: saját oldal (leírás, nyitvatartás) + Places (koordináta). Kép: saját oldal (konyhakert).",
+      "settlement": "Bozsok"
+    },
+    {
+      "id": "kornyek-8",
+      "name": "Kerekes Üzletház",
+      "type": "cukrászda",
+      "tags": [
+        "cukrászda",
+        "vendéglő",
+        "üzletház"
+      ],
+      "address": "9727 Bozsok, Rákóczi Ferenc utca 51.",
+      "coords": {
+        "lat": 47.323499,
+        "lng": 16.489894
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 363 350",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Üzletház vendéglővel és cukrászdával Bozsok főutcáján.",
+      "details": "A bozsoki önkormányzat vendéglátóhely-listáján szereplő egység.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "07:30-19:00",
+        "wed": "07:30-19:00",
+        "thu": "07:30-20:00",
+        "fri": "07:30-20:00",
+        "sat": "07:30-20:00",
+        "sun": "09:00-20:00"
+      },
+      "_muse_notes": "Nyitvatartás: Places (Kerekes Confectionery). Telefon: bozsok.hu +36 94 363 350; a Places +36 70 367 8143 számot ad. Kép nem szerezhető be.",
+      "settlement": "Bozsok"
+    },
+    {
+      "id": "kornyek-9",
+      "name": "ITALY Fagyizó",
+      "type": "fagyizó",
+      "tags": [
+        "fagyizó"
+      ],
+      "address": "9727 Bozsok, Rákóczi utca 25.",
+      "coords": {
+        "lat": 47.32537,
+        "lng": 16.49166
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 729 2627",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": false,
+      "description": "Fagyizó Bozsok főutcáján.",
+      "details": "Szezonális működésű fagylaltozó.",
+      "opening_hours": {
+        "mon": null,
+        "tue": "10:00-20:00",
+        "wed": "10:00-20:00",
+        "thu": "10:00-20:00",
+        "fri": "10:00-20:00",
+        "sat": null,
+        "sun": null
+      },
+      "_muse_notes": "Egyetlen forrás: bozsok.cylex.hu. Hétfői és hétvégi nyitvatartás nem ismert (null). Alacsony bizonyosság — élesítés előtt ellenőrzendő. Kép nem szerezhető be.",
+      "settlement": "Bozsok"
+    },
+    {
+      "id": "kornyek-10",
+      "name": "Tolnay Vendéglő és Pizzéria",
+      "type": "vendéglő",
+      "tags": [
+        "vendéglő",
+        "pizzéria",
+        "magyaros",
+        "menü",
+        "terasz",
+        "rendezvényhelyszín"
+      ],
+      "address": "9724 Lukácsháza, Szombathelyi út 39.",
+      "coords": {
+        "lat": 47.328473,
+        "lng": 16.584113
+      },
+      "image": "tolnay.webp",
+      "gallery": [],
+      "amenities": [
+        "terasz",
+        "kiszállítás",
+        "rendezvényhelyszín",
+        "parkoló",
+        "bankkártya"
+      ],
+      "rating": 4.6,
+      "reviews_count": 169,
+      "price_from": 2000,
+      "currency": "HUF",
+      "phone": "+36 94 368 200",
+      "email": "rendeles@tolnayvendeglo.hu",
+      "website": "https://www.tolnayvendeglo.hu",
+      "facebook": "https://www.facebook.com/tolnayvendeglo",
+      "delivery": true,
+      "open_all_year": true,
+      "description": "Családias melegkonyhás vendéglő és pizzéria Lukácsházán, a 87-es főút mentén, egykori országúti fogadó épületében.",
+      "details": "Magyaros étlap, népszerű egytálételek és helyben sütött pizza. Kedd–péntek napi menü (2.000 Ft-tól), házhozszállítás Kőszegdoroszlóra, Kőszegszerdahelyre és Kőszegfalvára is. Télikert jellegű terasz és kerthelyiség mintegy 80 fő befogadására; családi és céges rendezvények, lakodalmak is vállalhatók.",
+      "opening_hours": {
+        "mon": "zárva",
+        "tue": "11:00-22:00",
+        "wed": "11:00-22:00",
+        "thu": "11:00-22:00",
+        "fri": "11:00-22:00",
+        "sat": "11:00-22:00",
+        "sun": "11:00-22:00"
+      },
+      "_muse_notes": "Forrás: saját oldal (leírás, nyitvatartás, menüár) + Places (értékelés). Az etterem.hu péntek–szombatra 24 órás zárást ír — ütközés. Kép: saját oldal.",
+      "settlement": "Lukácsháza"
+    },
+    {
+      "id": "kornyek-11",
+      "name": "Székelyudvar Fogadó Étterme",
+      "type": "étterem",
+      "tags": [
+        "fogadó",
+        "étterem",
+        "előzetes egyeztetéssel"
+      ],
+      "address": "9724 Lukácsháza, Horváth József utca 18.",
+      "coords": {
+        "lat": 47.344316,
+        "lng": 16.575243
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [
+        "szállás"
+      ],
+      "rating": null,
+      "reviews_count": null,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 30 380 9033",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Fogadó étterme Lukácsházán; étkezés előzetes egyeztetés alapján.",
+      "details": "A fogadó vendégei és előzetesen bejelentkező csoportok számára biztosít étkezést.",
+      "opening_hours": null,
+      "_muse_notes": "Nyitvatartás nem igazolható (előzetes egyeztetéses működés) — opening_hours null. Cím/telefon/koordináta: Places. Kép nem szerezhető be.",
+      "settlement": "Lukácsháza"
+    },
+    {
+      "id": "kornyek-12",
+      "name": "Fagyizó",
+      "type": "fagyizó",
+      "tags": [
+        "fagyizó"
+      ],
+      "address": "9724 Lukácsháza, Kőszegi utca 3.",
+      "coords": {
+        "lat": 47.337943,
+        "lng": 16.580727
+      },
+      "image": null,
+      "gallery": [],
+      "amenities": [],
+      "rating": 4.8,
+      "reviews_count": 81,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": false,
+      "description": "Fagyizó Lukácsháza központjában.",
+      "details": "Szezonális fagylaltozó a Kőszegi utcában.",
+      "opening_hours": {
+        "mon": "13:00-19:00",
+        "tue": "13:00-19:00",
+        "wed": "13:00-19:00",
+        "thu": "13:00-19:00",
+        "fri": "13:00-19:00",
+        "sat": "13:00-19:00",
+        "sun": "13:00-19:00"
+      },
+      "_muse_notes": "Forrás: Places. Névként csak „Fagyizó” szerepel a térképes adatban; telefon és kép nem szerezhető be. Szezonális — téli működés nem igazolt.",
+      "settlement": "Lukácsháza"
+    },
+    {
+      "id": "kornyek-13",
+      "name": "Margaréta Csárda & Panzió",
+      "type": "vendéglő",
+      "tags": [
+        "csárda",
+        "étterem",
+        "panzió",
+        "magyaros",
+        "terasz",
+        "családbarát"
+      ],
+      "address": "9733 Horvátzsidány, József Attila utca 2.",
+      "coords": {
+        "lat": 47.413137,
+        "lng": 16.630755
+      },
+      "image": "margareta.webp",
+      "gallery": [
+        "margareta-2.webp"
+      ],
+      "amenities": [
+        "terasz",
+        "szállás",
+        "parkoló"
+      ],
+      "rating": 4.7,
+      "reviews_count": 77,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 365 582",
+      "email": "info@margaretacsarda.hu",
+      "website": "https://margaretacsarda.hu",
+      "facebook": "https://www.facebook.com/margaretacsarda",
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Csárda és családbarát panzió Horvátzsidányban, a magyar konyha remekeivel.",
+      "details": "Virágos terasz és nyugodt környezet a Kőszegi-hegység lábánál; a panzió szállással is várja a vendégeket.",
+      "opening_hours": {
+        "mon": "08:00-21:00",
+        "tue": "08:00-21:00",
+        "wed": "08:00-21:00",
+        "thu": "08:00-21:00",
+        "fri": "08:00-21:00",
+        "sat": "08:00-21:00",
+        "sun": "08:00-21:00"
+      },
+      "_muse_notes": "Nyitvatartás: Places 08:00–21:00; az etterem.hu 08:00–22:00-t ír, a Natúrpark-oldal kedd–vasárnap nyitást említ. FIGYELEM: a saját oldal étterem-aloldala 2026-12-15-én „átmenetileg nem elérhető” jelzést mutatott — az étterem aktuális működése élesítés előtt ellenőrzendő. Kép: Places-galéria.",
+      "settlement": "Horvátzsidány"
+    },
+    {
+      "id": "kornyek-14",
+      "name": "Tégláskert Vendéglő",
+      "type": "vendéglő",
+      "tags": [
+        "vendéglő",
+        "magyaros",
+        "házias"
+      ],
+      "address": "9734 Peresznye, Zrínyi Miklós utca 2.",
+      "coords": {
+        "lat": 47.426553,
+        "lng": 16.649322
+      },
+      "image": "teglaskert.webp",
+      "gallery": [],
+      "amenities": [],
+      "rating": 4.6,
+      "reviews_count": 16,
+      "price_from": null,
+      "currency": "HUF",
+      "phone": "+36 94 365 666",
+      "email": "teglaskert98@gmail.com",
+      "website": "https://teglaskertvendeglo.hu",
+      "facebook": null,
+      "delivery": false,
+      "open_all_year": true,
+      "description": "Vendéglő Peresznyén, magyaros ízekkel és házias ételekkel.",
+      "details": "Családias vendéglő a falu központjában.",
+      "opening_hours": {
+        "mon": "11:00-22:00",
+        "tue": "11:00-22:00",
+        "wed": "11:00-22:00",
+        "thu": "11:00-22:00",
+        "fri": "11:00-22:00",
+        "sat": "11:00-22:00",
+        "sun": "11:00-22:00"
+      },
+      "_muse_notes": "Nyitvatartás: saját oldal. A Places hétfői zárást és 21:00 zárást mutat — ütközés. Egy 2022-es lista Rákóczi u. 17/A címet adott meg. Kép: Places-galéria.",
+      "settlement": "Peresznye"
+    }
+  ],
+  "corrections": [
+    {
+      "id": "gastro-1",
+      "name": "Portré Étterem, Pizzéria és Panzió",
+      "field": "facebook",
+      "old": "https://www.facebook.com/portreetterem",
+      "new": "https://www.facebook.com/portrekoszeg",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-1",
+      "name": "Portré Étterem, Pizzéria és Panzió",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "08:00-22:00"
+      },
+      "source": "portre.com + Places"
+    },
+    {
+      "id": "gastro-1",
+      "name": "Portré Étterem, Pizzéria és Panzió",
+      "field": "rating",
+      "old": 4.4,
+      "new": 4.5,
+      "source": "Google-alapú adat",
+      "note": "További telefon: +36 30 280 2406."
+    },
+    {
+      "id": "gastro-1",
+      "name": "Portré Étterem, Pizzéria és Panzió",
+      "field": "reviews_count",
+      "old": 127,
+      "new": 1080,
+      "source": "Google-alapú adat"
+    },
+    {
+      "id": "gastro-2",
+      "name": "Ibrahim Boutique Hotel & Étterem",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "08:00-22:00"
+      },
+      "source": "koszeg.hu (ellenőrizve 2026-10-24)",
+      "note": "A Places kávézó-bejegyzése 09:00 nyitást mutat. Mobiltelefonok listákban: +36 30 990 2636 / +36 20 934 0417 (fagyizó); e-mail-variáns: ibrahim@t-online.hu."
+    },
+    {
+      "id": "gastro-3",
+      "name": "Kékfény Étterem és Pizzéria",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-23:00",
+        "sat": "08:00-23:00",
+        "sun": "10:00-22:00"
+      },
+      "source": "kekfenyetterem.hu + Places"
+    },
+    {
+      "id": "gastro-3",
+      "name": "Kékfény Étterem és Pizzéria",
+      "field": "details",
+      "old": "A Kékfény Étterem Kőszeg egyik legismertebb vendéglője, nevét jellegzetes kék épületéről kapta. Tavasztól őszig napfényes terasza, illetve klimatizált belső tere biztosít kényelmes élményt. Kínálatukban szerepelnek egyedi tésztájú nápolyi stílusú pizzák, napi menü, saláták, desszertek, koktélok és helyi Kőszegi Sör. Saját pizza kemencében készülnek, catering- és házhozszállítási szolgáltatást is biztosítanak, valamint alkalmasak zárt körű rendezvények lebonyolítására. Nyitvatartás H–Cs: 08:00–22:00, P–Szo: 08:00–23:00, V: 10:00–22:00; zárva ünnepekkor (dec 24–26, jan 1) :contentReference[oaicite:1]{index=1}.",
+      "new": "A Kékfény Étterem Kőszeg egyik legismertebb vendéglője, nevét jellegzetes kék épületéről kapta. Tavasztól őszig napfényes terasza, illetve klimatizált belső tere biztosít kényelmes élményt. Kínálatukban szerepelnek egyedi tésztájú nápolyi stílusú pizzák, napi menü, saláták, desszertek, koktélok és helyi Kőszegi Sör. Saját pizza kemencében készülnek, catering- és házhozszállítási szolgáltatást is biztosítanak, valamint alkalmasak zárt körű rendezvények lebonyolítására. Nyitvatartás H–Cs: 08:00–22:00, P–Szo: 08:00–23:00, V: 10:00–22:00; zárva ünnepekkor (dec 24–26, jan 1) :contentReference[oaicite:1]{index=1}. December 24–26. és január 1. zárva.",
+      "source": "kekfenyetterem.hu"
+    },
+    {
+      "id": "gastro-4",
+      "name": "Hotel Írottkő Étterme",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-21:00",
+        "tue": "11:00-21:00",
+        "wed": "11:00-21:00",
+        "thu": "11:00-21:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-21:00"
+      },
+      "source": "irottko.hu",
+      "note": "Nyári nyitvatartás a saját oldal szerint 11:00–22:00."
+    },
+    {
+      "id": "gastro-4",
+      "name": "Hotel Írottkő Étterme",
+      "field": "details",
+      "old": "Ha szállodánkban jár az ébredést követően az ablakon kitekintve Kőszeg romantikus főtere és műemléki belvárosa valamint a környező hegység tárul a szeme elé; a kiadós reggeli után egy finom cappuccino a panorámás teraszon az ébredező főteret nézve, majd indulhat a napi program. ",
+      "new": "Ha szállodánkban jár az ébredést követően az ablakon kitekintve Kőszeg romantikus főtere és műemléki belvárosa valamint a környező hegység tárul a szeme elé; a kiadós reggeli után egy finom cappuccino a panorámás teraszon az ébredező főteret nézve, majd indulhat a napi program.  Az étterem közvetlen telefonszáma: +36 94 562 451. Nyáron 22:00-ig tart nyitva.",
+      "source": "irottko.hu"
+    },
+    {
+      "id": "gastro-5",
+      "name": "Arany Strucc Étterem és Cukrászda",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "10:00-22:00",
+        "tue": "10:00-22:00",
+        "wed": "10:00-22:00",
+        "thu": "10:00-22:00",
+        "fri": "10:00-22:00",
+        "sat": "10:00-22:00",
+        "sun": "10:00-22:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-5",
+      "name": "Arany Strucc Étterem és Cukrászda",
+      "field": "details",
+      "old": "Az Arany Strucc Étterem 170 fős főétteremmel, 35 fős különteremmel rendelkezik, míg a cukrászda 30 vendég befogadására alkalmas. Helyben készülnek a tradicionális magyar és nemzetközi sütemények, torták, illetve friss fagylaltok. Ideális esküvők, családi és üzleti rendezvények lebonyolítására. Kínálnak napi menüt, cukrászsüteményeket, kávékat és italokat. Ingyenes wifi, parkolás, SZÉP- és bankkártyás fizetés lehetséges.",
+      "new": "Az Arany Strucc Étterem 170 fős főétteremmel, 35 fős különteremmel rendelkezik, míg a cukrászda 30 vendég befogadására alkalmas. Helyben készülnek a tradicionális magyar és nemzetközi sütemények, torták, illetve friss fagylaltok. Ideális esküvők, családi és üzleti rendezvények lebonyolítására. Kínálnak napi menüt, cukrászsüteményeket, kávékat és italokat. Ingyenes wifi, parkolás, SZÉP- és bankkártyás fizetés lehetséges. A szállodához tartozó Arany Strucc Cukrászda (Várkör 126.) naponta 09:00–19:00 között tart nyitva; telefonszáma: +36 94 563 345.",
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-5",
+      "name": "Arany Strucc Étterem és Cukrászda",
+      "field": "coords",
+      "old": {
+        "lat": 47.38821470219326,
+        "lng": 16.541714907729826
+      },
+      "new": {
+        "lat": 47.38778,
+        "lng": 16.54123
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A meglévő koordináta 61 m-re tér el az igazolt helytől."
+    },
+    {
+      "id": "gastro-6",
+      "name": "Bécsikapu Étterem",
+      "field": "phone",
+      "old": "+36 94 363 250",
+      "new": "+36 94 563 122",
+      "source": "becsikapu.hu + Places"
+    },
+    {
+      "id": "gastro-6",
+      "name": "Bécsikapu Étterem",
+      "field": "website",
+      "old": "https://www.becsikapu.hu",
+      "new": "https://becsikapu.hu",
+      "source": "becsikapu.hu"
+    },
+    {
+      "id": "gastro-6",
+      "name": "Bécsikapu Étterem",
+      "field": "facebook",
+      "old": "https://www.facebook.com/becsikapu",
+      "new": "https://www.facebook.com/etterem.becsikapu",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-6",
+      "name": "Bécsikapu Étterem",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-21:00",
+        "tue": "11:00-21:00",
+        "wed": "11:00-21:00",
+        "thu": "11:00-21:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-21:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A saját oldal kivonata 22:00 zárást is említ; a foodora rendelési ablaka 11:00–20:30."
+    },
+    {
+      "id": "gastro-7",
+      "name": "Horvát Fagyizó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "08:00-22:00"
+      },
+      "source": "Google-alapú adat"
+    },
+    {
+      "id": "gastro-8",
+      "name": "Stella Fagyizó",
+      "field": "address",
+      "old": "9730 Kőszeg, Fő tér 1.",
+      "new": "9730 Kőszeg, Fő tér 2.",
+      "source": "cylex + Google-alapú adat",
+      "note": "Az ittjartam.hu Fő tér 1-et ír; a többség Fő tér 2-t ad meg."
+    },
+    {
+      "id": "gastro-8",
+      "name": "Stella Fagyizó",
+      "field": "phone",
+      "old": "+36 20 343 7380",
+      "new": "+36 20 343 7360",
+      "source": "foodyas + FB-ellenőrzés",
+      "note": "A cylex és a meglévő adatbázis +36 20 343 7380 számot ad — egy számjegy eltérés, ellenőrzendő."
+    },
+    {
+      "id": "gastro-8",
+      "name": "Stella Fagyizó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "10:00-21:00",
+        "tue": "10:00-21:00",
+        "wed": "10:00-21:00",
+        "thu": "10:00-21:00",
+        "fri": "10:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "source": "foodyas",
+      "note": "Más listák 09:00–22:00-t írnak. Szezonális fagyizó; téli nyitvatartás bizonytalan."
+    },
+    {
+      "id": "gastro-8",
+      "name": "Stella Fagyizó",
+      "field": "open_all_year",
+      "old": true,
+      "new": false,
+      "source": "szezonális működés"
+    },
+    {
+      "id": "gastro-9",
+      "name": "Várkör Cukrászda – Fagylaltozó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "10:00-18:00",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "10:00-18:00"
+      },
+      "source": "Places + koszeg.hu"
+    },
+    {
+      "id": "gastro-9",
+      "name": "Várkör Cukrászda – Fagylaltozó",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/122893231123005",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-10",
+      "name": "Tóth Pincészet Borház – Borozó",
+      "field": "address",
+      "old": "9730 Kőszeg, Rákóczi utca 4.",
+      "new": "9730 Kőszeg, Rákóczi Ferenc utca 6.",
+      "source": "tothpinceszet.hu + koszeg.hu + Places"
+    },
+    {
+      "id": "gastro-10",
+      "name": "Tóth Pincészet Borház – Borozó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-19:00",
+        "tue": "08:00-19:00",
+        "wed": "08:00-19:00",
+        "thu": "08:00-19:00",
+        "fri": "08:00-19:00",
+        "sat": "08:00-19:00",
+        "sun": "08:00-19:00"
+      },
+      "source": "tothpinceszet.hu"
+    },
+    {
+      "id": "gastro-10",
+      "name": "Tóth Pincészet Borház – Borozó",
+      "field": "rating",
+      "old": 4.2,
+      "new": 4.6,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-10",
+      "name": "Tóth Pincészet Borház – Borozó",
+      "field": "reviews_count",
+      "old": 45,
+      "new": 127,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-11",
+      "name": "Utolsó Kapáshoz Borozó – Stefanich Pincészet",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "10:00-21:00",
+        "tue": "10:00-21:00",
+        "wed": "10:00-21:00",
+        "thu": "10:00-21:00",
+        "fri": "10:00-21:00",
+        "sat": "10:00-21:00",
+        "sun": "10:00-21:00"
+      },
+      "source": "Places + cylex"
+    },
+    {
+      "id": "gastro-11",
+      "name": "Utolsó Kapáshoz Borozó – Stefanich Pincészet",
+      "field": "email",
+      "old": null,
+      "new": "stefanichpince@gmail.com",
+      "source": "stefanichpince.hu"
+    },
+    {
+      "id": "gastro-11",
+      "name": "Utolsó Kapáshoz Borozó – Stefanich Pincészet",
+      "field": "website",
+      "old": "https://koszegibor.hu/stefanich",
+      "new": "https://stefanichpince.hu",
+      "source": "stefanichpince.hu"
+    },
+    {
+      "id": "gastro-11",
+      "name": "Utolsó Kapáshoz Borozó – Stefanich Pincészet",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/stefanichpinceszet",
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "További telefon a koszeg.hu listájában: +36 20 972 5734. A pincészet cáki telephelye (Kőfejtő lejtő 14.) szezonális, előzetes egyeztetéssel látogatható — külön környéki tételként javasolt."
+    },
+    {
+      "id": "gastro-12",
+      "name": "Lapos‑Bisztró – Söröző",
+      "field": "address",
+      "old": "9730 Kőszeg, Kiss János utca",
+      "new": "9730 Kőszeg, Kiss János Lakótelep",
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "A Kapufa Söröző (új rekord: gastro-50) ettől független egység a Rohonci u. 40-ben; a „régi Lapos helyén” szöveg elavult."
+    },
+    {
+      "id": "gastro-12",
+      "name": "Lapos‑Bisztró – Söröző",
+      "field": "phone",
+      "old": "+36 94 314 123",
+      "new": "+36 30 748 2148",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-12",
+      "name": "Lapos‑Bisztró – Söröző",
+      "field": "delivery",
+      "old": false,
+      "new": true,
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "Pizza házhozszállítással (FB-profil 61557491256649, aktív poszt 2026-12-10)."
+    },
+    {
+      "id": "gastro-12",
+      "name": "Lapos‑Bisztró – Söröző",
+      "field": "facebook",
+      "old": "https://www.facebook.com/LaposBisztro",
+      "new": "https://www.facebook.com/61557491256649",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-13",
+      "name": "Bleona Pékség",
+      "field": "name",
+      "old": "Bleona Pékség",
+      "new": "Bleona Kebab & Pizzéria",
+      "source": "Places/Google helyadat, 2026-12-15 + FB"
+    },
+    {
+      "id": "gastro-13",
+      "name": "Bleona Pékség",
+      "field": "type",
+      "old": "pékség",
+      "new": "gyorsétterem",
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A pékség-jelleg helyett kebab/pizza kínálat szerepel a friss listákban."
+    },
+    {
+      "id": "gastro-13",
+      "name": "Bleona Pékség",
+      "field": "phone",
+      "old": "+36 30 219 5780",
+      "new": "+36 30 851 5009",
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-13",
+      "name": "Bleona Pékség",
+      "field": "facebook",
+      "old": "https://www.facebook.com/488967751262602/",
+      "new": "https://www.facebook.com/1033236656528180",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-13",
+      "name": "Bleona Pékség",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "05:00-21:00",
+        "tue": "05:00-21:00",
+        "wed": "05:00-21:00",
+        "thu": "05:00-21:00",
+        "fri": "05:00-21:00",
+        "sat": "05:00-20:00",
+        "sun": "06:00-18:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A nyitvatartás pékség-jellegű órákat mutat — a profilváltás miatt ellenőrzendő."
+    },
+    {
+      "id": "gastro-14",
+      "name": "Soproni Sütöde",
+      "field": "name",
+      "old": "Soproni Sütöde",
+      "new": "Babusgatós Pékműhely",
+      "source": "FB-ellenőrzés + babusgatospekmuhely.hu",
+      "note": "Soproni Zoltán péksége; korábban Soproni Sütöde néven szerepelt (Csepregi Pékség üzemeltetés)."
+    },
+    {
+      "id": "gastro-14",
+      "name": "Soproni Sütöde",
+      "field": "phone",
+      "old": null,
+      "new": "+36 20 541 3003",
+      "source": "koszegpanzio.hu partneroldal + FB-ellenőrzés",
+      "note": "Ez a szám a meglévő adatbázisban tévesen a Boszorkánykonyhához (gastro-36) volt rendelve. A csepregipekseg.hu a kőszegi üzletre +36 20 500 0596 számot is megad."
+    },
+    {
+      "id": "gastro-14",
+      "name": "Soproni Sütöde",
+      "field": "website",
+      "old": null,
+      "new": "https://babusgatospekmuhely.hu",
+      "source": "babusgatospekmuhely.hu"
+    },
+    {
+      "id": "gastro-14",
+      "name": "Soproni Sütöde",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "05:00-16:00",
+        "tue": "05:00-16:00",
+        "wed": "05:00-16:00",
+        "thu": "05:00-16:00",
+        "fri": "05:00-16:00",
+        "sat": "05:00-12:00",
+        "sun": "zárva"
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-15",
+      "name": "Győrvár Tejbolt & Tejivó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "06:30-17:00",
+        "tue": "06:30-17:00",
+        "wed": "06:30-17:00",
+        "thu": "06:30-17:00",
+        "fri": "06:30-17:00",
+        "sat": "06:30-12:00",
+        "sun": "zárva"
+      },
+      "source": "gyorvartej.hu + Places",
+      "note": "A Google-térképes jelölés Rákóczi Ferenc u. 1-et mutat — azonos saroképület a Fő tér 2-vel."
+    },
+    {
+      "id": "gastro-15",
+      "name": "Győrvár Tejbolt & Tejivó",
+      "field": "website",
+      "old": null,
+      "new": "https://gyorvartej.hu",
+      "source": "gyorvartej.hu"
+    },
+    {
+      "id": "gastro-15",
+      "name": "Győrvár Tejbolt & Tejivó",
+      "field": "reviews_count",
+      "old": 2,
+      "new": 645,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-16",
+      "name": "Süleyman Gyorsétterem",
+      "field": "phone",
+      "old": "+36 94 314 721",
+      "new": "+36 30 146 6939",
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A meglévő vezetékes szám (+36 94 314 721) listákban továbbra is szerepel."
+    },
+    {
+      "id": "gastro-16",
+      "name": "Süleyman Gyorsétterem",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-21:00",
+        "tue": "11:00-21:00",
+        "wed": "11:00-21:00",
+        "thu": "11:00-21:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-21:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A koszeg.hu régebbi adata 10:00–21:00."
+    },
+    {
+      "id": "gastro-16",
+      "name": "Süleyman Gyorsétterem",
+      "field": "website",
+      "old": "https://suleyman-etterem-koszeg.eatbu.com/?lang=hu",
+      "new": "https://suleyman-etterem-koszeg.eatbu.com",
+      "source": "eatbu-oldal"
+    },
+    {
+      "id": "gastro-17",
+      "name": "Biego's Pizza / Kársz Kebab",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "zárva",
+        "wed": "12:00-21:00",
+        "thu": "12:00-21:00",
+        "fri": "12:00-21:00",
+        "sat": "12:00-21:00",
+        "sun": "12:00-19:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A kebab-gyros.hu hétfői zárással és 20:00 zárással ad hasonló rendet."
+    },
+    {
+      "id": "gastro-18",
+      "name": "Stefi Büfé",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-22:00",
+        "tue": "08:00-22:00",
+        "wed": "08:00-22:00",
+        "thu": "08:00-22:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "08:00-22:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-18",
+      "name": "Stefi Büfé",
+      "field": "facebook",
+      "old": "https://www.facebook.com/stefibufe/",
+      "new": "https://www.facebook.com/109479104024031",
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "A meglévő telefonszám (+36 70 274 4568) független forrásból nem igazolható."
+    },
+    {
+      "id": "gastro-19",
+      "name": "Corner Söröző",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "05:00-24:00",
+        "tue": "05:00-24:00",
+        "wed": "05:00-24:00",
+        "thu": "05:00-24:00",
+        "fri": "05:00-05:00",
+        "sat": "05:00-05:00",
+        "sun": "05:00-24:00"
+      },
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "A Places/Google-adat 06:00 nyitást és 02:00 zárást mutat péntek–szombatra."
+    },
+    {
+      "id": "gastro-19",
+      "name": "Corner Söröző",
+      "field": "rating",
+      "old": 4.2,
+      "new": 4.35,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-19",
+      "name": "Corner Söröző",
+      "field": "reviews_count",
+      "old": 50,
+      "new": 17,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-20",
+      "name": "Lángosozó (Lángos Land)",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "06:30-17:30",
+        "wed": "06:30-17:30",
+        "thu": "06:30-17:30",
+        "fri": "06:30-17:30",
+        "sat": "06:30-11:00",
+        "sun": "06:30-10:00"
+      },
+      "source": "foodyas/FB-adat",
+      "note": "FB-poszt (2025-12-22): december 23. és január 2. között zárva. Régebbi listák 08:00–18:00-t írnak."
+    },
+    {
+      "id": "gastro-20",
+      "name": "Lángosozó (Lángos Land)",
+      "field": "email",
+      "old": null,
+      "new": "farkasjulianna58@gmail.com",
+      "source": "foodyas/FB-adat"
+    },
+    {
+      "id": "gastro-21",
+      "name": "Kurrizi Pékség",
+      "field": "name",
+      "old": "Kurrizi Pékség",
+      "new": "Vali Pékség",
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "A Rohonci u. 40 címen a Vali Pékség FB-profilja aktív (álláshirdetés 2026-11-10). A Places ugyanezen a címen „Perfekt Pékség” bejegyzést is mutat (+36 30 870 1130, naponta 05:00–21:00) — az üzemeltető személye helyszíni ellenőrzést igényel; a Kurrizi Pékség Kft. 2025-ben alakult."
+    },
+    {
+      "id": "gastro-21",
+      "name": "Kurrizi Pékség",
+      "field": "phone",
+      "old": null,
+      "new": "+36 30 583 2341",
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "A Places Vali-bejegyzése +36 20 201 3759 számot ad."
+    },
+    {
+      "id": "gastro-21",
+      "name": "Kurrizi Pékség",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/61586900230227",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-21",
+      "name": "Kurrizi Pékség",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "04:30-21:00",
+        "tue": "04:30-21:00",
+        "wed": "04:30-21:00",
+        "thu": "04:30-21:00",
+        "fri": "04:30-21:00",
+        "sat": "04:30-21:00",
+        "sun": "04:30-21:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-22",
+      "name": "Poncichter Borozó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-21:00",
+        "tue": "08:00-21:00",
+        "wed": "08:00-21:00",
+        "thu": "08:00-21:00",
+        "fri": "08:00-22:00",
+        "sat": "08:00-22:00",
+        "sun": "09:00-21:00"
+      },
+      "source": "FB-poszt 2026-09-16 + koszeg.hu",
+      "note": "A Places Várkör 56 címet és H–Szo 08:00–22:00, V 09:00–22:00 órát mutat; a cím (Várkör 54) FB-adattal megerősített."
+    },
+    {
+      "id": "gastro-22",
+      "name": "Poncichter Borozó",
+      "field": "facebook",
+      "old": "https://www.facebook.com/Poncichter-Borozó-100045433495810/",
+      "new": "https://www.facebook.com/poncichter.borozo.koszeg",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-23",
+      "name": "Hattyú Büfé",
+      "field": "address",
+      "old": "9730 Kőszeg, Meskó utca 19.",
+      "new": "9730 Kőszeg, Malom utca 1/b (Csónakázó-tó)",
+      "source": "Facebook-helyadat/poszt, 2026-12-15 + Places",
+      "note": "A Meskó utca 19 a megközelítési utca/régebbi listázás címe."
+    },
+    {
+      "id": "gastro-23",
+      "name": "Hattyú Büfé",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "10:00-18:00",
+        "tue": "10:00-18:00",
+        "wed": "10:00-18:00",
+        "thu": "10:00-18:00",
+        "fri": "10:00-18:00",
+        "sat": "10:00-18:00",
+        "sun": "10:00-18:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "Szezonális tóparti büfé; régebbi listák 09:00–21:00-t írnak, rendezvények alkalmával eltérhet."
+    },
+    {
+      "id": "gastro-23",
+      "name": "Hattyú Büfé",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/593858907146472",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-23",
+      "name": "Hattyú Büfé",
+      "field": "website",
+      "old": null,
+      "new": "https://koszegitavak.hu",
+      "source": "koszegitavak.hu",
+      "note": "További telefonszámok listákban: +36 20 285 8808 (Places), +36 30 832 1091."
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "name",
+      "old": "Gyöngy Presszó",
+      "new": "Gyöngy Kávézó-Pékség",
+      "source": "gyongykoszeg.hu + FB-ellenőrzés",
+      "note": "A meglévő „Gyöngy Presszó” (Lékai u. 3, +36 30 444 6417) egyetlen forrásból sem igazolható; a Gyöngy Szolgáltató Ház kávézó-péksége az egyetlen azonosítható „Gyöngy” vendéglátó egység. Az azonosság helyszíni ellenőrzést igényel — döntés a felhasználóé/Claude-é."
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "address",
+      "old": "9730 Kőszeg, Lékai utca 3.",
+      "new": "9730 Kőszeg, Sörgyár utca 2.",
+      "source": "gyongykoszeg.hu"
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "phone",
+      "old": "+36 30 444 6417",
+      "new": "+36 30 927 3397",
+      "source": "gyongykoszeg.hu",
+      "note": "További számok: +36 94 452 788, a ház száma +36 70 377 1529."
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "type",
+      "old": "presszó",
+      "new": "kávézó",
+      "source": "gyongykoszeg.hu"
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "website",
+      "old": null,
+      "new": "https://gyongykoszeg.hu",
+      "source": "gyongykoszeg.hu"
+    },
+    {
+      "id": "gastro-24",
+      "name": "Gyöngy Presszó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "04:30-19:00",
+        "tue": "04:30-19:00",
+        "wed": "04:30-19:00",
+        "thu": "04:30-19:00",
+        "fri": "04:30-19:00",
+        "sat": "06:00-19:00",
+        "sun": "07:00-19:00"
+      },
+      "source": "gyongykoszeg.hu",
+      "note": "Vasárnap a pékség-rész zárva."
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "name",
+      "old": "Nyírfa Vendéglő",
+      "new": "„ex” Nyírfa Vendéglő",
+      "source": "blacksokosys.hu/vendeglo + helykalauz.hu"
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "17:00-20:00",
+        "wed": "17:00-20:00",
+        "thu": "17:00-20:00",
+        "fri": "16:00-20:00",
+        "sat": "12:00-20:00",
+        "sun": "12:00-20:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "Egyes listák szombat–vasárnapra 15:00–20:00-t írnak."
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "email",
+      "old": null,
+      "new": "blacks.okosys@gmail.com",
+      "source": "blacksokosys.hu"
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "website",
+      "old": null,
+      "new": "https://blacksokosys.hu/vendeglo",
+      "source": "blacksokosys.hu"
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "facebook",
+      "old": "https://www.facebook.com/Ex-Nyírfa-Vendéglő-100076293694245/",
+      "new": "https://www.facebook.com/101251179050065",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-25",
+      "name": "Nyírfa Vendéglő",
+      "field": "details",
+      "old": "A Nyírfa Vendéglő a város szélén, zöld környezetben várja vendégeit kemencében és bográcsban készült, házias magyar ételekkel. Különleges programok, kitelepüléses rendezvények, barátságos kiszolgálás, terasz. Asztalfoglalás ajánlott. Nyitva keddtől vasárnapig 16:00–21:00, hétfőn zárva.",
+      "new": "A Nyírfa Vendéglő a város szélén, zöld környezetben várja vendégeit kemencében és bográcsban készült, házias magyar ételekkel. Különleges programok, kitelepüléses rendezvények, barátságos kiszolgálás, terasz. Asztalfoglalás ajánlott. Nyitva keddtől vasárnapig 16:00–21:00, hétfőn zárva. Bográcsos és kemencés ételek megrendelésre is készülnek.",
+      "source": "blacksokosys.hu"
+    },
+    {
+      "id": "gastro-26",
+      "name": "Királyvölgyi Büfé",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "14:00-20:00",
+        "wed": "14:00-20:00",
+        "thu": "14:00-20:00",
+        "fri": "14:00-20:00",
+        "sat": "10:00-20:00",
+        "sun": "10:00-20:00"
+      },
+      "source": "cylex (frissítve 2026-10-13)",
+      "note": "A Places eltérő órákat mutat (K–Cs 15:30–20:30, P 15:30–22:00, Szo 11:00–22:00, V 11:00–20:00); az eatbu-oldal naponta 14:00–20:00-t ír."
+    },
+    {
+      "id": "gastro-26",
+      "name": "Királyvölgyi Büfé",
+      "field": "details",
+      "old": "A Királyvölgyi Büfé népszerű hely a város szélén túrázók, biciklisek, kutyások és környékbeli lakók számára. Lángos, hamburger, hot dog, sült krumpli, üdítők, olcsó árak, gyors kiszolgálás. Fedett kültéri ülőhelyek, ingyenes parkolás, kutyabarát környezet, catering lehetőség kisebb rendezvényekhez. Nyitva keddtől péntekig 14:00–20:00, szombat–vasárnap 10:00–20:00, hétfőn zárva.",
+      "new": "A Királyvölgyi Büfé népszerű hely a város szélén túrázók, biciklisek, kutyások és környékbeli lakók számára. Lángos, hamburger, hot dog, sült krumpli, üdítők, olcsó árak, gyors kiszolgálás. Fedett kültéri ülőhelyek, ingyenes parkolás, kutyabarát környezet, catering lehetőség kisebb rendezvényekhez. Nyitva keddtől péntekig 14:00–20:00, szombat–vasárnap 10:00–20:00, hétfőn zárva. A Boszorkánykonyha telephelye.",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-26",
+      "name": "Királyvölgyi Büfé",
+      "field": "website",
+      "old": null,
+      "new": "https://kiralyvolgyi-bufe.eatbu.com",
+      "source": "eatbu-oldal",
+      "note": "A meglévő facebook mezőben eatbu-URL szerepelt; FB-oldal nem azonosítható, ezért a facebook mező null-ra állítandó."
+    },
+    {
+      "id": "gastro-26",
+      "name": "Királyvölgyi Büfé",
+      "field": "facebook",
+      "old": "https://kiralyvolgyibufe.eatbu.com",
+      "new": null,
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "name",
+      "old": "Pizzeria Dominik Napoletana",
+      "new": "Dominik Pizzéria & Étterem",
+      "source": "Facebook-helyadat/poszt, 2026-12-15 + Places"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "address",
+      "old": "9730 Kőszeg, Városház utca 1.",
+      "new": "9730 Kőszeg, Várkör 59.",
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "Elköltözött a Városház utca 1. szám alól a volt Taverna Flórián helyére; az új helyen 2026-04-18-án nyitott."
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "coords",
+      "old": {
+        "lat": 47.38777647629054,
+        "lng": 16.539571419833052
+      },
+      "new": {
+        "lat": 47.387843,
+        "lng": 16.539601
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:30-21:00",
+        "tue": "11:30-21:00",
+        "wed": "11:30-21:00",
+        "thu": "11:30-21:00",
+        "fri": "11:30-22:00",
+        "sat": "11:30-22:00",
+        "sun": "11:30-21:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "facebook",
+      "old": "https://www.facebook.com/share/1AazPrDkc3/?mibextid=wwXIfr",
+      "new": "https://www.facebook.com/61551570553000",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "rating",
+      "old": 4.3,
+      "new": 4.8,
+      "source": "Google-alapú adat"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "reviews_count",
+      "old": 70,
+      "new": 482,
+      "source": "Google-alapú adat"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "image",
+      "old": "dominik.webp",
+      "new": "dominik-uj.webp",
+      "source": "Places-galéria (új helyszín)",
+      "note": "A meglévő dominik.webp valószínűleg a régi helyszínt mutatja."
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "gallery",
+      "old": [],
+      "new": [
+        "dominik-uj-2.webp"
+      ],
+      "source": "Places-galéria"
+    },
+    {
+      "id": "gastro-28",
+      "name": "Pizzeria Dominik Napoletana",
+      "field": "description",
+      "old": "Egy igazi olasz pizzéria Kőszeg szívében – eredeti nápolyi pizzák, tészták, gourmet ízek, olasz életérzéssel.",
+      "new": "Pizzéria és étterem a Várkörön, a régi Taverna Flórián helyén, kerthelyiséggel és halastóval. Nápolyi pizzák, olasz tészták és magyar konyha.",
+      "source": "foodyas + Places"
+    },
+    {
+      "id": "gastro-29",
+      "name": "Alpokalja Panzió és Étterem",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "zárva",
+        "wed": "12:00-20:00",
+        "thu": "12:00-20:00",
+        "fri": "12:00-20:00",
+        "sat": "12:00-20:00",
+        "sun": "11:00-16:00"
+      },
+      "source": "alpokaljapanzio.hu",
+      "note": "À la carte nyitvatartás 2026-04-01-ig; a Places H–Szo 08:00–20:00, V 08:00–16:00 órát mutat (reggelivel együtt)."
+    },
+    {
+      "id": "gastro-29",
+      "name": "Alpokalja Panzió és Étterem",
+      "field": "details",
+      "old": "Az Alpokalja Panzióban kényelmes, modern szobák és házias, magyaros ételek várják a vendégeket. Saját, nagy parkoló, családbarát környezet, terasz, reggeli és félpanziós ellátás is kérhető. Ideális megállóhely átutazóknak, kirándulóknak és családoknak egyaránt. Éttermi fizetés bankkártyával is lehetséges.",
+      "new": "Az Alpokalja Panzióban kényelmes, modern szobák és házias, magyaros ételek várják a vendégeket. Saját, nagy parkoló, családbarát környezet, terasz, reggeli és félpanziós ellátás is kérhető. Ideális megállóhely átutazóknak, kirándulóknak és családoknak egyaránt. Éttermi fizetés bankkártyával is lehetséges. Szállóvendégeknek reggeli naponta 08:00–10:00 között. Nyáron (június 1. – augusztus 31.) az étterem naponta 08:00–20:00, vasárnap 12:00–16:00 között tart nyitva.",
+      "source": "alpokaljapanzio.hu"
+    },
+    {
+      "id": "gastro-29",
+      "name": "Alpokalja Panzió és Étterem",
+      "field": "email",
+      "old": "info@alpokaljapanzio.hu",
+      "new": "alpokaljapanzio@alpokaljapanzio.hu",
+      "source": "alpokaljapanzio.hu",
+      "note": "További telefonok: +36 94 563 251 (koszeg.hu), +36 20 669 7502."
+    },
+    {
+      "id": "gastro-29",
+      "name": "Alpokalja Panzió és Étterem",
+      "field": "rating",
+      "old": 4,
+      "new": 4.6,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-29",
+      "name": "Alpokalja Panzió és Étterem",
+      "field": "reviews_count",
+      "old": 55,
+      "new": 81,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-30",
+      "name": "Zombies en los Tacos",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-23:00",
+        "tue": "11:00-23:00",
+        "wed": "11:00-22:00",
+        "thu": "11:00-22:00",
+        "fri": "11:00-23:00",
+        "sat": "11:00-23:00",
+        "sun": "11:00-22:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A saját oldal régebbi órákat ír (08:00–23:00, P–Szo 08:00–24:00). Rendelési idő FB-adat szerint 11:00–15:00."
+    },
+    {
+      "id": "gastro-30",
+      "name": "Zombies en los Tacos",
+      "field": "delivery",
+      "old": false,
+      "new": true,
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-30",
+      "name": "Zombies en los Tacos",
+      "field": "email",
+      "old": null,
+      "new": "zombiesbode@gmail.com",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-30",
+      "name": "Zombies en los Tacos",
+      "field": "rating",
+      "old": 4.2,
+      "new": 4.4,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-30",
+      "name": "Zombies en los Tacos",
+      "field": "reviews_count",
+      "old": 40,
+      "new": 542,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-31",
+      "name": "Pizzeria L'angolo",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "zárva",
+        "wed": "12:00-20:00",
+        "thu": "12:00-20:00",
+        "fri": "12:00-20:00",
+        "sat": "12:00-21:00",
+        "sun": "12:00-20:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A saját metro.biz oldal szerda–vasárnap 12:00–22:00-t ír."
+    },
+    {
+      "id": "gastro-31",
+      "name": "Pizzeria L'angolo",
+      "field": "email",
+      "old": null,
+      "new": "csilla.mako68@gmail.com",
+      "source": "koszeg.hu",
+      "note": "További telefon: +36 20 455 9010 (koszeg.hu; a metro.biz oldal +36 30 455 9010 számot mutat). Másik e-mail listákban: attila.merkli@gmail.com."
+    },
+    {
+      "id": "gastro-31",
+      "name": "Pizzeria L'angolo",
+      "field": "rating",
+      "old": 4.1,
+      "new": 4.5,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-31",
+      "name": "Pizzeria L'angolo",
+      "field": "reviews_count",
+      "old": 60,
+      "new": 341,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-33",
+      "name": "Várpark Cukrászda",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "zárva",
+        "tue": "09:00-17:00",
+        "wed": "09:00-17:00",
+        "thu": "09:00-17:00",
+        "fri": "09:00-17:00",
+        "sat": "09:00-17:00",
+        "sun": "09:00-17:00"
+      },
+      "source": "varpark-cukraszda.eatbu.com + koszeg.hu"
+    },
+    {
+      "id": "gastro-33",
+      "name": "Várpark Cukrászda",
+      "field": "email",
+      "old": null,
+      "new": "kelemenpeter1975@gmail.com",
+      "source": "cylex",
+      "note": "További telefon: +36 30 711 7354."
+    },
+    {
+      "id": "gastro-34",
+      "name": "Cukrátzda",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "08:00-16:00",
+        "tue": "08:00-16:00",
+        "wed": "08:00-16:00",
+        "thu": "08:00-16:00",
+        "fri": "08:00-16:00",
+        "sat": "07:00-13:00",
+        "sun": "zárva"
+      },
+      "source": "cukratzda.iwk.hu + Places",
+      "note": "A koszeg.hu régebbi órákat (H–P 07:00–17:00) és +36 30 156 1088 telefonszámot ad meg."
+    },
+    {
+      "id": "gastro-34",
+      "name": "Cukrátzda",
+      "field": "email",
+      "old": null,
+      "new": "cukratzda@gmail.com",
+      "source": "cukratzda.iwk.hu"
+    },
+    {
+      "id": "gastro-34",
+      "name": "Cukrátzda",
+      "field": "website",
+      "old": null,
+      "new": "https://cukratzda.iwk.hu",
+      "source": "cukratzda.iwk.hu",
+      "note": "Más listákban cukratzda.viltor.hu szerepel."
+    },
+    {
+      "id": "gastro-35",
+      "name": "Kis Poncichter Borozó",
+      "field": "address",
+      "old": "9730 Kőszeg, Várkör 56.",
+      "new": "9730 Kőszeg, Rajnis utca 10.",
+      "source": "Places/Google helyadat, 2026-12-15 + FB-ellenőrzés"
+    },
+    {
+      "id": "gastro-35",
+      "name": "Kis Poncichter Borozó",
+      "field": "coords",
+      "old": {
+        "lat": 47.390113530850265,
+        "lng": 16.53912856336344
+      },
+      "new": {
+        "lat": 47.390117,
+        "lng": 16.539135
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-35",
+      "name": "Kis Poncichter Borozó",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "10:00-23:00",
+        "tue": "14:00-23:00",
+        "wed": "14:00-23:00",
+        "thu": "14:00-23:00",
+        "fri": "14:00-23:00",
+        "sat": "14:00-24:00",
+        "sun": "10:00-24:00"
+      },
+      "source": "etlap.menu (frissítve 2026-08-01)",
+      "note": "A Places eltérő rendet mutat (H–Cs 14:00–23:00, P 14:00–24:00, Szo 10:00–24:00, V 10:00–23:00)."
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "phone",
+      "old": "+36 20 541 3003",
+      "new": "+36 30 140 4731",
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "A meglévő szám (+36 20 541 3003) a Babusgatós Pékműhelyé (gastro-14)."
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-21:00",
+        "tue": "11:00-21:00",
+        "wed": "11:00-21:00",
+        "thu": "11:00-21:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-21:00"
+      },
+      "source": "Places/Google helyadat, 2026-12-15",
+      "note": "FB-adat (2026-12-12): rendelés 10 órától, helyben fogyasztás/elvitel 11:00–15:00, H–Szo heti menük."
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "delivery",
+      "old": false,
+      "new": true,
+      "source": "Facebook-helyadat/poszt, 2026-12-15",
+      "note": "Heti rendelésre 10% kedvezmény (FB-adat)."
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/boszorkanykoszeg",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "website",
+      "old": null,
+      "new": "https://boszorkanykonyha.metro.rest",
+      "source": "metro.rest"
+    },
+    {
+      "id": "gastro-36",
+      "name": "Boszorkánykonyha",
+      "field": "description",
+      "old": "Friss, házias főzelékek, levesek, magyar comfort food naponta változó menüvel. Vegán opciók, elvitel, kis helyben fogyasztási lehetőség.",
+      "new": "Egész napos étterem a Jurisics téren, heti menükkel, helyben fogyasztással, elvitelre és kiszállítással.",
+      "source": "Facebook-helyadat/poszt, 2026-12-15 + Places"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "address",
+      "old": "9730 Kőszeg, Várkör 41.",
+      "new": "9730 Kőszeg, Várkör 60-62.",
+      "source": "kekhuszar.hu + Places"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "phone",
+      "old": "+36 94 363 006",
+      "new": "+36 94 360 850",
+      "source": "kekhuszar.hu",
+      "note": "Mobil: +36 70 673 3945."
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "email",
+      "old": null,
+      "new": "info@kekhuszar.hu",
+      "source": "kekhuszar.hu"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "website",
+      "old": null,
+      "new": "https://kekhuszar.hu",
+      "source": "kekhuszar.hu"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "facebook",
+      "old": null,
+      "new": "https://www.facebook.com/kekhuszarvendeglokoszeg",
+      "source": "Facebook-helyadat/poszt, 2026-12-15"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "coords",
+      "old": {
+        "lat": 47.39029114458915,
+        "lng": 16.538178713080704
+      },
+      "new": {
+        "lat": 47.390277,
+        "lng": 16.538164
+      },
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "opening_hours",
+      "old": null,
+      "new": {
+        "mon": "11:00-16:00",
+        "tue": "11:00-16:00",
+        "wed": "11:00-16:00",
+        "thu": "11:00-20:00",
+        "fri": "11:00-21:00",
+        "sat": "11:00-21:00",
+        "sun": "11:00-20:00"
+      },
+      "source": "FB-poszt 2026-11-15 (téli rend 2026-11-16-tól)",
+      "note": "Alap-nyitvatartás egyébként naponta 11:00–21:00 (kekhuszar.hu, koszeg.hu, Places)."
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "details",
+      "old": "A Kék Huszár Vendéglő hagyományos magyar ételekkel, vadas, rántott hús, bőségtálak, házi szörp, helyi borok és olcsó menü ajánlattal várja vendégeit. Terasz, klasszikus retro belső tér. Főleg helyiek, de turisták is gyakran ebédelnek itt. Fizetés készpénzzel, SZÉP kártya időnként elérhető. Nyitva: minden nap 11:30–18:00 (konyha 16:00-ig), vasárnap rövidebb. Ideális választás, ha egyszerű, magyaros éttermi ebédet keresel a vár közelében.",
+      "new": "A Kék Huszár Vendéglő hagyományos magyar ételekkel, vadas, rántott hús, bőségtálak, házi szörp, helyi borok és olcsó menü ajánlattal várja vendégeit. Terasz, klasszikus retro belső tér. Főleg helyiek, de turisták is gyakran ebédelnek itt. Fizetés készpénzzel, SZÉP kártya időnként elérhető. Nyitva: minden nap 11:30–18:00 (konyha 16:00-ig), vasárnap rövidebb. Ideális választás, ha egyszerű, magyaros éttermi ebédet keresel a vár közelében. Téli nyitvatartás (november közepétől): hétfő–szerda 11:00–16:00, csütörtök 11:00–20:00, péntek–szombat 11:00–21:00, vasárnap 11:00–20:00.",
+      "source": "FB-poszt 2026-11-15"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "rating",
+      "old": 4.1,
+      "new": 4.5,
+      "source": "Places/Google helyadat, 2026-12-15"
+    },
+    {
+      "id": "gastro-37",
+      "name": "Kék Huszár Vendéglő",
+      "field": "reviews_count",
+      "old": 70,
+      "new": 127,
+      "source": "Places/Google helyadat, 2026-12-15"
+    }
+  ]
+}
