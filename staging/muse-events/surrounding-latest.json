@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-15T12:53:33+01:00",
+  "generated_at": "2026-12-15T13:00:13+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
     "to": "2027-02-25"
   },
-  "count": 10,
+  "count": 11,
   "sources": [
     "Facebook-események (Kőszeg 6 mérföldes körzete)",
     "koszeg.hu (hírek + 2027-es rendezvénynaptár)",
@@ -14,23 +14,14 @@
     "onenight.irottko.hu"
   ],
   "run": {
-    "checked_at": "2026-12-15T12:53:33+01:00",
+    "checked_at": "2026-12-15T13:00:13+01:00",
     "new_event_ids": [
-      "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
-      "csendseta_a_karacsonyi_zajban_2026-12-20",
-      "bejgli_lejaro_tura_2026-12-27",
-      "jatssz_az_agyaggal_kreativ_workshop_2026-12-29",
-      "kitelepitesi_megemlekezes_2027-01-19",
-      "winter_reset_joga_es_pilates_hetvege_2027-01-29",
-      "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
-      "koszegfalva_farsangi_hagyomanyok_2027-02-06",
-      "mingas_farsang_2027-02-07",
-      "valentin_napi_paros_dartsverseny_2027-02-13"
+      "zsira_locsmand_peresznye_2027-04-17"
     ],
     "modified_event_ids": [],
     "removed_event_ids": [],
     "no_new_events": false,
-    "status": "uj esemenyek: 10 (elso kor: koszeghegyaljai falvak)"
+    "status": "uj esemenyek: 1 (Peresznye, nev szerinti keresessel)"
   },
   "events": [
     {
@@ -371,6 +362,40 @@
       "all_day": true,
       "time_known": false,
       "source": "koszeg.hu rendezvénynaptár"
+    },
+    {
+      "id": "zsira_locsmand_peresznye_2027-04-17",
+      "name": "Zsira, Locsmánd, Peresznye",
+      "date": "2027-04-17",
+      "endDate": "2027-04-17",
+      "end_date": "2027-04-17",
+      "time": "08:45",
+      "location": "Peresznye",
+      "coords": {
+        "lat": 47.4261,
+        "lng": 16.5953
+      },
+      "description": "Hetedik túránkon már áttérünk az 1923 január 1-ével Ausztriához csatolt és az 1950 február 1-ével Vas megyéhez csatolt területekre is, ugyanis Zsira, Locsmánd, Peresznye és Répcevis környékén kirándulunk. Itt már lesz némi szintemelkedés is, mivel megmásszuk a 265 méteres tengerszint feletti magasságot is elérő locsmándi szőlőhegyet, amin egy szokatlan formájú kilátó-domb is áll.\n\nRajt/Cél: Zsira, Fő utca 52. buszmegálló | Indulás: 8:30\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Szent Vid templom (Locsmánd) > Kilátó-domb (Locsmánd) > Dumovich-emlékhely (Peresznye) > Szent Egyed templom (Peresznye) > 200 éves platánfa (Peresznye) > Berchtold-kastély (Peresznye) > Rózsafüzér királynéja-kápolna (Nemesvis) > Rimanóczy-kastély (Zsira) > buszmegálló\n\nTáv: 20 km | Szintemelkedés: 200 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+      "tags": [
+        "túra",
+        "kirándulás",
+        "peresznye",
+        "zsira",
+        "kőszeghegyalja"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "zsira_locsmand_peresznye_2027-04-17.webp",
+      "url": "https://www.facebook.com/events/1658128305196204/",
+      "category": "túra",
+      "settlement": "Peresznye",
+      "coords_precision": "settlement",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "Facebook"
     }
   ]
 }
