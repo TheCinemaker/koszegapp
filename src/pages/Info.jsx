@@ -12,40 +12,48 @@ import {
   IoShieldCheckmarkOutline,
   IoLeafOutline,
   IoChevronForward,
-  IoPeopleOutline
+  IoPeopleOutline,
+  IoBusinessOutline,
+  IoMailOutline
 } from 'react-icons/io5';
 
 import { FadeUp } from '../components/AppleMotion';
 import EditorialPageHeader from '../components/EditorialPageHeader';
 import LoadingSpinner from '../components/LoadingSpinner';
 import SEO from '../components/SEO';
+import SeasonalCornerAccent from '../components/SeasonalCornerAccent';
 
 // Ikon-leképezés (Io5 verziók)
 const iconMap = {
   'FaAmbulance': IoMedkitOutline,
   'FaFirstAid': IoMedkitOutline,
   'FaFireExtinguisher': IoFlameOutline,
+  'FaShieldAlt': IoShieldCheckmarkOutline,
   'FaPills': IoMedkitOutline,
   'FaPaw': IoPawOutline,
   'FaInfoCircle': IoInformationCircleOutline,
+  'FaBuilding': IoBusinessOutline,
+  'FaEnvelope': IoMailOutline,
   'FaMobileAlt': IoPhonePortraitOutline,
   'FaRestroom': IoInformationCircleOutline,
   'FaPeople': IoPeopleOutline
 };
 
-// Segédfüggvény: Telefonszámok linkké alakítása (Stílusos gombok)
+const PHONE_SPLIT_RE = /(\+\d{2}[\s-]?\d{1,2}[\s-]?\d{3}[\s-]?\d{3,4}|\b(?:112|1830|1818)\b)/g;
+const PHONE_MATCH_RE = /^(\+\d{2}[\s-]?\d{1,2}[\s-]?\d{3}[\s-]?\d{3,4}|112|1830|1818)$/;
+
+// Segédfüggvény: Telefonszámok és segélyhívók linkké alakítása
 const linkifyPhones = (text) => {
   if (!text) return '';
-  const phoneRegex = /(\+?\d{2}[\s-]?\d{1,2}[\s-]?\d{3}[\s-]?\d{4}|\d{2,3}[\s-]?\d{3}[\s-]?\d{3,4})/g;
-  const parts = text.split(phoneRegex);
+  const parts = text.split(PHONE_SPLIT_RE);
 
   return parts.map((part, i) => {
-    if (phoneRegex.test(part)) {
+    if (PHONE_MATCH_RE.test(part)) {
       return (
         <a
           key={i}
-          href={`tel:${part.replace(/\s/g, '')}`}
-          className="inline-flex items-center gap-1.5 bg-brand/10 dark:bg-gold/15 text-brand dark:text-gold-light px-3 py-1.5 rounded-lg text-xs font-bold uppercase tracking-wider transition-all hover:bg-brand/15 dark:hover:bg-gold/25 mt-2 border border-brand/20 dark:border-gold/30"
+          href={`tel:${part.replace(/[\s-]/g, '')}`}
+          className="inline-flex items-center gap-1.5 bg-brand/10 dark:bg-gold/15 text-brand dark:text-gold-light px-2.5 py-1 rounded-lg text-xs font-bold uppercase tracking-wider transition-all hover:bg-brand/15 dark:hover:bg-gold/25 mx-1 align-middle border border-brand/20 dark:border-gold/30"
         >
           <IoCallOutline className="text-sm" aria-hidden="true" />
           {part}
@@ -108,9 +116,6 @@ export default function Info() {
         url="/info"
         keywords="Kőszeg info, Kőszeg turisztikai iroda, Kőszeg közlekedés, Kőszeg nyitvatartás"
       />
-
-      {/* GLOBAL BACKGROUND NOISE */}
-      <div className="fixed inset-0 opacity-[0.03] bg-[url('/noise.svg')] mix-blend-overlay pointer-events-none z-0" />
 
       <div className="max-w-5xl mx-auto relative z-10">
         {/* 1. EDITORIAL HEADER */}
@@ -222,6 +227,7 @@ export default function Info() {
                           transition-all duration-500 hover:scale-[1.01] active:scale-[0.99]
                           flex flex-col
                         ">
+                          <SeasonalCornerAccent position="top-right" />
                           <div className="flex items-start gap-4">
                             {/* Icon Box */}
                             <div
@@ -235,7 +241,7 @@ export default function Info() {
                             </div>
 
                             <div className="flex-1 min-w-0 pt-0.5">
-                              <h3 className="font-bold text-slate-900 dark:text-white mb-2 leading-tight">
+                              <h3 className="pr-8 font-bold text-slate-900 dark:text-white mb-2 leading-tight">
                                 {item.title}
                               </h3>
                               <div className="text-sm font-medium text-slate-600 dark:text-zinc-300 leading-relaxed break-words">

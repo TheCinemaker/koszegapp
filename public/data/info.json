@@ -1,66 +1,88 @@
 [
   {
     "id": "info-1",
-    "title": "Orvosi ügyelet, Kőszeg, Rákóczi Ferenc u. 19",
-    "content": "Kőszeg, Rákóczi Ferenc u. 19, 9730. Tel: 1830. H–P 16:00–22:00, Szo–V 8:00–14:00.",
     "category": "emergency",
-    "icon": "FaAmbulance"
+    "icon": "FaAmbulance",
+    "title": "Orvosi ügyelet",
+    "content": "9730 Kőszeg, Rákóczi Ferenc u. 19. Tel: 1830 (indulás előtt javasolt a hívása; életveszély esetén 112). H–P 16:00–22:00, Szo–V és ünnepnap 8:00–14:00."
   },
   {
     "id": "info-2",
     "category": "emergency",
     "icon": "FaFirstAid",
     "title": "Mentőállomás",
-    "content": "Kőszeg, Gábor Áron u. 1. Tel: 112 Nyitva: 0–24."
+    "content": "9730 Kőszeg, Gábor Áron u. 1. Tel: 112. Nyitva: 0–24."
   },
   {
     "id": "info-6",
     "category": "emergency",
     "icon": "FaFireExtinguisher",
     "title": "Tűzoltóság",
-    "content": "Kőszeg, Liszt Ferenc u. 30. Tel: 112 Nyitva: 0–24."
+    "content": "9730 Kőszeg, Liszt Ferenc u. 30. (Kőszegi Önkormányzati Tűzoltóság). Tel: 112. Nyitva: 0–24."
+  },
+  {
+    "id": "info-13",
+    "category": "emergency",
+    "icon": "FaShieldAlt",
+    "title": "Kőszegi Rendőrkapitányság",
+    "content": "9730 Kőszeg, Rómer Flóris u. 8. Segélyhívó: 112. Központ: +36 94 360 101."
   },
   {
     "id": "info-3",
     "category": "health",
     "icon": "FaPills",
     "title": "Szent Benedek Gyógyszertár",
-    "content": "Kossuth Lajos u. 9. Tel: +36 94 361 450. H–P 7:30–18:30, Szo 7:30–12:30, V zárva."
+    "content": "9730 Kőszeg, Kossuth Lajos u. 9. Tel: +36 94 361 450. H–P 7:30–18:30, Szo 7:30–12:30, V zárva."
   },
   {
     "id": "info-4",
     "category": "health",
     "icon": "FaPills",
     "title": "Szerecsen Gyógyszertár",
-    "content": "Rohonci u. 21. Tel: +36 94 563 060. H–P 8:00–18:00, Szo 8:00–12:00, V zárva."
+    "content": "9730 Kőszeg, Rohonci u. 21. Tel: +36 94 563 060. H–P 8:00–18:00, Szo 8:00–12:00, V zárva."
   },
   {
     "id": "info-5",
     "category": "health",
     "icon": "FaPills",
     "title": "BENU Gyógyszertár (Küttel)",
-    "content": "Pogányi út 7. (Tesco mellett) Tel: +36 94 563 078. H–Sze 8:00–18:00, Cs–P 8:00–19:00, Szo 8:00–16:00, V zárva."
+    "content": "9730 Kőszeg, Pogányi út 7. (Tesco mellett). Tel: +36 94 563 078. H–Sze 8:00–18:00, Cs–P 8:00–19:00, Szo 8:00–16:00, V zárva."
   },
   {
     "id": "info-8",
     "category": "health",
     "icon": "FaPaw",
-    "title": "Állatorvos - Dr. Radák Péter",
-    "content": "Rohonci u. 40. Tel: +36204526325. H–Szo nyitva, V zárva."
+    "title": "Állatorvos – Dr. Radák Péter",
+    "content": "9730 Kőszeg, Rohonci u. 40. Tel: +36 20 452 6325, +36 94 656 137. Rendelés: H 15:00–19:00, K–P 10:00–12:00 és 15:00–19:00, Szo 9:00–12:00, V zárva."
   },
   {
     "id": "info-7",
     "category": "tourism",
     "icon": "FaInfoCircle",
     "title": "Tourinform Kőszeg",
-    "content": "Fő tér 2. Tel: +36 94 563 120. E-mail: koszeg@tourinform.hu. H–P 13:00–17:00. A bejáratnál 0–24 elérhető a Kéktúra bélyegző."
+    "content": "9730 Kőszeg, Fő tér 2. Tel: +36 94 563 120. E-mail: koszeg@tourinform.hu. Nyitvatartás: H–P 9:00–17:00 (szezonálisan és ünnepnapokon eltérhet). A bejáratnál 0–24 elérhető a Kéktúra bélyegző."
   },
   {
     "id": "info-9",
     "category": "tourism",
     "icon": "FaRestroom",
     "title": "Nyilvános WC",
-    "content": "Piac (Károly Róbert tér), valamint a Jurisics vár udvarán (nyitvatartási időben)."
+    "content": "Jurisics-vár udvara és Tourinform Iroda (Fő tér 2.) nyitvatartási időben, valamint a Károly Róbert tér / piac környéke."
+  },
+  {
+    "id": "info-12",
+    "category": "tourism",
+    "icon": "FaBuilding",
+    "title": "Kormányablak Kőszeg",
+    "content": "9730 Kőszeg, Jurisics tér 6. Vezető: dr. Tóthné Dolgos Zsanett. Nyitvatartás: H 8:00–18:00, K–Cs 8:00–16:00, P 8:00–12:00. Tel: +36 94 562 551 (folyamatban lévő ügyek), 1818 (0–24 ügyfélszolgálat és időpontfoglalás). E-mail: kab.koszeg@vas.gov.hu.",
+    "createdBy": "admin"
+  },
+  {
+    "id": "info-14",
+    "category": "tourism",
+    "icon": "FaEnvelope",
+    "title": "Kőszeg 1 Posta",
+    "content": "9730 Kőszeg, Várkör 65. Nyitvatartás: H 8:00–18:00, K 8:00–17:00, Sze–P 8:00–16:00, Szo 8:00–11:00, V zárva (ünnepnapokon eltérhet)."
   },
   {
     "id": "info-99",
@@ -68,13 +90,6 @@
     "content": "visitKőszeg – Élmények. Élőben. Kőszeg digitális útitársa: élő térkép, programok, látnivalók, gasztronómia, parkolás és helyi információk egy helyen.",
     "category": "app",
     "icon": "FaMobileAlt"
-  },
-  {
-    "id": "info-12",
-    "category": "tourism",
-    "title": "Kormányablak Kőszeg",
-    "content": "Jurisics tér 6. (9730 Kőszeg). Vezető: dr. Tóthné Dolgos Zsanett. Nyitvatartás: H 8:00–18:00, K–Sze 8:00–16:00, Cs 8:00–18:00, P 8:00–12:00. Tel: +36 94 562 551 (folyamatban lévő ügyek) • 1818 (0–24 időpontfoglalás). E-mail: kab.koszeg@vas.gov.hu",
-    "createdBy": "admin"
   },
   {
     "id": "info-100",
