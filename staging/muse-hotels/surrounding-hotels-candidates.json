@@ -1,0 +1,587 @@
+{
+  "generated_at": "2026-12-15",
+  "source": "muse",
+  "note": "Jelöltlista a Kőszeg környéki települések hiányzó szállásairól a 2026-12-15-i webes gyűjtés alapján. NEM kész hotels.json-rekordok: nincs kép, nincs geokódolás, az adatok részlegesek. Beemelés előtt szállásonkénti ellenőrzés és fotó szükséges.",
+  "count": 26,
+  "candidates": [
+    {
+      "name": "400 Éves Ház Vendégház",
+      "aliases": [
+        "400 Éves Ház Vendégház"
+      ],
+      "type": "Vendégház",
+      "settlement": "Kőszegszerdahely",
+      "address": "9725 Kőszegszerdahely, Kossuth utca 55",
+      "phone": "+36304385227",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "booking.com",
+        "szallas.hu"
+      ],
+      "source_urls": [
+        "https://szallas.hu/400-eves-haz-vendeghaz-koszegszerdahely"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "4Catsshelter",
+      "aliases": [
+        "4 Cats Shelter Apartments",
+        "4Catsshelter"
+      ],
+      "type": "Apartman",
+      "settlement": "Cák",
+      "address": "9725 Cák, Petőfi utca 36",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "booking.com"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Boróka-Villa",
+      "aliases": [
+        "Boróka-Villa"
+      ],
+      "type": "villa",
+      "settlement": "Velem",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "szallas.hu"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Bozsoki Pihenő",
+      "aliases": [
+        "Bozsoki Pihenő"
+      ],
+      "type": "pihenő / apartman",
+      "settlement": "Bozsok",
+      "address": "Bozsok, Rákóczi u. 43.",
+      "phone": "+36-94-361-009; +36-30-264-7683",
+      "email": "bozsokipiheno@bozsokipiheno.hu",
+      "website": "https://www.bozsokipiheno.hu/",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/bozsoki-piheno-387.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Chestnut snug with whirlpool and finnish sauna",
+      "aliases": [
+        "Chestnut snug with whirlpool and finnish sauna"
+      ],
+      "type": "Airbnb – házikó/cottage",
+      "settlement": "Cák",
+      "address": "Kőszegi-hegység lába, gesztenyefák árnyéka",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/koszeg-hungary/stays",
+        "https://www.airbnb.com/rooms/705385382734717680"
+      ],
+      "partial_data": true,
+      "host_first_name": "András",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Cédrus Vendégház",
+      "aliases": [
+        "Cédrus Vendégház"
+      ],
+      "type": "vendégház",
+      "settlement": "Kőszegszerdahely",
+      "address": "Kőszegszerdahely",
+      "phone": "+(36) 70 4515 570",
+      "email": "vendeghaz.cedrus@gmail.com",
+      "website": "http://www.cedrusvendeghaz.hu/index.html",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/cedrus-vendeghaz-489.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Dalma Vendégház Velem (Dalma Guesthouse Velem)",
+      "aliases": [
+        "Dalma Vendégház Velem (Dalma Guesthouse Velem)"
+      ],
+      "type": "teljes házikó (cabin)",
+      "settlement": "Velem",
+      "address": "üdülőövezet, erdei környezet",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/rooms/1432652416839042772"
+      ],
+      "partial_data": false,
+      "host_first_name": "Erika",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Gereben Villa",
+      "aliases": [
+        "Gereben Villa"
+      ],
+      "type": "villa / vendégház",
+      "settlement": "Velem",
+      "address": "Velem, Gesztenyés u. 10",
+      "phone": "+36 20/354-4599",
+      "email": "gerebenvilla@freemail.hu",
+      "website": "http://www.gerebenvilla.hu/",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/gereben-villa-389.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Gesztenye Kuckó",
+      "aliases": [
+        "Gesztenye Kuckó"
+      ],
+      "type": "vendégház",
+      "settlement": "Cák",
+      "address": "9725 Cák, Petőfi Sándor utca",
+      "phone": "+36 70 941 5318, +36 30 956 4211",
+      "email": "info@gesztenyekuckocak.com",
+      "website": "www.gesztenyekuckocak.com",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/gesztenye-kucko-512.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Judit Vendégház",
+      "aliases": [
+        "Judit Vendégház"
+      ],
+      "type": "vendégház",
+      "settlement": "Horvátzsidány",
+      "address": "Horvátzsidány, Posta u. 15.",
+      "phone": "+36 30 438 0184",
+      "email": "info@juditvendeghaz.hu",
+      "website": "http://www.juditvendeghaz.hu",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/judit-vendeghaz-388.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Körteház",
+      "aliases": [
+        "Körteház (Pear house, from which two worlds unfold before you)",
+        "Pear house"
+      ],
+      "type": "Airbnb – ház",
+      "settlement": "Lukácsháza",
+      "address": "Abért-tó közelében (néhány perc séta)",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/koszeg-hungary/stays",
+        "https://www.airbnb.com/rooms/897658313252167154"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Kőszeghegyalja Vendégház",
+      "aliases": [
+        "Kőszeghegyalja Vendégház",
+        "Kőszeghegyalja Vendégház Horvátzsidány"
+      ],
+      "type": "Vendégház",
+      "settlement": "Horvátzsidány",
+      "address": "9733 Horvátzsidány, Petőfi utca 10",
+      "phone": "+36309391152",
+      "email": "hotel@koszeghegyaljavendeghaz.hu",
+      "website": "http://www.koszeghegyaljavendeghaz.webhotel.hu/",
+      "facebook": null,
+      "sources": [
+        "booking.com",
+        "koszeg.hu",
+        "szallas.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/koszeghegyalja-vendeghaz-126.html",
+        "https://szallas.hu/koszeghegyalja-vendeghaz-horvatzsidany"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Lilaakác Vendégház",
+      "aliases": [
+        "Lilaakác Vendégház"
+      ],
+      "type": "vendégház",
+      "settlement": "Cák",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "szallas.hu"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Luxus Jurta Velem",
+      "aliases": [
+        "Luxus Jurta Velem"
+      ],
+      "type": "jurta szálláshely",
+      "settlement": "Velem",
+      "address": "Velem, Kossuth utca 79.",
+      "phone": "+36 70 389 4315",
+      "email": "luxuryyurt@gmail.com",
+      "website": "https://sites.google.com/view/luxus-jurta-velem/",
+      "facebook": "Velemi Jurta",
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/luxus-jurta-velem-522.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Margaréta Panzió",
+      "aliases": [
+        "Margaréta Panzió Horvátzsidány"
+      ],
+      "type": "Panzió",
+      "settlement": "Horvátzsidány",
+      "address": "9733 Horvátzsidány, József Attila utca 2",
+      "phone": "+3694365582",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "szallas.hu"
+      ],
+      "source_urls": [
+        "https://szallas.hu/margareta-panzio-horvatzsidany"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Rudolf Vendégház",
+      "aliases": [
+        "Rudolf Vendégház"
+      ],
+      "type": "vendégház",
+      "settlement": "Velem",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "szallas.hu"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Rudolf's Fogadó",
+      "aliases": [
+        "Rudolf's Fogadó"
+      ],
+      "type": "fogadó / falusi szálláshely",
+      "settlement": "Zsira",
+      "address": "9476 Zsira, Salamonfai utca 5.",
+      "phone": "+36 99 368 052",
+      "email": "schunck@t-online.hu",
+      "website": "http://www.rudolfsfogado.hu",
+      "facebook": null,
+      "sources": [
+        "Google keresés",
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "http://www.koszeg.hu/hu/gasztro/szallas-11228.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Sasfészek Pihenő",
+      "aliases": [
+        "SASFÉSZEK PIHENŐ",
+        "Sasfészek Pihenő",
+        "Sasfészek Pihenő Kőszegszerdahely"
+      ],
+      "type": "Vendégház",
+      "settlement": "Kőszegszerdahely",
+      "address": "9725 Kőszegszerdahely, Zártkert hrsz 470/1",
+      "phone": "+36309447969",
+      "email": "sasfeszekpiheno@gmail.com",
+      "website": "https://www.koszegisasfeszek.hu/",
+      "facebook": null,
+      "sources": [
+        "booking.com",
+        "koszeg.hu",
+        "szallas.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/sasfeszek-piheno-487.html",
+        "https://szallas.hu/sasfeszek-piheno-koszegszerdahely"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Velem Spirit Apartment",
+      "aliases": [
+        "Velem Spirit Apartment"
+      ],
+      "type": "teljes ház",
+      "settlement": "Velem",
+      "address": "patakpart, saját kerttel",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/rooms/1521544898835020620"
+      ],
+      "partial_data": false,
+      "host_first_name": "Rita Zsuzsanna",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Virágos Vendégház",
+      "aliases": [
+        "Virágos Vendégház"
+      ],
+      "type": "vendégház",
+      "settlement": "Velem",
+      "address": "Velem, Rákóczi út 8.",
+      "phone": "+36 94 363-618; +36 20 394-4159",
+      "email": "kata.simor@gmail.com",
+      "website": "https://viragosvendeghaz.hu/",
+      "facebook": null,
+      "sources": [
+        "koszeg.hu"
+      ],
+      "source_urls": [
+        "https://koszeg.hu/hu/szallas/viragos-vendeghaz-393.html"
+      ],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Well M Cottage",
+      "aliases": [
+        "Well M Cottage Velem",
+        "Well M cottage"
+      ],
+      "type": "Nyaralóház",
+      "settlement": "Velem",
+      "address": "9726 Velem, Boróka utca 10/A",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "booking.com",
+        "szallas.hu"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Woodhouse",
+      "aliases": [
+        "Woodhouse"
+      ],
+      "type": "Airbnb – tiny home",
+      "settlement": "Lukácsháza",
+      "address": "erdei környezet, szőlőültetvények között, kilátótorony közelében",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/koszeg-hungary/stays",
+        "https://www.airbnb.com/rooms/980834985387746589"
+      ],
+      "partial_data": false,
+      "host_first_name": "Bettina",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Zoli'Bá Apartman (Zoli'Bá Apartment)",
+      "aliases": [
+        "Zoli'Bá Apartman (Zoli'Bá Apartment)"
+      ],
+      "type": "teljes ház",
+      "settlement": "Gyöngyösfalu",
+      "address": "csendes környezet Szombathely és Kőszeg között",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/rooms/1281683030034751652"
+      ],
+      "partial_data": false,
+      "host_first_name": "Gáborné",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Újjávarázsolt parasztház",
+      "aliases": [
+        "Renovated stone farmhouse near mountain trails",
+        "Újjávarázsolt parasztház a Kőszegi-hegység lábánál (Renovated farmhouse at the foot of the Kőszegi Mountains)"
+      ],
+      "type": "Airbnb – farm stay",
+      "settlement": "Kőszegszerdahely",
+      "address": "Kőszegi-hegység lába (évszázados kőház apartmanja)",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "Airbnb"
+      ],
+      "source_urls": [
+        "https://www.airbnb.com/koszeg-hungary/stays",
+        "https://www.airbnb.com/rooms/49557981"
+      ],
+      "partial_data": false,
+      "host_first_name": "Nikoletta",
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Őzkút Apartmanház",
+      "aliases": [
+        "Őzkút Apartmanház"
+      ],
+      "type": "apartmanház",
+      "settlement": "Ólmod",
+      "address": null,
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "szallas.hu"
+      ],
+      "source_urls": [],
+      "partial_data": false,
+      "host_first_name": null,
+      "in_visitkoszeg": false
+    },
+    {
+      "name": "Malomkő Apartman",
+      "aliases": [
+        "Malomkő Apartman"
+      ],
+      "type": "apartman",
+      "settlement": "Zsira",
+      "address": "9476 Zsira, Locsmándi utca 1B",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "sources": [
+        "booking.com"
+      ],
+      "source_urls": [],
+      "partial_data": true,
+      "host_first_name": null,
+      "in_visitkoszeg": false,
+      "note": "A webes gyűjtésben tévesen Kőszegként szerepelt; a 2. kör ellenőrzése szerint zsirai szállás (Booking-tükör: 9,4/26 értékelés; házszám-eltérés: 1B vs. 1). Kép: malomko_apartman.webp elkészült a Muse munkamappában, de jelöltlistához nem csatoltuk."
+    }
+  ]
+}
