@@ -1,0 +1,429 @@
+{
+  "generated_at": "2026-12-15T15:02:23+01:00",
+  "source": "muse",
+  "schema": "public/data/leisure.json",
+  "new_leisure": [
+    {
+      "id": "leisure-23",
+      "name": "Kőszegi Gokartpálya és Paintball Aréna",
+      "shortDescription": "400 m-es gokartpálya és paintball aréna a 87-es út mellett",
+      "description": "A 87-es főút mellett, Kőszeg határában működő szabadidős komplexum központi eleme egy 400 méter hosszú, aszfaltos gokartpálya: a felnőttek nagy teljesítményű, a 6 év feletti gyerekek kisebb gokartokkal versenyezhetnek, jogosítvány nélkül. A szomszédos paintball aréna születésnapok, osztálykirándulások és csapatépítők kedvelt helyszíne — felnőtt (12+) és gyermek (7–12) paintball is elérhető. A várakozási időt csocsó, íjászat, minigolf, pörgő tenisz és állatsimogató teszi élvezetessé. Foglalás nem szükséges, a futamok érkezési sorrendben indulnak.",
+      "image": "gokart.webp",
+      "coords": {
+        "lat": 47.37722,
+        "lng": 16.56197
+      },
+      "lengthKm": 0,
+      "type": "activity",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.37722,16.56197",
+      "moreInfoUrl": "https://gokartkoszeg.hu/hu/",
+      "gpxUrl": null,
+      "category": "Aktív program",
+      "address": "9730 Kőszeg, Szombathelyi út 122",
+      "phone": "+36 70 315 4741",
+      "email": "varkorkoszeg@gmail.com",
+      "website": "https://gokartkoszeg.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Forrás: gokartkoszeg.hu (saját oldal), koszeg.hu aktív oldal. Coords: utcai szintű geokód (Szombathelyi út) — a 122-es házszám nem kapott pontos találatot, térképi ellenőrzés javasolt. Paintball árak a saját oldalon: felnőtt 5 500 Ft/fő/200 lőszer, gyermek 4 500 Ft/fő/200 lőszer (2026-12-15-i állapot)."
+    },
+    {
+      "id": "leisure-24",
+      "name": "Ketrec Szabadulószoba",
+      "shortDescription": "Szabadulószobák és játékos városnézés a belvárosban",
+      "description": "A Játssz-Ma! csapata által üzemeltetett szabadulószoba Kőszeg belvárosában, a Kossuth Lajos utcában. Több, folyamatosan bővülő pálya várja a 2–6 fős csapatokat (többek között a Szövetség és a Salem pálya), kisebb gyerekeknek külön pályával. Újdonság a Játékos Városnézés: rejtélyekkel és feladatokkal fűszerezett városi séta, ahol a résztvevők a főszereplők. Foglalás telefonon vagy e-mailben lehetséges, a játék játékmester segítségével zajlik.",
+      "image": "",
+      "coords": {
+        "lat": 47.38763,
+        "lng": 16.54389
+      },
+      "lengthKm": 0,
+      "type": "activity",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38763,16.54389",
+      "moreInfoUrl": "https://ketrec.jatsszma-koszeg.hu/",
+      "gpxUrl": null,
+      "category": "Aktív program",
+      "address": "9730 Kőszeg, Kossuth Lajos u. 15",
+      "phone": "+36 30 528 5984",
+      "email": "ketrec.jatsszma.koszeg@gmail.com",
+      "website": "https://ketrec.jatsszma-koszeg.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Kép pótlandó: a szolgáltató weboldala a gyűjtéskor nem volt elérhető (kapcsolat megszakadt), igazolt fotót nem sikerült letölteni. Forrás: ketrec.jatsszma-koszeg.hu elérhetőség-oldal (keresési találat), TripAdvisor. Nyitvatartás a helyadat szerint naponta 10–21, előzetes bejelentkezés szükséges."
+    },
+    {
+      "id": "leisure-25",
+      "name": "Kőszegi Jégpálya",
+      "shortDescription": "Fedett műjégpálya közönségkorcsolyával és jégkoronggal",
+      "description": "A Deák Ferenc utcában található fedett műjégpálya 2021 óta fogadja a korcsolyázás szerelmeseit. A jégkorong-edzések és mérkőzések mellett októbertől áprilisig hétvégénként közönségkorcsolyára is lehetőség van, kezdőknek segítő pingvinekkel és korcsolyaoktatással. Korcsolyakölcsönzés, korcsolyaélezés és büfé is elérhető a helyszínen. Az aktuális nyitvatartást és a programokat a pálya Facebook-oldala és weboldala közli.",
+      "image": "jegpalya.webp",
+      "coords": {
+        "lat": 47.38137,
+        "lng": 16.54767
+      },
+      "lengthKm": 0,
+      "type": "sport",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38137,16.54767",
+      "moreInfoUrl": "https://jegpalyakoszeg.hu/",
+      "gpxUrl": null,
+      "category": "Sport",
+      "address": "9730 Kőszeg, Deák Ferenc utca",
+      "phone": "+36 30 969 6153",
+      "email": "info@jegpalyakoszeg.hu",
+      "website": "https://jegpalyakoszeg.hu/",
+      "facebook": "https://www.facebook.com/koszegijeg",
+      "settlement": "Kőszeg",
+      "_muse_notes": "Coords: helyadatból (47.38137, 16.54767). Közönségkorcsolya jellemzően szombat–vasárnap délután; az üzemeltető a Vasi Jégkorongért Alapítvány. Kép: holmozogj.hu cikkfotó (a pálya saját oldala nem volt letölthető)."
+    },
+    {
+      "id": "leisure-26",
+      "name": "Kőszeg Padel",
+      "shortDescription": "Padelpálya online foglalással a jégpálya mellett",
+      "description": "Kőszeg legújabb sportlétesítménye a Deák Ferenc utcában, a jégpálya mellett: a padelpálya 2026 tavaszán készült el, online foglalási rendszerrel. A tenisz és a fallabda elemeit ötvöző, párosban játszott ütős sport gyorsan elsajátítható, baráti meccsekre és családi sportolásra is ideális. Pályafoglalás a padel.jegpalyakoszeg.hu oldalon, további információ a jégpálya elérhetőségein.",
+      "image": "",
+      "coords": {
+        "lat": 47.38137,
+        "lng": 16.54767
+      },
+      "lengthKm": 0,
+      "type": "sport",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38137,16.54767",
+      "moreInfoUrl": "https://padel.jegpalyakoszeg.hu/",
+      "gpxUrl": null,
+      "category": "Sport",
+      "address": "9730 Kőszeg, Deák Ferenc utca",
+      "phone": "+36 30 969 6153",
+      "email": "info@jegpalyakoszeg.hu",
+      "website": "https://padel.jegpalyakoszeg.hu/",
+      "facebook": "https://www.facebook.com/koszegijeg",
+      "settlement": "Kőszeg",
+      "_muse_notes": "Kép pótlandó: igazolt fotó a kőszegi pályáról nem volt elérhető. Coords a szomszédos jégpályáé — a padelpálya ugyanazon a telken/utcában van, pontos pont javasolt. Forrás: Kőszegi Jégpálya FB-bejelentés (2026-04-01) + élő foglalási oldal."
+    },
+    {
+      "id": "leisure-27",
+      "name": "Kőszegi Pumpapálya",
+      "shortDescription": "Ingyenes kerékpáros pumpapálya a Deák Ferenc utcában",
+      "description": "2024 szeptemberében átadott, hullámokkal, kanyarokkal és ugratókkal tagolt pumpapálya a Deák Ferenc utcában — Vas vármegye első ilyen létesítménye az Országos Bringapark Program keretében. Bringával, rollerrel, görkorcsolyával és gördeszkával is használható, védőfelszerelés ajánlott. A pálya szabadon, belépő nélkül látogatható, rendezvények lebonyolítására is alkalmas.",
+      "image": "pumpa.webp",
+      "coords": {
+        "lat": 47.38137,
+        "lng": 16.54767
+      },
+      "lengthKm": 0,
+      "type": "sport",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38137,16.54767",
+      "moreInfoUrl": "https://koszeg.hu/hu/aktualis/hirek/tied-a-palya-14832.html",
+      "gpxUrl": null,
+      "category": "Sport",
+      "address": "9730 Kőszeg, Deák Ferenc utca",
+      "phone": null,
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Coords a Deák utcai sportterület pontja (jégpálya) — a pumpapálya ugyanebben az utcában van, pontos pont javasolt. Forrás: koszeg.hu átadási hír (2024-09-27), holmozogj.hu. Kép: kerekparpalya.hu projektfotó."
+    },
+    {
+      "id": "leisure-28",
+      "name": "Kőszegi Tenisz Klub",
+      "shortDescription": "Öt salakpálya, télen két fedett pálya a Petőfi téren",
+      "description": "A Lóránt Gyula sporttelep szomszédságában, a Petőfi téren működő teniszcentrum öt salakpályával várja a teniszezőket, télen két pályát légtartásos sátor fed. A klub pályabérletet, oktatást és utánpótlás-nevelést kínál, ütő és labda helyben is elérhető; a klubházban öltöző, zuhanyozó és büfé szolgálja a vendégeket. A pályák egész évben használhatók, foglalás a klub elérhetőségein és online rendszerén keresztül lehetséges.",
+      "image": "tenisz.webp",
+      "coords": {
+        "lat": 47.38588,
+        "lng": 16.5477
+      },
+      "lengthKm": 0,
+      "type": "sport",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38588,16.5477",
+      "moreInfoUrl": "https://koszegiteniszklub.hu/",
+      "gpxUrl": null,
+      "category": "Sport",
+      "address": "9730 Kőszeg, Petőfi tér 14/a",
+      "phone": "+36 30 383 6276",
+      "email": "info@koszegiteniszklub.hu",
+      "website": "https://koszegiteniszklub.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Forrás: koszegiteniszklub.hu, totaltenisz.hu. Nyitvatartás a klubadatok szerint naponta 7–21. Kép: a klub saját oldala (fedett pályák)."
+    },
+    {
+      "id": "leisure-29",
+      "name": "Csónakázó-tó – napijegyes horgászat",
+      "shortDescription": "Horgászat napijeggyel a 3,3 hektáros Csónakázó-tavon",
+      "description": "A város északnyugati részén, a hegy lábánál fekvő 3,3 hektáros Csónakázó-tavat a Kőszegi Sporthorgász Egyesület kezeli. A tisztavizű, parkosított környezetű tavon napijeggyel is lehet horgászni érvényes állami horgászjegy birtokában: ponty, amur, süllő, harcsa és keszegfélék foghatók. Napijegy a tó melletti Hattyú büfében és a Rákóczi Ferenc utcai horgászboltban, valamint online vásárolható. A tó körüli halismereti tanösvény és a parkoló a kirándulókat is szolgálja.",
+      "image": "csonakazo_horgasz.webp",
+      "coords": {
+        "lat": 47.3985,
+        "lng": 16.5375
+      },
+      "lengthKm": 0,
+      "type": "nature",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.3985,16.5375",
+      "moreInfoUrl": "https://www.koszegitavak.hu/22-horgaszat/napijegyes-horgaszat.html",
+      "gpxUrl": null,
+      "category": "Aktív program",
+      "address": "9730 Kőszeg, Csónakázó-tó",
+      "phone": "+36 30 986 1660",
+      "email": "info@koszegitavak.hu",
+      "website": "https://www.koszegitavak.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Coords a meglévő leisure-15 rekord pontjával egyező. Napijegyárak (2026): felnőtt 5 500 Ft, sport 3 500 Ft, ifjúsági/gyerek 2 000–2 500 Ft; horgászati idő feb. 1.–okt. 31. 6–20 óra. Forrás: koszegitavak.hu. Kép: helyadat-fotó a tóról."
+    },
+    {
+      "id": "leisure-30",
+      "name": "Kerékpár és Turisták Boltja – kerékpárkölcsönzés",
+      "shortDescription": "Túra-, gyermek- és e-bike kölcsönzés a Várkörön",
+      "description": "A Várkörön működő kerékpárszaküzlet és turistabolt kerékpárkölcsönzéssel és szervizzel segíti a Kőszegre érkező bringásokat. Kölcsönözhetők túra- és gyermekkerékpárok, valamint elektromos kerékpárok (e-bike-ok) is, bukósisakkal és gyereküléssel kiegészítve. A kerékpárok előzetes egyeztetéssel reggel 9-től este 8-ig vehetők át és hozhatók vissza, a fizetés bankkártyával történik. A bolt új és használt kerékpárok értékesítésével is foglalkozik.",
+      "image": "kerekpar_kolcsonzo.webp",
+      "coords": {
+        "lat": 47.39034,
+        "lng": 16.53811
+      },
+      "lengthKm": 0,
+      "type": "rental",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.39034,16.53811",
+      "moreInfoUrl": "https://koszegkerekpar.hu/",
+      "gpxUrl": null,
+      "category": "Kölcsönzés",
+      "address": "9730 Kőszeg, Várkör 64",
+      "phone": "+36 20 417 1363",
+      "email": null,
+      "website": "https://koszegkerekpar.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Címeltérés a forrásokban: koszeg.hu/VELOREGIO Várkör 64 (szaküzlet) és Várkör 66 (turisták boltja); a geokód a 64-es számra készült. Telefon: kölcsönzés +36 20 417 1363; a szaküzlet száma 20/3793-163. Árak (VELOREGIO): túra/gyerek 3 500 Ft első nap, e-bike 8 000 Ft első nap. Kép: a bolt saját oldala (e-bike termékfotó) — helyszíni fotóval cserélhető."
+    },
+    {
+      "id": "leisure-31",
+      "name": "StreetRoll – e-roller kölcsönzés",
+      "shortDescription": "Elektromos roller bérlés városnézéshez és kiránduláshoz",
+      "description": "A Várkörön működő e-roller szaküzlet elektromos rollerek bérlésével is foglalkozik: a könnyen összecsukható rollerek pár órás vagy hosszú távú bérlésre is elérhetők, akár nyaralásra is elvihetők. A rollerek napközben a szaküzletben, 17 óra után a Hermina utcai telephelyen vehetők fel, előzetes egyeztetéssel. A kínálatban többek között Xiaomi, Mamba és Segway Ninebot modellek szerepelnek; a bolt e-bike-okkal és szervizzel is foglalkozik.",
+      "image": "",
+      "coords": {
+        "lat": 47.38993,
+        "lng": 16.54242
+      },
+      "lengthKm": 0,
+      "type": "rental",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38993,16.54242",
+      "moreInfoUrl": "https://www.streetroll.hu/",
+      "gpxUrl": null,
+      "category": "Kölcsönzés",
+      "address": "9730 Kőszeg, Várkör 39",
+      "phone": "+36 30 097 3185",
+      "email": "info@streetroll.hu",
+      "website": "https://www.streetroll.hu/",
+      "facebook": "https://www.facebook.com/Streetroll-112266751262761",
+      "settlement": "Kőszeg",
+      "_muse_notes": "Kép pótlandó: a szolgáltató oldala a gyűjtéskor nem volt letölthető. Felvételi helyek: Várkör 39 (9–17h), Hermina utca 12 (17h után). Forrás: streetroll.hu."
+    },
+    {
+      "id": "leisure-32",
+      "name": "Dobrádi Lovasiskola",
+      "shortDescription": "Lovagoltatás, lovas túrák és táborok Bozsokon",
+      "description": "Bozsokon, a hajdani kastély-lovardában működő lovasiskola a Kőszeghegyalja lovas turizmusának központja. Szolgáltatásai: felnőtt és gyerek lovagoltatás, séta kocsikáztatás, napos lovas túrák szervezése a Kőszegi-hegységben, lovasbemutatók és gyermek lovas táborok. A lovasiskola a Dobrádi Lovas Klubbal működik együtt, rendszeresen ad otthont gyermek lovasversenyeknek is. Időpont-egyeztetés telefonon javasolt.",
+      "image": "dobradi_lovas.webp",
+      "coords": {
+        "lat": 47.32829,
+        "lng": 16.49202
+      },
+      "lengthKm": 0,
+      "type": "activity",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.32829,16.49202",
+      "moreInfoUrl": "https://bozsok.hu/turizmus/helyi-programlehetosegek",
+      "gpxUrl": null,
+      "category": "Lovaglás",
+      "address": "9727 Bozsok, Rákóczi utca 3",
+      "phone": "+36 70 367 8692",
+      "email": null,
+      "website": null,
+      "facebook": null,
+      "settlement": "Bozsok",
+      "_muse_notes": "Címeltérés: koszeg.hu Rákóczi u. 1., helyadat/cylex Rákóczi u. 3. — a geokód a 3-as számra készült. Telefonok: +36 70 367 8692 (helyadat), +36 20 442 8028 (bozsok.hu). Nyitvatartás koszeg.hu szerint naponta 8–20. Kép: képkeresési találat a lovasiskoláról (wixstatic) — forrás-ellenőrzés javasolt beemelés előtt."
+    },
+    {
+      "id": "leisure-33",
+      "name": "Írottkő Natúrparkért Egyesület – élményprogramok",
+      "shortDescription": "Szakvezetett séták és természetélmények a Natúrparkban",
+      "description": "Az Írottkő Natúrparkért Egyesület egész évben szakvezetett programokkal várja a látogatókat: madármegfigyelés és madárgyűrűzéssel egybekötött madártani séta, geológiai séta, gombász séta, Csodák a mikroszkóp alatt, élményfestés és natúrparki élménykóstoló szerepel a kínálatban. A Csónakázó-tó melletti Natúrparki CsigaHáz tiny house a kisléptékű zöld technológiákat mutatja be vezetett bejárásokon. A programok előre meghirdetett időpontokban, illetve csoportoknak külön egyeztetéssel is kérhetők; a natúrparki iroda a Fő tér 2. alatt működik.",
+      "image": "naturpark_programok.webp",
+      "coords": {
+        "lat": 47.38797,
+        "lng": 16.54213
+      },
+      "lengthKm": 0,
+      "type": "activity",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.38797,16.54213",
+      "moreInfoUrl": "https://naturpark.hu/hu/turizmus/turazz-a-hatartalan-termeszetben-49.html",
+      "gpxUrl": null,
+      "category": "Vezetett program",
+      "address": "9730 Kőszeg, Fő tér 2",
+      "phone": "+36 20 526 4300",
+      "email": "hello@naturpark.hu",
+      "website": "https://naturpark.hu/",
+      "facebook": "https://www.facebook.com/naturpark.irottko",
+      "settlement": "Kőszeg",
+      "_muse_notes": "Programárak példaként: madármegfigyelés felnőtt 5 000 Ft, gyerek 3 000 Ft, családi 13 000 Ft; CsigaHáz felnőtt 3 000 Ft, gyerek ingyenes. Az egyesület iroda-telefonszáma: +36 94 346 687, titkarsag@naturpark.hu. Kép: Írottkő-kilátó túrafotó (kaland.sport.hu) — saját fotóval cserélhető."
+    },
+    {
+      "id": "leisure-34",
+      "name": "Mohás túravezetés",
+      "shortDescription": "Vezetett túrák a Kőszegi-hegységben és az Alpokban",
+      "description": "A Mohás Vendégház túravezetést és túraszervezést kínál az Írottkő Natúrpark területén és az alpannonia útvonalon Kőszegtől Semmeringig. A kínálatban kőszegi-hegységi túrák mellett egynapos alpesi túrák is szerepelnek (Schneeberg, Rax, Weichtalklamm, Preinerwandsteig, Júliai-Alpok), kőszegi indulással, legalább 2 fő részvételével. A túrák időpontja egyeztethető, a részvételi díj a túravezetést és az utazást is tartalmazza.",
+      "image": "mohas_turavezetes.webp",
+      "coords": {
+        "lat": 47.37431,
+        "lng": 16.51744
+      },
+      "lengthKm": 0,
+      "type": "activity",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.37431,16.51744",
+      "moreInfoUrl": "https://www.mohas.hu/hu/szolgaltatasok/turavezetes/",
+      "gpxUrl": null,
+      "category": "Vezetett program",
+      "address": "9730 Kőszeg, Mohás út 107",
+      "phone": "+36 30 927 9035",
+      "email": "mohasvendeghaz@gmail.com",
+      "website": "https://www.mohas.hu/",
+      "facebook": "https://www.facebook.com/mohas.vendeghaz",
+      "settlement": "Kőszeg",
+      "_muse_notes": "Alpesi túrák díja a szolgáltató oldalán 50 EUR/fő (2026-12-15-i állapot). Kép: a szolgáltató saját túrafotója (dátumbélyeg levágva). A vendégház szállásként a hotels.json-ban szerepel — ez a rekord a túravezetés szolgáltatást emeli ki."
+    },
+    {
+      "id": "leisure-35",
+      "name": "Kőszegi síugrósánc",
+      "shortDescription": "Magyarország egyetlen működő síugrósánca a Szabó-hegy alatt",
+      "description": "A Kenyér-hegyen, a Szabó-hegy alatt található Magyarország egyetlen használható síugrósánca: három tanuló- és versenysánc (HS-10, HS-20, HS-32) működik itt, a legnagyobb műanyag borítással, így a síugrók egész évben, hó nélkül is edzhetnek. A kőszegi síugró csapat edzései előzetes egyeztetéssel megtekinthetők — ritka lehetőség testközelből látni a síugrás világát. A sánc a kőszegi síélet évtizedes hagyományát viszi tovább.",
+      "image": "siugrosanc.webp",
+      "coords": {
+        "lat": 47.37605,
+        "lng": 16.52975
+      },
+      "lengthKm": 0,
+      "type": "sport",
+      "mapUrl": "https://www.google.com/maps/search/?api=1&query=47.37605,16.52975",
+      "moreInfoUrl": "https://koszeg.hu/hu/aktiv/csaladiprogramok/egesz-eves-siugras-11654.html",
+      "gpxUrl": null,
+      "category": "Sport",
+      "address": "9730 Kőszeg, Szabó-hegy (Kenyér-hegy)",
+      "phone": null,
+      "email": null,
+      "website": "https://siugraskoszeg.hu/",
+      "facebook": null,
+      "settlement": "Kőszeg",
+      "_muse_notes": "Coords: Szabó-hegy/Panoráma körút geokód — a sánc pontos pontja térképi ellenőrzéssel finomítandó. Forrás: koszeg.hu, sielok.hu. Kép: skisprungschanzen.com (2023-as fotó a kőszegi sáncról)."
+    }
+  ],
+  "corrections": [
+    {
+      "id": "leisure-10",
+      "field": "image",
+      "old_value": "",
+      "new_value": null,
+      "source": "Kép továbbra is hiányzik: igazolt fotó a Testvérvárosi Parkról nem volt elérhető (a képkeresési találat más település parkját mutatta, elvetve).",
+      "_muse_notes": "Helyszíni fotó javasolt (Balog iskola előtti park, Deák Ferenc utca környéke)."
+    },
+    {
+      "id": "leisure-14",
+      "field": "description",
+      "old_value": "...színhelyeként :contentReference[oaicite:1]{index=1}.",
+      "new_value": "...színhelyeként.",
+      "source": "A leírás végén szerkesztési maradvány (contentReference hivatkozás) szerepel, eltávolítandó."
+    },
+    {
+      "id": "leisure-15",
+      "field": "description",
+      "old_value": "20 információs táblával",
+      "new_value": "34 információs táblával",
+      "source": "koszegitavak.hu Csónakázó-tó oldal: a tó körüli 34 táblából álló halismereti tanösvény."
+    },
+    {
+      "id": "leisure-4",
+      "field": "moreInfoUrl",
+      "old_value": "https://www.outdooractive.com/hu/route/gyalogtura/alpokalja/koszeg-velem-kor/45780923/",
+      "new_value": null,
+      "source": "HTTP 410 (Gone) ellenőrzéskor (2026-12-15) — a hivatkozott outdooractive-útvonal megszűnt.",
+      "_muse_notes": "Pótlás javasolt: naturpark.hu túraoldal vagy új outdooractive-link."
+    },
+    {
+      "id": "leisure-5",
+      "field": "moreInfoUrl",
+      "old_value": "https://mariaut.hu/utvonalak",
+      "new_value": "https://mariaut.hu/",
+      "source": "Az /utvonalak aloldal 404-et ad; a Mária Út főoldala él."
+    },
+    {
+      "id": "leisure-8",
+      "field": "moreInfoUrl",
+      "old_value": "https://www.koszeg.hu/hu/jurisics-var/",
+      "new_value": null,
+      "source": "HTTP 404 ellenőrzéskor (2026-12-15) — a koszeg.hu átalakítása után a link nem él.",
+      "_muse_notes": "Pótlás javasolt a vár aktuális koszeg.hu-lapjára."
+    },
+    {
+      "id": "leisure-11",
+      "field": "moreInfoUrl",
+      "old_value": "https://www.koszeg.hu/hu/latnivalok/bechtold-istvan-termeszetvedelmi-latogatokozpont",
+      "new_value": null,
+      "source": "HTTP 404 ellenőrzéskor (2026-12-15).",
+      "_muse_notes": "Pótlás javasolt az Őrségi Nemzeti Park Bechtold-központ oldalára."
+    },
+    {
+      "id": "leisure-16",
+      "field": "moreInfoUrl",
+      "old_value": "https://koszeg.hu/hu/latnivalok/oreg-platanfa",
+      "new_value": null,
+      "source": "HTTP 404 ellenőrzéskor (2026-12-15).",
+      "_muse_notes": "Pótlás javasolt, vagy a mező üresen hagyható."
+    }
+  ],
+  "run": {
+    "checked_at": "2026-12-15T15:02:23+01:00",
+    "existing_records": 43,
+    "new_ids": [
+      "leisure-23",
+      "leisure-24",
+      "leisure-25",
+      "leisure-26",
+      "leisure-27",
+      "leisure-28",
+      "leisure-29",
+      "leisure-30",
+      "leisure-31",
+      "leisure-32",
+      "leisure-33",
+      "leisure-34",
+      "leisure-35"
+    ],
+    "correction_ids": [
+      "leisure-10",
+      "leisure-14",
+      "leisure-15",
+      "leisure-4",
+      "leisure-5",
+      "leisure-8",
+      "leisure-11",
+      "leisure-16"
+    ],
+    "images": [
+      "gokart.webp",
+      "jegpalya.webp",
+      "pumpa.webp",
+      "tenisz.webp",
+      "csonakazo_horgasz.webp",
+      "kerekpar_kolcsonzo.webp",
+      "dobradi_lovas.webp",
+      "naturpark_programok.webp",
+      "mohas_turavezetes.webp",
+      "siugrosanc.webp"
+    ],
+    "images_missing": [
+      "leisure-24",
+      "leisure-26",
+      "leisure-31"
+    ],
+    "status": "13 uj szabadidos szolgaltato, 8 javitas"
+  }
+}
