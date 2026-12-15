@@ -57,5 +57,51 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "muse-jatssz-az-agyaggal-kreativ-workshop-2026-12-19",
+    "name": "„Játssz az agyaggal!” kreatív workshop",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
+    "time": "10:00",
+    "location": "Petőfi u. 6.",
+    "coords": {
+      "lat": 47.3658,
+      "lng": 16.4858
+    },
+    "description": "📍 Helyszín: Petőfi u. 6.\n🌐 Forrás: https://www.facebook.com/events/1647209879633562/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "workshop"
+    ],
+    "image": "muse_jatssz-az-agyaggal-kreativ-workshop-2026-12-19.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
+  },
+  {
+    "id": "muse-bejgli-lejaro-tura-2026-12-27",
+    "name": "Bejgli Lejáró Túra",
+    "date": "2026-12-27",
+    "endDate": "2026-12-27",
+    "end_date": "2026-12-27",
+    "time": "09:00",
+    "location": "Velem",
+    "coords": {
+      "lat": 47.3658,
+      "lng": 16.4858
+    },
+    "description": "183 érdeklődő\n\n📍 Helyszín: Velem\n🌐 Forrás: https://www.facebook.com/events/2190647488515113/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "túra"
+    ],
+    "image": "muse_bejgli-lejaro-tura-2026-12-27.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
   }
 ]

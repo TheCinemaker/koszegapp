@@ -1943,5 +1943,467 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "muse-naturparki-kezmuves-kiallitas-es-vasar-2026-11-20",
+    "name": "Natúrparki kézműves kiállítás és vásár",
+    "date": "2026-11-20",
+    "endDate": "2026-12-23",
+    "end_date": "2026-12-23",
+    "time": "",
+    "location": "Bakos Virágudvar",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "megnyitó: 2026-11-20 17:30; dec. 23-ig naponta 10:00–18:00\n\n📍 Helyszín: Bakos Virágudvar\n🌐 Forrás: https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/\n\nForrás: Muse/Phoenix esemény-export (csodalatosmagyarorszag.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "vásár"
+    ],
+    "image": "muse_naturparki-kezmuves-kiallitas-es-vasar-2026-11-20.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-aranyezustora-felvasarlas-2026-12-15",
+    "name": "Arany–ezüst–óra felvásárlás",
+    "date": "2026-12-15",
+    "endDate": "2026-12-15",
+    "end_date": "2026-12-15",
+    "time": "14:00-15:30",
+    "location": "Hotel Írottkő",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "100 érdeklődő a FB-eseménynél\n\n📍 Helyszín: Hotel Írottkő\n🌐 Forrás: https://www.facebook.com/events/1908690273622481/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_aranyezustora-felvasarlas-2026-12-15.webp",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-quizard-kupa-xvi-fordulo-2026-12-16",
+    "name": "Quizard Kupa XVI. forduló",
+    "date": "2026-12-16",
+    "endDate": "2026-12-16",
+    "end_date": "2026-12-16",
+    "time": "19:00",
+    "location": "Tóth Pincészet",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "kvízest\n\n📍 Helyszín: Tóth Pincészet\n🌐 Forrás: https://www.facebook.com/events/1727456335377025/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_quizard-kupa-xvi-fordulo-2026-12-16.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18",
+    "name": "Ingyenes haj- és fejbőr-állapotfelmérés",
+    "date": "2026-12-18",
+    "endDate": "2026-12-18",
+    "end_date": "2026-12-18",
+    "time": "13:00",
+    "location": "Rohonci utca 21.",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "📍 Helyszín: Rohonci utca 21.\n🌐 Forrás: https://www.facebook.com/events/2428815374192237/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_ingyenes-haj-es-fejbor-allapotfelmeres-2026-12-18.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-i-koszegi-adventum-2026-12-19",
+    "name": "I. Kőszegi Adventum",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
+    "time": "14:00-20:00",
+    "location": "Fő tér",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "szervező: Kőszegi Turisztikai Szövetség; programok 15:30–19:00\n\n📍 Helyszín: Fő tér\n🌐 Forrás: https://www.facebook.com/events/1896397821796051/\n\nForrás: Muse/Phoenix esemény-export (Facebook + koszeg.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "advent"
+    ],
+    "image": "muse_i-koszegi-adventum-2026-12-19.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-csendseta-a-karacsonyi-zajban-2026-12-20",
+    "name": "Csendséta a karácsonyi zajban",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "10:00",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "helyszín a FB-eseményben nincs kitöltve\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1513748650616491/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_csendseta-a-karacsonyi-zajban-2026-12-20.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-teli-napfordulo-unnepe-2026-12-20",
+    "name": "Téli napforduló ünnepe",
+    "date": "2026-12-20",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "14:00",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "helyszín változhat\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1118172607678994/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_teli-napfordulo-unnepe-2026-12-20.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-one-night-at-irottko-2027-01-15",
+    "name": "ONE NIGHT AT ÍROTTKŐ",
+    "date": "2027-01-15",
+    "endDate": "2027-01-15",
+    "end_date": "2027-01-15",
+    "time": "19:00",
+    "location": "Hotel Írottkő",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "SAJÁT ESEMÉNY — jegyértékesítés: onenight.irottko.hu/jegyek\n\n📍 Helyszín: Hotel Írottkő\n🌐 Forrás: https://onenight.irottko.hu\n\nForrás: Muse/Phoenix esemény-export (onenight.irottko.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "bál"
+    ],
+    "image": "muse_one-night-at-irottko-2027-01-15.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-kitelepitesi-megemlekezes-2027-01-19",
+    "name": "Kitelepítési megemlékezés",
+    "date": "2027-01-19",
+    "endDate": "2027-01-19",
+    "end_date": "2027-01-19",
+    "time": "",
+    "location": "temető, kultúrház",
+    "coords": {
+      "lat": 47.378,
+      "lng": 16.545
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: temető, kultúrház\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "megemlékezés"
+    ],
+    "image": "muse_kitelepitesi-megemlekezes-2027-01-19.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-winter-reset-joga-es-pilates-hetvege-2027-01-29",
+    "name": "Winter reset – jóga és pilates hétvége",
+    "date": "2027-01-29",
+    "endDate": "2027-01-31",
+    "end_date": "2027-01-31",
+    "time": "",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "jan. 29–31.\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/2081542659280828/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "egyéb"
+    ],
+    "image": "muse_winter-reset-joga-es-pilates-hetvege-2027-01-29.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-iparosbal-2027-01-30",
+    "name": "Iparosbál",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "",
+    "location": "Jurisics-vár lovagterme",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "jan. 30-án három bál is van\n\n📍 Helyszín: Jurisics-vár lovagterme\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "bál"
+    ],
+    "image": "muse_iparosbal-2027-01-30.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30",
+    "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "",
+    "location": "Dr. Nagy EGYMI",
+    "coords": {
+      "lat": 47.3931,
+      "lng": 16.5349
+    },
+    "description": "jan. 30-án három bál is van\n\n📍 Helyszín: Dr. Nagy EGYMI\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).",
+    "tags": [
+      "bál"
+    ],
+    "image": "muse_dr-nagy-jotekonysagi-bal-gyogybal-2027-01-30.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30",
+    "name": "Kőről kőre a Kőszegi-hegységben (10/20/40)",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "07:00",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "teljesítménytúra\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://programradar.hu/e/13a6f864cff544dc\n\nForrás: Muse/Phoenix esemény-export (programradar.hu).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "túra"
+    ],
+    "image": "muse_korol-kore-a-koszegi-hegysegben-10-20-40-2027-01-30.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30",
+    "name": "Kéktúra (OKT és RPDDK): Tömörd–Kőszeg, Bozsok–Írott-kő–Kőszeg",
+    "date": "2027-01-30",
+    "endDate": "2027-01-30",
+    "end_date": "2027-01-30",
+    "time": "10:00",
+    "location": "Kőszeg",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "2 napos\n\n📍 Helyszín: Kőszeg\n🌐 Forrás: https://www.facebook.com/events/1463074859272743/\n\nForrás: Muse/Phoenix esemény-export (Facebook).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "túra"
+    ],
+    "image": "muse_kektura-okt-es-rpddk-tomordkoszeg-bozsokirott-kokoszeg-2027-01-30.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-vfsz-palinka-verseny-2027-02-01",
+    "name": "VFSZ Pálinka verseny",
+    "date": "2027-02-01",
+    "endDate": "2027-02-03",
+    "end_date": "2027-02-03",
+    "time": "",
+    "location": "Jurisics-vár JUK",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "febr. 1–3.\n\n📍 Helyszín: Jurisics-vár JUK\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "verseny"
+    ],
+    "image": "muse_vfsz-palinka-verseny-2027-02-01.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-koszegfalva-farsangi-hagyomanyok-2027-02-06",
+    "name": "Kőszegfalva farsangi hagyományok",
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "end_date": "2027-02-06",
+    "time": "",
+    "location": "Kőszegfalva",
+    "coords": {
+      "lat": 47.378,
+      "lng": 16.545
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Kőszegfalva\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "farsang"
+    ],
+    "image": "muse_koszegfalva-farsangi-hagyomanyok-2027-02-06.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-koszeg-varos-fuvoszenekar-balja-2027-02-06",
+    "name": "Kőszeg Város Fúvószenekar bálja",
+    "date": "2027-02-06",
+    "endDate": "2027-02-06",
+    "end_date": "2027-02-06",
+    "time": "",
+    "location": "Jurisics-vár",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Jurisics-vár\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "bál"
+    ],
+    "image": "muse_koszeg-varos-fuvoszenekar-balja-2027-02-06.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-mingas-farsang-2027-02-07",
+    "name": "Mingás farsang",
+    "date": "2027-02-07",
+    "endDate": "2027-02-07",
+    "end_date": "2027-02-07",
+    "time": "",
+    "location": "kultúrház",
+    "coords": {
+      "lat": 47.378,
+      "lng": 16.545
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: kultúrház\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "farsang"
+    ],
+    "image": "muse_mingas-farsang-2027-02-07.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-balogh-szm-bal-2027-02-13",
+    "name": "Balogh SzM Bál",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "",
+    "location": "Balog Sportcsarnok",
+    "coords": {
+      "lat": 47.3924,
+      "lng": 16.5465
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Balog Sportcsarnok\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).",
+    "tags": [
+      "bál"
+    ],
+    "image": "muse_balogh-szm-bal-2027-02-13.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-valentin-napi-paros-dartsverseny-2027-02-13",
+    "name": "Valentin napi páros dartsverseny",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "",
+    "location": "Kőszegfalvi Klub",
+    "coords": {
+      "lat": 47.378,
+      "lng": 16.545
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Kőszegfalvi Klub\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "verseny"
+    ],
+    "image": "muse_valentin-napi-paros-dartsverseny-2027-02-13.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-152-lepes-auschwitz-2027-02-17",
+    "name": "152 lépés Auschwitz",
+    "date": "2027-02-17",
+    "endDate": "2027-02-17",
+    "end_date": "2027-02-17",
+    "time": "",
+    "location": "Jurisics-vár lovagterme",
+    "coords": {
+      "lat": 47.38797988039796,
+      "lng": 16.5419381127829
+    },
+    "description": "kezdési időpont nincs közölve\n\n📍 Helyszín: Jurisics-vár lovagterme\n🌐 Forrás: https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119\n\nForrás: Muse/Phoenix esemény-export (koszeg.hu rendezvénynaptár).\n\n⚠️ A koordináták becsültek, admin oldalon érdemes pontosítani.",
+    "tags": [
+      "megemlékezés"
+    ],
+    "image": "muse_152-lepes-auschwitz-2027-02-17.jpg",
+    "createdBy": "muse-import",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
