@@ -1,33 +1,65 @@
 {
-  "generated_at": "2026-12-15T12:53:33+01:00",
+  "generated_at": "2026-12-15T16:00:00+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
-    "to": "2027-02-25"
+    "to": "2027-05-22"
   },
-  "count": 47,
+  "count": 64,
   "sources": [
     "Facebook-események (Kőszeg 6 mérföldes körzete)",
-    "koszeg.hu (hírek + 2027-es rendezvénynaptár)",
+    "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
     "csodalatosmagyarorszag.hu",
     "programradar.hu",
-    "onenight.irottko.hu"
+    "sportnaptar.hu",
+    "onenight.irottko.hu",
+    "allevents.in (Club Flash)"
   ],
   "run": {
-    "checked_at": "2026-12-15T12:53:33+01:00",
-    "new_event_ids": [],
-    "modified_event_ids": [],
+    "checked_at": "2026-12-15T16:00:00+01:00",
+    "new_event_ids": [
+      "hello_2027_club_flash_2026-12-31",
+      "jmg_karacsonyi_hangverseny_2026-12-16",
+      "jotekonysagi_etelosztas_2026-12-20",
+      "evzaro_borongolo_2026-12-28",
+      "varosi_seta_2026-12-29",
+      "szilveszteri_jelmezes_kocogas_2026-12-31",
+      "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
+      "geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
+      "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
+      "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
+      "kisleptku_zold_technologiak_2027-03-27",
+      "kisleptku_zold_technologiak_2027-04-03",
+      "kisleptku_zold_technologiak_2027-04-10",
+      "kisleptku_zold_technologiak_2027-05-15",
+      "csodak_a_mikroszkop_alatt_2027-03-25",
+      "elmenyfestes_2027-03-27",
+      "naturparki_elmenykostolo_2027-04-10",
+      "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
+      "madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22"
+    ],
+    "modified_event_ids": [
+      "svab_bal_2027-01-16",
+      "magyar_kultura_napja_2027-01-21",
+      "horvat_bal_2027-01-23",
+      "xxv_bersek_bal_2027-01-23",
+      "iparosbal_2027-01-30",
+      "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
+      "arpad_hazi_bal_2027-02-06",
+      "koszeg_varos_fuvoszenekar_balja_2027-02-06",
+      "farsangfarka_2027-02-09",
+      "turcsan_miklos_kiallitasa_2027-02-11",
+      "balogh_szm_bal_2027-02-13",
+      "kommunizmus_aldozatainak_emleknapja_filmvetites_2027-02-25",
+      "varosi_veradas_2027-01-06",
+      "karacsonyi_jezuskavaro_filmvetites_2026-12-24"
+    ],
     "removed_event_ids": [
-      "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
-      "bejgli_lejaro_tura_2026-12-27",
-      "kitelepitesi_megemlekezes_2027-01-19",
-      "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
-      "koszegfalva_farsangi_hagyomanyok_2027-02-06",
-      "mingas_farsang_2027-02-07",
-      "valentin_napi_paros_dartsverseny_2027-02-13"
+      "csendseta_a_karacsonyi_zajban_2026-12-20",
+      "winter_reset_joga_es_pilates_hetvege_2027-01-29"
     ],
     "no_new_events": false,
-    "status": "elmaradt: 7 (atkerult a surrounding-latest.json-ba)"
+    "status": "uj esemenyek: 19 (Kőszeg); modosult: 14; elmaradt: 2 (duplikatum, a surrounding-latest.json-ban marad)"
   },
   "events": [
     {
@@ -171,6 +203,42 @@
       "all_day": false,
       "time_known": true,
       "source": "csodalatosmagyarorszag.hu"
+    },
+    {
+      "id": "jmg_karacsonyi_hangverseny_2026-12-16",
+      "name": "JMG karácsonyi hangverseny",
+      "date": "2026-12-16",
+      "endDate": "2026-12-16",
+      "end_date": "2026-12-16",
+      "time": "17:00",
+      "location": "Jurisich Miklós Gimnázium",
+      "coords": {
+        "lat": 47.38751,
+        "lng": 16.53625
+      },
+      "description": "A Jurisich Miklós Gimnázium tanulóinak karácsonyi hangversenye.",
+      "tags": [
+        "jmg",
+        "karácsonyi",
+        "hangverseny",
+        "koncert",
+        "zene",
+        "gimnázium",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "jmg_karacsonyi_hangverseny_2026-12-16.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/jmg-karacsonyi-hangverseny-4995.html",
+      "category": "koncert",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "kozmeghallgatas_2026-12-16",
@@ -379,6 +447,41 @@
       "source": "csodalatosmagyarorszag.hu"
     },
     {
+      "id": "helyi_termekek_vasara_2026-12-19",
+      "name": "Helyi termékek vására",
+      "date": "2026-12-19",
+      "endDate": "2026-12-19",
+      "end_date": "2026-12-19",
+      "time": "14:00",
+      "location": "Írottkő Natúrpark „a Tér”",
+      "coords": {
+        "lat": 47.3883,
+        "lng": 16.54233
+      },
+      "description": "Helyi termékek vására az Írottkő Natúrpark „a Tér” helyszínén: december 19-én 14:00–20:00, december 20-án 9:00–14:00 között.",
+      "tags": [
+        "helyi",
+        "termékek",
+        "vására",
+        "vásár",
+        "piac",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "helyi_termekek_vasara_2026-12-19.webp",
+      "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
+      "category": "vásár",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "csodalatosmagyarorszag.hu"
+    },
+    {
       "id": "i_koszegi_adventum_2026-12-19",
       "name": "I. Kőszegi Adventum",
       "date": "2026-12-19",
@@ -439,41 +542,6 @@
       "category": "workshop",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
-      "image_source": "repo",
-      "all_day": false,
-      "time_known": true,
-      "source": "csodalatosmagyarorszag.hu"
-    },
-    {
-      "id": "helyi_termekek_vasara_2026-12-19",
-      "name": "Helyi termékek vására",
-      "date": "2026-12-19",
-      "endDate": "2026-12-19",
-      "end_date": "2026-12-19",
-      "time": "14:00",
-      "location": "Írottkő Natúrpark „a Tér”",
-      "coords": {
-        "lat": 47.3883,
-        "lng": 16.54233
-      },
-      "description": "Helyi termékek vására az Írottkő Natúrpark „a Tér” helyszínén: december 19-én 14:00–20:00, december 20-án 9:00–14:00 között.",
-      "tags": [
-        "helyi",
-        "termékek",
-        "vására",
-        "vásár",
-        "piac",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "helyi_termekek_vasara_2026-12-19.webp",
-      "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-      "category": "vásár",
-      "settlement": "Kőszeg",
-      "coords_precision": "street",
       "image_source": "repo",
       "all_day": false,
       "time_known": true,
@@ -585,37 +653,37 @@
       "source": "Facebook"
     },
     {
-      "id": "csendseta_a_karacsonyi_zajban_2026-12-20",
-      "name": "Csendséta a karácsonyi zajban",
+      "id": "jotekonysagi_etelosztas_2026-12-20",
+      "name": "Jótékonysági ételosztás",
       "date": "2026-12-20",
       "endDate": "2026-12-20",
       "end_date": "2026-12-20",
-      "time": "10:00",
-      "location": "Kőszeg",
+      "time": "12:00",
+      "location": "Fő tér",
       "coords": {
-        "lat": 47.3892,
-        "lng": 16.5413
+        "lat": 47.3883,
+        "lng": 16.54233
       },
-      "description": "Helyszín: Velem (a pontos indulási találkozópontot e-mailben küldöm a regisztrálóknak)\n\nIdőpont: 2026. december 20. (vasárnap) 10:00–11:30 (másfél órás séta, összesen legfeljebb kétórás keretben)\n\nSétavezető: Péter Pál Péter – outdoor life coach, minősített erdőfürdő-vezető (Csodálatos Erdőutak)\n\nMiért pont most, és miért pont csendben?\n\nAz év vége a legtöbbünk számára a rohanásról, az ajándékok hajszolásáról és a véget nem érő teendőkről szól. Idén télen 24 független természetcoach fogott össze az ország különböző pontjain, hogy egy teljesen más élményt kínáljanak.\n\nArra hívlak, hogy adj magadnak két órát: lassulj le, szakadj ki a hétköznapi zajból, az állandó készenlétből, a feladatokból és az elvárásokból. Kapcsolódj a természettel és a saját belső természeteddel, hogy letisztultabban hangolódhass az ünnepekre.\n\nEz a séta nem kirándulás és nem erdőfürdő – ez egy természetcoaching-alapú csendséta. Egy másfél órás csendes séta a téli erdőben, ahol a természet, a csend és néhány egyszerű kérdés kísérnek az utadon, így a lelassulás mellett aktív belső munka is vár rád.\n\n🌲 Kinek szól és hogyan tudsz csatlakozni?\n\nA program kifejezetten felnőtteknek szól, és a meghitt, zavartalan belső munka érdekében maximum 12 főt tudok fogadni.\n\nA részvétel ingyenes, csupán előzetes regisztrációhoz kötött.\n\nRegisztráció itt: https://forms.gle/G3bAz6sty494MGsN9\n\n💚 Támogasd az erdőket és a természetkapcsolatot (opcionális):\n\nHa egyetértesz a céljainkkal – gondoskodás az erdőről, a természetről és a bolygóról, aki rólunk is gondoskodik –, hálásak vagyunk, ha lehetőségedhez mérten (ajánlottan minimum 2500 Ft-tal) közvetlenül támogatod a három javasolt kezdeményezés egyikét:\n\nJustbetterworld (faültetési kupon)\n\nErdőszeretet Szövetség\n\nKoru Természetkapcsolat Egyesület (az egyesület az adományokkal az outdoor life coachok által szervezett programokat támogatja – Bankszámlaszám: MagNet Bank 16200230-10051698)\n\n🌐 Az összes országos helyszín és további részletek:\n\nhttps://csendseta.my.canva.site/2026\n\n🎥 Videós meghívó: https://youtu.be/ADZwuBjB8UQ\n\nA séta az outdoor life coaching módszertannal dolgozó 24 független természetcoach összefogásával létrejött országos program része. Minden meghirdetett séta önálló esemény, amelynek lebonyolításáért az adott sétavezető vállal felelősséget.",
+      "description": "Kovács Miklós az idei évben is folytatja jótékonysági főzését és 2026. december 20-án délben vár minden rászorulót a Fő téren saját készítésű toros káposztájával!",
       "tags": [
-        "csendséta",
-        "karácsonyi",
-        "zajban",
+        "jótékonysági",
+        "ételosztás",
+        "fő tér",
         "kőszeg"
       ],
       "createdBy": "muse",
       "highlight": false,
       "highlightLabel": "",
       "isVarszinhaz": false,
-      "image": "csendseta_a_karacsonyi_zajban_2026-12-20.webp",
-      "url": "https://www.facebook.com/events/1513748650616491/",
-      "category": "egyéb",
+      "image": "jotekonysagi_etelosztas_2026-12-20.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/jotekonysagi-etelosztas-4989.html",
+      "category": "közösségi",
       "settlement": "Kőszeg",
-      "coords_precision": "settlement",
+      "coords_precision": "street",
       "image_source": "repo",
       "all_day": false,
       "time_known": true,
-      "source": "Facebook"
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "teli_napfordulo_unnepe_2026-12-20",
@@ -764,7 +832,7 @@
         "lat": 47.38986,
         "lng": 16.53924
       },
-      "description": "Karácsonyi Jézuskaváró – ingyenes filmvetítés a Jurisics várban.",
+      "description": "A Jurisics-vár Művelődési Központ és Várszínház karácsonyi ajándéka a gyerekeknek: jézuskaváró filmvetítés a vár lovagtermében. A vetítés ingyenes, a részvétel regisztrációhoz kötött. Jelentkezés: jurisics@koszeg.hu, +36 94 360 113.",
       "tags": [
         "karácsonyi",
         "jézuskaváró",
@@ -784,7 +852,7 @@
       "image_source": "repo",
       "all_day": false,
       "time_known": true,
-      "source": "csodalatosmagyarorszag.hu"
+      "source": "koszeg.hu programnaptár + csodalatosmagyarorszag.hu"
     },
     {
       "id": "jezuska_varas_2026-12-24",
@@ -820,6 +888,110 @@
       "source": "csodalatosmagyarorszag.hu"
     },
     {
+      "id": "evzaro_borongolo_2026-12-28",
+      "name": "ÉVZÁRÓ BORONGOLÓ 2026",
+      "date": "2026-12-28",
+      "endDate": "2026-12-28",
+      "end_date": "2026-12-28",
+      "time": "13:00",
+      "location": "Pogányok",
+      "coords": {
+        "lat": 47.36979,
+        "lng": 16.53108
+      },
+      "description": "Idén is várjuk az év utolsó Borongolójára az érdeklődőket! Szervező: Kőszegi Borászok Egyesülete. Jelentkezni a Kőszegi Borászok Egyesülete Facebook-oldalán lehet üzenetben, vagy e-mailen: koszegiboraszok@gmail.com. A Borongolót szokás szerint a Pogányokban tartjuk. A Borongoló részvételi díja idén is 3000 Ft. A Borongolóhoz saját poharat kell hozni! Mindenkit szeretettel várunk!",
+      "tags": [
+        "évzáró",
+        "borongoló",
+        "bor",
+        "pogányok",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "evzaro_borongolo_2026-12-28.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/evzaro-borongolo-2026-4994.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "varosi_seta_2026-12-29",
+      "name": "Városi séta",
+      "date": "2026-12-29",
+      "endDate": "2026-12-29",
+      "end_date": "2026-12-29",
+      "time": "15:00",
+      "location": "Írottkő Hotel (indulás), belváros",
+      "coords": {
+        "lat": 47.38838,
+        "lng": 16.54274
+      },
+      "description": "December 29. – Városi séta. Ingyenes városnéző séta a Kőszegi Turisztikai Szövetség szervezésében 15.00 órától. A program regisztrációhoz kötött. Közreműködik Földes Szilvia és Csordás Eszter.",
+      "tags": [
+        "városi",
+        "séta",
+        "városnézés",
+        "írottkő hotel",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "varosi_seta_2026-12-29.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/varosi-seta-4959.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "szilveszteri_jelmezes_kocogas_2026-12-31",
+      "name": "Szilveszteri jelmezes kocogás",
+      "date": "2026-12-31",
+      "endDate": "2026-12-31",
+      "end_date": "2026-12-31",
+      "time": "10:00",
+      "location": "Jurisics-vár, belváros",
+      "coords": {
+        "lat": 47.38986,
+        "lng": 16.53924
+      },
+      "description": "Idén is megrendezésre kerül az immár hagyományosnak mondható szilveszteri jelmezes kocogás, amelyre mindenkit szeretettel várunk! A kocogás során a Jurisics várból indulva a belvárosban, a Kőszegi-hegységben futhatunk el a szilveszteri hangulatot. A program ingyenes!",
+      "tags": [
+        "szilveszteri",
+        "jelmezes",
+        "kocogás",
+        "futás",
+        "sport",
+        "jurisics vár",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "szilveszteri_jelmezes_kocogas_2026-12-31.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/szilveszteri-jelmezes-kocogas-4971.html",
+      "category": "sport",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
       "id": "szilveszteri_bal_2026-12-31",
       "name": "Szilveszteri Bál",
       "date": "2026-12-31",
@@ -851,6 +1023,41 @@
       "all_day": false,
       "time_known": true,
       "source": "Facebook"
+    },
+    {
+      "id": "hello_2027_club_flash_2026-12-31",
+      "name": "HELLO 2027! Club Flash",
+      "date": "2026-12-31",
+      "endDate": "2027-01-01",
+      "end_date": "2027-01-01",
+      "time": "22:00",
+      "location": "Club Flash, Alsó körút 18/b",
+      "coords": {
+        "lat": 47.38645,
+        "lng": 16.55407
+      },
+      "description": "Egy igazán különleges, talán vissza nem térő szilveszteri bulira várunk benneteket a Club Flash-ben, ahol együtt búcsúztatjuk 2026-ot és indítjuk el 2027-et!\n\nAz este kiemelt fellépői a Vas megyei elektronikus zenei élet meghatározó képviselői: Raul Young – Kőszeg lakója, nemzetközi és országos szinten is aktív techno DJ és producer –, valamint a szintén széles körben ismert és több évtizedes pályára visszatekintő Francis Horys. A hangulat megalapozásáról egy régi motoros, DJ Fogl, a hajnalba nyúló zenei utazásról pedig a kőszegi feltörekvő techno DJ, Gabriel Sanchoz gondoskodik.\n\nSTART: 22:00\nEND: 05:00\n\nElővételes jegyek: https://cooltix.hu/event/6af626576a23ef6e3414fbc9\n- Super Early Bird: 3000 Ft\n- Early Bird: 3500 Ft\n- Online jegy: 4000 Ft\n- Helyszíni jegy: 4500 Ft\n\nKorhatár: 18+\n\nAz éjszaka folyamán kép- és videofelvétel készülhet. A műsorváltoztatás jogát a szervezőség fenntartja.",
+      "tags": [
+        "hello 2027",
+        "club flash",
+        "szilveszter",
+        "techno",
+        "buli",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "hello_2027_club_flash_2026-12-31.webp",
+      "url": "https://allevents.in/oberpullendorf/hello-2027-club-flash-kőszeg/200031136135035",
+      "category": "bál",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "allevents.in (Club Flash)"
     },
     {
       "id": "pedagogus_nyugdijas_klub_2027-01-04",
@@ -898,7 +1105,7 @@
         "lat": 47.38986,
         "lng": 16.53924
       },
-      "description": "",
+      "description": "A Magyar Vöröskereszt Kőszeg és környéke szervezete 2027. január 6-án 15 és 18 óra között véradást szervez a Jurisics-vár KÖSZHÁZ termében. Véradásra várjuk a 18–65 év közötti egészséges véradókat. Kérjük, hozza magával személyi igazolványát, lakcímkártyáját és TAJ-kártyáját!",
       "tags": [
         "véradás",
         "kőszeg"
@@ -908,14 +1115,14 @@
       "highlightLabel": "",
       "isVarszinhaz": false,
       "image": "varosi_veradas_2027-01-06.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/varosi-veradas-4993.html",
       "category": "közösségi",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "image-search",
       "all_day": false,
       "time_known": true,
-      "source": "koszeg.hu rendezvénynaptár"
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "orszagh_laszlo_kiallitasa_2027-01-07",
@@ -1028,7 +1235,7 @@
       "date": "2027-01-16",
       "endDate": "2027-01-16",
       "end_date": "2027-01-16",
-      "time": "",
+      "time": "19:00",
       "location": "Jurisics-vár lovagterme",
       "coords": {
         "lat": 47.38986,
@@ -1047,14 +1254,14 @@
       "highlightLabel": "",
       "isVarszinhaz": true,
       "image": "svab_bal_2027-01-16.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/svab-bal-4974.html",
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "magyar_kultura_napja_2027-01-21",
@@ -1062,7 +1269,7 @@
       "date": "2027-01-21",
       "endDate": "2027-01-21",
       "end_date": "2027-01-21",
-      "time": "",
+      "time": "18:00",
       "location": "Jurisics-vár lovagterme",
       "coords": {
         "lat": 47.38986,
@@ -1081,14 +1288,14 @@
       "highlightLabel": "",
       "isVarszinhaz": true,
       "image": "magyar_kultura_napja_2027-01-21.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/magyar-kultura-napja-4975.html",
       "category": "közösségi",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "horvat_bal_2027-01-23",
@@ -1096,7 +1303,7 @@
       "date": "2027-01-23",
       "endDate": "2027-01-23",
       "end_date": "2027-01-23",
-      "time": "",
+      "time": "19:00",
       "location": "Jurisics-vár lovagterme",
       "coords": {
         "lat": 47.38986,
@@ -1115,14 +1322,14 @@
       "highlightLabel": "",
       "isVarszinhaz": true,
       "image": "horvat_bal_2027-01-23.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/horvat-bal-4976.html",
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "xxv_bersek_bal_2027-01-23",
@@ -1130,7 +1337,7 @@
       "date": "2027-01-23",
       "endDate": "2027-01-23",
       "end_date": "2027-01-23",
-      "time": "",
+      "time": "19:00",
       "location": "Dr. Nagy EGYMI",
       "coords": {
         "lat": 47.39129,
@@ -1149,117 +1356,14 @@
       "highlightLabel": "",
       "isVarszinhaz": false,
       "image": "xxv_bersek_bal_2027-01-23.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/xxv-bersek-bal-4977.html",
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
-      "id": "winter_reset_joga_es_pilates_hetvege_2027-01-29",
-      "name": "Winter reset – jóga és pilates hétvége",
-      "date": "2027-01-29",
-      "endDate": "2027-01-31",
-      "end_date": "2027-01-31",
-      "time": "",
-      "location": "Kőszeg",
-      "coords": {
-        "lat": 47.3892,
-        "lng": 16.5413
-      },
-      "description": "A WINTER RESET elvonulás célja, hogy egy kicsit megállj, kiszakadj a mindennapok rohanásából, és teret adj magadnak az újratöltődésre. Hogy lelassulj, befelé figyelj, és újra kapcsolódj ahhoz, ami igazán fontos: önmagadhoz. ✨\nA tél a befelé fordulás, a csend és a megújulás időszaka. Egy lehetőség arra, hogy elengedd az elmúlt időszak fáradtságát, magad mögött hagyd a felesleges terheket, és friss energiákkal indulj tovább.\nNéha nem újabb célokra, tervekre vagy válaszokra van szükségünk, hanem egyszerűen csak egy kis időre, amit magunknak adunk. \nHárom nap, amikor nem kell megfelelned, sietned vagy bárhol máshol lenned. Csak jelen lenni. Mozogni, pihenni, feltöltődni, kapcsolódni – önmagaddal és másokkal.\nEngedd meg magadnak a megállást. Töltsd újra a tested, a lelked és az elméd. Találj vissza a saját ritmusodhoz. 🤍\nMert néha a legjobb dolog, amit tehetsz magadért, egy igazi RESET.\n⏰ Időpont: 2027. január 29-31.\n📍 Helyszín: Touri Apartments – Bozsok\n🤍 WINTER RESET – három nap önmagadért.\n\nJelentkezéshez töltsd ki! \nhttps://docs.google.com/forms/d/e/1FAIpQLSencR3YVSF5_Ecu-mBjGjCFOq9rPXRXyf53EKKhwlxgtqFhsA/viewform?usp=dialog",
-      "tags": [
-        "winter",
-        "reset",
-        "jóga",
-        "pilates",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "winter_reset_joga_es_pilates_hetvege_2027-01-29.webp",
-      "url": "https://www.facebook.com/events/2081542659280828/",
-      "category": "egyéb",
-      "settlement": "Kőszeg",
-      "coords_precision": "settlement",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "Facebook"
-    },
-    {
-      "id": "iparosbal_2027-01-30",
-      "name": "Iparosbál",
-      "date": "2027-01-30",
-      "endDate": "2027-01-30",
-      "end_date": "2027-01-30",
-      "time": "",
-      "location": "Jurisics-vár lovagterme",
-      "coords": {
-        "lat": 47.38986,
-        "lng": 16.53924
-      },
-      "description": "",
-      "tags": [
-        "iparosbál",
-        "bál",
-        "tánc",
-        "jurisics vár",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": true,
-      "image": "iparosbal_2027-01-30.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "bál",
-      "settlement": "Kőszeg",
-      "coords_precision": "venue",
-      "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
-      "id": "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
-      "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
-      "date": "2027-01-30",
-      "endDate": "2027-01-30",
-      "end_date": "2027-01-30",
-      "time": "",
-      "location": "Dr. Nagy EGYMI",
-      "coords": {
-        "lat": 47.39129,
-        "lng": 16.5458
-      },
-      "description": "",
-      "tags": [
-        "nagy",
-        "jótékonysági",
-        "bál",
-        "gyógybál",
-        "tánc",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "bál",
-      "settlement": "Kőszeg",
-      "coords_precision": "venue",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "korol_kore_a_koszegi_hegysegben_10_20_40_2027-01-30",
@@ -1297,6 +1401,75 @@
       "all_day": false,
       "time_known": true,
       "source": "programradar.hu"
+    },
+    {
+      "id": "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30",
+      "name": "Dr. Nagy jótékonysági bál (Gyógybál)",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "19:00",
+      "location": "Dr. Nagy EGYMI",
+      "coords": {
+        "lat": 47.39129,
+        "lng": 16.5458
+      },
+      "description": "Dr. Nagy EGYMI jótékonysági bál.",
+      "tags": [
+        "nagy",
+        "jótékonysági",
+        "bál",
+        "gyógybál",
+        "tánc",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "dr_nagy_jotekonysagi_bal_gyogybal_2027-01-30.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/arpad-hazi-bal-4980.html",
+      "category": "bál",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "image-search",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "iparosbal_2027-01-30",
+      "name": "Iparosbál",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "19:00",
+      "location": "Jurisics-vár lovagterme",
+      "coords": {
+        "lat": 47.38986,
+        "lng": 16.53924
+      },
+      "description": "",
+      "tags": [
+        "iparosbál",
+        "bál",
+        "tánc",
+        "jurisics vár",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": true,
+      "image": "iparosbal_2027-01-30.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/gyogybal-4979.html",
+      "category": "bál",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "pedagogus_nyugdijas_klub_2027-02-01",
@@ -1400,46 +1573,12 @@
       "source": "koszeg.hu rendezvénynaptár"
     },
     {
-      "id": "arpad_hazi_bal_2027-02-06",
-      "name": "Árpád-házi Bál",
-      "date": "2027-02-06",
-      "endDate": "2027-02-06",
-      "end_date": "2027-02-06",
-      "time": "",
-      "location": "Árpád-házi Iskola",
-      "coords": {
-        "lat": 47.39071,
-        "lng": 16.54265
-      },
-      "description": "",
-      "tags": [
-        "árpád",
-        "házi",
-        "bál",
-        "tánc",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "arpad_hazi_bal_2027-02-06.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
-      "category": "bál",
-      "settlement": "Kőszeg",
-      "coords_precision": "venue",
-      "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
-    },
-    {
       "id": "koszeg_varos_fuvoszenekar_balja_2027-02-06",
       "name": "Kőszeg Város Fúvószenekar bálja",
       "date": "2027-02-06",
       "endDate": "2027-02-06",
       "end_date": "2027-02-06",
-      "time": "",
+      "time": "19:00",
       "location": "Jurisics-vár",
       "coords": {
         "lat": 47.38986,
@@ -1460,14 +1599,48 @@
       "highlightLabel": "",
       "isVarszinhaz": true,
       "image": "koszeg_varos_fuvoszenekar_balja_2027-02-06.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/koszeg-varos-fuvoszenekara-jelmezes-balja-4981.html",
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "arpad_hazi_bal_2027-02-06",
+      "name": "Árpád-házi Bál",
+      "date": "2027-02-06",
+      "endDate": "2027-02-06",
+      "end_date": "2027-02-06",
+      "time": "19:00",
+      "location": "Árpád-házi Iskola",
+      "coords": {
+        "lat": 47.39071,
+        "lng": 16.54265
+      },
+      "description": "",
+      "tags": [
+        "árpád",
+        "házi",
+        "bál",
+        "tánc",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "arpad_hazi_bal_2027-02-06.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/farsangfarka-4982.html",
+      "category": "bál",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "image-search",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "farsangfarka_2027-02-09",
@@ -1476,12 +1649,12 @@
       "endDate": "2027-02-09",
       "end_date": "2027-02-09",
       "time": "09:45",
-      "location": "város utcái, Fő tér",
+      "location": "belváros, Fő tér",
       "coords": {
         "lat": 47.3883,
         "lng": 16.54233
       },
-      "description": "",
+      "description": "Farsangfarka – télbúcsúztató farsangi felvonulás és vigasság Kőszeg belvárosában. A programok a Fő téren zajlanak: 9.45-kor jelmezes felvonulás indul a Jurisics térről, 10.00 órától farsangi műsorok, néptánc és zene várja az érdeklődőket. A rendezvény ingyenes!",
       "tags": [
         "farsangfarka",
         "fő tér",
@@ -1492,14 +1665,14 @@
       "highlightLabel": "",
       "isVarszinhaz": false,
       "image": "farsangfarka_2027-02-09.webp",
-      "url": "https://programradar.hu/temak/farsang",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/turcsan-miklos-kiallitasanak-megnyitoja-4983.html",
       "category": "farsang",
       "settlement": "Kőszeg",
       "coords_precision": "street",
       "image_source": "repo",
       "all_day": false,
       "time_known": true,
-      "source": "programradar.hu"
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "turcsan_miklos_kiallitasa_2027-02-11",
@@ -1507,7 +1680,7 @@
       "date": "2027-02-11",
       "endDate": "2027-02-11",
       "end_date": "2027-02-11",
-      "time": "",
+      "time": "17:00",
       "location": "Jurisics-vár lovagterme",
       "coords": {
         "lat": 47.38986,
@@ -1528,14 +1701,14 @@
       "highlightLabel": "",
       "isVarszinhaz": true,
       "image": "turcsan_miklos_kiallitasa_2027-02-11.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/balog-iskola-szm-balja-4984.html",
       "category": "kiállítás",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "balogh_szm_bal_2027-02-13",
@@ -1543,7 +1716,7 @@
       "date": "2027-02-13",
       "endDate": "2027-02-13",
       "end_date": "2027-02-13",
-      "time": "",
+      "time": "19:00",
       "location": "Balog Sportcsarnok",
       "coords": {
         "lat": 47.38064,
@@ -1562,14 +1735,14 @@
       "highlightLabel": "",
       "isVarszinhaz": false,
       "image": "balogh_szm_bal_2027-02-13.webp",
-      "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/kommunizmus-aldozatainak-emleknapja-4985.html",
       "category": "bál",
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "image-search",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "152_lepes_auschwitz_2027-02-17",
@@ -1612,8 +1785,8 @@
       "date": "2027-02-25",
       "endDate": "2027-02-25",
       "end_date": "2027-02-25",
-      "time": "",
-      "location": "temető–KÖSZHÁZ",
+      "time": "17:30",
+      "location": "Temető, KÖSZHÁZ",
       "coords": {
         "lat": 47.38986,
         "lng": 16.53924
@@ -1637,9 +1810,454 @@
       "settlement": "Kőszeg",
       "coords_precision": "venue",
       "image_source": "repo",
-      "all_day": true,
-      "time_known": false,
-      "source": "koszeg.hu rendezvénynaptár"
+      "all_day": false,
+      "time_known": true,
+      "source": "programradar.hu"
+    },
+    {
+      "id": "csodak_a_mikroszkop_alatt_2027-03-25",
+      "name": "Csodák a mikroszkóp alatt",
+      "date": "2027-03-25",
+      "endDate": "2027-04-02",
+      "end_date": "2027-04-02",
+      "time": "10:00",
+      "location": "Natúrparki CsigaHáz, Csónakázó-tó",
+      "coords": {
+        "lat": 47.39613,
+        "lng": 16.53915
+      },
+      "description": "Csodák a mikroszkóp alatt: foglalkozás a Natúrparki CsigaHáz®-ban, Kőszegen. A program résztvevői ősmaradványokat, ásványokat, életnyomokat vizsgálnak Horváth Csaba geológussal, és felfedezik környezetünk parányi szépségeit. Helyszín: a Natúrparki CsigaHáz®, az Írottkő Natúrpark újrahasznosított anyagokból épült, környezettudatos miniháza. Időpontok: a tavaszi szünetben, március 25. és április 2. között minden nap 10 és 16 óra között, 10, 13 és 15 órai indulással. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi (2 felnőtt + 2 gyerek) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "csodák",
+        "mikroszkóp",
+        "natúrpark",
+        "csónakázó-tó",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "csodak_a_mikroszkop_alatt_2027-03-25.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/csodak-a-mikroszkop-alatt-marcius-25-aprilis-2-ig-minden-nap-4998.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
+      "name": "Madármegfigyelés – a madarakról (sok)mindent",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "end_date": "2027-03-27",
+      "time": "08:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Madármegfigyelés a Bechtold István Természetvédelmi Látogatóközpont környezetében. A program során távcsővel figyeljük meg a tavaszi madárvonulás résztvevőit, és megismerkedünk a leggyakoribb énekesmadarak hangjával és életmódjával. Időpontok: 2027. március 27. és május 22., 8–10 óra között. Részvételi díj: 2500 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "madármegfigyelés",
+        "madarakról",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/madarmegfigyeles-a-madarakrol-sokmindent-4996.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
+      "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "end_date": "2027-03-27",
+      "time": "10:00",
+      "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
+      "coords": {
+        "lat": 47.3883,
+        "lng": 16.54233
+      },
+      "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "geológiai",
+        "séta",
+        "évmilliók",
+        "évszázadok",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/geologiai-seta-evmilliok-evszazadok-koszegen-4999.html",
+      "category": "túra",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "elmenyfestes_2027-03-27",
+      "name": "Élményfestés",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "end_date": "2027-03-27",
+      "time": "10:00",
+      "location": "Jurisics-vár lovagterme",
+      "coords": {
+        "lat": 47.38986,
+        "lng": 16.53924
+      },
+      "description": "2027. március 27-én és június 12-én 10–12 óra között a Jurisics-vár lovagtermében Nagy Réka festőművész vezetésével élményfestést tartunk. Az élményfestés során a résztvevők egy előre megbeszélt témában, lépésről lépésre festik meg saját képüket. A foglalkozás díja 6000 Ft, amely tartalmazza a vásznat, festéket és az eszközöket is. Jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "élményfestés",
+        "festés",
+        "workshop",
+        "jurisics vár",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "elmenyfestes_2027-03-27.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/farsangi-bortura-4997.html",
+      "category": "workshop",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "kisleptku_zold_technologiak_2027-03-27",
+      "name": "Kisléptékű zöld technológiák",
+      "date": "2027-03-27",
+      "endDate": "2027-03-27",
+      "end_date": "2027-03-27",
+      "time": "11:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Kisléptékű zöld technológiák: bemutató és foglalkozás a Bechtold István Természetvédelmi Látogatóközpontban. A program során megismerkedünk a háztartási léptékű, környezetbarát megoldásokkal: komposztálás, esővízgyűjtés, napenergia-hasznosítás és a permakultúra alapjai. Időpontok: 2027. március 27., április 3., április 10., május 15., június 26., szeptember 18., október 9., 11–14 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "kisléptékű",
+        "zöld",
+        "technológiák",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "kisleptku_zold_technologiak_2027-03-27.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "kisleptku_zold_technologiak_2027-04-03",
+      "name": "Kisléptékű zöld technológiák",
+      "date": "2027-04-03",
+      "endDate": "2027-04-03",
+      "end_date": "2027-04-03",
+      "time": "11:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Kisléptékű zöld technológiák: bemutató és foglalkozás a Bechtold István Természetvédelmi Látogatóközpontban. A program során megismerkedünk a háztartási léptékű, környezetbarát megoldásokkal: komposztálás, esővízgyűjtés, napenergia-hasznosítás és a permakultúra alapjai. Időpontok: 2027. március 27., április 3., április 10., május 15., június 26., szeptember 18., október 9., 11–14 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "kisléptékű",
+        "zöld",
+        "technológiák",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "kisleptku_zold_technologiak_2027-04-03.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "naturparki_elmenykostolo_2027-04-10",
+      "name": "Natúrparki élménykóstoló",
+      "date": "2027-04-10",
+      "endDate": "2027-04-10",
+      "end_date": "2027-04-10",
+      "time": "10:00",
+      "location": "Írottkő Natúrpark „a Tér”, Fő tér 2.",
+      "coords": {
+        "lat": 47.3883,
+        "lng": 16.54233
+      },
+      "description": "Natúrparki élménykóstoló: kóstoló a térség termelőinek portékáiból a Tourinform Iroda melletti Téren. A program során helyi sajtokat, mézeket, lekvárokat és gyümölcsleveket kóstolhatnak a résztvevők, és megismerkedhetnek a készítőkkel is. Időpontok: 2027. április 10. és június 26., 10–11 óra között. Részvételi díj: 4000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "natúrparki",
+        "élménykóstoló",
+        "kóstoló",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "naturparki_elmenykostolo_2027-04-10.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/elmenyfestes-5016.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "kisleptku_zold_technologiak_2027-04-10",
+      "name": "Kisléptékű zöld technológiák",
+      "date": "2027-04-10",
+      "endDate": "2027-04-10",
+      "end_date": "2027-04-10",
+      "time": "11:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Kisléptékű zöld technológiák: bemutató és foglalkozás a Bechtold István Természetvédelmi Látogatóközpontban. A program során megismerkedünk a háztartási léptékű, környezetbarát megoldásokkal: komposztálás, esővízgyűjtés, napenergia-hasznosítás és a permakultúra alapjai. Időpontok: 2027. március 27., április 3., április 10., május 15., június 26., szeptember 18., október 9., 11–14 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "kisléptékű",
+        "zöld",
+        "technológiák",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "kisleptku_zold_technologiak_2027-04-10.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
+      "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+      "date": "2027-04-24",
+      "endDate": "2027-04-24",
+      "end_date": "2027-04-24",
+      "time": "10:00",
+      "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
+      "coords": {
+        "lat": 47.3883,
+        "lng": 16.54233
+      },
+      "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "geológiai",
+        "séta",
+        "évmilliók",
+        "évszázadok",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/geologiai-seta-evmilliok-evszazadok-koszegen-4999.html",
+      "category": "túra",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
+      "name": "Várak a Kőszegi-hegységben – 10/20/40",
+      "date": "2027-05-08",
+      "endDate": "2027-05-08",
+      "end_date": "2027-05-08",
+      "time": "07:00",
+      "location": "Jurisics-vár",
+      "coords": {
+        "lat": 47.38986,
+        "lng": 16.53924
+      },
+      "description": "A túra a Várról várra Kupa és a Dunántúl Kupa túrája. Előnevezés kötelező. A teljesítménytúra útvonala a Kőszegi-hegység várait és kilátóit érinti: Jurisics-vár, Írott-kő, Óház-tető. Távok és rajtidőpontok: 10 km – rajt 9:00–10:00, nevezési díj 3000 Ft; 20 km – rajt 8:00–9:00, 4000 Ft; 40 km – rajt 7:00–8:00, 5000 Ft. Szervező: Szombathelyi Erdészeti Zrt. A résztvevők a célban emléklapot és kitűzőt kapnak; a nevezés tartalmazza a térképet, az útvonalleírást és a frissítést az ellenőrzőpontokon.",
+      "tags": [
+        "várak",
+        "kőszegi",
+        "hegységben",
+        "túra",
+        "kirándulás",
+        "természet",
+        "jurisics vár",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08.webp",
+      "url": "https://sportnaptar.hu/esemenyek/varak-a-koszegi-hegysegben-10-20-40_124229",
+      "category": "túra",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "sportnaptar.hu"
+    },
+    {
+      "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
+      "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+      "date": "2027-05-15",
+      "endDate": "2027-05-15",
+      "end_date": "2027-05-15",
+      "time": "10:00",
+      "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
+      "coords": {
+        "lat": 47.3883,
+        "lng": 16.54233
+      },
+      "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "geológiai",
+        "séta",
+        "évmilliók",
+        "évszázadok",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/geologiai-seta-evmilliok-evszazadok-koszegen-4999.html",
+      "category": "túra",
+      "settlement": "Kőszeg",
+      "coords_precision": "street",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "kisleptku_zold_technologiak_2027-05-15",
+      "name": "Kisléptékű zöld technológiák",
+      "date": "2027-05-15",
+      "endDate": "2027-05-15",
+      "end_date": "2027-05-15",
+      "time": "11:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Kisléptékű zöld technológiák: bemutató és foglalkozás a Bechtold István Természetvédelmi Látogatóközpontban. A program során megismerkedünk a háztartási léptékű, környezetbarát megoldásokkal: komposztálás, esővízgyűjtés, napenergia-hasznosítás és a permakultúra alapjai. Időpontok: 2027. március 27., április 3., április 10., május 15., június 26., szeptember 18., október 9., 11–14 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "kisléptékű",
+        "zöld",
+        "technológiák",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "kisleptku_zold_technologiak_2027-05-15.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22",
+      "name": "Madármegfigyelés – a madarakról (sok)mindent",
+      "date": "2027-05-22",
+      "endDate": "2027-05-22",
+      "end_date": "2027-05-22",
+      "time": "08:00",
+      "location": "Bechtold István Természetvédelmi Látogatóközpont",
+      "coords": {
+        "lat": 47.38606,
+        "lng": 16.53043
+      },
+      "description": "Madármegfigyelés a Bechtold István Természetvédelmi Látogatóközpont környezetében. A program során távcsővel figyeljük meg a tavaszi madárvonulás résztvevőit, és megismerkedünk a leggyakoribb énekesmadarak hangjával és életmódjával. Időpontok: 2027. március 27. és május 22., 8–10 óra között. Részvételi díj: 2500 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+      "tags": [
+        "madármegfigyelés",
+        "madarakról",
+        "natúrpark",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/madarmegfigyeles-a-madarakrol-sokmindent-4996.html",
+      "category": "egyéb",
+      "settlement": "Kőszeg",
+      "coords_precision": "venue",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "koszeg.hu programnaptár"
     }
   ]
 }

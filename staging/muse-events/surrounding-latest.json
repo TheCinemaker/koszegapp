@@ -1,27 +1,31 @@
 {
-  "generated_at": "2026-12-15T13:00:13+01:00",
+  "generated_at": "2026-12-15T16:00:00+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-15",
-    "to": "2027-02-25"
+    "to": "2027-05-01"
   },
-  "count": 11,
+  "count": 14,
   "sources": [
-    "Facebook-események (Kőszeg 6 mérföldes körzete)",
-    "koszeg.hu (hírek + 2027-es rendezvénynaptár)",
+    "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
+    "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
     "csodalatosmagyarorszag.hu",
     "programradar.hu",
     "onenight.irottko.hu"
   ],
   "run": {
-    "checked_at": "2026-12-15T13:00:13+01:00",
+    "checked_at": "2026-12-15T16:00:00+01:00",
     "new_event_ids": [
-      "zsira_locsmand_peresznye_2027-04-17"
+      "horvatzsidany_es_csepreg_2027-04-24",
+      "olmod_es_borsmonostor_2027-05-01",
+      "farsangi_bortura_2027-01-30"
     ],
-    "modified_event_ids": [],
+    "modified_event_ids": [
+      "winter_reset_joga_es_pilates_hetvege_2027-01-29"
+    ],
     "removed_event_ids": [],
     "no_new_events": false,
-    "status": "uj esemenyek: 1 (Peresznye, nev szerinti keresessel)"
+    "status": "uj esemenyek: 3 (Horvátzsidány 2, Cák 1); modosult: 1 (Winter reset zárónap 2027-01-31)"
   },
   "events": [
     {
@@ -197,8 +201,8 @@
       "id": "winter_reset_joga_es_pilates_hetvege_2027-01-29",
       "name": "Winter reset - Jóga és Pilates hétvége",
       "date": "2027-01-29",
-      "endDate": "2027-01-29",
-      "end_date": "2027-01-29",
+      "endDate": "2027-01-31",
+      "end_date": "2027-01-31",
       "time": "14:00",
       "location": "Touri Apartments – Bozsok",
       "coords": {
@@ -226,6 +230,40 @@
       "all_day": false,
       "time_known": true,
       "source": "Facebook"
+    },
+    {
+      "id": "farsangi_bortura_2027-01-30",
+      "name": "Farsangi bortúra",
+      "date": "2027-01-30",
+      "endDate": "2027-01-30",
+      "end_date": "2027-01-30",
+      "time": "",
+      "location": "Pogányok és Cák",
+      "coords": {
+        "lat": 47.3617,
+        "lng": 16.4964
+      },
+      "description": "",
+      "tags": [
+        "farsangi",
+        "bortúra",
+        "bor",
+        "cák",
+        "kőszeghegyalja"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "farsangi_bortura_2027-01-30.webp",
+      "url": "https://koszeg.hu/hu/programok/programnaptar/iparos-bal-4978.html",
+      "category": "túra",
+      "settlement": "Cák",
+      "coords_precision": "settlement",
+      "image_source": "repo",
+      "all_day": true,
+      "time_known": false,
+      "source": "koszeg.hu programnaptár"
     },
     {
       "id": "kektura_okt_es_rpddk_tomordkoszeg_bozsokirott_kokoszeg_2027-01-30",
@@ -391,6 +429,75 @@
       "url": "https://www.facebook.com/events/1658128305196204/",
       "category": "túra",
       "settlement": "Peresznye",
+      "coords_precision": "settlement",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "Facebook"
+    },
+    {
+      "id": "horvatzsidany_es_csepreg_2027-04-24",
+      "name": "Horvátzsidány és Csepreg",
+      "date": "2027-04-24",
+      "endDate": "2027-04-24",
+      "end_date": "2027-04-24",
+      "time": "08:45",
+      "location": "Horvátzsidány, autóbusz-váróterem",
+      "coords": {
+        "lat": 47.4053,
+        "lng": 16.5861
+      },
+      "description": "Nyolcadik túránkon elérjük a történelmi Sopron vármegye délnyugati határát. Az egykori járásszékhely, Csepreg szőlőhegyein kirándulunk, ahol számos forrás található, ezért a túrabögrét is érdemes lesz bekészíteni a hátizsákba.\n\nRajt/Cél: Horvátzsidány, autóbusz-váróterem | Indulás: 8:45\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Keresztelő Szent János templom > Péruska Mária-kápolna > Rothermann-kert > Bene-kút > Csali bisztró > Betyárfa > Kecske-kút > Kiszsidányi-forrás > buszmegálló\n\nTáv: 17 km | Szintemelkedés: 340 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+      "tags": [
+        "túra",
+        "kirándulás",
+        "horvátzsidány",
+        "csepreg",
+        "kőszeghegyalja"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "horvatzsidany_es_csepreg_2027-04-24.webp",
+      "url": "https://www.facebook.com/events/1655996619339244/",
+      "category": "túra",
+      "settlement": "Horvátzsidány",
+      "coords_precision": "settlement",
+      "image_source": "repo",
+      "all_day": false,
+      "time_known": true,
+      "source": "Facebook"
+    },
+    {
+      "id": "olmod_es_borsmonostor_2027-05-01",
+      "name": "Ólmod és Borsmonostor",
+      "date": "2027-05-01",
+      "endDate": "2027-05-01",
+      "end_date": "2027-05-01",
+      "time": "08:45",
+      "location": "Horvátzsidány, autóbusz-váróterem",
+      "coords": {
+        "lat": 47.4053,
+        "lng": 16.5861
+      },
+      "description": "Kilencedik túránkon még maradunk Sopron vármegye délnyugati határán. ismét Horvátzsidányból indulunk, de ezúttal az ellenkező irányba, Ólmod és Borsmonostor felé. Közben a szintemelkedés kicsit erősödik, helyenként egészen hegyvidéki hangulata lesz a tájnak.\n\nRajt/Cél: Horvátzsidány, autóbusz-váróterem | Indulás: 8:45\n\nMegközelítés tömegközlekedéssel: A Sopronból 7:30-kor Kőszeg felé induló autóbusszal.\n\nÚtvonal: buszmegálló > Eszter-kút (Ólmod) > Ólmod > Szent Antal-oszlop (Borsmonostor) > Szőlőskert-kápolna (Borsmonostor) > Borsmonostor temploma > Tölgyfa-kép > még egy Tölgyfa-kép > Őz-kút > Belovich-kápolna > egykori EJR nyomvonala > buszmegálló\n\nTáv: 18 km | Szintemelkedés: 380 m\n\nElőnevezés: nincs | Nevezési díj: \"becsületkassza\"",
+      "tags": [
+        "túra",
+        "kirándulás",
+        "horvátzsidány",
+        "ólmod",
+        "borsmonostor",
+        "kőszeghegyalja"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "olmod_es_borsmonostor_2027-05-01.webp",
+      "url": "https://www.facebook.com/events/1673332050490973/",
+      "category": "túra",
+      "settlement": "Horvátzsidány",
       "coords_precision": "settlement",
       "image_source": "repo",
       "all_day": false,
