@@ -19,7 +19,9 @@ export default function Footer() {
                 <p className="text-xs sm:text-sm text-slate-700 dark:text-zinc-300 flex items-center justify-center gap-1">
                     © 2026
                     <a
-                        href="mailto:admin@visitkoszeg.hu"
+                        href="https://sasoft.hu"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         className="font-bold text-brand dark:text-gold-light hover:opacity-80 transition-opacity"
                     >
                         SA Software & Network Solutions
