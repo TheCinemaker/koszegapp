@@ -274,33 +274,6 @@
     "settlement": "Kőszegfalva"
   },
   {
-    "id": "muse-valentin_napi_paros_dartsverseny_2027-02-13",
-    "name": "Valentin napi páros dartsverseny",
-    "date": "2027-02-13",
-    "endDate": "2027-02-13",
-    "end_date": "2027-02-13",
-    "time": "",
-    "location": "Kőszegfalvi Klub",
-    "coords": {
-      "lat": 47.36355,
-      "lng": 16.57649
-    },
-    "description": "",
-    "tags": [
-      "valentin",
-      "napi",
-      "páros",
-      "dartsverseny",
-      "kőszeg"
-    ],
-    "image": "muse_valentin_napi_paros_dartsverseny_2027-02-13.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false,
-    "settlement": "Kőszegfalva"
-  },
-  {
     "id": "muse-jatssz_az_agyaggal_kreativ_workshop_2026-12-29",
     "name": "„Játssz az agyaggal!” kreatív workshop",
     "date": "2026-12-29",
@@ -493,5 +466,32 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Cák"
+  },
+  {
+    "id": "muse-valentin_napi_paros_dartsverseny_2027-02-13",
+    "name": "Valentin napi páros dartsverseny",
+    "date": "2027-02-13",
+    "endDate": "2027-02-13",
+    "end_date": "2027-02-13",
+    "time": "",
+    "location": "Kőszegfalvi Klub",
+    "coords": {
+      "lat": 47.3665,
+      "lng": 16.57063
+    },
+    "description": "",
+    "tags": [
+      "valentin",
+      "napi",
+      "páros",
+      "dartsverseny",
+      "kőszeg"
+    ],
+    "image": "muse_valentin_napi_paros_dartsverseny_2027-02-13.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegfalva"
   }
 ]
