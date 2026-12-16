@@ -435,5 +435,33 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Bozsok"
+  },
+  {
+    "id": "muse-malmok_napja_millsov_dan_2026-12-17",
+    "name": "Malmok Napja - Millsov dan",
+    "date": "2026-12-17",
+    "endDate": "2026-12-17",
+    "end_date": "2026-12-17",
+    "time": "08:30",
+    "location": "Stirling-villa, Velem",
+    "coords": {
+      "lat": 47.34705,
+      "lng": 16.48829
+    },
+    "description": "Malmok napja c. konferencia\n2026. december 17. Stirling-villa, Velem\n\n8.30 – 9.00\tRegisztráció, üdvözlő falatok\n9.00 – 9.30\tKöszöntő és megnyitó beszédek\n9:30 – 10.00\tdr. Balázsy Péter: A From-mill-to-mill projekt bemutatása és a térség számára elvárt hasznok ismertetése \n10:00 – 10.30\tdr. Bernard Gorsak: az elkészült monográfia bemutatása \n10.30 – 12.00\t„Adventi malom” workshop három csoportban:\t\na. műhelyegyüttes – hogyan lesz a lisztből mézeskalács? \nb. villaépület – hogyan készül a beigli\nc. kemence előtti sátor – miből lesz a kürtöskalács \n12.00 – 13.00\tEbéd \n13.00 – 14.00\tSéta velemi malmok – gattermalom, az egykori Balla-malom, majd a Schulter-malom – mentén (opcionális program)\n\nVelem, 2026. november 30.\n \nKonferenca ob dnevu mlina\n17. december 2026, Stirling Villa, Velem\n\n8.30 – 9.00\tRegistracija, prigrizki dobrodošlice \n9.00 – 9.30\tPozdravni in otvoritveni nagovori \n9.30 – 10.00\tDr. Péter Balázsy: Predstavitev projekta Iz mlina v mlin in pričakovanih koristi za regijo \n10.00 – 10.30\tDr. Bernard Gorsak: Predstavitev dokončane monografije \n10.30 – 12.00\tDelavnica »Adventni mlin« v treh skupinah: \na. kompleks delavnic – kako iz moke narediti medenjake? \nb. gradnja vile – kako izdelati medenjake \nc. šotor pred pečjo – iz česa bo narejena rogova torta \n12.00 – 13.00 \tKosilo\n13.00 – 14.00 \tSprehod ob Velemskih mlinih – gattermalom, nekdanji Balla-mlin, nato Schulter-mlin (neobvezen program)\n\nVelem, 30. november 2026.",
+    "tags": [
+      "malmok",
+      "napja",
+      "konferencia",
+      "velem",
+      "stirling-villa",
+      "kőszeghegyalja"
+    ],
+    "image": "muse_malmok_napja_millsov_dan_2026-12-17.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
   }
 ]
