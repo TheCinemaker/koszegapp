@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T10:00:00+01:00",
+ "generated_at": "2026-12-16T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-16",
@@ -16,17 +16,12 @@
   "allevents.in (Club Flash)"
  ],
  "run": {
-  "checked_at": "2026-12-16T10:00:00+01:00",
+  "checked_at": "2026-12-16T16:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [
-   "szilveszteri_jelmezes_kocogas_2026-12-31"
-  ],
-  "removed_event_ids": [
-   "aranyezustora_felvasarlas_2026-12-15",
-   "adventi_zenes_ahitat_2026-12-15"
-  ],
-  "no_new_events": false,
-  "status": "uj esemeny"
+  "modified_event_ids": [],
+  "removed_event_ids": [],
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {

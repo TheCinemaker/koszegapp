@@ -1,24 +1,27 @@
 {
- "generated_at": "2026-12-16T10:00:00+01:00",
+ "generated_at": "2026-12-16T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-16",
   "to": "2027-05-01"
  },
- "count": 15,
+ "count": 16,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
   "csodalatosmagyarorszag.hu",
   "programradar.hu",
-  "onenight.irottko.hu"
+  "onenight.irottko.hu",
+  "vasiterepfuto.hu"
  ],
  "run": {
-  "checked_at": "2026-12-16T10:00:00+01:00",
+  "checked_at": "2026-12-16T16:00:00+01:00",
   "new_event_ids": [
+   "vts_cak_vasi_terepfuto_sorozat_2027-01-10"
+  ],
+  "modified_event_ids": [
    "malmok_napja_millsov_dan_2026-12-17"
   ],
-  "modified_event_ids": [],
   "removed_event_ids": [],
   "no_new_events": false,
   "status": "uj esemeny"
@@ -36,7 +39,7 @@
     "lat": 47.34705,
     "lng": 16.48829
    },
-   "description": "Malmok napja c. konferencia\n2026. december 17. Stirling-villa, Velem\n\n8.30 – 9.00\tRegisztráció, üdvözlő falatok\n9.00 – 9.30\tKöszöntő és megnyitó beszédek\n9:30 – 10.00\tdr. Balázsy Péter: A From-mill-to-mill projekt bemutatása és a térség számára elvárt hasznok ismertetése \n10:00 – 10.30\tdr. Bernard Gorsak: az elkészült monográfia bemutatása \n10.30 – 12.00\t„Adventi malom” workshop három csoportban:\t\na. műhelyegyüttes – hogyan lesz a lisztből mézeskalács? \nb. villaépület – hogyan készül a beigli\nc. kemence előtti sátor – miből lesz a kürtöskalács \n12.00 – 13.00\tEbéd \n13.00 – 14.00\tSéta velemi malmok – gattermalom, az egykori Balla-malom, majd a Schulter-malom – mentén (opcionális program)\n\nVelem, 2026. november 30.\n \nKonferenca ob dnevu mlina\n17. december 2026, Stirling Villa, Velem\n\n8.30 – 9.00\tRegistracija, prigrizki dobrodošlice \n9.00 – 9.30\tPozdravni in otvoritveni nagovori \n9.30 – 10.00\tDr. Péter Balázsy: Predstavitev projekta Iz mlina v mlin in pričakovanih koristi za regijo \n10.00 – 10.30\tDr. Bernard Gorsak: Predstavitev dokončane monografije \n10.30 – 12.00\tDelavnica »Adventni mlin« v treh skupinah: \na. kompleks delavnic – kako iz moke narediti medenjake? \nb. gradnja vile – kako izdelati medenjake \nc. šotor pred pečjo – iz česa bo narejena rogova torta \n12.00 – 13.00 \tKosilo\n13.00 – 14.00 \tSprehod ob Velemskih mlinih – gattermalom, nekdanji Balla-mlin, nato Schulter-mlin (neobvezen program)\n\nVelem, 30. november 2026.",
+   "description": "Malmok napja c. konferencia\n2026. december 17. Stirling-villa, Velem\n\n8.30 – 9.00\tRegisztráció, üdvözlő falatok\n9.00 – 9.30\tKöszöntő és megnyitó beszédek\n9:30 – 10.00\tdr. Balázsy Péter: A From-mill-to-mill projekt bemutatása és a térség számára elvárt hasznok ismertetése \n10:00 – 10.30\tdr. Bernard Gorsak: az elkészült monográfia bemutatása \n10.30 – 12.00\t„Adventi malom” workshop három csoportban:\t\na. műhelyegyüttes – hogyan lesz a lisztből mézeskalács? \nb. villaépület – hogyan készül a beigli\nc. kemence előtti sátor – miből lesz a kürtöskalács \n12.00 – 13.00\tEbéd \n13.00 – 14.00\tSéta velemi malmok – gattermalom, az egykori Balla-malom, majd a Schulter-malom – mentén (opcionális program)\n \nKonferenca ob dnevu mlina\n17. december 2026, Stirling Villa, Velem\n\n8.30 – 9.00\tRegistracija, prigrizki dobrodošlice \n9.00 – 9.30\tPozdravni in otvoritveni nagovori \n9.30 – 10.00\tDr. Péter Balázsy: Predstavitev projekta Iz mlina v mlin in pričakovanih koristi za regijo \n10.00 – 10.30\tDr. Bernard Gorsak: Predstavitev dokončane monografije \n10.30 – 12.00\tDelavnica »Adventni mlin« v treh skupinah: \na. kompleks delavnic – kako iz moke narediti medenjake? \nb. gradnja vile – kako izdelati medenjake \nc. šotor pred pečjo – iz česa bo narejena rogova torta \n12.00 – 13.00 \tKosilo\n13.00 – 14.00 \tSprehod ob Velemskih mlinih – gattermalom, nekdanji Balla-mlin, nato Schulter-mlin (neobvezen program)",
    "tags": [
     "malmok",
     "napja",
@@ -195,6 +198,43 @@
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
+  },
+  {
+   "id": "vts_cak_vasi_terepfuto_sorozat_2027-01-10",
+   "name": "VTS-Cák – Vasi Terepfutó Sorozat",
+   "date": "2027-01-10",
+   "endDate": "2027-01-10",
+   "end_date": "2027-01-10",
+   "time": "11:10",
+   "location": "Közösségi Ház (Cák, Fő u. 42.)",
+   "coords": {
+    "lat": 47.354861,
+    "lng": 16.51071
+   },
+   "description": "A VTS-Cák téli terepfutó verseny 2027. január 10-én, vasárnap 11:10-kor rajtol Cákon, a Kőszegi-hegységben. Távok: 400 m-es gyerekfutam, 2 km-es mini-run, valamint kb. 5, 10 és 20 km (egy kb. 5 km-es kör egyszer, kétszer vagy négyszer).\n\nIdőrend: 9:30–10:50 rajtszám és chip átvétel, helyszíni nevezés; 10:30 400 m gyerekfutam rajt; 10:40 2 km mini-run rajt; 11:10 S-táv, M-táv, L-táv rajt; 11:20 400 m és 2 km mini-run eredményhirdetés; 13 óra körül S, M, L-táv eredményhirdetés.\n\nA verseny egy nagyjából 5 km-es pályán halad, melyet választott távtól függően többször is meg kell tenni (S-táv 1x, M-táv 2x, L-táv 4x). A Mini-run a nagy pályán indul el, ellentétes irányba mint a főfutamok, majd a megadott távnál visszafordul és ahonnan jött, ugyanarra vissza fut a célba. A 400 m a versenyközpont területén és a környező utcákban fog futni.\n\nITRA national league pontok, chipes időmérés folyamatosan frissülő élő eredményekkel, frissítés pálya közben, ingyenesen letölthető profi fényképek. A verseny rendezője az Alpokalja SK (Alpokalja Szabadidősport és Környezetvédő Egyesület). Nevezni a korimtiming.hu oldalán lehet.",
+   "tags": [
+    "vts-cák",
+    "vasi terepfutó sorozat",
+    "terepfutás",
+    "futóverseny",
+    "cák",
+    "kőszeghegyalja",
+    "sport",
+    "téli"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "vts_cak_vasi_terepfuto_sorozat_2027-01-10.webp",
+   "url": "https://www.vasiterepfuto.hu/vts-cak/",
+   "category": "verseny",
+   "settlement": "Cák",
+   "coords_precision": "venue",
+   "image_source": "holmozogj.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "vasiterepfuto.hu"
   },
   {
    "id": "kitelepitesi_megemlekezes_2027-01-19",
