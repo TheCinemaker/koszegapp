@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T16:00:00+01:00",
+ "generated_at": "2026-12-16T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-16",
@@ -15,16 +15,14 @@
   "vasiterepfuto.hu"
  ],
  "run": {
-  "checked_at": "2026-12-16T16:00:00+01:00",
-  "new_event_ids": [
-   "vts_cak_vasi_terepfuto_sorozat_2027-01-10"
-  ],
+  "checked_at": "2026-12-16T20:00:00+01:00",
+  "new_event_ids": [],
   "modified_event_ids": [
-   "malmok_napja_millsov_dan_2026-12-17"
+   "valentin_napi_paros_dartsverseny_2027-02-13"
   ],
   "removed_event_ids": [],
   "no_new_events": false,
-  "status": "uj esemeny"
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -447,8 +445,8 @@
    "time": "",
    "location": "Kőszegfalvi Klub",
    "coords": {
-    "lat": 47.36355,
-    "lng": 16.57649
+    "lat": 47.3665,
+    "lng": 16.57063
    },
    "description": "",
    "tags": [
@@ -466,7 +464,7 @@
    "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
    "category": "verseny",
    "settlement": "Kőszegfalva",
-   "coords_precision": "settlement",
+   "coords_precision": "street",
    "image_source": "image-search",
    "all_day": true,
    "time_known": false,
