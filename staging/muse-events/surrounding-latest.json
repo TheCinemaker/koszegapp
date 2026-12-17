@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-16T20:00:00+01:00",
+ "generated_at": "2026-12-17T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-16",
+  "from": "2026-12-17",
   "to": "2027-05-01"
  },
  "count": 16,
@@ -15,10 +15,10 @@
   "vasiterepfuto.hu"
  ],
  "run": {
-  "checked_at": "2026-12-16T20:00:00+01:00",
+  "checked_at": "2026-12-17T10:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [
-   "valentin_napi_paros_dartsverseny_2027-02-13"
+   "farsangi_bortura_2027-01-30"
   ],
   "removed_event_ids": [],
   "no_new_events": false,
@@ -309,8 +309,8 @@
    "time": "",
    "location": "Pogányok és Cák",
    "coords": {
-    "lat": 47.3617,
-    "lng": 16.4964
+    "lat": 47.36979,
+    "lng": 16.53108
    },
    "description": "",
    "tags": [
@@ -328,7 +328,7 @@
    "url": "https://koszeg.hu/hu/programok/programnaptar/iparos-bal-4978.html",
    "category": "túra",
    "settlement": "Cák",
-   "coords_precision": "settlement",
+   "coords_precision": "street",
    "image_source": "repo",
    "all_day": true,
    "time_known": false,

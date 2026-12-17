@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-16T20:00:00+01:00",
+ "generated_at": "2026-12-17T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-16",
+  "from": "2026-12-17",
   "to": "2027-05-22"
  },
- "count": 62,
+ "count": 60,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -13,15 +13,25 @@
   "programradar.hu",
   "sportnaptar.hu",
   "onenight.irottko.hu",
-  "allevents.in (Club Flash)"
+  "allevents.in (Club Flash)",
+  "vaskarika.hu"
  ],
  "run": {
-  "checked_at": "2026-12-16T20:00:00+01:00",
-  "new_event_ids": [],
-  "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "checked_at": "2026-12-17T10:00:00+01:00",
+  "new_event_ids": [
+   "adventi_ablakdiszites_2026-12-01"
+  ],
+  "modified_event_ids": [
+   "varosi_seta_2026-12-29",
+   "helyi_termekek_vasara_2026-12-19"
+  ],
+  "removed_event_ids": [
+   "jmg_karacsonyi_hangverseny_2026-12-16",
+   "kozmeghallgatas_2026-12-16",
+   "quizard_kupa_xvi_fordulo_2026-12-16"
+  ],
+  "no_new_events": false,
+  "status": "uj es modosult esemeny"
  },
  "events": [
   {
@@ -96,108 +106,38 @@
    "source": "csodalatosmagyarorszag.hu"
   },
   {
-   "id": "jmg_karacsonyi_hangverseny_2026-12-16",
-   "name": "JMG karácsonyi hangverseny",
-   "date": "2026-12-16",
-   "endDate": "2026-12-16",
-   "end_date": "2026-12-16",
-   "time": "17:00",
-   "location": "Jurisich Miklós Gimnázium",
+   "id": "adventi_ablakdiszites_2026-12-01",
+   "name": "Adventi ablakdíszítés a belvárosban",
+   "date": "2026-12-01",
+   "endDate": "2026-12-24",
+   "end_date": "2026-12-24",
+   "time": "",
+   "location": "Kőszeg belvárosa",
    "coords": {
-    "lat": 47.38751,
-    "lng": 16.53625
+    "lat": 47.3883,
+    "lng": 16.54233
    },
-   "description": "A Jurisich Miklós Gimnázium tanulóinak karácsonyi hangversenye.",
+   "description": "December 1–24. között Adventi ablakdíszítés a belvárosban a Kőszegi Városi Múzeum, Könyvtár és Levéltár szervezésében.",
    "tags": [
-    "jmg",
-    "karácsonyi",
-    "hangverseny",
-    "koncert",
-    "zene",
-    "gimnázium",
+    "adventi",
+    "ablakdíszítés",
+    "belváros",
+    "múzeum",
     "kőszeg"
    ],
    "createdBy": "muse",
    "highlight": false,
    "highlightLabel": "",
    "isVarszinhaz": false,
-   "image": "jmg_karacsonyi_hangverseny_2026-12-16.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/jmg-karacsonyi-hangverseny-4995.html",
-   "category": "koncert",
+   "image": "adventi_ablakdiszites_2026-12-01.webp",
+   "url": "https://vaskarika.hu/hirek/reszletek/27251/itt_a_koszegi_advent_reszletes_programja_nov_28-dec_24/",
+   "category": "advent",
    "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "kozmeghallgatas_2026-12-16",
-   "name": "Közmeghallgatás",
-   "date": "2026-12-16",
-   "endDate": "2026-12-16",
-   "end_date": "2026-12-16",
-   "time": "17:00",
-   "location": "Jurisics-vár KÖSZHÁZ",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "Értesítem a Tisztelt Lakosságot, hogy Kőszeg Város Önkormányzatának Képviselő-testülete 2026. december 16-án (szerdán) 17 órakor a Jurisics-vár KÖSZHÁZban KÖZMEGHALLGATÁST tart.",
-   "tags": [
-    "közmeghallgatás",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": true,
-   "image": "kozmeghallgatas_2026-12-16.webp",
-   "url": "https://koszeg.hu/hu/aktualis/hirek/",
-   "category": "közösségi",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu"
-  },
-  {
-   "id": "quizard_kupa_xvi_fordulo_2026-12-16",
-   "name": "Quizard Kupa XVI. forduló",
-   "date": "2026-12-16",
-   "endDate": "2026-12-16",
-   "end_date": "2026-12-16",
-   "time": "19:00",
-   "location": "Tóth Pincészet",
-   "coords": {
-    "lat": 47.38749,
-    "lng": 16.54175
-   },
-   "description": "2026. augusztusának végén már a tizenegyedik Országos Bajnokságunk vette kezdetét.\n\nGyertek el maximum 7 fős csapatotokkal egy hamisítatlan pubkvízre, ahol nem kevesebb, mint 60 kérdés vár rátok 10 különböző játékblokkban, melyet az adott héten az ország hozzávetőlegesen 200 másik csapatával együtt játszhattok le és mérhetitek velük össze a tudásotokat, amellett, hogy minőségi időt töltötök együtt a barátaitokkal.\n\nMiközben mi a kérdéseinkkel szórakoztatunk benneteket, Ti nyugodtan meg tudtok inni néhány italt, vagy elfogyasztani a vacsorátokat.\n\nA bajnokságunkba szezon közben is nyugodtan becsatlakozhattok, akár 1-1 fordulóra is eljöhettek, ehhez semmi plusz regisztráció nem szükséges a részetekről.\n\nA részvétel továbbra is és országos hálózatként egyedüliként ingyenes, de egy nagyjából 3 000 forintos minimális fejenkénti fogyasztást a játék alatt a partnerhelyszíneinkkel együtt elvárunk.\nA győztes csapat továbbra sem távozik egy kvíz után üres kézzel, a nyereményről az adott kvízhelyszín gondoskodik 🙂\n\nJelentkezni itt az eseménynél tudtok külön posztban, csapatnév és a várható létszám megadásával. A hetedik fő felett 3 pont levonásban részesültök.\n\nGyertek el, próbáljátok ki, hiszen nálunk egyedül a szórakozás nem kérdés! 🙂",
-   "tags": [
-    "quizard",
-    "kupa",
-    "xvi",
-    "forduló",
-    "tóth pincészet",
-    "bor",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "quizard_kupa_xvi_fordulo_2026-12-16.webp",
-   "url": "https://www.facebook.com/events/1727456335377025/",
-   "category": "egyéb",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
+   "coords_precision": "street",
+   "image_source": "vaskarika.hu",
+   "all_day": true,
+   "time_known": false,
+   "source": "vaskarika.hu"
   },
   {
    "id": "es_megnyilik_az_eg_mindenkinek_karacsonyvaro_musor_2026-12-17",
@@ -341,8 +281,8 @@
    "id": "helyi_termekek_vasara_2026-12-19",
    "name": "Helyi termékek vására",
    "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
+   "endDate": "2026-12-20",
+   "end_date": "2026-12-20",
    "time": "14:00",
    "location": "Írottkő Natúrpark „a Tér”",
    "coords": {
@@ -819,17 +759,17 @@
    "endDate": "2026-12-29",
    "end_date": "2026-12-29",
    "time": "15:00",
-   "location": "Írottkő Hotel (indulás), belváros",
+   "location": "Fő tér",
    "coords": {
-    "lat": 47.38838,
-    "lng": 16.54274
+    "lat": 47.3883,
+    "lng": 16.54233
    },
    "description": "December 29. – Városi séta. Ingyenes városnéző séta a Kőszegi Turisztikai Szövetség szervezésében 15.00 órától. A program regisztrációhoz kötött. Közreműködik Földes Szilvia és Csordás Eszter.",
    "tags": [
     "városi",
     "séta",
     "városnézés",
-    "írottkő hotel",
+    "fő tér",
     "kőszeg"
    ],
    "createdBy": "muse",
@@ -840,7 +780,7 @@
    "url": "https://koszeg.hu/hu/programok/programnaptar/varosi-seta-4959.html",
    "category": "egyéb",
    "settlement": "Kőszeg",
-   "coords_precision": "venue",
+   "coords_precision": "street",
    "image_source": "repo",
    "all_day": false,
    "time_known": true,
