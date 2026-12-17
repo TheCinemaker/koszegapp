@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T10:00:00+01:00",
+  "generated_at": "2026-12-17T16:00:00+01:00",
   "timezone": "Europe/Budapest",
   "range": {
     "from": "2026-12-17",
     "to": "2027-05-22"
   },
-  "count": 60,
+  "count": 61,
   "sources": [
     "Facebook-események (Kőszeg 6 mérföldes körzete)",
     "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -17,23 +17,14 @@
     "vaskarika.hu"
   ],
   "run": {
-    "checked_at": "2026-12-17T10:00:00+01:00",
-    "new_event_ids": [
-      "adventi_ablakdiszites_2026-12-01",
+    "checked_at": "2026-12-17T16:00:00+01:00",
+    "new_event_ids": [],
+    "modified_event_ids": [
       "forralt_boros_evzaro_meggie_2026-12-20"
     ],
-    "modified_event_ids": [
-      "varosi_seta_2026-12-29",
-      "helyi_termekek_vasara_2026-12-19",
-      "one_night_at_irottko_2027-01-15"
-    ],
-    "removed_event_ids": [
-      "jmg_karacsonyi_hangverseny_2026-12-16",
-      "kozmeghallgatas_2026-12-16",
-      "quizard_kupa_xvi_fordulo_2026-12-16"
-    ],
+    "removed_event_ids": [],
     "no_new_events": false,
-    "status": "frissítve"
+    "status": "modosult esemeny"
   },
   "events": [
     {
@@ -2104,7 +2095,7 @@
         "lat": 47.38749,
         "lng": 16.54175
       },
-      "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik.\n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan!\n\nTóth Pincészet Borház\n9730 Kőszeg,\nRákóczi utca 6",
+      "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik.\n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan!\n\nTóth Pincészet Borház\n9730 Kőszeg,\nRákóczi utca 6.\nwww.tothpinceszet.hu",
       "tags": [
         "forralt bor",
         "bor",
