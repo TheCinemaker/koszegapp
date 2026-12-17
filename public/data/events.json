@@ -2103,34 +2103,6 @@
     "isVarszinhaz": false
   },
   {
-    "id": "muse-one_night_at_irottko_2027-01-15",
-    "name": "ONE NIGHT AT ÍROTTKŐ",
-    "date": "2027-01-15",
-    "endDate": "2027-01-15",
-    "end_date": "2027-01-15",
-    "time": "19:00",
-    "location": "Hotel Írottkő",
-    "coords": {
-      "lat": 47.38838,
-      "lng": 16.54274
-    },
-    "description": "A patinás kőszegi Hotel Írottkő aulája kizárólag egyetlen éjszakára alakul át luxus klubtérré. Három bár, VIP Lounge és négy fellépő, 19:00-tól hajnalig.\n\n4 FELLÉPŐ • 3 BÁR • VIP LOUNGE\n\nFellépők: SAFFRON (19:00–22:00), DJ Bárány Attila (22:00–23:30), fromBOB (23:30–01:00), TISZTAFAXXA (01:00-tól).\n\nBárok: Koktélbár (Hotel Írottkő), Borbár (Jagodics Pince), Sörbár (Kőszegi Sör), VIP Pezsgőbár & Lounge.\n\nDress code: 90s Pop & MTV Vibe. Készülj egy igazi házibulira a 90-es évek videoklipjeinek világából! Várunk crop topokban, magas derekú farmerekben, farmerdzsekikben és színes, mintás felsőkben. Ha van otthon platformcipőd, nagy karika fülbevalód vagy retró napszemüveged, most ne hagyd otthon!",
-    "tags": [
-      "one",
-      "night",
-      "írottkő",
-      "bál",
-      "tánc",
-      "írottkő hotel",
-      "kőszeg"
-    ],
-    "image": "muse_one_night_at_irottko_2027-01-15.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-korol_kore_a_koszegi_hegysegben_10_20_40_2027-01-30",
     "name": "Kőről kőre a Kőszegi-hegységben (10/20/40)",
     "date": "2027-01-30",
@@ -2211,32 +2183,6 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": true
-  },
-  {
-    "id": "muse-varosi_seta_2026-12-29",
-    "name": "Városi séta",
-    "date": "2026-12-29",
-    "endDate": "2026-12-29",
-    "end_date": "2026-12-29",
-    "time": "15:00",
-    "location": "Írottkő Hotel (indulás), belváros",
-    "coords": {
-      "lat": 47.38838,
-      "lng": 16.54274
-    },
-    "description": "December 29. – Városi séta. Ingyenes városnéző séta a Kőszegi Turisztikai Szövetség szervezésében 15.00 órától. A program regisztrációhoz kötött. Közreműködik Földes Szilvia és Csordás Eszter.",
-    "tags": [
-      "városi",
-      "séta",
-      "városnézés",
-      "írottkő hotel",
-      "kőszeg"
-    ],
-    "image": "muse_varosi_seta_2026-12-29.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
   },
   {
     "id": "muse-hello_2027_club_flash_2026-12-31",
@@ -2656,6 +2602,60 @@
       "kőszeg"
     ],
     "image": "muse_balogh_szm_bal_2027-02-13.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-varosi_seta_2026-12-29",
+    "name": "Városi séta",
+    "date": "2026-12-29",
+    "endDate": "2026-12-29",
+    "end_date": "2026-12-29",
+    "time": "15:00",
+    "location": "Fő tér",
+    "coords": {
+      "lat": 47.3883,
+      "lng": 16.54233
+    },
+    "description": "December 29. – Városi séta. Ingyenes városnéző séta a Kőszegi Turisztikai Szövetség szervezésében 15.00 órától. A program regisztrációhoz kötött. Közreműködik Földes Szilvia és Csordás Eszter.",
+    "tags": [
+      "városi",
+      "séta",
+      "városnézés",
+      "fő tér",
+      "kőszeg"
+    ],
+    "image": "muse_varosi_seta_2026-12-29.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-one_night_at_irottko_2027-01-15",
+    "name": "ONE NIGHT AT ÍROTTKŐ",
+    "date": "2027-01-15",
+    "endDate": "2027-01-16",
+    "end_date": "2027-01-16",
+    "time": "19:00",
+    "location": "Hotel Írottkő",
+    "coords": {
+      "lat": 47.38838,
+      "lng": 16.54274
+    },
+    "description": "✈Miért is a repülő? Mert ide csak egy járat indul‼ 🪩\n\n>>>Január 15-én táncolni jössz az Írottkőbe‼\n\nIgen, a hotelbe‼ Ahol ezen az estén az aula lesz a tánctér, SAFFRON, Bárány Attila és fromBOB majd pedig a TISZTAFAXXA áll a DJ-pultba, az Írottkő remek csapata pedig gondoskodik rólatok a bároknál.‼\n\n‼Megérkeztek, megkeresitek a többieket, aztán egyszer csak azon kapjátok magatokat, hogy a hotel közepén táncoltok!\n\nSzólj a társaságnak. Ezt a pénteket szervezzétek meg most‼\n\nHelyek? Korlátozottak! – a jegyeket érdemes már most intézni.\n\n🎟 JEGYLINK - kommentben 👇\n/jegyek kizárólag online vásárolhatóak‼👇\n\nON NIGHT AT ÍROTTKŐ\nKőszeg • 2027. január 15., péntek\n\n@követő\n-------------------------------------------\n🎶Van az a dallam, amitől végigfut rajtad a hideg… és egy pillanatra újra ott vagy. Azok az arcok, azok az esték, az az érzés. Önkéntelenül elmosolyodsz, és csak arra gondolsz: de jó lenne még egyszer… 🎶\n\nSzóval ne habozz, az adott éjszakán velünk tartani.\n\n✈️Irány Kőszeg! Helló Kőszeg!\n\nHogy mi készül az Írottkő Hotelben???… hamarosan megmutatjuk! Addig is érdemes bekövetni bennünket!\nÉs január 15. estéjére hagyj egy kis helyet a naptáradban.\n\n✈️ ON NIGHT AT ÍROTTKŐ\n2027. január 15., péntek\n\nJegyek csak online‼️‼️ https://onenight.irottko.hu",
+    "tags": [
+      "one",
+      "night",
+      "írottkő",
+      "bál",
+      "tánc",
+      "írottkő hotel",
+      "kőszeg"
+    ],
+    "image": "muse_one_night_at_irottko_2027-01-15.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
