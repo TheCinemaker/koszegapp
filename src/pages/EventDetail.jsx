@@ -25,6 +25,7 @@ import { supabase } from '../lib/supabaseClient';
 import GhostImage from '../components/GhostImage';
 import { FadeUp } from '../components/AppleMotion';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 import { shouldShowBookingBubble, getBookingDatesFromEvent, getDistanceKm } from '../utils/bookingUtils';
 import { LocationContext } from '../contexts/LocationContext';
 import { useFavorites } from '../contexts/FavoritesContext';
@@ -447,6 +448,13 @@ export default function EventDetail() {
 
   return (
     <div className={`min-h-screen pb-24 ${PAGE_BG} selection:bg-brand selection:text-gold-light`}>
+      <SEO
+        title={evt.name}
+        description={(evt.description || '').split('\n')[0].slice(0, 160) || `${evt.name} – Kőszegi program a visitKőszeg appban.`}
+        url={`/events/${id}`}
+        image={hasImage ? imgSrc : undefined}
+        type="event"
+      />
       <Toaster position="top-right" />
 
       {showImageModal && hasImage && (

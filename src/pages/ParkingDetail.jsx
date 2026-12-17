@@ -20,6 +20,7 @@ import { isParkingPaidNow } from '../utils/parkingUtils';
 import UserLocationMarker from '../components/UserLocationMarker';
 import DetailLayout from '../components/DetailLayout';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 
 function resolveImage(img, prefix = '/images/parking/') {
   if (!img || typeof img !== 'string') return null;
@@ -177,7 +178,14 @@ export default function ParkingDetail() {
   ) : null;
 
   return (
-    <DetailLayout
+    <>
+      <SEO
+        title={park.name}
+        description={park.note || `${park.name} – Parkolás Kőszegen a visitKőszeg appban.`}
+        url={`/parking/${id}`}
+        image={imgSrc || undefined}
+      />
+      <DetailLayout
       backTo="/parking"
       eyebrow={park.zone_id ? `${park.zone_id}. Parkolási zóna` : 'Parkolás'}
       title={park.name}
@@ -299,5 +307,6 @@ export default function ParkingDetail() {
         </section>
       )}
     </DetailLayout>
+    </>
   );
 }

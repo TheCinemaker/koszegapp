@@ -23,6 +23,7 @@ import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import DetailLayout from '../components/DetailLayout';
 import SmartMedia from '../components/SmartMedia';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 
 function resolveImage(img, prefix = '/images/hotels/') {
   if (!img || typeof img !== 'string') return null;
@@ -275,6 +276,12 @@ export default function HotelDetail() {
 
   return (
     <>
+      <SEO
+        title={hotel.name}
+        description={(descriptionText || '').split('\n')[0].slice(0, 160) || `${hotel.name} – Szállás Kőszegen a visitKőszeg appban.`}
+        url={`/hotels/${id}`}
+        image={imgSrc || undefined}
+      />
       {modalImage && (
         <ImageModal src={modalImage} alt={hotel.name} onClose={() => setModalImage(null)} />
       )}

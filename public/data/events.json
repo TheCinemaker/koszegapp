@@ -1154,15 +1154,15 @@
     "id": "a_ter_helyi_termekek_20261219",
     "name": "„A TÉR” – Helyi termékek árusítása",
     "date": "2026-12-19",
-    "endDate": "2026-12-19",
-    "end_date": "2026-12-19",
-    "time": "14:00-20:00",
+    "endDate": "2026-12-20",
+    "end_date": "2026-12-20",
+    "time": "12.19: 14:00-20:00, 12.20: 9:00-14:00",
     "location": "Írottkő Natúrpark, Fő tér 2. („A TÉR”)",
     "coords": {
       "lat": 47.38797988039796,
       "lng": 16.5419381127829
     },
-    "description": "Adventi helyi termékek árusítása „A TÉR” közösségi térben! 🎁🎄\n\n📍 Helyszín: Írottkő Natúrpark, Kőszeg, Fő tér 2.\n🕑 Időpont: 2026. december 19. (szombat) • 14:00–20:00\n\nHelyi kézműves és termelői finomságok, karácsonyi ajándékok.",
+    "description": "Adventi helyi termékek árusítása „A TÉR” közösségi térben! 🎁🎄\n\n📍 Helyszín: Írottkő Natúrpark, Kőszeg, Fő tér 2.\n🕑 Időpont: 2026. december 19. (szombat) 14:00–20:00, valamint december 20. (vasárnap) 9:00–14:00\n\nHelyi kézműves és termelői finomságok, karácsonyi ajándékok.",
     "tags": [
       "advent",
       "helyi termékek",

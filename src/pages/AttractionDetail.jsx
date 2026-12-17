@@ -24,6 +24,7 @@ import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import DetailLayout from '../components/DetailLayout';
 import SmartMedia from '../components/SmartMedia';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 
 function resolveImage(img, prefix = '/images/') {
   if (!img || typeof img !== 'string') return null;
@@ -293,6 +294,12 @@ export default function AttractionDetail() {
 
   return (
     <>
+      <SEO
+        title={attr.name}
+        description={(attr.description || attr.shortDescription || '').split('\n')[0].slice(0, 160) || `${attr.name} – Kőszegi látnivaló a visitKőszeg appban.`}
+        url={`/attractions/${id}`}
+        image={imgSrc || undefined}
+      />
       {modalImage && (
         <ImageModal src={modalImage} alt={attr.name} onClose={() => setModalImage(null)} />
       )}

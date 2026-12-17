@@ -25,6 +25,7 @@ import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import DetailLayout from '../components/DetailLayout';
 import SmartMedia from '../components/SmartMedia';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 
 function resolveImage(img, prefix = '/images/leisure/') {
   if (!img || typeof img !== 'string') return null;
@@ -290,6 +291,12 @@ export default function LeisureDetail() {
 
   return (
     <>
+      <SEO
+        title={item.name}
+        description={(item.description || item.shortDescription || '').split('\n')[0].slice(0, 160) || `${item.name} – Szabadidős program Kőszegen a visitKőszeg appban.`}
+        url={`/leisure/${id}`}
+        image={imgSrc || undefined}
+      />
       {modalImage && (
         <ImageModal src={modalImage} alt={item.name} onClose={() => setModalImage(null)} />
       )}

@@ -22,6 +22,7 @@ import { useFavorites } from '../contexts/FavoritesContext.jsx';
 import DetailLayout from '../components/DetailLayout';
 import SmartMedia from '../components/SmartMedia';
 import LoadingSpinner from '../components/LoadingSpinner';
+import SEO from '../components/SEO';
 
 function resolveImage(img, prefix = '/images/gastro/') {
   if (!img || typeof img !== 'string') return null;
@@ -276,6 +277,12 @@ export default function RestaurantDetail() {
 
   return (
     <>
+      <SEO
+        title={rest.name}
+        description={(rest.description || rest.details || '').split('\n')[0].slice(0, 160) || `${rest.name} – Étterem Kőszegen a visitKőszeg appban.`}
+        url={`/gastronomy/${id}`}
+        image={imgSrc || undefined}
+      />
       {modalImage && (
         <ImageModal src={modalImage} alt={rest.name} onClose={() => setModalImage(null)} />
       )}
