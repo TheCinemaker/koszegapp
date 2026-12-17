@@ -19,7 +19,8 @@
   "run": {
     "checked_at": "2026-12-17T10:00:00+01:00",
     "new_event_ids": [
-      "adventi_ablakdiszites_2026-12-01"
+      "adventi_ablakdiszites_2026-12-01",
+      "forralt_boros_evzaro_meggie_2026-12-20"
     ],
     "modified_event_ids": [
       "varosi_seta_2026-12-29",
@@ -2090,6 +2091,42 @@
       "all_day": false,
       "time_known": true,
       "source": "koszeg.hu programnaptár"
+    },
+    {
+      "id": "forralt_boros_evzaro_meggie_2026-12-20",
+      "name": "Forralt boros évzáró Meggie",
+      "date": "2026-12-20",
+      "endDate": "2026-12-20",
+      "end_date": "2026-12-20",
+      "time": "18:00",
+      "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
+      "coords": {
+        "lat": 47.38749,
+        "lng": 16.54175
+      },
+      "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik.\n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan!\n\nTóth Pincészet Borház\n9730 Kőszeg,\nRákóczi utca 6",
+      "tags": [
+        "forralt bor",
+        "bor",
+        "advent",
+        "évzáró",
+        "élőzene",
+        "tóth pincészet",
+        "kőszeg"
+      ],
+      "createdBy": "muse",
+      "highlight": false,
+      "highlightLabel": "",
+      "isVarszinhaz": false,
+      "image": "forralt_boros_evzaro_meggie_2026-12-20.webp",
+      "url": "https://www.facebook.com/events/1857864045401012/",
+      "category": "advent",
+      "settlement": "Kőszeg",
+      "coords_precision": "address",
+      "image_source": "programturizmus.hu",
+      "all_day": false,
+      "time_known": true,
+      "source": "Facebook"
     }
   ]
 }
