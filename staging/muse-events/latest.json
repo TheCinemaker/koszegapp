@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T16:00:00+01:00",
+ "generated_at": "2026-12-18T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-18",
   "to": "2027-05-22"
  },
- "count": 60,
+ "count": 72,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -17,14 +17,28 @@
   "vaskarika.hu"
  ],
  "run": {
-  "checked_at": "2026-12-18T16:00:00+01:00",
-  "new_event_ids": [],
+  "checked_at": "2026-12-18T20:00:00+01:00",
+  "new_event_ids": [
+   "koszeg_kviz_nem_csak_koszegieknek_2026-12-18",
+   "unnepi_kozonsegkori_2026-12-19",
+   "unnepi_kozonsegkori_2026-12-20",
+   "unnepi_kozonsegkori_2026-12-21",
+   "unnepi_kozonsegkori_2026-12-22",
+   "unnepi_kozonsegkori_2026-12-23",
+   "unnepi_kozonsegkori_2026-12-27",
+   "unnepi_kozonsegkori_2026-12-28",
+   "unnepi_kozonsegkori_2026-12-29",
+   "unnepi_kozonsegkori_2026-12-30",
+   "unnepi_kozonsegkori_2027-01-02",
+   "unnepi_kozonsegkori_2027-01-03"
+  ],
   "modified_event_ids": [
-   "evzaro_borongolo_2026-12-28"
+   "hello_2027_club_flash_2026-12-31",
+   "forralt_boros_evzaro_meggie_2026-12-20"
   ],
   "removed_event_ids": [],
   "no_new_events": false,
-  "status": "modosult esemeny"
+  "status": "uj esemeny"
  },
  "events": [
   {
@@ -159,6 +173,40 @@
    "image": "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18.webp",
    "url": "https://www.facebook.com/events/2428815374192237/",
    "category": "egyéb",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
+  },
+  {
+   "id": "koszeg_kviz_nem_csak_koszegieknek_2026-12-18",
+   "name": "Kőszeg kvíz - nem csak kőszegieknek",
+   "date": "2026-12-18",
+   "endDate": "2026-12-18",
+   "end_date": "2026-12-18",
+   "time": "19:30",
+   "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
+   "coords": {
+    "lat": 47.38749,
+    "lng": 16.54175
+   },
+   "description": "🍷🧠 Rendhagyó alkalmi kvízest a Borházban 🍷🧠\n\nNagy Csaba kvízbarátunk gondoskodik róla, hogy megmozgassuk az agytekervényeket: egy friss, ütős kőszegi kérdéssorral érkezik hozzánk.\n\nHívd össze a csapatod (3–4–5–10 fő, ahogy jól esik) és gyertek el egy hamisítatlan újévi kocsmakvízre:\n\nTalálkozunk a Borházban! 🍇🍷",
+   "tags": [
+    "kőszeg",
+    "kvíz",
+    "kvízest",
+    "borház",
+    "tóth pincészet"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "koszeg_kviz_nem_csak_koszegieknek_2026-12-18.webp",
+   "url": "https://www.facebook.com/events/1841937893794858/",
+   "category": "közösségi",
    "settlement": "Kőszeg",
    "coords_precision": "address",
    "image_source": "image-search",
@@ -337,6 +385,40 @@
    "source": "csodalatosmagyarorszag.hu"
   },
   {
+   "id": "unnepi_kozonsegkori_2026-12-19",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-19",
+   "endDate": "2026-12-19",
+   "end_date": "2026-12-19",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-19.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "stellatus_adventi_koncert_2026-12-19",
    "name": "Stellatus adventi koncert",
    "date": "2026-12-19",
@@ -508,6 +590,40 @@
    "source": "Facebook"
   },
   {
+   "id": "unnepi_kozonsegkori_2026-12-20",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-20",
+   "endDate": "2026-12-20",
+   "end_date": "2026-12-20",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-20.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "negyedik_adventi_gyertyagyujtas_2026-12-20",
    "name": "Negyedik adventi gyertyagyújtás",
    "date": "2026-12-20",
@@ -539,6 +655,42 @@
    "all_day": false,
    "time_known": true,
    "source": "csodalatosmagyarorszag.hu"
+  },
+  {
+   "id": "forralt_boros_evzaro_meggie_2026-12-20",
+   "name": "Forralt boros évzáró Meggie",
+   "date": "2026-12-20",
+   "endDate": "2026-12-20",
+   "end_date": "2026-12-20",
+   "time": "18:00",
+   "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
+   "coords": {
+    "lat": 47.38749,
+    "lng": 16.54175
+   },
+   "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik. \n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan! \n\nTóth Pincészet Borház \n9730 Kőszeg, \nRákóczi utca 6.\nwww.tothpinceszet.hu",
+   "tags": [
+    "forralt bor",
+    "bor",
+    "advent",
+    "évzáró",
+    "élőzene",
+    "tóth pincészet",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "forralt_boros_evzaro_meggie_2026-12-20.webp",
+   "url": "https://www.facebook.com/events/1857864045401012/",
+   "category": "advent",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "programturizmus.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
   },
   {
    "id": "legyen_karacsony_hangverseny_2026-12-20",
@@ -577,6 +729,74 @@
    "source": "Facebook + koszeg.hu"
   },
   {
+   "id": "unnepi_kozonsegkori_2026-12-21",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-21",
+   "endDate": "2026-12-21",
+   "end_date": "2026-12-21",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-21.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2026-12-22",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-22",
+   "endDate": "2026-12-22",
+   "end_date": "2026-12-22",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-22.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "menjunk_mi_is_betlehembe_hajnalcsillag_2026-12-22",
    "name": "„Menjünk mi is Betlehembe!” (Hajnalcsillag)",
    "date": "2026-12-22",
@@ -608,6 +828,40 @@
    "all_day": false,
    "time_known": true,
    "source": "Facebook + koszeg.hu"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2026-12-23",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-23",
+   "endDate": "2026-12-23",
+   "end_date": "2026-12-23",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-23.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
   },
   {
    "id": "karacsonyi_jezuskavaro_filmvetites_2026-12-24",
@@ -677,6 +931,40 @@
    "source": "csodalatosmagyarorszag.hu"
   },
   {
+   "id": "unnepi_kozonsegkori_2026-12-27",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-27",
+   "endDate": "2026-12-27",
+   "end_date": "2026-12-27",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-27.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "evzaro_borongolo_2026-12-28",
    "name": "Évzáró Borongoló 2026 – Koccintsunk az év végére!",
    "date": "2026-12-28",
@@ -712,6 +1000,40 @@
    "source": "Facebook"
   },
   {
+   "id": "unnepi_kozonsegkori_2026-12-28",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-28",
+   "endDate": "2026-12-28",
+   "end_date": "2026-12-28",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-28.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "varosi_seta_2026-12-29",
    "name": "Városi séta",
    "date": "2026-12-29",
@@ -741,6 +1063,74 @@
    "settlement": "Kőszeg",
    "coords_precision": "street",
    "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2026-12-29",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-29",
+   "endDate": "2026-12-29",
+   "end_date": "2026-12-29",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-29.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2026-12-30",
+   "name": "Ünnepi közönségkori",
+   "date": "2026-12-30",
+   "endDate": "2026-12-30",
+   "end_date": "2026-12-30",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2026-12-30.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
@@ -826,7 +1216,7 @@
     "lat": 47.38645,
     "lng": 16.55407
    },
-   "description": "Egy igazán különleges, talán vissza nem térő szilveszteri bulira várunk benneteket a Club Flash-ben, ahol együtt búcsúztatjuk 2026-ot és indítjuk el 2027-et!\n\nAz este kiemelt fellépői a Vas megyei elektronikus zenei élet meghatározó képviselői: Raul Young – Kőszeg lakója, nemzetközi és országos szinten is aktív techno DJ és producer –, valamint a szintén széles körben ismert és több évtizedes pályára visszatekintő Francis Horys. A hangulat megalapozásáról egy régi motoros, DJ Fogl, a hajnalba nyúló zenei utazásról pedig a kőszegi feltörekvő techno DJ, Gabriel Sanchoz gondoskodik.\n\nSTART: 22:00\nEND: 05:00\n\nElővételes jegyek: https://cooltix.hu/event/6af626576a23ef6e3414fbc9\n- Super Early Bird: 3000 Ft\n- Early Bird: 3500 Ft\n- Online jegy: 4000 Ft\n- Helyszíni jegy: 4500 Ft\n\nKorhatár: 18+\n\nAz éjszaka folyamán kép- és videofelvétel készülhet. A műsorváltoztatás jogát a szervezőség fenntartja.",
+   "description": "KÉSZÜLJ KŐSZEG! \nHELLO 2027!\n\nHosszú idő után újra, minőségi klubkörnyezetben, aktuális house és techno ütemekkel köszönthetjük az új évet kis városunkban! \nEgy igazán különleges, talán vissza nem térő szilveszteri bulira várunk benneteket a Club Flash-ben, ahol együtt búcsúztatjuk 2026-ot és indítjuk el 2027-et! \n\nAz este kiemelt fellépői a Vas megyei elektronikus zenei élet meghatározó képviselői: Raul Young- Kőszeg lakója nemzetközi és országos szinten is aktív techno DJ és producer, - valamint a szintén széles körben ismert és több évtizedes pályára visszatekintő Francis Horys. \n\nA hangulat megalapozásáról egy régi motoros, DJ Fogl, a hajnalba nyúló zenei utazásról pedig a kőszegi feltörekvő techno DJ, Gabriel Sanchoz gondoskodik. \n\nIgényes klubkörnyezet, extra hang és fénytechnika, minőségi italok és gondosan válogatott elektronikus zenei hangzások várnak benneteket ezen a rendhagyó kőszegi éjszakán.\n\nSTART: 22:00\nEND: 05:00\n\nElővételes JEGYEK: \nhttps://cooltix.hu/event/6af626576a23ef6e3414fbc9\n\n- Super Early Bird: 3000huf\n- Early Bird: 3500huf\n- Online Jegy: 4000huf\n HELYSZÍNI Jegy: 4500huf\n Korhatár: 18+\n Dress code & face controll\n\n Az éjszaka folyamán kép- és videofelvétel készülhet. A belépőjegy megvásárlásával a vendég elfogadja és betartja a helyszín házirendjét.\n\n A műsorváltoztatás jogát a szervezőség fenntartja. \n\nTalálkozzunk december 31-én a Club Flash-ben és köszöntsük együtt 2027-et!",
    "tags": [
     "hello 2027",
     "club flash",
@@ -840,14 +1230,82 @@
    "highlightLabel": "",
    "isVarszinhaz": false,
    "image": "hello_2027_club_flash_2026-12-31.webp",
-   "url": "https://allevents.in/oberpullendorf/hello-2027-club-flash-kőszeg/200031136135035",
+   "url": "https://www.facebook.com/events/1826676295078772/",
    "category": "bál",
    "settlement": "Kőszeg",
    "coords_precision": "venue",
    "image_source": "repo",
    "all_day": false,
    "time_known": true,
-   "source": "allevents.in (Club Flash)"
+   "source": "Facebook"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2027-01-02",
+   "name": "Ünnepi közönségkori",
+   "date": "2027-01-02",
+   "endDate": "2027-01-02",
+   "end_date": "2027-01-02",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2027-01-02.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "unnepi_kozonsegkori_2027-01-03",
+   "name": "Ünnepi közönségkori",
+   "date": "2027-01-03",
+   "endDate": "2027-01-03",
+   "end_date": "2027-01-03",
+   "time": "16:00",
+   "location": "Kőszegi Jégpálya",
+   "coords": {
+    "lat": 47.3809,
+    "lng": 16.54687
+   },
+   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+   "tags": [
+    "ünnepi",
+    "közönségkori",
+    "korcsolya",
+    "jégpálya",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "unnepi_kozonsegkori_2027-01-03.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
+   "category": "sport",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszeg.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
   },
   {
    "id": "pedagogus_nyugdijas_klub_2027-01-04",
@@ -1363,6 +1821,40 @@
    "source": "koszeg.hu rendezvénynaptár"
   },
   {
+   "id": "arpad_hazi_bal_2027-02-06",
+   "name": "Árpád-házi Bál",
+   "date": "2027-02-06",
+   "endDate": "2027-02-06",
+   "end_date": "2027-02-06",
+   "time": "19:00",
+   "location": "Árpád-házi Iskola",
+   "coords": {
+    "lat": 47.39071,
+    "lng": 16.54265
+   },
+   "description": "",
+   "tags": [
+    "árpád",
+    "házi",
+    "bál",
+    "tánc",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "arpad_hazi_bal_2027-02-06.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/farsangfarka-4982.html",
+   "category": "bál",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "koszeg_varos_fuvoszenekar_balja_2027-02-06",
    "name": "Kőszeg Város Fúvószenekar bálja",
    "date": "2027-02-06",
@@ -1394,40 +1886,6 @@
    "settlement": "Kőszeg",
    "coords_precision": "venue",
    "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "arpad_hazi_bal_2027-02-06",
-   "name": "Árpád-házi Bál",
-   "date": "2027-02-06",
-   "endDate": "2027-02-06",
-   "end_date": "2027-02-06",
-   "time": "19:00",
-   "location": "Árpád-házi Iskola",
-   "coords": {
-    "lat": 47.39071,
-    "lng": 16.54265
-   },
-   "description": "",
-   "tags": [
-    "árpád",
-    "házi",
-    "bál",
-    "tánc",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "arpad_hazi_bal_2027-02-06.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/farsangfarka-4982.html",
-   "category": "bál",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "image-search",
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
@@ -1672,6 +2130,40 @@
    "source": "koszeg.hu programnaptár"
   },
   {
+   "id": "elmenyfestes_2027-03-27",
+   "name": "Élményfestés",
+   "date": "2027-03-27",
+   "endDate": "2027-03-27",
+   "end_date": "2027-03-27",
+   "time": "10:00",
+   "location": "Jurisics-vár lovagterme",
+   "coords": {
+    "lat": 47.38986,
+    "lng": 16.53924
+   },
+   "description": "2027. március 27-én és június 12-én 10–12 óra között a Jurisics-vár lovagtermében Nagy Réka festőművész vezetésével élményfestést tartunk. Az élményfestés során a résztvevők egy előre megbeszélt témában, lépésről lépésre festik meg saját képüket. A foglalkozás díja 6000 Ft, amely tartalmazza a vásznat, festéket és az eszközöket is. Jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+   "tags": [
+    "élményfestés",
+    "festés",
+    "workshop",
+    "jurisics vár",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "elmenyfestes_2027-03-27.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/farsangi-bortura-4997.html",
+   "category": "workshop",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
    "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
    "date": "2027-03-27",
@@ -1701,40 +2193,6 @@
    "category": "túra",
    "settlement": "Kőszeg",
    "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "elmenyfestes_2027-03-27",
-   "name": "Élményfestés",
-   "date": "2027-03-27",
-   "endDate": "2027-03-27",
-   "end_date": "2027-03-27",
-   "time": "10:00",
-   "location": "Jurisics-vár lovagterme",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "2027. március 27-én és június 12-én 10–12 óra között a Jurisics-vár lovagtermében Nagy Réka festőművész vezetésével élményfestést tartunk. Az élményfestés során a résztvevők egy előre megbeszélt témában, lépésről lépésre festik meg saját képüket. A foglalkozás díja 6000 Ft, amely tartalmazza a vásznat, festéket és az eszközöket is. Jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-   "tags": [
-    "élményfestés",
-    "festés",
-    "workshop",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "elmenyfestes_2027-03-27.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/farsangi-bortura-4997.html",
-   "category": "workshop",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
    "image_source": "repo",
    "all_day": false,
    "time_known": true,
@@ -2048,42 +2506,6 @@
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "forralt_boros_evzaro_meggie_2026-12-20",
-   "name": "Forralt boros évzáró Meggie",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "18:00",
-   "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
-   "coords": {
-    "lat": 47.38749,
-    "lng": 16.54175
-   },
-   "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik.\n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan!\n\nTóth Pincészet Borház\n9730 Kőszeg,\nRákóczi utca 6.\nwww.tothpinceszet.hu",
-   "tags": [
-    "forralt bor",
-    "bor",
-    "advent",
-    "évzáró",
-    "élőzene",
-    "tóth pincészet",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "forralt_boros_evzaro_meggie_2026-12-20.webp",
-   "url": "https://www.facebook.com/events/1857864045401012/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "programturizmus.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
   }
  ]
 }

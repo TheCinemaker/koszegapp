@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T16:00:00+01:00",
+ "generated_at": "2026-12-18T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-18",
@@ -15,12 +15,14 @@
   "vasiterepfuto.hu"
  ],
  "run": {
-  "checked_at": "2026-12-18T16:00:00+01:00",
+  "checked_at": "2026-12-18T20:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [],
+  "modified_event_ids": [
+   "farsangi_bortura_2027-01-30"
+  ],
   "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -288,7 +290,7 @@
    "highlightLabel": "",
    "isVarszinhaz": false,
    "image": "farsangi_bortura_2027-01-30.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/iparos-bal-4978.html",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/farsangi-bortura-4978.html",
    "category": "túra",
    "settlement": "Cák",
    "coords_precision": "street",
