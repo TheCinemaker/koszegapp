@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-17T20:00:00+01:00",
+  "generated_at": "2026-12-18T10:00:00+01:00",
   "timezone": "Europe/Budapest",
   "range": {
-    "from": "2026-12-17",
+    "from": "2026-12-18",
     "to": "2027-05-22"
   },
-  "count": 61,
+  "count": 60,
   "sources": [
     "Facebook-események (Kőszeg 6 mérföldes körzete)",
     "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -17,12 +17,16 @@
     "vaskarika.hu"
   ],
   "run": {
-    "checked_at": "2026-12-17T20:00:00+01:00",
+    "checked_at": "2026-12-18T10:00:00+01:00",
     "new_event_ids": [],
-    "modified_event_ids": [],
-    "removed_event_ids": [],
-    "no_new_events": true,
-    "status": "nincs uj esemeny"
+    "modified_event_ids": [
+      "evzaro_borongolo_2026-12-28"
+    ],
+    "removed_event_ids": [
+      "es_megnyilik_az_eg_mindenkinek_karacsonyvaro_musor_2026-12-17"
+    ],
+    "no_new_events": false,
+    "status": "modosult esemeny; lejart esemeny eltavolitva"
   },
   "events": [
     {
@@ -129,41 +133,6 @@
       "all_day": true,
       "time_known": false,
       "source": "vaskarika.hu"
-    },
-    {
-      "id": "es_megnyilik_az_eg_mindenkinek_karacsonyvaro_musor_2026-12-17",
-      "name": "„És megnyílik az ég, mindenkinek” karácsonyváró műsor",
-      "date": "2026-12-17",
-      "endDate": "2026-12-17",
-      "end_date": "2026-12-17",
-      "time": "17:00",
-      "location": "Városi Múzeum, Könyvtár és Levéltár",
-      "coords": {
-        "lat": 47.38869,
-        "lng": 16.5407
-      },
-      "description": "2026. December 17-én, csütörtökön, 17:00 órakor a KŐSZEGI VÁROSI MÚZEUM KÖNYVTÁR ÉS LEVÉLTÁRBAN a Vasi Múzeumbarát Egylet versmondó körének zenés karácsonyváró műsora az élet milyenségét, megnyílását járja körül, elvezetve a botladozó embert egy másik születéshez, hogy azáltal ő is újjászülessen.",
-      "tags": [
-        "megnyílik",
-        "mindenkinek",
-        "karácsonyváró",
-        "műsor",
-        "könyvtár",
-        "kőszeg"
-      ],
-      "createdBy": "muse",
-      "highlight": false,
-      "highlightLabel": "",
-      "isVarszinhaz": false,
-      "image": "es_megnyilik_az_eg_mindenkinek_karacsonyvaro_musor_2026-12-17.webp",
-      "url": "https://koszeg.hu/hu/aktualis/hirek/",
-      "category": "advent",
-      "settlement": "Kőszeg",
-      "coords_precision": "venue",
-      "image_source": "repo",
-      "all_day": false,
-      "time_known": true,
-      "source": "koszeg.hu"
     },
     {
       "id": "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18",
@@ -716,18 +685,19 @@
       "endDate": "2026-12-28",
       "end_date": "2026-12-28",
       "time": "13:00",
-      "location": "Pogányok",
+      "location": "Pogányok szőlőhegy és Cák",
       "coords": {
         "lat": 47.36979,
         "lng": 16.53108
       },
-      "description": "Idén is várjuk az év utolsó Borongolójára az érdeklődőket! Szervező: Kőszegi Borászok Egyesülete. Jelentkezni a Kőszegi Borászok Egyesülete Facebook-oldalán lehet üzenetben, vagy e-mailen: koszegiboraszok@gmail.com. A Borongolót szokás szerint a Pogányokban tartjuk. A Borongoló részvételi díja idén is 3000 Ft. A Borongolóhoz saját poharat kell hozni! Mindenkit szeretettel várunk!",
+      "description": "Karácsony és szilveszter között ismét megnyitják kapuikat a Pogányok szőlőhegy és Cák borospincéi. Egy kellemes téli sétára, baráti találkozásokra, beszélgetésekre és közös évzáró koccintásra invitáljuk a helyieket és a Kőszegre látogató vendégeket.\n\nA rendezvény kötetlen formában zajlik, így a résztvevők tetszőleges sorrendben járhatják végig a pincéket. A helyi borok mellett forralt bor, must, tea és gasztronómiai finomságok teszik hangulatossá az ünnepek közötti kikapcsolódást.\n\nIdőpont: 2026. december 28. (hétfő), 13:00 órától. Helyszín: Pogányok szőlőhegy és Cák. Részvétel: ingyenes, a fogyasztás az egyes helyszíneken fizetendő. Szervező: Kőszegi Borászok Egyesülete.\n\nRészt vevő pincészetek és termelők: Alasz Pince – Panoráma Kóstoló; Kampits Családi Pince; Stefanich Pincészet; Mándli Borház; MészÁsó Porta – kézműves sajtokkal, a Kampits Családi Pincénél.\n\nAzok számára, akik már december 27-én, vasárnap szeretnének kilátogatni a szőlőhegyre, az Alasz Pince Panoráma Kóstolója és a Stefanich Pincészet is nyitva tart.\n\nRészletes programleírás: www.koszegibor.hu",
       "tags": [
         "évzáró",
         "borongoló",
         "bor",
         "pogányok",
-        "kőszeg"
+        "kőszeg",
+        "cák"
       ],
       "createdBy": "muse",
       "highlight": false,
