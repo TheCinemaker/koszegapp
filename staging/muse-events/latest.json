@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T16:00:00+01:00",
+ "generated_at": "2026-12-19T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-19",
@@ -18,26 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-19T16:00:00+01:00",
+  "checked_at": "2026-12-19T20:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [
-   "geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
-   "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
-   "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
-   "kisleptku_zold_technologiak_2027-03-27",
-   "kisleptku_zold_technologiak_2027-04-03",
-   "kisleptku_zold_technologiak_2027-04-10",
-   "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
-   "madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22",
-   "elmenyfestes_2027-03-27",
-   "naturparki_elmenykostolo_2027-04-10",
-   "csodak_a_mikroszkop_alatt_2027-03-25"
-  ],
-  "removed_event_ids": [
-   "kisleptku_zold_technologiak_2027-05-15"
-  ],
-  "no_new_events": false,
-  "status": "modosult esemeny"
+  "modified_event_ids": [],
+  "removed_event_ids": [],
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {
