@@ -2185,188 +2185,6 @@
     "isVarszinhaz": true
   },
   {
-    "id": "muse-csodak_a_mikroszkop_alatt_2027-03-25",
-    "name": "Csodák a mikroszkóp alatt",
-    "date": "2027-03-25",
-    "endDate": "2027-04-02",
-    "end_date": "2027-04-02",
-    "time": "10:00",
-    "location": "Natúrparki CsigaHáz, Csónakázó-tó",
-    "coords": {
-      "lat": 47.39613,
-      "lng": 16.53915
-    },
-    "description": "Csodák a mikroszkóp alatt: foglalkozás a Natúrparki CsigaHáz®-ban, Kőszegen. A program résztvevői ősmaradványokat, ásványokat, életnyomokat vizsgálnak Horváth Csaba geológussal, és felfedezik környezetünk parányi szépségeit. Helyszín: a Natúrparki CsigaHáz®, az Írottkő Natúrpark újrahasznosított anyagokból épült, környezettudatos miniháza. Időpontok: a tavaszi szünetben, március 25. és április 2. között minden nap 10 és 16 óra között, 10, 13 és 15 órai indulással. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi (2 felnőtt + 2 gyerek) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "csodák",
-      "mikroszkóp",
-      "natúrpark",
-      "csónakázó-tó",
-      "kőszeg"
-    ],
-    "image": "muse_csodak_a_mikroszkop_alatt_2027-03-25.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
-    "name": "Madármegfigyelés – a madarakról (sok)mindent",
-    "date": "2027-03-27",
-    "endDate": "2027-03-27",
-    "end_date": "2027-03-27",
-    "time": "08:00",
-    "location": "Bechtold István Természetvédelmi Látogatóközpont",
-    "coords": {
-      "lat": 47.38606,
-      "lng": 16.53043
-    },
-    "description": "Madármegfigyelés a Bechtold István Természetvédelmi Látogatóközpont környezetében. A program során távcsővel figyeljük meg a tavaszi madárvonulás résztvevőit, és megismerkedünk a leggyakoribb énekesmadarak hangjával és életmódjával. Időpontok: 2027. március 27. és május 22., 8–10 óra között. Részvételi díj: 2500 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "madármegfigyelés",
-      "madarakról",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
-    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
-    "date": "2027-03-27",
-    "endDate": "2027-03-27",
-    "end_date": "2027-03-27",
-    "time": "10:00",
-    "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
-    "coords": {
-      "lat": 47.3883,
-      "lng": 16.54233
-    },
-    "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "geológiai",
-      "séta",
-      "évmilliók",
-      "évszázadok",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-elmenyfestes_2027-03-27",
-    "name": "Élményfestés",
-    "date": "2027-03-27",
-    "endDate": "2027-03-27",
-    "end_date": "2027-03-27",
-    "time": "10:00",
-    "location": "Jurisics-vár lovagterme",
-    "coords": {
-      "lat": 47.38986,
-      "lng": 16.53924
-    },
-    "description": "2027. március 27-én és június 12-én 10–12 óra között a Jurisics-vár lovagtermében Nagy Réka festőművész vezetésével élményfestést tartunk. Az élményfestés során a résztvevők egy előre megbeszélt témában, lépésről lépésre festik meg saját képüket. A foglalkozás díja 6000 Ft, amely tartalmazza a vásznat, festéket és az eszközöket is. Jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "élményfestés",
-      "festés",
-      "workshop",
-      "jurisics vár",
-      "kőszeg"
-    ],
-    "image": "muse_elmenyfestes_2027-03-27.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-kisleptku_zold_technologiak_2027-03-27",
-    "name": "Kisléptékű zöld technológiák",
-    "date": "2027-03-27",
-    "endDate": "2027-03-27",
-    "end_date": "2027-03-27",
-    "time": "11:00",
-    "location": "Bechtold István Természetvédelmi Látogatóközpont",
-    "coords": {
-      "lat": 47.38606,
-      "lng": 16.53043
-    },
-    "description": "Kisléptékű zöld technológiák: bemutató és foglalkozás a Bechtold István Természetvédelmi Látogatóközpontban. A program során megismerkedünk a háztartási léptékű, környezetbarát megoldásokkal: komposztálás, esővízgyűjtés, napenergia-hasznosítás és a permakultúra alapjai. Időpontok: 2027. március 27., április 3., április 10., május 15., június 26., szeptember 18., október 9., 11–14 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "kisléptékű",
-      "zöld",
-      "technológiák",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_kisleptku_zold_technologiak_2027-03-27.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-naturparki_elmenykostolo_2027-04-10",
-    "name": "Natúrparki élménykóstoló",
-    "date": "2027-04-10",
-    "endDate": "2027-04-10",
-    "end_date": "2027-04-10",
-    "time": "10:00",
-    "location": "Írottkő Natúrpark „a Tér”, Fő tér 2.",
-    "coords": {
-      "lat": 47.3883,
-      "lng": 16.54233
-    },
-    "description": "Natúrparki élménykóstoló: kóstoló a térség termelőinek portékáiból a Tourinform Iroda melletti Téren. A program során helyi sajtokat, mézeket, lekvárokat és gyümölcsleveket kóstolhatnak a résztvevők, és megismerkedhetnek a készítőkkel is. Időpontok: 2027. április 10. és június 26., 10–11 óra között. Részvételi díj: 4000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "natúrparki",
-      "élménykóstoló",
-      "kóstoló",
-      "kőszeg"
-    ],
-    "image": "muse_naturparki_elmenykostolo_2027-04-10.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
-    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
-    "date": "2027-04-24",
-    "endDate": "2027-04-24",
-    "end_date": "2027-04-24",
-    "time": "10:00",
-    "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
-    "coords": {
-      "lat": 47.3883,
-      "lng": 16.54233
-    },
-    "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "geológiai",
-      "séta",
-      "évmilliók",
-      "évszázadok",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
     "name": "Várak a Kőszegi-hegységben – 10/20/40",
     "date": "2027-05-08",
@@ -2396,33 +2214,6 @@
     "isVarszinhaz": false
   },
   {
-    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
-    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
-    "date": "2027-05-15",
-    "endDate": "2027-05-15",
-    "end_date": "2027-05-15",
-    "time": "10:00",
-    "location": "Tourinform Iroda, Fő tér 2. (találkozóhely)",
-    "coords": {
-      "lat": 47.3883,
-      "lng": 16.54233
-    },
-    "description": "Geológiai séta Horváth Csaba geológussal Kőszeg belvárosában és a Kőszegi-hegység lábánál. A séta során megismerkedünk a térség földtani múltjával, az évmilliók során kialakult kőzetekkel és az épített örökség kőanyagával. Találkozóhely: Tourinform Iroda, Fő tér 2. Időpontok: 2027. március 27., április 24., május 15., június 12., szeptember 18., október 9., 10–12 óra között. Részvételi díj: 3000 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "geológiai",
-      "séta",
-      "évmilliók",
-      "évszázadok",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-kisleptku_zold_technologiak_2027-05-15",
     "name": "Kisléptékű zöld technológiák",
     "date": "2027-05-15",
@@ -2443,31 +2234,6 @@
       "kőszeg"
     ],
     "image": "muse_kisleptku_zold_technologiak_2027-05-15.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
-    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22",
-    "name": "Madármegfigyelés – a madarakról (sok)mindent",
-    "date": "2027-05-22",
-    "endDate": "2027-05-22",
-    "end_date": "2027-05-22",
-    "time": "08:00",
-    "location": "Bechtold István Természetvédelmi Látogatóközpont",
-    "coords": {
-      "lat": 47.38606,
-      "lng": 16.53043
-    },
-    "description": "Madármegfigyelés a Bechtold István Természetvédelmi Látogatóközpont környezetében. A program során távcsővel figyeljük meg a tavaszi madárvonulás résztvevőit, és megismerkedünk a leggyakoribb énekesmadarak hangjával és életmódjával. Időpontok: 2027. március 27. és május 22., 8–10 óra között. Részvételi díj: 2500 Ft. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
-    "tags": [
-      "madármegfigyelés",
-      "madarakról",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
@@ -2762,6 +2528,266 @@
       "kőszeg"
     ],
     "image": "muse_unnepi_kozonsegkori_2027-01-03.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27",
+    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+    "date": "2027-03-06",
+    "endDate": "2027-03-06",
+    "end_date": "2027-03-06",
+    "time": "10:00",
+    "location": "Kőszeg, Csónakázó-tó natúrparki CsigaHáz (találkozóhely)",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Geológiai séta Kőszegen: évmilliók és évszázadok nyomában a geológiai tanösvényen. A vezetett túra azt mutatja meg, hogyan függ össze a természeti és az épített környezet, és mi a története a kőszegi Kálvária-templomnak és a trianoni keresztnek. A találkozó a Natúrparki CsigaHáz®-nál van, ahová be is kukkantunk, utána könnyed túra következik a geológiai tanösvényen. A sétát Horváth Csaba geológus és gombaszakellenőr, a natúrpark munkatársa vezeti. Időpontok: 2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2., szombaton 10 és 12:30 között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+    "tags": [
+      "geológiai",
+      "séta",
+      "évmilliók",
+      "évszázadok",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-03-27.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-kisleptku_zold_technologiak_2027-03-27",
+    "name": "Kisléptékű zöld technológiák",
+    "date": "2027-03-06",
+    "endDate": "2027-03-06",
+    "end_date": "2027-03-06",
+    "time": "11:00",
+    "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
+    "tags": [
+      "kisléptékű",
+      "zöld",
+      "technológiák",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_kisleptku_zold_technologiak_2027-03-27.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-csodak_a_mikroszkop_alatt_2027-03-25",
+    "name": "Csodák a mikroszkóp alatt",
+    "date": "2027-03-25",
+    "endDate": "2027-04-02",
+    "end_date": "2027-04-02",
+    "time": "10:00",
+    "location": "natúrparki CsigaHáz tiny house, kőszegi Csónakázó-tó (megközelítés a Meskó utca felől)",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Csodák a mikroszkóp alatt: foglalkozás a Natúrparki CsigaHáz®-ban, Kőszegen. A program résztvevői ősmaradványokat, ásványokat és életnyomokat vizsgálnak mikroszkóp alatt, és felfedezik környezetük parányi szépségeit. A foglalkozást Horváth Csaba geológus vezeti. Helyszín: a Natúrparki CsigaHáz®, az Írottkő Natúrpark újrahasznosított anyagokból épült, környezettudatos miniháza. Időpontok: a tavaszi szünetben, március 25. és április 2. között minden nap 10 és 16 óra között, 10, 13 és 15 órai indulással. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+    "tags": [
+      "csodák",
+      "mikroszkóp",
+      "natúrpark",
+      "csónakázó-tó",
+      "kőszeg"
+    ],
+    "image": "muse_csodak_a_mikroszkop_alatt_2027-03-25.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-elmenyfestes_2027-03-27",
+    "name": "Élményfestés",
+    "date": "2027-03-27",
+    "endDate": "2027-03-27",
+    "end_date": "2027-03-27",
+    "time": "17:00",
+    "location": "Natúrpark a TÉR® (Kőszeg, Fő tér 2.)",
+    "coords": {
+      "lat": 47.3883,
+      "lng": 16.54233
+    },
+    "description": "Élményfestés Kőszegen: Kőszeg ikonikus épületei Zsombor Ede festőművésszel. Ecset a kézbe, és jöhet a varázslat! Az újrahasznosított fára előrajzolt minta csak arra vár, hogy valaki megtöltse személyiséggel. A festőművész technikákat mutat be, és közben kulisszatitkokat is elárul. Kezdőknek és haladóknak egyaránt ajánljuk, a program 12 éves kortól ajánlott. A saját festményét mindenki hazaviheti. Helyszín: Natúrpark a TÉR®, Kőszeg, Fő tér 2.; jó időben a szabadban, a Fő téren festünk. Időpontok: 2027. március 27. és június 12., 17 és 19 óra között. Részvételi díj: egységesen 12 000 Ft/fő. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 30 699 5227.",
+    "tags": [
+      "élményfestés",
+      "festés",
+      "workshop",
+      "jurisics vár",
+      "kőszeg"
+    ],
+    "image": "muse_elmenyfestes_2027-03-27.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-kisleptku_zold_technologiak_2027-04-03",
+    "name": "Kisléptékű zöld technológiák",
+    "date": "2027-04-03",
+    "endDate": "2027-04-03",
+    "end_date": "2027-04-03",
+    "time": "11:00",
+    "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
+    "tags": [
+      "kisléptékű",
+      "zöld",
+      "technológiák",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_kisleptku_zold_technologiak_2027-04-03.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
+    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+    "date": "2027-04-03",
+    "endDate": "2027-04-03",
+    "end_date": "2027-04-03",
+    "time": "10:00",
+    "location": "Kőszeg, Csónakázó-tó natúrparki CsigaHáz (találkozóhely)",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Geológiai séta Kőszegen: évmilliók és évszázadok nyomában a geológiai tanösvényen. A vezetett túra azt mutatja meg, hogyan függ össze a természeti és az épített környezet, és mi a története a kőszegi Kálvária-templomnak és a trianoni keresztnek. A találkozó a Natúrparki CsigaHáz®-nál van, ahová be is kukkantunk, utána könnyed túra következik a geológiai tanösvényen. A sétát Horváth Csaba geológus és gombaszakellenőr, a natúrpark munkatársa vezeti. Időpontok: 2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2., szombaton 10 és 12:30 között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+    "tags": [
+      "geológiai",
+      "séta",
+      "évmilliók",
+      "évszázadok",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-naturparki_elmenykostolo_2027-04-10",
+    "name": "Natúrparki élménykóstoló",
+    "date": "2027-04-10",
+    "endDate": "2027-04-10",
+    "end_date": "2027-04-10",
+    "time": "10:00",
+    "location": "Natúrpark a TÉR® (Kőszeg, Fő tér 2.)",
+    "coords": {
+      "lat": 47.3883,
+      "lng": 16.54233
+    },
+    "description": "Natúrparki élménykóstoló Kőszegen: a környék legjava a Natúrpark a TÉR®-ben. Aki belekóstol egy térség ételeibe és italaiba, valamit a történelméből és a kultúrájából is megízlelhet. A kóstolón a finomságokat ismerhetitek meg, egyiknek-másiknak az elkészítési módját is elleshetitek, a kedvenceket pedig haza is vihetitek. Helyszín: Natúrpark a TÉR®, Kőszeg, Fő tér 2. Időpontok: 2027. április 10. és június 26., szombaton 10 és 11 óra között. Részvételi díj: felnőtt 7 000 Ft, gyerek 5 000 Ft, családi jegy (2+2 főtől) 19 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 30 699 5227.",
+    "tags": [
+      "natúrparki",
+      "élménykóstoló",
+      "kóstoló",
+      "kőszeg"
+    ],
+    "image": "muse_naturparki_elmenykostolo_2027-04-10.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
+    "name": "Madármegfigyelés – a madarakról (sok)mindent",
+    "date": "2027-04-24",
+    "endDate": "2027-04-24",
+    "end_date": "2027-04-24",
+    "time": "09:00",
+    "location": "Abért-tó (Kőszeg–Szombathely közötti 87-es út mellett, a kőszegfalvi behajtóval szemben)",
+    "coords": {
+      "lat": 47.39101,
+      "lng": 16.54088
+    },
+    "description": "Madármegfigyelés Kőszegen és környékén: vezetett madarász séta az Írottkő Natúrparkban. Az Írottkő Natúrparkért Egyesület 2027 tavaszán három szombat délelőtt szervez könnyed, vezetett madármegfigyelő sétát. A sétát Illés Péter madarász, biológiatanár és elkötelezett természetjáró vezeti. Helyszínek: az Abért-tó, a csepregi Bene-hegyi tó, valamint a kőszegi Csónakázó-tó és a hegység. Időpontok: 2027. április 24., május 22. és június 19., szombaton 9 és 11 óra között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 526 4300.",
+    "tags": [
+      "madármegfigyelés",
+      "madarakról",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
+    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
+    "date": "2027-05-01",
+    "endDate": "2027-05-01",
+    "end_date": "2027-05-01",
+    "time": "10:00",
+    "location": "Kőszeg, Csónakázó-tó natúrparki CsigaHáz (találkozóhely)",
+    "coords": {
+      "lat": 47.39613,
+      "lng": 16.53915
+    },
+    "description": "Geológiai séta Kőszegen: évmilliók és évszázadok nyomában a geológiai tanösvényen. A vezetett túra azt mutatja meg, hogyan függ össze a természeti és az épített környezet, és mi a története a kőszegi Kálvária-templomnak és a trianoni keresztnek. A találkozó a Natúrparki CsigaHáz®-nál van, ahová be is kukkantunk, utána könnyed túra következik a geológiai tanösvényen. A sétát Horváth Csaba geológus és gombaszakellenőr, a natúrpark munkatársa vezeti. Időpontok: 2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2., szombaton 10 és 12:30 között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 231 3554.",
+    "tags": [
+      "geológiai",
+      "séta",
+      "évmilliók",
+      "évszázadok",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22",
+    "name": "Madármegfigyelés – a madarakról (sok)mindent",
+    "date": "2027-05-22",
+    "endDate": "2027-05-22",
+    "end_date": "2027-05-22",
+    "time": "09:00",
+    "location": "Abért-tó, csepregi Bene-hegyi tó, kőszegi Csónakázó-tó és a hegység",
+    "coords": {
+      "lat": 47.39101,
+      "lng": 16.54088
+    },
+    "description": "Madármegfigyelés Kőszegen és környékén: vezetett madarász séta az Írottkő Natúrparkban. Az Írottkő Natúrparkért Egyesület 2027 tavaszán három szombat délelőtt szervez könnyed, vezetett madármegfigyelő sétát. A sétát Illés Péter madarász, biológiatanár és elkötelezett természetjáró vezeti. Helyszínek: az Abért-tó, a csepregi Bene-hegyi tó, valamint a kőszegi Csónakázó-tó és a hegység. Időpontok: 2027. április 24., május 22. és június 19., szombaton 9 és 11 óra között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 526 4300.",
+    "tags": [
+      "madármegfigyelés",
+      "madarakról",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
