@@ -2185,33 +2185,6 @@
     "isVarszinhaz": true
   },
   {
-    "id": "muse-hello_2027_club_flash_2026-12-31",
-    "name": "HELLO 2027! Club Flash",
-    "date": "2026-12-31",
-    "endDate": "2027-01-01",
-    "end_date": "2027-01-01",
-    "time": "22:00",
-    "location": "Club Flash, Alsó körút 18/b",
-    "coords": {
-      "lat": 47.38645,
-      "lng": 16.55407
-    },
-    "description": "Egy igazán különleges, talán vissza nem térő szilveszteri bulira várunk benneteket a Club Flash-ben, ahol együtt búcsúztatjuk 2026-ot és indítjuk el 2027-et!\n\nAz este kiemelt fellépői a Vas megyei elektronikus zenei élet meghatározó képviselői: Raul Young – Kőszeg lakója, nemzetközi és országos szinten is aktív techno DJ és producer –, valamint a szintén széles körben ismert és több évtizedes pályára visszatekintő Francis Horys. A hangulat megalapozásáról egy régi motoros, DJ Fogl, a hajnalba nyúló zenei utazásról pedig a kőszegi feltörekvő techno DJ, Gabriel Sanchoz gondoskodik.\n\nSTART: 22:00\nEND: 05:00\n\nElővételes jegyek: https://cooltix.hu/event/6af626576a23ef6e3414fbc9\n- Super Early Bird: 3000 Ft\n- Early Bird: 3500 Ft\n- Online jegy: 4000 Ft\n- Helyszíni jegy: 4500 Ft\n\nKorhatár: 18+\n\nAz éjszaka folyamán kép- és videofelvétel készülhet. A műsorváltoztatás jogát a szervezőség fenntartja.",
-    "tags": [
-      "hello 2027",
-      "club flash",
-      "szilveszter",
-      "techno",
-      "buli",
-      "kőszeg"
-    ],
-    "image": "muse_hello_2027_club_flash_2026-12-31.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-csodak_a_mikroszkop_alatt_2027-03-25",
     "name": "Csodák a mikroszkóp alatt",
     "date": "2027-03-25",
@@ -2662,6 +2635,58 @@
     "isVarszinhaz": false
   },
   {
+    "id": "muse-koszeg_kviz_nem_csak_koszegieknek_2026-12-18",
+    "name": "Kőszeg kvíz - nem csak kőszegieknek",
+    "date": "2026-12-18",
+    "endDate": "2026-12-18",
+    "end_date": "2026-12-18",
+    "time": "19:30",
+    "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
+    "coords": {
+      "lat": 47.38749,
+      "lng": 16.54175
+    },
+    "description": "🍷🧠 Rendhagyó alkalmi kvízest a Borházban 🍷🧠\n\nNagy Csaba kvízbarátunk gondoskodik róla, hogy megmozgassuk az agytekervényeket: egy friss, ütős kőszegi kérdéssorral érkezik hozzánk.\n\nHívd össze a csapatod (3–4–5–10 fő, ahogy jól esik) és gyertek el egy hamisítatlan újévi kocsmakvízre:\n\nTalálkozunk a Borházban! 🍇🍷",
+    "tags": [
+      "kőszeg",
+      "kvíz",
+      "kvízest",
+      "borház",
+      "tóth pincészet"
+    ],
+    "image": "muse_koszeg_kviz_nem_csak_koszegieknek_2026-12-18.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-unnepi_kozonsegkori_2026-12-19",
+    "name": "Ünnepi közönségkori",
+    "date": "2026-12-19",
+    "endDate": "2026-12-19",
+    "end_date": "2026-12-19",
+    "time": "16:00",
+    "location": "Kőszegi Jégpálya",
+    "coords": {
+      "lat": 47.3809,
+      "lng": 16.54687
+    },
+    "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+    "tags": [
+      "ünnepi",
+      "közönségkori",
+      "korcsolya",
+      "jégpálya",
+      "kőszeg"
+    ],
+    "image": "muse_unnepi_kozonsegkori_2026-12-19.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
     "id": "muse-forralt_boros_evzaro_meggie_2026-12-20",
     "name": "Forralt boros évzáró Meggie",
     "date": "2026-12-20",
@@ -2673,7 +2698,7 @@
       "lat": 47.38749,
       "lng": 16.54175
     },
-    "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik.\n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan!\n\nTóth Pincészet Borház\n9730 Kőszeg,\nRákóczi utca 6.\nwww.tothpinceszet.hu",
+    "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik. \n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan! \n\nTóth Pincészet Borház \n9730 Kőszeg, \nRákóczi utca 6.\nwww.tothpinceszet.hu",
     "tags": [
       "forralt bor",
       "bor",
@@ -2684,6 +2709,59 @@
       "kőszeg"
     ],
     "image": "muse_forralt_boros_evzaro_meggie_2026-12-20.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-hello_2027_club_flash_2026-12-31",
+    "name": "HELLO 2027! Club Flash",
+    "date": "2026-12-31",
+    "endDate": "2027-01-01",
+    "end_date": "2027-01-01",
+    "time": "22:00",
+    "location": "Club Flash, Alsó körút 18/b",
+    "coords": {
+      "lat": 47.38645,
+      "lng": 16.55407
+    },
+    "description": "KÉSZÜLJ KŐSZEG! \nHELLO 2027!\n\nHosszú idő után újra, minőségi klubkörnyezetben, aktuális house és techno ütemekkel köszönthetjük az új évet kis városunkban! \nEgy igazán különleges, talán vissza nem térő szilveszteri bulira várunk benneteket a Club Flash-ben, ahol együtt búcsúztatjuk 2026-ot és indítjuk el 2027-et! \n\nAz este kiemelt fellépői a Vas megyei elektronikus zenei élet meghatározó képviselői: Raul Young- Kőszeg lakója nemzetközi és országos szinten is aktív techno DJ és producer, - valamint a szintén széles körben ismert és több évtizedes pályára visszatekintő Francis Horys. \n\nA hangulat megalapozásáról egy régi motoros, DJ Fogl, a hajnalba nyúló zenei utazásról pedig a kőszegi feltörekvő techno DJ, Gabriel Sanchoz gondoskodik. \n\nIgényes klubkörnyezet, extra hang és fénytechnika, minőségi italok és gondosan válogatott elektronikus zenei hangzások várnak benneteket ezen a rendhagyó kőszegi éjszakán.\n\nSTART: 22:00\nEND: 05:00\n\nElővételes JEGYEK: \nhttps://cooltix.hu/event/6af626576a23ef6e3414fbc9\n\n- Super Early Bird: 3000huf\n- Early Bird: 3500huf\n- Online Jegy: 4000huf\n HELYSZÍNI Jegy: 4500huf\n Korhatár: 18+\n Dress code & face controll\n\n Az éjszaka folyamán kép- és videofelvétel készülhet. A belépőjegy megvásárlásával a vendég elfogadja és betartja a helyszín házirendjét.\n\n A műsorváltoztatás jogát a szervezőség fenntartja. \n\nTalálkozzunk december 31-én a Club Flash-ben és köszöntsük együtt 2027-et!",
+    "tags": [
+      "hello 2027",
+      "club flash",
+      "szilveszter",
+      "techno",
+      "buli",
+      "kőszeg"
+    ],
+    "image": "muse_hello_2027_club_flash_2026-12-31.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-unnepi_kozonsegkori_2027-01-03",
+    "name": "Ünnepi közönségkori",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "end_date": "2027-01-03",
+    "time": "16:00",
+    "location": "Kőszegi Jégpálya",
+    "coords": {
+      "lat": 47.3809,
+      "lng": 16.54687
+    },
+    "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
+    "tags": [
+      "ünnepi",
+      "közönségkori",
+      "korcsolya",
+      "jégpálya",
+      "kőszeg"
+    ],
+    "image": "muse_unnepi_kozonsegkori_2027-01-03.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
