@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-18T20:00:00+01:00",
+ "generated_at": "2026-12-19T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-18",
+  "from": "2026-12-19",
   "to": "2027-05-22"
  },
- "count": 72,
+ "count": 70,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -14,31 +14,25 @@
   "sportnaptar.hu",
   "onenight.irottko.hu",
   "allevents.in (Club Flash)",
-  "vaskarika.hu"
+  "vaskarika.hu",
+  "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-18T20:00:00+01:00",
-  "new_event_ids": [
-   "koszeg_kviz_nem_csak_koszegieknek_2026-12-18",
-   "unnepi_kozonsegkori_2026-12-19",
-   "unnepi_kozonsegkori_2026-12-20",
-   "unnepi_kozonsegkori_2026-12-21",
-   "unnepi_kozonsegkori_2026-12-22",
-   "unnepi_kozonsegkori_2026-12-23",
-   "unnepi_kozonsegkori_2026-12-27",
-   "unnepi_kozonsegkori_2026-12-28",
-   "unnepi_kozonsegkori_2026-12-29",
-   "unnepi_kozonsegkori_2026-12-30",
-   "unnepi_kozonsegkori_2027-01-02",
-   "unnepi_kozonsegkori_2027-01-03"
-  ],
+  "checked_at": "2026-12-19T10:00:00+01:00",
+  "new_event_ids": [],
   "modified_event_ids": [
-   "hello_2027_club_flash_2026-12-31",
-   "forralt_boros_evzaro_meggie_2026-12-20"
+   "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
+   "farsangfarka_2027-02-09",
+   "koszeg_varos_fuvoszenekar_balja_2027-02-06",
+   "balogh_szm_bal_2027-02-13",
+   "152_lepes_auschwitz_2027-02-17"
   ],
-  "removed_event_ids": [],
+  "removed_event_ids": [
+   "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18",
+   "koszeg_kviz_nem_csak_koszegieknek_2026-12-18"
+  ],
   "no_new_events": false,
-  "status": "uj esemeny"
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -145,74 +139,6 @@
    "all_day": true,
    "time_known": false,
    "source": "vaskarika.hu"
-  },
-  {
-   "id": "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18",
-   "name": "Ingyenes haj- és fejbőr-állapotfelmérés",
-   "date": "2026-12-18",
-   "endDate": "2026-12-18",
-   "end_date": "2026-12-18",
-   "time": "13:00",
-   "location": "Szerecsen Gyógyszertár (Rohonci utca 21.)",
-   "coords": {
-    "lat": 47.3825,
-    "lng": 16.54628
-   },
-   "description": "🔴 Zsírosodás 🔴 Korpásodás 🔴 Hajhullás\n❗️On-line időpontfoglalás szükséges az alábbi linken:❗️\n\nhttps://servicesforpharmacies.com/hu/datepicker/?code=0447&checkup=live\n\n🌍 Helye: Szerecsen Gyógyszertár,\n9730 Kőszeg, Rohonci utca 21.\n🕑 Időpont: 2026.12.18. 13:00 és 17:30 óra között, 15 percenként\n\n🔴 Mikrokamerás állapotfelmérés a haj- és fejbőrproblémák pontos meghatározására\n🔴 Fejbőr ápolási tanácsadás személyre szabottan, a hajtípusnak megfelelően\n\nℹ️ A tanácsadásra javasolt 2-3 napja mosott hajjal érkezni.\nℹ️ A tanácsadás időtartama: 15 perc.\nℹ️ Kérjük az időpontra érkezzen pontosan!",
-   "tags": [
-    "ingyenes",
-    "haj",
-    "fejbőr",
-    "állapotfelmérés",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "ingyenes_haj_es_fejbor_allapotfelmeres_2026-12-18.webp",
-   "url": "https://www.facebook.com/events/2428815374192237/",
-   "category": "egyéb",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "koszeg_kviz_nem_csak_koszegieknek_2026-12-18",
-   "name": "Kőszeg kvíz - nem csak kőszegieknek",
-   "date": "2026-12-18",
-   "endDate": "2026-12-18",
-   "end_date": "2026-12-18",
-   "time": "19:30",
-   "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
-   "coords": {
-    "lat": 47.38749,
-    "lng": 16.54175
-   },
-   "description": "🍷🧠 Rendhagyó alkalmi kvízest a Borházban 🍷🧠\n\nNagy Csaba kvízbarátunk gondoskodik róla, hogy megmozgassuk az agytekervényeket: egy friss, ütős kőszegi kérdéssorral érkezik hozzánk.\n\nHívd össze a csapatod (3–4–5–10 fő, ahogy jól esik) és gyertek el egy hamisítatlan újévi kocsmakvízre:\n\nTalálkozunk a Borházban! 🍇🍷",
-   "tags": [
-    "kőszeg",
-    "kvíz",
-    "kvízest",
-    "borház",
-    "tóth pincészet"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "koszeg_kviz_nem_csak_koszegieknek_2026-12-18.webp",
-   "url": "https://www.facebook.com/events/1841937893794858/",
-   "category": "közösségi",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
   },
   {
    "id": "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19",
@@ -1856,12 +1782,12 @@
   },
   {
    "id": "koszeg_varos_fuvoszenekar_balja_2027-02-06",
-   "name": "Kőszeg Város Fúvószenekar bálja",
+   "name": "Kőszeg Város Fúvószenekara jelmezes bálja",
    "date": "2027-02-06",
    "endDate": "2027-02-06",
    "end_date": "2027-02-06",
    "time": "19:00",
-   "location": "Jurisics-vár",
+   "location": "Jurisics-vár lovagterme",
    "coords": {
     "lat": 47.38986,
     "lng": 16.53924
@@ -1902,7 +1828,7 @@
     "lat": 47.3883,
     "lng": 16.54233
    },
-   "description": "Farsangfarka – télbúcsúztató farsangi felvonulás és vigasság Kőszeg belvárosában. A programok a Fő téren zajlanak: 9.45-kor jelmezes felvonulás indul a Jurisics térről, 10.00 órától farsangi műsorok, néptánc és zene várja az érdeklődőket. A rendezvény ingyenes!",
+   "description": "FARSANGFARKA KŐSZEGEN\n\n2027. Február 9-én, Húshagyó Kedden\n\nprogramok a Fő téren:\n\n9.45 gyermekcsoportok részére jelmezes felvonulás és műsoruk bemutatása (ajándékot csak jelmezesek kapnak!)\n\nRépaRetekMogyoró Társulat interaktív gyerekműsora\n\n15.00-tól UTCABÁL\n\nBolond esküvő a Hajnalcsillag Néptáncegyüttessel\n\nzene: KVARC tánc- és szórakoztató zene\n\n17.00 EREDMÉNYHIRDETÉS",
    "tags": [
     "farsangfarka",
     "fő tér",
@@ -1965,7 +1891,7 @@
    "endDate": "2027-02-13",
    "end_date": "2027-02-13",
    "time": "19:00",
-   "location": "Balog Sportcsarnok",
+   "location": "Balog Iskola Sportcsarnoka",
    "coords": {
     "lat": 47.38064,
     "lng": 16.54683
@@ -1993,6 +1919,43 @@
    "source": "koszeg.hu programnaptár"
   },
   {
+   "id": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
+   "name": "Várak a Kőszegi-hegységben – 10/20/40",
+   "date": "2027-02-13",
+   "endDate": "2027-02-13",
+   "end_date": "2027-02-13",
+   "time": "06:00",
+   "location": "Jurisics-vár",
+   "coords": {
+    "lat": 47.38986,
+    "lng": 16.53924
+   },
+   "description": "A túra a Várról várra Kupa és a Dunántúl Kupa túrája. Előnevezés kötelező. A teljesítménytúra útvonala a Kőszegi-hegység várait és kilátóit érinti: Jurisics-vár, Írott-kő, Óház-tető. Távok és rajtidőpontok: 10 km – rajt 9:00–10:00, nevezési díj 3000 Ft; 20 km – rajt 8:00–9:00, 4000 Ft; 40 km – rajt 7:00–8:00, 5000 Ft. Szervező: Területi Honvédelmi Klub. A résztvevők a célban emléklapot és kitűzőt kapnak; a nevezés tartalmazza a térképet, az útvonalleírást és a frissítést az ellenőrzőpontokon.",
+   "tags": [
+    "várak",
+    "kőszegi",
+    "hegységben",
+    "túra",
+    "kirándulás",
+    "természet",
+    "jurisics vár",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08.webp",
+   "url": "https://sportnaptar.hu/esemenyek/varak-a-koszegi-hegysegben-10-20-40_124229",
+   "category": "túra",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "sportnaptar.hu"
+  },
+  {
    "id": "152_lepes_auschwitz_2027-02-17",
    "name": "152 lépés Auschwitz",
    "date": "2027-02-17",
@@ -2004,7 +1967,7 @@
     "lat": 47.38986,
     "lng": 16.53924
    },
-   "description": "",
+   "description": "Karácsony Gergely monodrámája. „Nem törtem a fejemet azon, hogy helytelen-e a dolog. Szükségesnek látszott” – Rudolf Höss. Rudolf Franz Ferdinand Höß az auschwitzi haláltábor parancsnoka. Hogy válhat náci tömeggyilkos egy ötgyermekes családapából? Sérti-e az áldozatok emlékét, hogy egy ilyen ember életútját mutassuk be másfél-két órán át? Megpróbáljuk megérteni a megérthetetlent, – hogyan jöttek létre azok a bűnösök, akik irányításával megtörténhetett a történelem legmegbotránkoztatóbb tragédiája: a holokauszt – hogy ne felejtsünk, hogy a történelem ne ismételje önmagát, hogy mindig feltegyük a kérdést: az az út, amin mi járunk, helyes-e? Játékidő: 110 perc, 16 éves kortól. Játssza és rendezte: Nagy Márk.",
    "tags": [
     "152",
     "lépés",
@@ -2367,43 +2330,6 @@
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
-   "name": "Várak a Kőszegi-hegységben – 10/20/40",
-   "date": "2027-05-08",
-   "endDate": "2027-05-08",
-   "end_date": "2027-05-08",
-   "time": "07:00",
-   "location": "Jurisics-vár",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "A túra a Várról várra Kupa és a Dunántúl Kupa túrája. Előnevezés kötelező. A teljesítménytúra útvonala a Kőszegi-hegység várait és kilátóit érinti: Jurisics-vár, Írott-kő, Óház-tető. Távok és rajtidőpontok: 10 km – rajt 9:00–10:00, nevezési díj 3000 Ft; 20 km – rajt 8:00–9:00, 4000 Ft; 40 km – rajt 7:00–8:00, 5000 Ft. Szervező: Szombathelyi Erdészeti Zrt. A résztvevők a célban emléklapot és kitűzőt kapnak; a nevezés tartalmazza a térképet, az útvonalleírást és a frissítést az ellenőrzőpontokon.",
-   "tags": [
-    "várak",
-    "kőszegi",
-    "hegységben",
-    "túra",
-    "kirándulás",
-    "természet",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08.webp",
-   "url": "https://sportnaptar.hu/esemenyek/varak-a-koszegi-hegysegben-10-20-40_124229",
-   "category": "túra",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "sportnaptar.hu"
   },
   {
    "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",

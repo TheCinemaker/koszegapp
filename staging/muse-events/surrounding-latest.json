@@ -1,28 +1,30 @@
 {
- "generated_at": "2026-12-18T20:00:00+01:00",
+ "generated_at": "2026-12-19T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-18",
+  "from": "2026-12-19",
   "to": "2027-05-01"
  },
- "count": 15,
+ "count": 17,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
   "csodalatosmagyarorszag.hu",
   "programradar.hu",
   "onenight.irottko.hu",
-  "vasiterepfuto.hu"
+  "vasiterepfuto.hu",
+  "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-18T20:00:00+01:00",
-  "new_event_ids": [],
-  "modified_event_ids": [
-   "farsangi_bortura_2027-01-30"
+  "checked_at": "2026-12-19T10:00:00+01:00",
+  "new_event_ids": [
+   "kozos_gyertyagyujtas_bozsok_2026-12-19",
+   "szeretetvasar_kezmuveskedes_gyertyagyujtas_2026-12-20"
   ],
+  "modified_event_ids": [],
   "removed_event_ids": [],
   "no_new_events": false,
-  "status": "modosult esemeny"
+  "status": "uj esemeny"
  },
  "events": [
   {
@@ -60,6 +62,39 @@
    "source": "Facebook"
   },
   {
+   "id": "kozos_gyertyagyujtas_bozsok_2026-12-19",
+   "name": "Közös gyertyagyújtás",
+   "date": "2026-12-19",
+   "endDate": "2026-12-19",
+   "end_date": "2026-12-19",
+   "time": "17:00",
+   "location": "Önkormányzati épület előtt (Rákóczi utca 142.)",
+   "coords": {
+    "lat": 47.3252,
+    "lng": 16.49069
+   },
+   "description": "Közös gyertyagyújtás az önkormányzati épület előtt.",
+   "tags": [
+    "közös",
+    "gyertyagyújtás",
+    "advent",
+    "bozsok"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "kozos_gyertyagyujtas_bozsok_2026-12-19.webp",
+   "url": "https://vasmedia.hu/unnepi-nagyuzem-vasban-peter-sramek-happy-gang-neoton-slagerek-es-jotekonysagi-estek-az-adventi-hetvegen/",
+   "category": "advent",
+   "settlement": "Bozsok",
+   "coords_precision": "address",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "vasmedia.hu"
+  },
+  {
    "id": "csendseta_a_karacsonyi_zajban_2026-12-20",
    "name": "Csendséta a karácsonyi zajban – Országos természetcoaching kezdeményezés",
    "date": "2026-12-20",
@@ -92,6 +127,40 @@
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
+  },
+  {
+   "id": "szeretetvasar_kezmuveskedes_gyertyagyujtas_2026-12-20",
+   "name": "Szeretetvásár, kézműveskedés és gyertyagyújtás",
+   "date": "2026-12-20",
+   "endDate": "2026-12-20",
+   "end_date": "2026-12-20",
+   "time": "14:00",
+   "location": "Stirling-villa (Rákóczi utca 96.)",
+   "coords": {
+    "lat": 47.34601,
+    "lng": 16.49006
+   },
+   "description": "14.00 szeretetvásár és kézműveskedés, 16.00 gyertyagyújtás a Velemi Néptáncegyüttessel.",
+   "tags": [
+    "szeretetvásár",
+    "kézműveskedés",
+    "gyertyagyújtás",
+    "advent",
+    "velem"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "szeretetvasar_kezmuveskedes_gyertyagyujtas_2026-12-20.webp",
+   "url": "https://vasmedia.hu/unnepi-nagyuzem-vasban-peter-sramek-happy-gang-neoton-slagerek-es-jotekonysagi-estek-az-adventi-hetvegen/",
+   "category": "vásár",
+   "settlement": "Velem",
+   "coords_precision": "address",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "vasmedia.hu"
   },
   {
    "id": "bejgli_lejaro_tura_2026-12-27",
