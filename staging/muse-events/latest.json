@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T20:00:00+01:00",
+ "generated_at": "2026-12-20T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-19",
+  "from": "2026-12-20",
   "to": "2027-05-22"
  },
- "count": 69,
+ "count": 62,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,22 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-19T20:00:00+01:00",
+  "checked_at": "2026-12-20T10:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "modified_event_ids": [
+   "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27"
+  ],
+  "removed_event_ids": [
+   "adventi_kezmuves_foglalkozas_2026-12-19",
+   "i_koszegi_adventum_2026-12-19",
+   "karacsonyfakeszito_makrameworkshop_2026-12-19",
+   "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19",
+   "stellatus_adventi_koncert_2026-12-19",
+   "unnepi_kozonsegkori_2026-12-19",
+   "zenes_est_a_barban_kendik_daniel_2026-12-19"
+  ],
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -132,75 +142,6 @@
    "source": "vaskarika.hu"
   },
   {
-   "id": "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19",
-   "name": "Karácsonyi diafilmvetítés + kézműves foglalkozás",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "09:30",
-   "location": "Chernel Kálmán Városi Könyvtár",
-   "coords": {
-    "lat": 47.38963,
-    "lng": 16.54255
-   },
-   "description": "Karácsonyi diafilmvetítés (9:30–10:15) és kézműves foglalkozás (10:30–11:45) a Chernel Kálmán Városi Könyvtár gyermekrészlegében.",
-   "tags": [
-    "karácsonyi",
-    "diafilmvetítés",
-    "kézműves",
-    "foglalkozás",
-    "könyvtár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
-   "id": "adventi_kezmuves_foglalkozas_2026-12-19",
-   "name": "Adventi kézműves foglalkozás",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "10:00",
-   "location": "Jurisics-vár",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "Adventi kézműves foglalkozás a Jurisics várban, 10:00 és 16:00 között.",
-   "tags": [
-    "adventi",
-    "kézműves",
-    "foglalkozás",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": true,
-   "image": "adventi_kezmuves_foglalkozas_2026-12-19.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "workshop",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
    "id": "helyi_termekek_vasara_2026-12-19",
    "name": "Helyi termékek vására",
    "date": "2026-12-19",
@@ -234,178 +175,6 @@
    "all_day": false,
    "time_known": true,
    "source": "csodalatosmagyarorszag.hu"
-  },
-  {
-   "id": "i_koszegi_adventum_2026-12-19",
-   "name": "I. Kőszegi Adventum",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "14:00",
-   "location": "Fő tér",
-   "coords": {
-    "lat": 47.3883,
-    "lng": 16.54233
-   },
-   "description": "🎄 KŐSZEGI ADVENTUM – December 19. ✨ \n\nHangolódjunk együtt az ünnepekre advent utolsó szombatján is!\n\nA Kőszegi Turisztikai Szövetség szervezésében karácsonyi dallamokkal, helyi szolgáltatókkal és kreatív programokkal várjuk Önöket Kőszeg főterén. (14.00-20.00 óra között) \n\n📅 2026. december 19., szombat\n\nPROGRAMOK\n\n🧶 14:00–16:00 Makramé Workshop – Írottkő Hotel\n✨ 15:30 Újvárosi Tagóvoda – karácsonyi műsor\n✨ 16:00 Napsugár Egyesület\n🎸 17:00 NotSexies\n🎤 18:15 Geiger Niki Énekstúdió\n🎶 19:00 Karácsonyi hangulatzene\n\nA Turisztikai Szövetség faházánál ezen a napon is finom ételekkel várjuk a látogatókat.\n\nTöltsük együtt az ünnepek előtti utolsó szombatot Kőszeg varázslatos belvárosában!\n\n❤️ Szeretettel várunk mindenkit!\n\nSzervező: Kőszegi Turisztikai Szövetség\n\n#KőszegiAdventum #Kőszeg #Advent #Karácsonyvárás",
-   "tags": [
-    "kőszegi",
-    "adventum",
-    "fő tér",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "i_koszegi_adventum_2026-12-19.webp",
-   "url": "https://www.facebook.com/events/1896397821796051/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook + koszeg.hu"
-  },
-  {
-   "id": "karacsonyfakeszito_makrameworkshop_2026-12-19",
-   "name": "Karácsonyfakészítő makraméworkshop",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "14:00",
-   "location": "Hotel Írottkő",
-   "coords": {
-    "lat": 47.38838,
-    "lng": 16.54274
-   },
-   "description": "Karácsonyfakészítő makraméworkshop a Hotel Írottkőben, 14:00 és 16:00 között.",
-   "tags": [
-    "karácsonyfakészítő",
-    "makraméworkshop",
-    "írottkő hotel",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "karacsonyfakeszito_makrameworkshop_2026-12-19.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "workshop",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
-   "id": "unnepi_kozonsegkori_2026-12-19",
-   "name": "Ünnepi közönségkori",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "16:00",
-   "location": "Kőszegi Jégpálya",
-   "coords": {
-    "lat": 47.3809,
-    "lng": 16.54687
-   },
-   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
-   "tags": [
-    "ünnepi",
-    "közönségkori",
-    "korcsolya",
-    "jégpálya",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "unnepi_kozonsegkori_2026-12-19.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
-   "category": "sport",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "koszeg.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "stellatus_adventi_koncert_2026-12-19",
-   "name": "Stellatus adventi koncert",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "18:00",
-   "location": "Jurisics-vár lovagterme",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "A Jurisics-vár lovagtermében 2026. december 19-én (szombaton), 18.00 órakor kezdődő koncerten a Karácsonyhoz kapcsolódó középkori énekek-zenék, népzenei feldolgozások és versmegzenésítések hallhatók majd. Közreműködnek: Gelencsér Ildikó, Tóth Flóra, Bálint Balázs, Kovács Zoltán, Szarvas Péter, Trifusz Péter.",
-   "tags": [
-    "stellatus",
-    "adventi",
-    "koncert",
-    "zene",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": true,
-   "image": "stellatus_adventi_koncert_2026-12-19.webp",
-   "url": "https://koszeg.hu/hu/aktualis/hirek/",
-   "category": "koncert",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu"
-  },
-  {
-   "id": "zenes_est_a_barban_kendik_daniel_2026-12-19",
-   "name": "Zenés Est a Bárban (Kendik Dániel)",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "19:00",
-   "location": "Írottkő Hotel",
-   "coords": {
-    "lat": 47.38838,
-    "lng": 16.54274
-   },
-   "description": "💫 Meghívunk egy szuper zenés estre szállodánk hangulatos drink bárjába! Az este varázsát Kendik Dániel zongorajátéka adja meg. 🎹\n\nMikor?\n📅 2026. december 19. (szombat)\n🕒 19:00 – 21:30\n\n🎉 Mit kínálunk?\nÉlő zene, ami garantáltan magával ragad \nItalakciók, hogy még jobb legyen az este\nEgyedi hangulat, amit nem érdemes kihagyni!\n\n💺 Foglalj előre!\nHa nem akarsz lemaradni vagy biztos helyet szeretnél a barátaidnak, foglald le asztalodat még ma!\n\nEz az este nem csak a szállóvendégeinknek szól – bárki csatlakozhat, aki szeretne egy különleges, zenével fűszerezett estét eltölteni!\n\n📞 Foglalás és további információ:\n+36 30 843 0331\n\nVárunk sok szeretettel, hogy együtt töltsünk el egy felejthetetlen estét! 🥂",
-   "tags": [
-    "zenés",
-    "bárban",
-    "kendik",
-    "dániel",
-    "koncert",
-    "zene",
-    "írottkő hotel",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "zenes_est_a_barban_kendik_daniel_2026-12-19.webp",
-   "url": "https://www.facebook.com/events/1504032388494242/",
-   "category": "koncert",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
   },
   {
    "id": "karacsonyi_pontfesto_workshop_2026-12-20",
@@ -2264,8 +2033,8 @@
    "time": "09:00",
    "location": "Abért-tó (Kőszeg–Szombathely közötti 87-es út mellett, a kőszegfalvi behajtóval szemben)",
    "coords": {
-    "lat": 47.39101,
-    "lng": 16.54088
+    "lat": 47.36176,
+    "lng": 16.56663
    },
    "description": "Madármegfigyelés Kőszegen és környékén: vezetett madarász séta az Írottkő Natúrparkban. Az Írottkő Natúrparkért Egyesület 2027 tavaszán három szombat délelőtt szervez könnyed, vezetett madármegfigyelő sétát. A sétát Illés Péter madarász, biológiatanár és elkötelezett természetjáró vezeti. Helyszínek: az Abért-tó, a csepregi Bene-hegyi tó, valamint a kőszegi Csónakázó-tó és a hegység. Időpontok: 2027. április 24., május 22. és június 19., szombaton 9 és 11 óra között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 526 4300.",
    "tags": [
@@ -2282,7 +2051,7 @@
    "url": "https://koszeg.hu/hu/programok/programnaptar/madarmegfigyeles-a-madarakrol-sokmindent-4996.html",
    "category": "egyéb",
    "settlement": "Kőszeg",
-   "coords_precision": "settlement",
+   "coords_precision": "venue",
    "image_source": "repo",
    "all_day": false,
    "time_known": true,

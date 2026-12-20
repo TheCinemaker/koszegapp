@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-19T20:00:00+01:00",
+ "generated_at": "2026-12-20T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-19",
+  "from": "2026-12-20",
   "to": "2027-05-01"
  },
- "count": 17,
+ "count": 15,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -16,81 +16,17 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-19T20:00:00+01:00",
+  "checked_at": "2026-12-20T10:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "removed_event_ids": [
+   "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
+   "kozos_gyertyagyujtas_bozsok_2026-12-19"
+  ],
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
-  {
-   "id": "jatssz_az_agyaggal_kreativ_workshop_2026-12-19",
-   "name": "„Játssz az agyaggal!” kreatív workshop",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "10:00",
-   "location": "Golden Bird Ceramics & Art Therapy Stúdió (Velem, Petőfi u. 6.)",
-   "coords": {
-    "lat": 47.34705,
-    "lng": 16.48829
-   },
-   "description": " 🧡 Énidő, meditáció, élmény, „földelés”, lassulás, terápia, játék, teremtő erő… alkotás és különleges, egyedi alkotások.\n\n🧡 Ha saját készítésű, egyedi tárgyakkal szereted körülvenni magadat, ilyenekből szeretnél teázni, kávézni vagy ilyen különleges ajándékkal lepnéd meg szeretteidet – itt a helyed!\n\n🧡 Több ezer éves technika a \"primitív fazekasság\" és van ahol ma is élő hagyomány! A wokshopon elsajátított technikákkal most Te is megtapasztalhatod a belefeledkezés élményét, az alkotás izgalmát, örömét.\n\n🧡 „Marokedények” készítése, agyaghurkákból való építkezés, felületdíszítések, kézikorongok használata...\n\n🧡 A foglalkozáson az un. \"primitív fazekasság\" az agyag megmunkálásának a módja, viszont PROFESSZIONÁLIS alapanyaggal, MAGASTŰZŰ fehérre kiégő samottos masszából alkothattok, és a mázak is ehhez illeszkednek. Alkotásaitok 1200 fokon (vagy fölötte) kerülnek kiégetésre, a mai használati igényeket teljes mértékben kielégítik. Készülhetnek csészék, bögrék, tálkák, kaspó, kincses dobozok...\n\n🧡 Az utómunkálatokat elvégzem (retusálás, mázazás, 2 db égetés) és január végén vehetitek át a remekműveiteket!\n\n🧡 A foglalkozás díja 32.000 Ft/fő (mely magában foglalja az alapanyagokat, a tanítást, utómunkálatokat, égetési költséget) és nagyságtól függően 2-3-4 db tárgyat készíthettek, ha többet szeretnétek arra is van lehetőség a helyszínen való plusz díj fizetésével!\n\n🧡 Jelentkezzetek az arttherapy.hu@gmail.com email címen, amit visszaigazolok, majd a megadott számlaszámra 16.000 Ft befizetésével tudtok helyet foglalni. A maradékot a foglalkozás megkezdése előtt a helyszínen kp. szükséges rendezni.\nLemondás esetén, ha legalább 48 órával előbb jelzitek a foglaló 1 alkalommal díjmentesen áthelyezhető másik meghirdetett alkalomra (a szabad helyek függvényében). További módosítások költsége 5.000 Ft/fő/alkalom. A foglaló visszatérítésére sajnos nincs lehetőség, de szabadon átadhatjátok a lehetőséget másik résztvevőnek.\n\n🧡 Kiscsoportos a foglalkozás felnőtteknek, alkalmanként 2-7 fő jöhet.\n\n🧡 Ha egyéni vagy családi, baráti programként más időpontban szeretnétek jönni, arra is van lehetőség. Megszervezitek, időpontot egyeztetünk és szeretettel várlak Benneteket.\n\n🧡 🅿️ Parkolni a busz végállomás előtti parkolóban lehet, a stúdió onnan 150 m!\n\n🧡 Regisztráljatok, szeretettel várlak Benneteket a Golden Bird Ceramics & Art Therapy Stúdióban!\n🏡 9726 Velem, Petőfi u. 6.\nKiss Katalin művészetterapeuta, rajztanár, keramikus\narttherapy.hu@gmail.com",
-   "tags": [
-    "játssz",
-    "agyaggal",
-    "kreatív",
-    "workshop",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "jatssz_az_agyaggal_kreativ_workshop_2026-12-19.webp",
-   "url": "https://www.facebook.com/events/1647209879633562/",
-   "category": "workshop",
-   "settlement": "Velem",
-   "coords_precision": "address",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "kozos_gyertyagyujtas_bozsok_2026-12-19",
-   "name": "Közös gyertyagyújtás",
-   "date": "2026-12-19",
-   "endDate": "2026-12-19",
-   "end_date": "2026-12-19",
-   "time": "17:00",
-   "location": "Önkormányzati épület előtt (Rákóczi utca 142.)",
-   "coords": {
-    "lat": 47.3252,
-    "lng": 16.49069
-   },
-   "description": "Közös gyertyagyújtás az önkormányzati épület előtt.",
-   "tags": [
-    "közös",
-    "gyertyagyújtás",
-    "advent",
-    "bozsok"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "kozos_gyertyagyujtas_bozsok_2026-12-19.webp",
-   "url": "https://vasmedia.hu/unnepi-nagyuzem-vasban-peter-sramek-happy-gang-neoton-slagerek-es-jotekonysagi-estek-az-adventi-hetvegen/",
-   "category": "advent",
-   "settlement": "Bozsok",
-   "coords_precision": "address",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "vasmedia.hu"
-  },
   {
    "id": "csendseta_a_karacsonyi_zajban_2026-12-20",
    "name": "Csendséta a karácsonyi zajban – Országos természetcoaching kezdeményezés",
