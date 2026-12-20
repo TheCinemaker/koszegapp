@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T16:00:00+01:00",
+ "generated_at": "2026-12-20T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-20",
@@ -18,22 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-20T16:00:00+01:00",
+  "checked_at": "2026-12-20T20:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [
-   "madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27"
-  ],
-  "removed_event_ids": [
-   "adventi_kezmuves_foglalkozas_2026-12-19",
-   "i_koszegi_adventum_2026-12-19",
-   "karacsonyfakeszito_makrameworkshop_2026-12-19",
-   "karacsonyi_diafilmvetites_kezmuves_foglalkozas_2026-12-19",
-   "stellatus_adventi_koncert_2026-12-19",
-   "unnepi_kozonsegkori_2026-12-19",
-   "zenes_est_a_barban_kendik_daniel_2026-12-19"
-  ],
-  "no_new_events": false,
-  "status": "modosult esemeny"
+  "modified_event_ids": [],
+  "removed_event_ids": [],
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {
