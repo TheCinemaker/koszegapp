@@ -2717,31 +2717,6 @@
     "isVarszinhaz": false
   },
   {
-    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
-    "name": "Madármegfigyelés – a madarakról (sok)mindent",
-    "date": "2027-04-24",
-    "endDate": "2027-04-24",
-    "end_date": "2027-04-24",
-    "time": "09:00",
-    "location": "Abért-tó (Kőszeg–Szombathely közötti 87-es út mellett, a kőszegfalvi behajtóval szemben)",
-    "coords": {
-      "lat": 47.39101,
-      "lng": 16.54088
-    },
-    "description": "Madármegfigyelés Kőszegen és környékén: vezetett madarász séta az Írottkő Natúrparkban. Az Írottkő Natúrparkért Egyesület 2027 tavaszán három szombat délelőtt szervez könnyed, vezetett madármegfigyelő sétát. A sétát Illés Péter madarász, biológiatanár és elkötelezett természetjáró vezeti. Helyszínek: az Abért-tó, a csepregi Bene-hegyi tó, valamint a kőszegi Csónakázó-tó és a hegység. Időpontok: 2027. április 24., május 22. és június 19., szombaton 9 és 11 óra között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 526 4300.",
-    "tags": [
-      "madármegfigyelés",
-      "madarakról",
-      "natúrpark",
-      "kőszeg"
-    ],
-    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27.webp",
-    "createdBy": "muse",
-    "highlight": false,
-    "highlightLabel": "",
-    "isVarszinhaz": false
-  },
-  {
     "id": "muse-geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
     "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
     "date": "2027-05-01",
@@ -2788,6 +2763,31 @@
       "kőszeg"
     ],
     "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-05-22.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
+  },
+  {
+    "id": "muse-madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27",
+    "name": "Madármegfigyelés – a madarakról (sok)mindent",
+    "date": "2027-04-24",
+    "endDate": "2027-04-24",
+    "end_date": "2027-04-24",
+    "time": "09:00",
+    "location": "Abért-tó (Kőszeg–Szombathely közötti 87-es út mellett, a kőszegfalvi behajtóval szemben)",
+    "coords": {
+      "lat": 47.36176,
+      "lng": 16.56663
+    },
+    "description": "Madármegfigyelés Kőszegen és környékén: vezetett madarász séta az Írottkő Natúrparkban. Az Írottkő Natúrparkért Egyesület 2027 tavaszán három szombat délelőtt szervez könnyed, vezetett madármegfigyelő sétát. A sétát Illés Péter madarász, biológiatanár és elkötelezett természetjáró vezeti. Helyszínek: az Abért-tó, a csepregi Bene-hegyi tó, valamint a kőszegi Csónakázó-tó és a hegység. Időpontok: 2027. április 24., május 22. és június 19., szombaton 9 és 11 óra között. Részvételi díj: felnőtt 5 000 Ft, gyerek 3 000 Ft, családi jegy (2+2 főtől) 13 000 Ft. Gyerekjegy 14 éves korig, 6 év alatt a részvétel ingyenes. 2+2 fő felett további gyerekjegy 6 éves kortól. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 526 4300.",
+    "tags": [
+      "madármegfigyelés",
+      "madarakról",
+      "natúrpark",
+      "kőszeg"
+    ],
+    "image": "muse_madarmegfigyeles_a_madarakrol_sokmindent_2027-03-27.webp",
     "createdBy": "muse",
     "highlight": false,
     "highlightLabel": "",
