@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-21T16:00:00+01:00",
+ "generated_at": "2026-12-21T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-21",
   "to": "2027-05-01"
  },
- "count": 13,
+ "count": 14,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -16,14 +16,53 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-21T16:00:00+01:00",
-  "new_event_ids": [],
+  "checked_at": "2026-12-21T20:00:00+01:00",
+  "new_event_ids": [
+   "jezuska_varas_bozsokon_2026-12-24"
+  ],
   "modified_event_ids": [],
   "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
+  {
+   "id": "jezuska_varas_bozsokon_2026-12-24",
+   "name": "Jézuska várás Bozsokon",
+   "date": "2026-12-24",
+   "endDate": "2026-12-24",
+   "end_date": "2026-12-24",
+   "time": "16:00",
+   "location": "Bozsoki Szent Anna templom",
+   "coords": {
+    "lat": 47.3255,
+    "lng": 16.49169
+   },
+   "description": "A Bozsoki Csúzli Színjátszó kör 1998 óta bozsoki gyerekek szereplésével mutatja be karácsonyi misztériumjátékát december 24-én a templomban.\n\nSzertetettel várjuk a régi szereplőket, a gyerekeket, a családokat,  és minden kedves bozsokit és érdeklődőt, akik a bozsoki templomban élnék át újra a Megváltó születésének történetét.",
+   "tags": [
+    "jézuska",
+    "várás",
+    "misztériumjáték",
+    "szent anna templom",
+    "bozsok",
+    "karácsony",
+    "advent",
+    "csúzli színjátszó"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "jezuska_varas_bozsokon_2026-12-24.webp",
+   "url": "https://www.facebook.com/events/1979568706354249/",
+   "category": "advent",
+   "settlement": "Bozsok",
+   "coords_precision": "venue",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
+  },
   {
    "id": "bejgli_lejaro_tura_2026-12-27",
    "name": "Bejgli Lejáró Túra",
