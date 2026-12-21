@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:00:00+01:00",
+ "generated_at": "2026-12-21T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-21",
@@ -16,15 +16,12 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-21T10:00:00+01:00",
+  "checked_at": "2026-12-21T16:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
-  "removed_event_ids": [
-   "csendseta_a_karacsonyi_zajban_2026-12-20",
-   "szeretetvasar_kezmuveskedes_gyertyagyujtas_2026-12-20"
-  ],
-  "no_new_events": false,
-  "status": "modosult esemeny"
+  "removed_event_ids": [],
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {
