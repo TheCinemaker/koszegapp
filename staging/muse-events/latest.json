@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-20T20:00:00+01:00",
+ "generated_at": "2026-12-21T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-20",
+  "from": "2026-12-21",
   "to": "2027-05-22"
  },
- "count": 62,
+ "count": 54,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,21 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-20T20:00:00+01:00",
+  "checked_at": "2026-12-21T10:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "removed_event_ids": [
+   "forralt_boros_evzaro_meggie_2026-12-20",
+   "helyi_termekek_vasara_2026-12-19",
+   "jotekonysagi_etelosztas_2026-12-20",
+   "karacsonyi_pontfesto_workshop_2026-12-20",
+   "legyen_karacsony_hangverseny_2026-12-20",
+   "negyedik_adventi_gyertyagyujtas_2026-12-20",
+   "teli_napfordulo_unnepe_2026-12-20",
+   "unnepi_kozonsegkori_2026-12-20"
+  ],
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -130,279 +139,6 @@
    "all_day": true,
    "time_known": false,
    "source": "vaskarika.hu"
-  },
-  {
-   "id": "helyi_termekek_vasara_2026-12-19",
-   "name": "Helyi termékek vására",
-   "date": "2026-12-19",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "14:00",
-   "location": "Írottkő Natúrpark „a Tér”",
-   "coords": {
-    "lat": 47.3883,
-    "lng": 16.54233
-   },
-   "description": "Helyi termékek vására az Írottkő Natúrpark „a Tér” helyszínén: december 19-én 14:00–20:00, december 20-án 9:00–14:00 között.",
-   "tags": [
-    "helyi",
-    "termékek",
-    "vására",
-    "vásár",
-    "piac",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "helyi_termekek_vasara_2026-12-19.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "vásár",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
-   "id": "karacsonyi_pontfesto_workshop_2026-12-20",
-   "name": "Karácsonyi pontfestő workshop",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "10:00",
-   "location": "Írottkő Natúrpark „a Tér” (Fő tér 2.)",
-   "coords": {
-    "lat": 47.3883,
-    "lng": 16.54233
-   },
-   "description": "Készíts saját pontfestett gömbtartó fát karácsonyra! \n\nHollósy-Czetter Andrea okleveles mandala- és pontfestő vezetésével pöttyről pöttyre készül el a dísz, amit a végén haza is viszel. \n\nRajztudás nem kell hozzá, elég egy kis alkotókedv és egy nyugodt vasárnap délelőtt.\n\nDecember 20-án, vasárnap 10 órától várunk a natúrparki Térben (Kőszeg, Fő tér 2.).\n\nA workshopot 12 éves kortól ajánljuk. \n\nA részvételi díj 16 000 Ft/fő, ez minden alapanyagot tartalmaz.\nAz elkészült alkotást természetesen haza is viheted. \n\nA helyszínen lehetőséged van natúrparki boltunkból vásárolni is.\n\nJelentkezés: \nhello@naturpark.hu\n\nItt részletesen elküldjük a további részleteket Nektek!\n\nSzeretettel várunk!\n\nÜdvözlettel: \n\nÍrottkő Natúrparkért Egyesület\na Tér (Kőszeg, Fő tér 2.)",
-   "tags": [
-    "karácsonyi",
-    "pontfestő",
-    "workshop",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "karacsonyi_pontfesto_workshop_2026-12-20.webp",
-   "url": "https://www.facebook.com/events/1811272029979902/",
-   "category": "workshop",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "jotekonysagi_etelosztas_2026-12-20",
-   "name": "Jótékonysági ételosztás",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "12:00",
-   "location": "Fő tér",
-   "coords": {
-    "lat": 47.3883,
-    "lng": 16.54233
-   },
-   "description": "Kovács Miklós az idei évben is folytatja jótékonysági főzését és 2026. december 20-án délben vár minden rászorulót a Fő téren saját készítésű toros káposztájával!",
-   "tags": [
-    "jótékonysági",
-    "ételosztás",
-    "fő tér",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "jotekonysagi_etelosztas_2026-12-20.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/jotekonysagi-etelosztas-4989.html",
-   "category": "közösségi",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "teli_napfordulo_unnepe_2026-12-20",
-   "name": "Téli napforduló ünnepe (a helyszín változhat!)",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "14:00",
-   "location": "Kőszeg, kápolna előtti tűzrakóhely (a helyszín változhat!)",
-   "coords": {
-    "lat": 47.3892,
-    "lng": 16.5413
-   },
-   "description": "Ismét elértünk az évkör utolsó nagy ünnepéhez, a téli napfordulóhoz. Ünnepeld velünk a fény születését az év leghosszabb éjszakájának napján. Tüzet gyújtunk, dalolunk-dobolunk, vidáman várjuk a fény eljövetelét, hiszen e naptól újra és újra háttérbe szorul a sötétség, minden nappal egy kicsivel hosszabb lesz a világosság.\nGyülekező 14:00-14:30 között a kápolna előtti tűzrakóhelynél. A szert 15:00-kor kezdjük. \nAz esemény nyilvános és ingyenes. Ha úgy érzed, hozzátennél valamit az ünnephez, szívesen fogadunk némi rágcsálnivalót a közös asztalra.\nGyere, ha hívást érzel, dobbal vagy akár dobtalanul!\nFigyelem!\nElőfordulhat, hogy az időjárás kedvezőtlen alakulása miatt új helyszínt választunk. A módosítást mindenképpen jelezni fogjuk, de indulás előtt nézzetek rá az eseményre, az a biztos!",
-   "tags": [
-    "téli",
-    "napforduló",
-    "ünnepe",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "teli_napfordulo_unnepe_2026-12-20.webp",
-   "url": "https://www.facebook.com/events/1118172607678994/",
-   "category": "egyéb",
-   "settlement": "Kőszeg",
-   "coords_precision": "settlement",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "unnepi_kozonsegkori_2026-12-20",
-   "name": "Ünnepi közönségkori",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "16:00",
-   "location": "Kőszegi Jégpálya",
-   "coords": {
-    "lat": 47.3809,
-    "lng": 16.54687
-   },
-   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
-   "tags": [
-    "ünnepi",
-    "közönségkori",
-    "korcsolya",
-    "jégpálya",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "unnepi_kozonsegkori_2026-12-20.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
-   "category": "sport",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "koszeg.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "negyedik_adventi_gyertyagyujtas_2026-12-20",
-   "name": "Negyedik adventi gyertyagyújtás",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "17:30",
-   "location": "Jurisics tér",
-   "coords": {
-    "lat": 47.38902,
-    "lng": 16.54063
-   },
-   "description": "Negyedik, ökumenikus adventi gyertyagyújtás a Jurisics téren, az Evangélikus Gyülekezet vezetésével, a Kőszegi Tornyosok közreműködésével.",
-   "tags": [
-    "negyedik",
-    "adventi",
-    "gyertyagyújtás",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": true,
-   "image": "negyedik_adventi_gyertyagyujtas_2026-12-20.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
-   "id": "forralt_boros_evzaro_meggie_2026-12-20",
-   "name": "Forralt boros évzáró Meggie",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "18:00",
-   "location": "Tóth Pincészet Borház (Rákóczi utca 6.)",
-   "coords": {
-    "lat": 47.38749,
-    "lng": 16.54175
-   },
-   "description": "Ünnepi hangulatban várunk vasárnap délután borházunk udvarán egy pohár forralt borral, forró teával, kiváló kőszegi borokkal és röviditalokkal.\n\nA zenei aláfestésről kiváló zenész barátaink, Horváth Meggie és Horváth Tamás gondoskodik. \n\n♥♥♥ Késő délután kezdünk, a tél és advent okán egy kis örömzenélésre számítsatok és ne egész estés bulira. Érkezz egyedül vagy pároddal, családdal vagy barátokkal a cél közös: érezzétek magatokat jól, beszélgessetek egymással, kortyoljatok jó borokat és főleg: örüljetek az ünnepnek! ♥♥♥\n\nA belépés díjtalan! \n\nTóth Pincészet Borház \n9730 Kőszeg, \nRákóczi utca 6.\nwww.tothpinceszet.hu",
-   "tags": [
-    "forralt bor",
-    "bor",
-    "advent",
-    "évzáró",
-    "élőzene",
-    "tóth pincészet",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "forralt_boros_evzaro_meggie_2026-12-20.webp",
-   "url": "https://www.facebook.com/events/1857864045401012/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "programturizmus.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "legyen_karacsony_hangverseny_2026-12-20",
-   "name": "„Legyen karácsony!” hangverseny",
-   "date": "2026-12-20",
-   "endDate": "2026-12-20",
-   "end_date": "2026-12-20",
-   "time": "19:00",
-   "location": "Jézus Szíve Plébániatemplom",
-   "coords": {
-    "lat": 47.38775,
-    "lng": 16.54027
-   },
-   "description": "Az adventi időszak méltó lezárásaként, advent negyedik vasárnapján, az esti szentmisét követően sok szeretettel várunk minden kedves érdeklődőt a kőszegi Jézus Szíve templomba, Karácsonyi koncertünkre!\n\nTartsatok velünk, és hangolódjunk együtt a közelgő karácsony meghitt, örömteli ünnepére! 🎄✨",
-   "tags": [
-    "legyen",
-    "karácsony",
-    "hangverseny",
-    "koncert",
-    "zene",
-    "jézus szíve templom",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "legyen_karacsony_hangverseny_2026-12-20.webp",
-   "url": "https://www.facebook.com/events/2426004777970127/",
-   "category": "koncert",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook + koszeg.hu"
   },
   {
    "id": "unnepi_kozonsegkori_2026-12-21",
