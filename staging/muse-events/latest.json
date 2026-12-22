@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-22T10:00:00+01:00",
+ "generated_at": "2026-12-22T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-22",
   "to": "2027-05-22"
  },
- "count": 53,
+ "count": 54,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-22T10:00:00+01:00",
-  "new_event_ids": [],
-  "modified_event_ids": [],
-  "removed_event_ids": [
-   "unnepi_kozonsegkori_2026-12-21"
+  "checked_at": "2026-12-22T16:00:00+01:00",
+  "new_event_ids": [
+   "little_g_weevil_feat_horvath_misi_2027-02-13"
   ],
+  "modified_event_ids": [],
+  "removed_event_ids": [],
   "no_new_events": false,
   "status": "modosult esemeny"
  },
@@ -1399,6 +1399,43 @@
    "all_day": false,
    "time_known": true,
    "source": "sportnaptar.hu"
+  },
+  {
+   "id": "little_g_weevil_feat_horvath_misi_2027-02-13",
+   "name": "Little G Weevil feat. Horváth Misi",
+   "date": "2027-02-13",
+   "endDate": "2027-02-13",
+   "end_date": "2027-02-13",
+   "time": "20:00",
+   "location": "Zwinger Öregtorony",
+   "coords": {
+    "lat": 47.388179,
+    "lng": 16.539544
+   },
+   "description": "Blues koncert Kőszegen 2027. február 13-án, szombat este: Little G Weevil Feat. Horváth Misi, először együtt a Zwinger toronyban.\n\nIdőpont: 2027. február 13., szombat, 20:00\nHelyszín: Kőszeg, Zwinger Öregtorony\nBelépő: 5500 Ft",
+   "tags": [
+    "little g weevil",
+    "horváth misi",
+    "blues",
+    "koncert",
+    "zwinger",
+    "öregtorony",
+    "élőzene",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "little_g_weevil_feat_horvath_misi_2027-02-13.webp",
+   "url": "https://www.koszegmost.hu/blues-koncert-koszeg-little-g-weevil-horvath-misi/",
+   "category": "koncert",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "koszegmost.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszegmost.hu"
   },
   {
    "id": "152_lepes_auschwitz_2027-02-17",
