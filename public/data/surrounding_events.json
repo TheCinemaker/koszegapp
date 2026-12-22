@@ -466,5 +466,34 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Kőszegfalva"
+  },
+  {
+    "id": "muse-ujevi_irott_ko_tura_2027-01-02",
+    "name": "Újévi Írott-kő túra",
+    "date": "2027-01-02",
+    "endDate": "2027-01-02",
+    "end_date": "2027-01-02",
+    "time": "10:00",
+    "location": "Avar szálló",
+    "coords": {
+      "lat": 47.34983,
+      "lng": 16.48651
+    },
+    "description": "Kedves Kutyás Barátaink!\n\nA Pannon Kutyasport Egyesület XV. kutyás túrájára invitálunk Titeket, amit ismét a nagykanizsai Kutyázzunk Együtt! csapat közreműködésével szervezünk. 2027. 01. 2-án (szombaton) az Írott-kőre vezet utunk. A velemi Avar szállótól indulva az Országos Kéktúra vonalán haladunk visszafelé a Dunántúl teteje felé. A csúcson a Balatontól Schneebergig elterülő körpanorámában tudunk gyönyörködni, majd az Asztal-kő termetes szikláját érintve kiindulópontunkkal zárjuk a körtúrát.\n\nTermészetesen kutya nélkül is lehet csatlakozni!\n\nGyülekező: 9:45 órakor az Avar szálló után.\n\nhttps://maps.app.goo.gl/jD4pFHNLmgJzMeHo7\n\nTervezett indulás: 10:00 óra\nTáv: 11,2 km\nSzintemelkedés: 640 m\nIdőtartam: 4:00 óra\nSzint: közepes túra\n\nhttps://www.termeszetjaro.hu/hu/tour/gyalogtura/velembol-az-irott-kore/28483426/\n\nA részvétel ingyenes!\n\nAmire szükség lesz: időjárásnak megfelelő cipő és öltözet, folyadék, kutyafelszerelés, kullancsok elleni védelem.\n\nA programunk kortól és nemtől függetlenül kínál közös kihívást és élményt. A jókedv és a vidámság garantált, a kutyákkal ismét új környezetben szocializálódunk.\n\nMindenkit szeretettel várunk!",
+    "tags": [
+      "újévi",
+      "írott-kő",
+      "túra",
+      "kutyás túra",
+      "velem",
+      "kirándulás",
+      "természet"
+    ],
+    "image": "muse_ujevi_irott_ko_tura_2027-01-02.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Velem"
   }
 ]
