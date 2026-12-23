@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-23T10:00:00+01:00",
+ "generated_at": "2026-12-23T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-23",
   "to": "2027-05-22"
  },
- "count": 52,
+ "count": 53,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,13 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-23T10:00:00+01:00",
-  "new_event_ids": [],
-  "modified_event_ids": [],
-  "removed_event_ids": [
-   "menjunk_mi_is_betlehembe_hajnalcsillag_2026-12-22",
-   "unnepi_kozonsegkori_2026-12-22"
+  "checked_at": "2026-12-23T16:00:00+01:00",
+  "new_event_ids": [
+   "sparkling_new_year_2027-01-02"
   ],
+  "modified_event_ids": [],
+  "removed_event_ids": [],
   "no_new_events": false,
   "status": "modosult esemeny"
  },
@@ -577,6 +576,41 @@
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "sparkling_new_year_2027-01-02",
+   "name": "Sparkling New Year",
+   "date": "2027-01-02",
+   "endDate": "2027-01-02",
+   "end_date": "2027-01-02",
+   "time": "16:00",
+   "location": "Rákóczi utca 6.",
+   "coords": {
+    "lat": 47.38749,
+    "lng": 16.54175
+   },
+   "description": "Az ünnepek után sincs megállás! Január 2-án találkozzunk, koccintsunk egyet és indítsuk az új évet jó társaságban, zenével és egy kis pezsgéssel!\n\n📅 2027. január 2. (szombat)\n🕓 16:00 órától\n\nAmivel készülünk:\n🥂 Gyöngyöző italok\n🍷 Forralt bor, hogy senki ne fázzon\n🎶 Élőzene Meggie & Tomsával\n\nGyertek, koccintsunk együtt 2027-re! 🥂❤️",
+   "tags": [
+    "sparkling new year",
+    "újév",
+    "pezsgő",
+    "élőzene",
+    "meggie",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "sparkling_new_year_2027-01-02.webp",
+   "url": "https://www.facebook.com/events/2405916386932294/",
+   "category": "közösségi",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
   },
   {
    "id": "unnepi_kozonsegkori_2027-01-03",
