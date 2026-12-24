@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T16:00:00+01:00",
+ "generated_at": "2026-12-24T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-24",
@@ -16,7 +16,7 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-24T16:00:00+01:00",
+  "checked_at": "2026-12-24T20:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
   "removed_event_ids": [],
