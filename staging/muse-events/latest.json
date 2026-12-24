@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-23T20:00:00+01:00",
+ "generated_at": "2026-12-24T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-23",
+  "from": "2026-12-24",
   "to": "2027-05-22"
  },
  "count": 53,
@@ -18,12 +18,14 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-23T20:00:00+01:00",
-  "new_event_ids": [],
+  "checked_at": "2026-12-24T16:00:00+01:00",
+  "new_event_ids": [
+   "vakrandi_egy_konyvvel_2027-01-22"
+  ],
   "modified_event_ids": [],
   "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -63,41 +65,6 @@
    "source": "koszeg.hu"
   },
   {
-   "id": "naturparki_kezmuves_kiallitas_es_vasar_2026-11-20",
-   "name": "Natúrparki kézműves kiállítás és vásár",
-   "date": "2026-11-20",
-   "endDate": "2026-12-23",
-   "end_date": "2026-12-23",
-   "time": "",
-   "location": "Bakos Virágudvar",
-   "coords": {
-    "lat": 47.39057,
-    "lng": 16.54031
-   },
-   "description": "Advent a Natúrparkban – Ahogy mi szeretjük…\n\nA Bakos Virágudvar – Műhelygaléria ad otthont az Írottkő Natúrpark kézműveseinek termékeiből rendezett 34. kiállításnak és vásárnak.\n\nMegnyitó: 2026. november 20., 17:30.\n\nLátogatható: december 23-ig naponta 10:00–18:00 között.",
-   "tags": [
-    "natúrparki",
-    "kézműves",
-    "kiállítás",
-    "vásár",
-    "piac",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "naturparki_kezmuves_kiallitas_es_vasar_2026-11-20.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "vásár",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
-  },
-  {
    "id": "adventi_ablakdiszites_2026-12-01",
    "name": "Adventi ablakdíszítés a belvárosban",
    "date": "2026-12-01",
@@ -130,40 +97,6 @@
    "all_day": true,
    "time_known": false,
    "source": "vaskarika.hu"
-  },
-  {
-   "id": "unnepi_kozonsegkori_2026-12-23",
-   "name": "Ünnepi közönségkori",
-   "date": "2026-12-23",
-   "endDate": "2026-12-23",
-   "end_date": "2026-12-23",
-   "time": "16:00",
-   "location": "Kőszegi Jégpálya",
-   "coords": {
-    "lat": 47.3809,
-    "lng": 16.54687
-   },
-   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
-   "tags": [
-    "ünnepi",
-    "közönségkori",
-    "korcsolya",
-    "jégpálya",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "unnepi_kozonsegkori_2026-12-23.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
-   "category": "sport",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "koszeg.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
   },
   {
    "id": "karacsonyi_jezuskavaro_filmvetites_2026-12-24",
@@ -542,6 +475,40 @@
    "source": "Facebook"
   },
   {
+   "id": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31",
+   "name": "Szilveszteri büfévacsora a Boszorkány Konyhában – 21.30-tól ingyenes retróbuli",
+   "date": "2026-12-31",
+   "endDate": "2026-12-31",
+   "end_date": "2026-12-31",
+   "time": "18:00",
+   "location": "Boszorkány Konyha, Jurisics tér 13.",
+   "coords": {
+    "lat": 47.3893,
+    "lng": 16.54111
+   },
+   "description": "December 31-én a kőszegi Boszorkány Konyhában 18 és 21 óra között büfévacsora várja a vendégeket 9 900 Ft/fő áron, előzetes asztalfoglalással. 21.30-tól Nidi zenél, a retróbulira ingyenes a belépés.",
+   "tags": [
+    "szilveszteri",
+    "büfévacsora",
+    "retróbuli",
+    "boszorkány konyha",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31.webp",
+   "url": "https://www.koszegmost.hu/program/szilveszteri-bufevacsora-a-boszorkany-konyhaban-21-30-tol-ingyenes-retrobuli/",
+   "category": "közösségi",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "koszegmost.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszegmost.hu programnaptár"
+  },
+  {
    "id": "unnepi_kozonsegkori_2027-01-02",
    "name": "Ünnepi közönségkori",
    "date": "2027-01-02",
@@ -881,6 +848,40 @@
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "vakrandi_egy_konyvvel_2027-01-22",
+   "name": "Vakrandi egy könyvvel",
+   "date": "2027-01-22",
+   "endDate": "2027-01-22",
+   "end_date": "2027-01-22",
+   "time": "18:00",
+   "location": "Arany Strucc Kávézó (Várkör 124.)",
+   "coords": {
+    "lat": 47.38749,
+    "lng": 16.54175
+   },
+   "description": "Vakrandi egy könyvvel – avagy találkozzunk személyesen is! Egy különleges könyves találkozó, ahol nemcsak egymással, hanem egy ismeretlen könyvvel is randevút adhatunk egymásnak. Hozz magaddal egy olyan könyvet a könyvespolcodról, amelyet már olvastál, szerettél, és szívesen ajánlanál másnak is! A könyvet csomagold be úgy, hogy a címe és a borítója ne látszódjon. A csomagolásra írj 3–5 kulcsszót, néhány gondolatot vagy hangulatot, amely alapján valaki kedvet kaphat hozzá. A találkozón mindenki választ egy könyvet, és együtt bontjuk ki a meglepetéseket! Ingyenes. Szervezi: Kortárs Könyvklub.",
+   "tags": [
+    "vakrandi",
+    "könyv",
+    "könyvklub",
+    "arany strucc",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "vakrandi_egy_konyvvel_2027-01-22.webp",
+   "url": "https://konyvklubom.hu/program/vakrandi-egy-konyvvel-2027-01-22/",
+   "category": "közösségi",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "konyvklubom.hu"
   },
   {
    "id": "horvat_bal_2027-01-23",
