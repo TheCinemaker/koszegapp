@@ -2792,5 +2792,31 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "muse-vakrandi_egy_konyvvel_2027-01-22",
+    "name": "Vakrandi egy könyvvel",
+    "date": "2027-01-22",
+    "endDate": "2027-01-22",
+    "end_date": "2027-01-22",
+    "time": "18:00",
+    "location": "Arany Strucc Kávézó (Várkör 124.)",
+    "coords": {
+      "lat": 47.38749,
+      "lng": 16.54175
+    },
+    "description": "Vakrandi egy könyvvel – avagy találkozzunk személyesen is! Egy különleges könyves találkozó, ahol nemcsak egymással, hanem egy ismeretlen könyvvel is randevút adhatunk egymásnak. Hozz magaddal egy olyan könyvet a könyvespolcodról, amelyet már olvastál, szerettél, és szívesen ajánlanál másnak is! A könyvet csomagold be úgy, hogy a címe és a borítója ne látszódjon. A csomagolásra írj 3–5 kulcsszót, néhány gondolatot vagy hangulatot, amely alapján valaki kedvet kaphat hozzá. A találkozón mindenki választ egy könyvet, és együtt bontjuk ki a meglepetéseket! Ingyenes. Szervezi: Kortárs Könyvklub.",
+    "tags": [
+      "vakrandi",
+      "könyv",
+      "könyvklub",
+      "arany strucc",
+      "kőszeg"
+    ],
+    "image": "muse_vakrandi_egy_konyvvel_2027-01-22.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
