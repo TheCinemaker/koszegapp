@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T10:00:00+01:00",
+ "generated_at": "2026-12-25T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-25",
@@ -18,18 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-25T10:00:00+01:00",
+  "checked_at": "2026-12-25T16:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [
-   "orszagh_laszlo_kiallitasa_2027-01-07"
-  ],
-  "removed_event_ids": [
-   "adventi_ablakdiszites_2026-12-01",
-   "jezuska_varas_2026-12-24",
-   "karacsonyi_jezuskavaro_filmvetites_2026-12-24"
-  ],
-  "no_new_events": false,
-  "status": "modosult esemeny"
+  "modified_event_ids": [],
+  "removed_event_ids": [],
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {
