@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-24T20:00:00+01:00",
+ "generated_at": "2026-12-25T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-24",
+  "from": "2026-12-25",
   "to": "2027-05-22"
  },
- "count": 53,
+ "count": 50,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,18 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-24T20:00:00+01:00",
+  "checked_at": "2026-12-25T10:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "modified_event_ids": [
+   "orszagh_laszlo_kiallitasa_2027-01-07"
+  ],
+  "removed_event_ids": [
+   "adventi_ablakdiszites_2026-12-01",
+   "jezuska_varas_2026-12-24",
+   "karacsonyi_jezuskavaro_filmvetites_2026-12-24"
+  ],
+  "no_new_events": false,
+  "status": "modosult esemeny"
  },
  "events": [
   {
@@ -61,107 +67,6 @@
    "all_day": true,
    "time_known": false,
    "source": "koszeg.hu"
-  },
-  {
-   "id": "adventi_ablakdiszites_2026-12-01",
-   "name": "Adventi ablakdíszítés a belvárosban",
-   "date": "2026-12-01",
-   "endDate": "2026-12-24",
-   "end_date": "2026-12-24",
-   "time": "",
-   "location": "Kőszeg belvárosa",
-   "coords": {
-    "lat": 47.3883,
-    "lng": 16.54233
-   },
-   "description": "December 1–24. között Adventi ablakdíszítés a belvárosban a Kőszegi Városi Múzeum, Könyvtár és Levéltár szervezésében.",
-   "tags": [
-    "adventi",
-    "ablakdíszítés",
-    "belváros",
-    "múzeum",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "adventi_ablakdiszites_2026-12-01.webp",
-   "url": "https://vaskarika.hu/hirek/reszletek/27251/itt_a_koszegi_advent_reszletes_programja_nov_28-dec_24/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "vaskarika.hu",
-   "all_day": true,
-   "time_known": false,
-   "source": "vaskarika.hu"
-  },
-  {
-   "id": "karacsonyi_jezuskavaro_filmvetites_2026-12-24",
-   "name": "Jézuskaváró filmvetítés",
-   "date": "2026-12-24",
-   "endDate": "2026-12-24",
-   "end_date": "2026-12-24",
-   "time": "14:00",
-   "location": "Jurisics-vár Kőszház (Rajnis utca 9.)",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "A JURISICS-VÁR MŰVELŐDÉSI KÖZPONT ÉS VÁRSZÍNHÁZ AJÁNDÉKAKÉNT\n2026. december 24-én 14.00 órakor a Jurisics vár KÖSZHÁZ-ban.\nanimációs karácsonyi rövidfilmek ismert szereplőkkel:\nMadagaszkár pingvinjei, Shrek, Jégkorszak \nBelépés díjtalan! Regisztráció kötelező: jurisics@koszeg.hu",
-   "tags": [
-    "karácsonyi",
-    "jézuskaváró",
-    "filmvetítés",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": true,
-   "image": "karacsonyi_jezuskavaro_filmvetites_2026-12-24.webp",
-   "url": "https://www.facebook.com/events/1165306495868493/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
-  {
-   "id": "jezuska_varas_2026-12-24",
-   "name": "Jézuska várás",
-   "date": "2026-12-24",
-   "endDate": "2026-12-24",
-   "end_date": "2026-12-24",
-   "time": "16:00",
-   "location": "Jézus Szíve Plébániatemplom",
-   "coords": {
-    "lat": 47.38775,
-    "lng": 16.54027
-   },
-   "description": "Jézuska várás a Jézus Szíve Plébániatemplomban.",
-   "tags": [
-    "jézuska",
-    "várás",
-    "jézus szíve templom",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "jezuska_varas_2026-12-24.webp",
-   "url": "https://csodalatosmagyarorszag.hu/programok/unnep/advent-2026-koszeg/",
-   "category": "advent",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "csodalatosmagyarorszag.hu"
   },
   {
    "id": "unnepi_kozonsegkori_2026-12-27",
@@ -405,6 +310,40 @@
    "source": "koszeg.hu programnaptár"
   },
   {
+   "id": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31",
+   "name": "Szilveszteri büfévacsora a Boszorkány Konyhában – 21.30-tól ingyenes retróbuli",
+   "date": "2026-12-31",
+   "endDate": "2026-12-31",
+   "end_date": "2026-12-31",
+   "time": "18:00",
+   "location": "Boszorkány Konyha, Jurisics tér 13.",
+   "coords": {
+    "lat": 47.3893,
+    "lng": 16.54111
+   },
+   "description": "December 31-én a kőszegi Boszorkány Konyhában 18 és 21 óra között büfévacsora várja a vendégeket 9 900 Ft/fő áron, előzetes asztalfoglalással. 21.30-tól Nidi zenél, a retróbulira ingyenes a belépés.",
+   "tags": [
+    "szilveszteri",
+    "büfévacsora",
+    "retróbuli",
+    "boszorkány konyha",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31.webp",
+   "url": "https://www.koszegmost.hu/program/szilveszteri-bufevacsora-a-boszorkany-konyhaban-21-30-tol-ingyenes-retrobuli/",
+   "category": "közösségi",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "koszegmost.hu",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszegmost.hu programnaptár"
+  },
+  {
    "id": "szilveszteri_bal_2026-12-31",
    "name": "Szilveszteri Bál",
    "date": "2026-12-31",
@@ -471,40 +410,6 @@
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
-  },
-  {
-   "id": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31",
-   "name": "Szilveszteri büfévacsora a Boszorkány Konyhában – 21.30-tól ingyenes retróbuli",
-   "date": "2026-12-31",
-   "endDate": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "18:00",
-   "location": "Boszorkány Konyha, Jurisics tér 13.",
-   "coords": {
-    "lat": 47.3893,
-    "lng": 16.54111
-   },
-   "description": "December 31-én a kőszegi Boszorkány Konyhában 18 és 21 óra között büfévacsora várja a vendégeket 9 900 Ft/fő áron, előzetes asztalfoglalással. 21.30-tól Nidi zenél, a retróbulira ingyenes a belépés.",
-   "tags": [
-    "szilveszteri",
-    "büfévacsora",
-    "retróbuli",
-    "boszorkány konyha",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31.webp",
-   "url": "https://www.koszegmost.hu/program/szilveszteri-bufevacsora-a-boszorkany-konyhaban-21-30-tol-ingyenes-retrobuli/",
-   "category": "közösségi",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "koszegmost.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszegmost.hu programnaptár"
   },
   {
    "id": "unnepi_kozonsegkori_2027-01-02",
@@ -680,7 +585,7 @@
    "date": "2027-01-07",
    "endDate": "2027-01-07",
    "end_date": "2027-01-07",
-   "time": "",
+   "time": "17:00",
    "location": "Jurisics-vár lovagterme",
    "coords": {
     "lat": 47.38986,
@@ -701,14 +606,14 @@
    "highlightLabel": "",
    "isVarszinhaz": true,
    "image": "orszagh_laszlo_kiallitasa_2027-01-07.webp",
-   "url": "https://koszeg.hu/hu/onkormanyzat/testulet/ulesek/eloterjesztes.php?id=5119",
+   "url": "https://www.koszegmost.hu/program/orszagh-laszlo-kiallitasmegnyitoja/",
    "category": "kiállítás",
    "settlement": "Kőszeg",
    "coords_precision": "venue",
    "image_source": "repo",
-   "all_day": true,
-   "time_known": false,
-   "source": "koszeg.hu rendezvénynaptár"
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár (koszegmost.hu közvetítésével)"
   },
   {
    "id": "butorszovetgyari_nyugdijas_klub_2027-01-08",
@@ -1295,40 +1200,6 @@
    "source": "koszeg.hu programnaptár"
   },
   {
-   "id": "balogh_szm_bal_2027-02-13",
-   "name": "Balogh SzM Bál",
-   "date": "2027-02-13",
-   "endDate": "2027-02-13",
-   "end_date": "2027-02-13",
-   "time": "19:00",
-   "location": "Balog Iskola Sportcsarnoka",
-   "coords": {
-    "lat": 47.38064,
-    "lng": 16.54683
-   },
-   "description": "",
-   "tags": [
-    "balogh",
-    "szm",
-    "bál",
-    "tánc",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "balogh_szm_bal_2027-02-13.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/kommunizmus-aldozatainak-emleknapja-4985.html",
-   "category": "bál",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
    "id": "varak_a_koszegi_hegysegben_10_20_40_2027-05-08",
    "name": "Várak a Kőszegi-hegységben – 10/20/40",
    "date": "2027-02-13",
@@ -1364,6 +1235,40 @@
    "all_day": false,
    "time_known": true,
    "source": "sportnaptar.hu"
+  },
+  {
+   "id": "balogh_szm_bal_2027-02-13",
+   "name": "Balogh SzM Bál",
+   "date": "2027-02-13",
+   "endDate": "2027-02-13",
+   "end_date": "2027-02-13",
+   "time": "19:00",
+   "location": "Balog Iskola Sportcsarnoka",
+   "coords": {
+    "lat": 47.38064,
+    "lng": 16.54683
+   },
+   "description": "",
+   "tags": [
+    "balogh",
+    "szm",
+    "bál",
+    "tánc",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "balogh_szm_bal_2027-02-13.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/kommunizmus-aldozatainak-emleknapja-4985.html",
+   "category": "bál",
+   "settlement": "Kőszeg",
+   "coords_precision": "venue",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
   },
   {
    "id": "little_g_weevil_feat_horvath_misi_2027-02-13",
@@ -1610,40 +1515,6 @@
    "source": "koszeg.hu programnaptár"
   },
   {
-   "id": "kisleptku_zold_technologiak_2027-04-03",
-   "name": "Kisléptékű zöld technológiák",
-   "date": "2027-04-03",
-   "endDate": "2027-04-03",
-   "end_date": "2027-04-03",
-   "time": "11:00",
-   "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
-   "coords": {
-    "lat": 47.39613,
-    "lng": 16.53915
-   },
-   "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
-   "tags": [
-    "kisléptékű",
-    "zöld",
-    "technológiák",
-    "natúrpark",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "kisleptku_zold_technologiak_2027-04-03.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
-   "category": "egyéb",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
    "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24",
    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
    "date": "2027-04-03",
@@ -1671,6 +1542,40 @@
    "image": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-04-24.webp",
    "url": "https://koszeg.hu/hu/programok/programnaptar/geologiai-seta-evmilliok-evszazadok-koszegen-4999.html",
    "category": "túra",
+   "settlement": "Kőszeg",
+   "coords_precision": "street",
+   "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "kisleptku_zold_technologiak_2027-04-03",
+   "name": "Kisléptékű zöld technológiák",
+   "date": "2027-04-03",
+   "endDate": "2027-04-03",
+   "end_date": "2027-04-03",
+   "time": "11:00",
+   "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
+   "coords": {
+    "lat": 47.39613,
+    "lng": 16.53915
+   },
+   "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
+   "tags": [
+    "kisléptékű",
+    "zöld",
+    "technológiák",
+    "natúrpark",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "kisleptku_zold_technologiak_2027-04-03.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+   "category": "egyéb",
    "settlement": "Kőszeg",
    "coords_precision": "street",
    "image_source": "repo",
@@ -1745,40 +1650,6 @@
    "source": "koszeg.hu programnaptár"
   },
   {
-   "id": "kisleptku_zold_technologiak_2027-04-10",
-   "name": "Kisléptékű zöld technológiák",
-   "date": "2027-05-01",
-   "endDate": "2027-05-01",
-   "end_date": "2027-05-01",
-   "time": "11:00",
-   "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
-   "coords": {
-    "lat": 47.39613,
-    "lng": 16.53915
-   },
-   "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
-   "tags": [
-    "kisléptékű",
-    "zöld",
-    "technológiák",
-    "natúrpark",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "kisleptku_zold_technologiak_2027-04-10.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
-   "category": "egyéb",
-   "settlement": "Kőszeg",
-   "coords_precision": "street",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
    "id": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15",
    "name": "Geológiai séta – évmilliók, évszázadok Kőszegen",
    "date": "2027-05-01",
@@ -1806,6 +1677,40 @@
    "image": "geologiai_seta_evmilliok_evszazadok_koszegen_2027-05-15.webp",
    "url": "https://koszeg.hu/hu/programok/programnaptar/geologiai-seta-evmilliok-evszazadok-koszegen-4999.html",
    "category": "túra",
+   "settlement": "Kőszeg",
+   "coords_precision": "street",
+   "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "kisleptku_zold_technologiak_2027-04-10",
+   "name": "Kisléptékű zöld technológiák",
+   "date": "2027-05-01",
+   "endDate": "2027-05-01",
+   "end_date": "2027-05-01",
+   "time": "11:00",
+   "location": "Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó",
+   "coords": {
+    "lat": 47.39613,
+    "lng": 16.53915
+   },
+   "description": "Kisléptékű zöld technológiák: bemutató a Natúrparki CsigaHáz®-ban, Kőszegen. A kevesebb zöldebb! Beszélgess kollégáinkkal arról, hogyan tervezték és építtették meg a Natúrparki CsigaHáz® névre keresztelt, zöld technológiás miniházat (tiny house-t), amely a natúrpark szolgáltatópontjaként működik. A CsigaHáz®-ban megtapasztalhatod a jól tervezett kicsi tér előnyeit, az egyszerű zöld technológiákat, az energia- és víztakarékos megoldásokat. Elmeséljük, hogyan működhet hálózatfüggetlenül, és mihez kell mégis hálózati áramellátás. Megismerheted kedvencünket, a komposztvécét is! Egy beszélgetős teázásra is meghívunk a japán szobánkba, ahol a japánok többfunkciós tereiről és a wabi-sabi filozófiájáról is elbeszélgetünk. A bejárást Horváthné Korom Zita, az egyesület elnöke, geológus, TinyGreen projektmenedzser tartja. Helyszín: Natúrparki CsigaHáz®, Kőszeg, Csónakázó-tó. Időpontok telefonos bejelentkezéssel: hétfőn 13 és 17, szerdán 9 és 17 óra között, valamint márciustól októberig minden hónap első szombatján 11 és 14 óra között (2027. március 6., április 3., május 1., június 5., július 3., augusztus 7., szeptember 4. és október 2.). Időtartam: kb. 1 óra. Részvételi díj: felnőtt 3 000 Ft, gyerekeknek ingyenes. Részletek és jelentkezés: naturpark.hu, hello@naturpark.hu, +36 20 665 4998.",
+   "tags": [
+    "kisléptékű",
+    "zöld",
+    "technológiák",
+    "natúrpark",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "kisleptku_zold_technologiak_2027-04-10.webp",
+   "url": "https://koszeg.hu/hu/programok/programnaptar/kisleptku-zold-technologiak-5017.html",
+   "category": "egyéb",
    "settlement": "Kőszeg",
    "coords_precision": "street",
    "image_source": "repo",
