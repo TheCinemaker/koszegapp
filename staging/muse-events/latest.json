@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T20:00:00+01:00",
+ "generated_at": "2026-12-27T21:35:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-27",
@@ -18,12 +18,14 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-27T20:00:00+01:00",
+  "checked_at": "2026-12-27T21:35:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [],
+  "modified_event_ids": [
+   "sparkling_new_year_2027-01-02"
+  ],
   "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "no_new_events": false,
+  "status": "modosult esemeny: sparkling_new_year_2027-01-02"
  },
  "events": [
   {
@@ -441,23 +443,26 @@
   },
   {
    "id": "sparkling_new_year_2027-01-02",
-   "name": "Sparkling New Year",
+   "name": "Borházi zenés esték – Sparkling New Year",
    "date": "2027-01-02",
    "endDate": "2027-01-02",
    "end_date": "2027-01-02",
    "time": "16:00",
-   "location": "Rákóczi utca 6.",
+   "location": "Tóth Pincészet, Rákóczi utca 6.",
    "coords": {
     "lat": 47.38749,
     "lng": 16.54175
    },
    "description": "Az ünnepek után sincs megállás! Január 2-án találkozzunk, koccintsunk egyet és indítsuk az új évet jó társaságban, zenével és egy kis pezsgéssel!\n\n📅 2027. január 2. (szombat)\n🕓 16:00 órától\n\nAmivel készülünk:\n🥂 Gyöngyöző italok\n🍷 Forralt bor, hogy senki ne fázzon\n🎶 Élőzene Meggie & Tomsával\n\nGyertek, koccintsunk együtt 2027-re! 🥂❤️",
    "tags": [
+    "borházi zenés esték",
     "sparkling new year",
+    "tóth pincészet",
     "újév",
     "pezsgő",
     "élőzene",
     "meggie",
+    "tomsa",
     "kőszeg"
    ],
    "createdBy": "muse",
@@ -466,10 +471,10 @@
    "isVarszinhaz": false,
    "image": "sparkling_new_year_2027-01-02.webp",
    "url": "https://www.facebook.com/events/2405916386932294/",
-   "category": "közösségi",
+   "category": "zene",
    "settlement": "Kőszeg",
    "coords_precision": "address",
-   "image_source": "image-search",
+   "image_source": "facebook-post-poster",
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
