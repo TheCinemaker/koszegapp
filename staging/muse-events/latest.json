@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T21:35:00+01:00",
+ "generated_at": "2026-12-28T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-27",
+  "from": "2026-12-28",
   "to": "2027-05-22"
  },
- "count": 50,
+ "count": 49,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,14 +18,12 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-27T21:35:00+01:00",
+  "checked_at": "2026-12-28T16:00:00+01:00",
   "new_event_ids": [],
-  "modified_event_ids": [
-   "sparkling_new_year_2027-01-02"
-  ],
+  "modified_event_ids": [],
   "removed_event_ids": [],
-  "no_new_events": false,
-  "status": "modosult esemeny: sparkling_new_year_2027-01-02"
+  "no_new_events": true,
+  "status": "nincs uj esemeny"
  },
  "events": [
   {
@@ -63,40 +61,6 @@
    "all_day": true,
    "time_known": false,
    "source": "koszeg.hu"
-  },
-  {
-   "id": "unnepi_kozonsegkori_2026-12-27",
-   "name": "Ünnepi közönségkori",
-   "date": "2026-12-27",
-   "endDate": "2026-12-27",
-   "end_date": "2026-12-27",
-   "time": "16:00",
-   "location": "Kőszegi Jégpálya",
-   "coords": {
-    "lat": 47.3809,
-    "lng": 16.54687
-   },
-   "description": "December 19. 20.21.22.23. 27.28.29. 30. Január 2. és 3-án 16:00 és 18:00 óra között a közönség számára is nyitott korcsolyázási lehetőség.",
-   "tags": [
-    "ünnepi",
-    "közönségkori",
-    "korcsolya",
-    "jégpálya",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "unnepi_kozonsegkori_2026-12-27.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/unnepi-kozonsegkori-5027.html",
-   "category": "sport",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "koszeg.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
   },
   {
    "id": "evzaro_borongolo_2026-12-28",

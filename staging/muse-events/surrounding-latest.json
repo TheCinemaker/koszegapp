@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-27T20:00:00+01:00",
+ "generated_at": "2026-12-28T16:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-27",
+  "from": "2026-12-28",
   "to": "2027-05-01"
  },
- "count": 14,
+ "count": 16,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete + településenkénti név szerinti keresések)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -16,7 +16,7 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-27T20:00:00+01:00",
+  "checked_at": "2026-12-28T16:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
   "removed_event_ids": [],
@@ -24,41 +24,6 @@
   "status": "nincs uj esemeny"
  },
  "events": [
-  {
-   "id": "bejgli_lejaro_tura_2026-12-27",
-   "name": "Bejgli Lejáró Túra",
-   "date": "2026-12-27",
-   "endDate": "2026-12-27",
-   "end_date": "2026-12-27",
-   "time": "09:00",
-   "location": "Velem, Hősök Kapuja",
-   "coords": {
-    "lat": 47.34705,
-    "lng": 16.48829
-   },
-   "description": "Rajt: Hősök Kapuja\nTáv: kb. 7km\nÚtvonal: Szt.Vid, források, erdő",
-   "tags": [
-    "bejgli",
-    "lejáró",
-    "túra",
-    "kirándulás",
-    "természet",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "bejgli_lejaro_tura_2026-12-27.webp",
-   "url": "https://www.facebook.com/events/2190647488515113/",
-   "category": "túra",
-   "settlement": "Velem",
-   "coords_precision": "settlement",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
   {
    "id": "jatssz_az_agyaggal_kreativ_workshop_2026-12-29",
    "name": "„Játssz az agyaggal!” kreatív workshop",
@@ -130,6 +95,42 @@
    "source": "Facebook"
   },
   {
+   "id": "predator_cqb_new_year_night_tracer_party_2027-01-02",
+   "name": "PREDATOR CQB – NEW YEAR NIGHT TRACER PARTY",
+   "date": "2027-01-02",
+   "endDate": "2027-01-02",
+   "end_date": "2027-01-02",
+   "time": "16:00",
+   "location": "Kőszegszerdahely – Termelői piac",
+   "coords": {
+    "lat": 47.34025,
+    "lng": 16.51528
+   },
+   "description": "PREDATOR CQB – NEW YEAR NIGHT TRACER PARTY\n\n📅 2027. január 2. – Szombat\n📍 Kőszegszerdahely – Termelői piac\n\n🕓 Kapunyitás: 16:00\n🎮 Játékkezdés: 17:00\n\nIndítsuk az új évet egy igazi esti CQB-bulival! Világító BB-k, fegyverlámpák, sötét folyosók és intenzív, pörgős játékmenetek!\n\n🔥 Hagyd otthon a kontrollert, és próbáld ki élőben!\n\nKezdőket és tapasztalt játékosokat egyaránt várunk.\n\n✅ Maximum 20 fő\n✅ 10 darab bérelhető felszerelés tracerrel\n\n🎒 A bérlős csomag tartalma:\n\nM4 airsoft replika\n\nKorlátlan tracer BB\n\nTracer unit\n\nTeljes arcvédő maszk\n\nTaktikai kesztyű\n\nCsak hosszú ujjú felsőt, hosszú nadrágot és zárt cipőt kell hoznod. Minden mást mi biztosítunk.\n\n⏱️ Visszaállási idő: 20–60 másodperc, a résztvevők számától függően.\n\n💰 Részvételi díj\n\nSaját felszereléssel: 5 000 Ft\nBérléssel: 10 000 Ft\n\n📝 Regisztráció kizárólag az OPS rendszerben:\n\nhttps://app.easybaseairsoft.hu\n\n⚠️ A férőhelyek és a bérelhető felszerelések száma korlátozott!\n\n📢 Gyors hírek Telegramon:\nhttps://t.me/+k8BjI8tBFzUxN2E0",
+   "tags": [
+    "predator",
+    "cqb",
+    "airsoft",
+    "tracer",
+    "sport",
+    "kőszegszerdahely",
+    "termelői piac"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "predator_cqb_new_year_night_tracer_party_2027-01-02.webp",
+   "url": "https://www.facebook.com/events/2384674062145458/",
+   "category": "sport",
+   "settlement": "Kőszegszerdahely",
+   "coords_precision": "settlement",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
+  },
+  {
    "id": "vts_cak_vasi_terepfuto_sorozat_2027-01-10",
    "name": "VTS-Cák – Vasi Terepfutó Sorozat",
    "date": "2027-01-10",
@@ -165,6 +166,42 @@
    "all_day": false,
    "time_known": true,
    "source": "vasiterepfuto.hu"
+  },
+  {
+   "id": "predator_cqb_night_tracer_party_2027-01-16",
+   "name": "PREDATOR CQB – NIGHT TRACER PARTY",
+   "date": "2027-01-16",
+   "endDate": "2027-01-16",
+   "end_date": "2027-01-16",
+   "time": "17:00",
+   "location": "Kőszegszerdahely – Termelői piac",
+   "coords": {
+    "lat": 47.34025,
+    "lng": 16.51528
+   },
+   "description": "**PREDATOR CQB – NIGHT TRACER PARTY**\n\n📅 2027. január 16. – Szombat\n📍 Kőszegszerdahely – Termelői piac\n\n🕓 Kapunyitás: 16:00\n🎮 Játékkezdés: 17:00\n\nAmikor lemegy a nap, kezdődik az igazi buli! Világító BB-k, fegyverlámpák, sötét folyosók és intenzív CQB-meneteink gondoskodnak a szombat esti adrenalinról!\n\n🔥 Hagyd otthon a kontrollert, és próbáld ki élőben!\n\nKezdőket és tapasztalt játékosokat egyaránt várunk.\n\n✅ Maximum 20 fő\n✅ 10 darab bérelhető felszerelés tracerrel\n\n🎒 **A bérlős csomag tartalma:**\n\n- M4 airsoft replika\n- Korlátlan tracer BB\n- Tracer unit\n- Teljes arcvédő maszk\n- Taktikai kesztyű\n\nCsak hosszú ujjú felsőt, hosszú nadrágot és zárt cipőt kell hoznod. Minden mást mi biztosítunk.\n\n⏱️ **Visszaállási idő:** 20–60 másodperc, a résztvevők számától függően.\n\n💰 **Részvételi díj**\n\nSaját felszereléssel: 5 000 Ft\nBérléssel: 10 000 Ft\n\n📝 **Regisztráció kizárólag az OPS rendszerben:**\n\nhttps://app.easybaseairsoft.hu\n\n⚠️ A férőhelyek és a bérelhető felszerelések száma korlátozott!\n\n📢 Gyors hírek Telegramon:\nhttps://t.me/+k8BjI8tBFzUxN2E0",
+   "tags": [
+    "predator",
+    "cqb",
+    "airsoft",
+    "tracer",
+    "sport",
+    "kőszegszerdahely",
+    "termelői piac"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "predator_cqb_night_tracer_party_2027-01-16.webp",
+   "url": "https://www.facebook.com/events/1721959086031839/",
+   "category": "sport",
+   "settlement": "Kőszegszerdahely",
+   "coords_precision": "settlement",
+   "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
   },
   {
    "id": "kitelepitesi_megemlekezes_2027-01-19",
@@ -299,6 +336,42 @@
    "settlement": "Bozsok",
    "coords_precision": "settlement",
    "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
+  },
+  {
+   "id": "predator_cqb_sunday_cqb_2027-01-31",
+   "name": "PREDATOR CQB – SUNDAY CQB",
+   "date": "2027-01-31",
+   "endDate": "2027-01-31",
+   "end_date": "2027-01-31",
+   "time": "09:00",
+   "location": "Kőszegszerdahely – Termelői piac",
+   "coords": {
+    "lat": 47.34025,
+    "lng": 16.51528
+   },
+   "description": "PREDATOR CQB – SUNDAY CQB**\n\n📅 2027. január 31. – Vasárnap\n📍 Kőszegszerdahely – Termelői piac\n\n🕘 Kapunyitás: 09:00\n🎮 Játékkezdés: 10:00\n\nZárjuk a januárt egy pörgős, délelőtti CQB-játékkal!\n\nEgyszerű játékmódok, gyors visszaállás, intenzív menetek és minimális várakozás. Nem kell túlgondolni: gyere, játssz és élvezd!\n\n🔥 Hagyd otthon a kontrollert, és próbáld ki élőben!\n\nKezdőket és tapasztalt játékosokat egyaránt várunk.\n\n✅ Maximum 20 fő\n✅ 10 darab bérelhető felszerelés tracerrel\n\n🎒 **A bérlős csomag tartalma:**\n\n- M4 airsoft replika\n- Korlátlan tracer BB\n- Tracer unit\n- Teljes arcvédő maszk\n- Taktikai kesztyű\n\nCsak hosszú ujjú felsőt, hosszú nadrágot és zárt cipőt kell hoznod. Minden mást mi biztosítunk.\n\n⏱️ **Visszaállási idő:** 20–60 másodperc, a résztvevők számától függően.\n\n💰 **Részvételi díj**\n\nSaját felszereléssel: 5 000 Ft\nBérléssel: 10 000 Ft\n\n📝 **Regisztráció kizárólag az OPS rendszerben:**\n\nhttps://app.easybaseairsoft.hu\n\n⚠️ A férőhelyek és a bérelhető felszerelések száma korlátozott!\n\n📢 Gyors hírek Telegramon:\nhttps://t.me/+k8BjI8tBFzUxN2E0",
+   "tags": [
+    "predator",
+    "cqb",
+    "airsoft",
+    "tracer",
+    "sport",
+    "kőszegszerdahely",
+    "termelői piac"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "predator_cqb_sunday_cqb_2027-01-31.webp",
+   "url": "https://www.facebook.com/events/1181815134817811/",
+   "category": "sport",
+   "settlement": "Kőszegszerdahely",
+   "coords_precision": "settlement",
+   "image_source": "image-search",
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
