@@ -2818,5 +2818,35 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "muse-sparkling_new_year_2027-01-02",
+    "name": "Borházi zenés esték – Sparkling New Year",
+    "date": "2027-01-02",
+    "endDate": "2027-01-02",
+    "end_date": "2027-01-02",
+    "time": "16:00",
+    "location": "Tóth Pincészet, Rákóczi utca 6.",
+    "coords": {
+      "lat": 47.38749,
+      "lng": 16.54175
+    },
+    "description": "Az ünnepek után sincs megállás! Január 2-án találkozzunk, koccintsunk egyet és indítsuk az új évet jó társaságban, zenével és egy kis pezsgéssel!\n\n📅 2027. január 2. (szombat)\n🕓 16:00 órától\n\nAmivel készülünk:\n🥂 Gyöngyöző italok\n🍷 Forralt bor, hogy senki ne fázzon\n🎶 Élőzene Meggie & Tomsával\n\nGyertek, koccintsunk együtt 2027-re! 🥂❤️",
+    "tags": [
+      "borházi zenés esték",
+      "sparkling new year",
+      "tóth pincészet",
+      "újév",
+      "pezsgő",
+      "élőzene",
+      "meggie",
+      "tomsa",
+      "kőszeg"
+    ],
+    "image": "muse_sparkling_new_year_2027-01-02.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
