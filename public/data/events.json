@@ -2848,5 +2848,32 @@
     "highlight": false,
     "highlightLabel": "",
     "isVarszinhaz": false
+  },
+  {
+    "id": "muse-quizard_kupa_xvii_fordulo_2027-01-06",
+    "name": "Quizard Kupa XVII. Forduló - Tóth Pincészet Kőszeg (SZERDA, max. 8 csapat)",
+    "date": "2027-01-06",
+    "endDate": "2027-01-06",
+    "end_date": "2027-01-06",
+    "time": "19:00",
+    "location": "Tóth Pincészet, Rákóczi utca 6.",
+    "coords": {
+      "lat": 47.38749,
+      "lng": 16.54175
+    },
+    "description": "2026. augusztusának végén már a tizenegyedik Országos Bajnokságunk vette kezdetét.\n\nGyertek el maximum 7 fős csapatotokkal egy hamisítatlan pubkvízre, ahol nem kevesebb, mint 60 kérdés vár rátok 10 különböző játékblokkban, melyet az adott héten az ország hozzávetőlegesen 200 másik csapatával együtt játszhattok le és mérhetitek velük össze a tudásotokat, amellett, hogy minőségi időt töltötök együtt a barátaitokkal.\n\nMiközben mi a kérdéseinkkel szórakoztatunk benneteket, Ti nyugodtan meg tudtok inni néhány italt, vagy elfogyasztani a vacsorátokat.\n\nA bajnokságunkba szezon közben is nyugodtan becsatlakozhattok, akár 1-1 fordulóra is eljöhettek, ehhez semmi plusz regisztráció nem szükséges a részetekről.\n\nA részvétel továbbra is és országos hálózatként egyedüliként ingyenes, de egy nagyjából 3 000 forintos minimális fejenkénti fogyasztást a játék alatt a partnerhelyszíneinkkel együtt elvárunk.\nA győztes csapat továbbra sem távozik egy kvíz után üres kézzel, a nyereményről az adott kvízhelyszín gondoskodik 🙂\n\nJelentkezni itt az eseménynél tudtok külön posztban, csapatnév és a várható létszám megadásával. A hetedik fő felett 3 pont levonásban részesültök.\n\nGyertek el, próbáljátok ki, hiszen nálunk egyedül a szórakozás nem kérdés! 🙂",
+    "tags": [
+      "quizard kupa",
+      "kvíz",
+      "pubkvíz",
+      "tóth pincészet",
+      "csapatjáték",
+      "kőszeg"
+    ],
+    "image": "muse_quizard_kupa_xvii_fordulo_2027-01-06.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false
   }
 ]
