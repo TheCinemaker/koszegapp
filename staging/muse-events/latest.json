@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-29T16:00:00+01:00",
+ "generated_at": "2026-12-29T20:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
   "from": "2026-12-29",
   "to": "2027-05-22"
  },
- "count": 47,
+ "count": 48,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,14 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-29T16:00:00+01:00",
-  "new_event_ids": [],
+  "checked_at": "2026-12-29T20:00:00+01:00",
+  "new_event_ids": [
+   "quizard_kupa_xvii_fordulo_2027-01-06"
+  ],
   "modified_event_ids": [],
   "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "no_new_events": false,
+  "status": "uj esemeny: quizard_kupa_xvii_fordulo_2027-01-06"
  },
  "events": [
   {
@@ -472,6 +474,41 @@
    "all_day": false,
    "time_known": true,
    "source": "koszeg.hu programnaptár"
+  },
+  {
+   "id": "quizard_kupa_xvii_fordulo_2027-01-06",
+   "name": "Quizard Kupa XVII. Forduló - Tóth Pincészet Kőszeg (SZERDA, max. 8 csapat)",
+   "date": "2027-01-06",
+   "endDate": "2027-01-06",
+   "end_date": "2027-01-06",
+   "time": "19:00",
+   "location": "Tóth Pincészet, Rákóczi utca 6.",
+   "coords": {
+    "lat": 47.38749,
+    "lng": 16.54175
+   },
+   "description": "2026. augusztusának végén már a tizenegyedik Országos Bajnokságunk vette kezdetét.\n\nGyertek el maximum 7 fős csapatotokkal egy hamisítatlan pubkvízre, ahol nem kevesebb, mint 60 kérdés vár rátok 10 különböző játékblokkban, melyet az adott héten az ország hozzávetőlegesen 200 másik csapatával együtt játszhattok le és mérhetitek velük össze a tudásotokat, amellett, hogy minőségi időt töltötök együtt a barátaitokkal.\n\nMiközben mi a kérdéseinkkel szórakoztatunk benneteket, Ti nyugodtan meg tudtok inni néhány italt, vagy elfogyasztani a vacsorátokat.\n\nA bajnokságunkba szezon közben is nyugodtan becsatlakozhattok, akár 1-1 fordulóra is eljöhettek, ehhez semmi plusz regisztráció nem szükséges a részetekről.\n\nA részvétel továbbra is és országos hálózatként egyedüliként ingyenes, de egy nagyjából 3 000 forintos minimális fejenkénti fogyasztást a játék alatt a partnerhelyszíneinkkel együtt elvárunk.\nA győztes csapat továbbra sem távozik egy kvíz után üres kézzel, a nyereményről az adott kvízhelyszín gondoskodik 🙂\n\nJelentkezni itt az eseménynél tudtok külön posztban, csapatnév és a várható létszám megadásával. A hetedik fő felett 3 pont levonásban részesültök.\n\nGyertek el, próbáljátok ki, hiszen nálunk egyedül a szórakozás nem kérdés! 🙂",
+   "tags": [
+    "quizard kupa",
+    "kvíz",
+    "pubkvíz",
+    "tóth pincészet",
+    "csapatjáték",
+    "kőszeg"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "quizard_kupa_xvii_fordulo_2027-01-06.webp",
+   "url": "https://www.facebook.com/events/1501744814690717/",
+   "category": "közösségi",
+   "settlement": "Kőszeg",
+   "coords_precision": "address",
+   "image_source": "repo",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
   },
   {
    "id": "orszagh_laszlo_kiallitasa_2027-01-07",
