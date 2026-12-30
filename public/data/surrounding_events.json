@@ -495,5 +495,34 @@
     "highlightLabel": "",
     "isVarszinhaz": false,
     "settlement": "Velem"
+  },
+  {
+    "id": "muse-hittaller_laci_bacsi_emlektura_2027-01-03",
+    "name": "Hittaller Laci bácsi emléktúra",
+    "date": "2027-01-03",
+    "endDate": "2027-01-03",
+    "end_date": "2027-01-03",
+    "time": "08:00",
+    "location": "Kossuth u. 5/A, Kőszegszerdahely",
+    "coords": {
+      "lat": 47.34051,
+      "lng": 16.5186
+    },
+    "description": "Január 3-án ismét Hittaller Laci bácsi emlektúrára indulunk, megemlékezve egykori elnökünkről és elhunyt tűzoltó bajtársainkról. A túra a kőszegszerdahelyi tűzoltó szertartól indul reggel 8 órakor a Kending csúcsra. Aki kisebb távot tenne meg, nekik becsatlakozási lehetőségek a velemi Deltánál, Szent Vid parkolóban, Hörmann parkolóban. A túra után a kőszegszerdahelyi közösségi házban készülünk minden résztvevőnek teával, forralt borral és süteménnyel. Várunk minden érdeklődőt szeretettel! 😊🥾⛰️",
+    "tags": [
+      "hittaller laci bácsi",
+      "emléktúra",
+      "túra",
+      "kőszegszerdahely",
+      "kending",
+      "tűzoltók",
+      "természet"
+    ],
+    "image": "muse_hittaller_laci_bacsi_emlektura_2027-01-03.webp",
+    "createdBy": "muse",
+    "highlight": false,
+    "highlightLabel": "",
+    "isVarszinhaz": false,
+    "settlement": "Kőszegszerdahely"
   }
 ]
