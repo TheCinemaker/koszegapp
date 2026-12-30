@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-29T20:00:00+01:00",
+ "generated_at": "2026-12-30T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-29",
+  "from": "2026-12-30",
   "to": "2027-05-01"
  },
  "count": 16,
@@ -16,48 +16,18 @@
   "vasmedia.hu"
  ],
  "run": {
-  "checked_at": "2026-12-29T20:00:00+01:00",
-  "new_event_ids": [],
+  "checked_at": "2026-12-30T10:00:00+01:00",
+  "new_event_ids": [
+   "hittaller_laci_bacsi_emlektura_2027-01-03"
+  ],
   "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "removed_event_ids": [
+   "jatssz_az_agyaggal_kreativ_workshop_2026-12-29"
+  ],
+  "no_new_events": false,
+  "status": "uj esemeny: hittaller_laci_bacsi_emlektura_2027-01-03; eltavolitott esemeny: jatssz_az_agyaggal_kreativ_workshop_2026-12-29"
  },
  "events": [
-  {
-   "id": "jatssz_az_agyaggal_kreativ_workshop_2026-12-29",
-   "name": "„Játssz az agyaggal!” kreatív workshop",
-   "date": "2026-12-29",
-   "endDate": "2026-12-29",
-   "end_date": "2026-12-29",
-   "time": "10:00",
-   "location": "Golden Bird Ceramics & Art Therapy Stúdió (Velem, Petőfi u. 6.)",
-   "coords": {
-    "lat": 47.34705,
-    "lng": 16.48829
-   },
-   "description": " 🧡 Énidő, meditáció, élmény, „földelés”, lassulás, terápia, játék, teremtő erő… alkotás és különleges, egyedi alkotások.\n\n🧡 Ha saját készítésű, egyedi tárgyakkal szereted körülvenni magadat, ilyenekből szeretnél teázni, kávézni vagy ilyen különleges ajándékkal lepnéd meg szeretteidet – itt a helyed!\n\n🧡 Több ezer éves technika a \"primitív fazekasság\" és van ahol ma is élő hagyomány! A wokshopon elsajátított technikákkal most Te is megtapasztalhatod a belefeledkezés élményét, az alkotás izgalmát, örömét.\n\n🧡 „Marokedények” készítése, agyaghurkákból való építkezés, felületdíszítések, kézikorongok használata...\n\n🧡 A foglalkozáson az un. \"primitív fazekasság\" az agyag megmunkálásának a módja, viszont PROFESSZIONÁLIS alapanyaggal, MAGASTŰZŰ fehérre kiégő samottos masszából alkothattok, és a mázak is ehhez illeszkednek. Alkotásaitok 1200 fokon (vagy fölötte) kerülnek kiégetésre, a mai használati igényeket teljes mértékben kielégítik. Készülhetnek csészék, bögrék, tálkák, kaspó, kincses dobozok...\n\n🧡 Az utómunkálatokat elvégzem (retusálás, mázazás, 2 db égetés) és január végén vehetitek át a remekműveiteket!\n\n🧡 A foglalkozás díja 32.000 Ft/fő (mely magában foglalja az alapanyagokat, a tanítást, utómunkálatokat, égetési költséget) és nagyságtól függően 2-3-4 db tárgyat készíthettek, ha többet szeretnétek arra is van lehetőség a helyszínen való plusz díj fizetésével!\n\n🧡 Jelentkezzetek az arttherapy.hu@gmail.com email címen, amit visszaigazolok, majd a megadott számlaszámra 16.000 Ft befizetésével tudtok helyet foglalni. A maradékot a foglalkozás megkezdése előtt a helyszínen kp. szükséges rendezni.\nLemondás esetén, ha legalább 48 órával előbb jelzitek a foglaló 1 alkalommal díjmentesen áthelyezhető másik meghirdetett alkalomra (a szabad helyek függvényében). További módosítások költsége 5.000 Ft/fő/alkalom. A foglaló visszatérítésére sajnos nincs lehetőség, de szabadon átadhatjátok a lehetőséget másik résztvevőnek.\n\n🧡 Kiscsoportos a foglalkozás felnőtteknek, alkalmanként 2-7 fő jöhet.\n\n🧡 Ha egyéni vagy családi, baráti programként más időpontban szeretnétek jönni, arra is van lehetőség. Megszervezitek, időpontot egyeztetünk és szeretettel várlak Benneteket.\n\n🧡 🅿️ Parkolni a busz végállomás előtti parkolóban lehet, a stúdió onnan 150 m!\n\n🧡 Regisztráljatok, szeretettel várlak Benneteket a Golden Bird Ceramics & Art Therapy Stúdióban!\n🏡 9726 Velem, Petőfi u. 6.\nKiss Katalin művészetterapeuta, rajztanár, keramikus\narttherapy.hu@gmail.com",
-   "tags": [
-    "játssz",
-    "agyaggal",
-    "kreatív",
-    "workshop",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "jatssz_az_agyaggal_kreativ_workshop_2026-12-29.webp",
-   "url": "https://www.facebook.com/events/1647209886300228/",
-   "category": "workshop",
-   "settlement": "Velem",
-   "coords_precision": "address",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
-  },
   {
    "id": "ujevi_irott_ko_tura_2027-01-02",
    "name": "Újévi Írott-kő túra",
@@ -126,6 +96,42 @@
    "settlement": "Kőszegszerdahely",
    "coords_precision": "settlement",
    "image_source": "image-search",
+   "all_day": false,
+   "time_known": true,
+   "source": "Facebook"
+  },
+  {
+   "id": "hittaller_laci_bacsi_emlektura_2027-01-03",
+   "name": "Hittaller Laci bácsi emléktúra",
+   "date": "2027-01-03",
+   "endDate": "2027-01-03",
+   "end_date": "2027-01-03",
+   "time": "08:00",
+   "location": "Kossuth u. 5/A, Kőszegszerdahely",
+   "coords": {
+    "lat": 47.34051,
+    "lng": 16.5186
+   },
+   "description": "Január 3-án ismét Hittaller Laci bácsi emlektúrára indulunk, megemlékezve egykori elnökünkről és elhunyt tűzoltó bajtársainkról. A túra a kőszegszerdahelyi tűzoltó szertartól indul reggel 8 órakor a Kending csúcsra. Aki kisebb távot tenne meg, nekik becsatlakozási lehetőségek a velemi Deltánál, Szent Vid parkolóban, Hörmann parkolóban. A túra után a kőszegszerdahelyi közösségi házban készülünk minden résztvevőnek teával, forralt borral és süteménnyel. Várunk minden érdeklődőt szeretettel! 😊🥾⛰️",
+   "tags": [
+    "hittaller laci bácsi",
+    "emléktúra",
+    "túra",
+    "kőszegszerdahely",
+    "kending",
+    "tűzoltók",
+    "természet"
+   ],
+   "createdBy": "muse",
+   "highlight": false,
+   "highlightLabel": "",
+   "isVarszinhaz": false,
+   "image": "hittaller_laci_bacsi_emlektura_2027-01-03.webp",
+   "url": "https://www.facebook.com/events/1671178998075308/",
+   "category": "túra",
+   "settlement": "Kőszegszerdahely",
+   "coords_precision": "address",
+   "image_source": "repo",
    "all_day": false,
    "time_known": true,
    "source": "Facebook"
