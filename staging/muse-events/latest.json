@@ -1,11 +1,11 @@
 {
- "generated_at": "2026-12-31T20:00:00+01:00",
+ "generated_at": "2027-01-01T10:00:00+01:00",
  "timezone": "Europe/Budapest",
  "range": {
-  "from": "2026-12-31",
+  "from": "2027-01-01",
   "to": "2027-05-22"
  },
- "count": 45,
+ "count": 42,
  "sources": [
   "Facebook-események (Kőszeg 6 mérföldes körzete)",
   "koszeg.hu (hírek + programnaptár + 2027-es rendezvénynaptár)",
@@ -18,12 +18,16 @@
   "gyoriszinhaz.hu"
  ],
  "run": {
-  "checked_at": "2026-12-31T20:00:00+01:00",
+  "checked_at": "2027-01-01T10:00:00+01:00",
   "new_event_ids": [],
   "modified_event_ids": [],
-  "removed_event_ids": [],
-  "no_new_events": true,
-  "status": "nincs uj esemeny"
+  "removed_event_ids": [
+   "szilveszteri_bal_2026-12-31",
+   "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31",
+   "szilveszteri_jelmezes_kocogas_2026-12-31"
+  ],
+  "no_new_events": false,
+  "status": "eltavolitott esemeny: szilveszteri_bal_2026-12-31,szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31,szilveszteri_jelmezes_kocogas_2026-12-31"
  },
  "events": [
   {
@@ -61,109 +65,6 @@
    "all_day": true,
    "time_known": false,
    "source": "koszeg.hu"
-  },
-  {
-   "id": "szilveszteri_jelmezes_kocogas_2026-12-31",
-   "name": "Szilveszteri jelmezes kocogás",
-   "date": "2026-12-31",
-   "endDate": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "11:00",
-   "location": "Jurisics-vár, belváros",
-   "coords": {
-    "lat": 47.38986,
-    "lng": 16.53924
-   },
-   "description": "Szilveszteri kocogás sportos családi óévbúcsúztató\n2026. December 31-én a 11 órás harangszóra indul a hagyományos jelmezes kocogás, melyre minden vállalkozó kedvű családot szeretettel várunk, akik bolondozva szeretnék búcsúztatni az óévet.\nA kocogás során a Jurisics várból a belváros néhány nevezetességét érintve ellenőrzött körülmények között lehet kocogni. Kötelező a zaj és riadalomkeltő berendezések használata és a jelmez! Öltözési lehetőség a Jurisics várban. A legjobb jelmezeket díjazzuk! A kocogás után közösen koccintunk a vár udvarán a hozott italokból!",
-   "tags": [
-    "szilveszteri",
-    "jelmezes",
-    "kocogás",
-    "futás",
-    "sport",
-    "jurisics vár",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "szilveszteri_jelmezes_kocogas_2026-12-31.webp",
-   "url": "https://koszeg.hu/hu/programok/programnaptar/szilveszteri-jelmezes-kocogas-4971.html",
-   "category": "sport",
-   "settlement": "Kőszeg",
-   "coords_precision": "venue",
-   "image_source": "repo",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszeg.hu programnaptár"
-  },
-  {
-   "id": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31",
-   "name": "Szilveszteri büfévacsora a Boszorkány Konyhában – 21.30-tól ingyenes retróbuli",
-   "date": "2026-12-31",
-   "endDate": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "18:00",
-   "location": "Boszorkány Konyha, Jurisics tér 13.",
-   "coords": {
-    "lat": 47.3893,
-    "lng": 16.54111
-   },
-   "description": "December 31-én a kőszegi Boszorkány Konyhában 18 és 21 óra között büfévacsora várja a vendégeket 9 900 Ft/fő áron, előzetes asztalfoglalással. 21.30-tól Nidi zenél, a retróbulira ingyenes a belépés.",
-   "tags": [
-    "szilveszteri",
-    "büfévacsora",
-    "retróbuli",
-    "boszorkány konyha",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "szilveszteri_bufevacsora_boszorkany_konyha_2026-12-31.webp",
-   "url": "https://www.koszegmost.hu/program/szilveszteri-bufevacsora-a-boszorkany-konyhaban-21-30-tol-ingyenes-retrobuli/",
-   "category": "közösségi",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "koszegmost.hu",
-   "all_day": false,
-   "time_known": true,
-   "source": "koszegmost.hu programnaptár"
-  },
-  {
-   "id": "szilveszteri_bal_2026-12-31",
-   "name": "Szilveszteri Bál",
-   "date": "2026-12-31",
-   "endDate": "2026-12-31",
-   "end_date": "2026-12-31",
-   "time": "19:00",
-   "location": "Alsó körút 12.",
-   "coords": {
-    "lat": 47.3862,
-    "lng": 16.5544
-   },
-   "description": "✨ Kedves Vendégeink! ✨\n\nA tavalyi nagysikerű bál után idén is megrendezzük SZILVESZTERI BÁLUNKAT! 🥂\nZene: Czene Zoltán, zenezoli.hu\n\nVárjuk szeretettel telefonos és személyes foglalásaikat!\n+36309279242\n\nTöltsük együtt, jó hangulatban az év utolsó estéjét! ✨",
-   "tags": [
-    "szilveszteri",
-    "bál",
-    "tánc",
-    "kőszeg"
-   ],
-   "createdBy": "muse",
-   "highlight": false,
-   "highlightLabel": "",
-   "isVarszinhaz": false,
-   "image": "szilveszteri_bal_2026-12-31.webp",
-   "url": "https://www.facebook.com/events/1096192093312440/",
-   "category": "bál",
-   "settlement": "Kőszeg",
-   "coords_precision": "address",
-   "image_source": "image-search",
-   "all_day": false,
-   "time_known": true,
-   "source": "Facebook"
   },
   {
    "id": "hello_2027_club_flash_2026-12-31",
